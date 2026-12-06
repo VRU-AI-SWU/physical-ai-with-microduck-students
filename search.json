@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP02 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\ncoordinate และ rotation เร็วๆ นี้ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo เร็วๆ นี้ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF เร็วๆ นี้ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control เร็วๆ นี้ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo เร็วๆ นี้ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF เร็วๆ นี้ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control เร็วๆ นี้ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -200,6 +200,490 @@
     "crumbs": [
       "Season 1 · ร่างกาย (EP01–EP05)",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 Physical AI คืออะไร</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html",
+    "href": "ep02-coordinates-rotation/index.html",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้วผู้เรียนจะ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#จดประสงคการเรยนร",
+    "href": "ep02-coordinates-rotation/index.html#จดประสงคการเรยนร",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "",
+    "text": "อธิบายได้ว่าทำไมจุดเดียวกันจึงมี coordinate ต่างกันในแต่ละ reference frame\nหมุนและเลื่อนจุดในสองมิติด้วย rotation matrix และบอกได้ว่าทำไมลำดับของการหมุนกับการเลื่อนจึงสำคัญ\nคำนวณตำแหน่งเท้าจากมุม joint (forward kinematics) แล้วตรวจคำตอบกับ MuJoCo\nกวาดมุม joint ภายใน joint limit แล้วอธิบายได้ว่าทำไมบางจุดเท้าไปไม่ถึง\nอธิบาย roll, pitch, yaw และปัญหา gimbal lock\nอ่าน quaternion จาก IMU ของ Microduck แล้วแปลงเป็น roll และ pitch ด้วย SciPy โดยไม่ตกกับดักเรื่องลำดับ (w, x, y, z)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#เทาของฉนอยตรงไหน",
+    "href": "ep02-coordinates-rotation/index.html#เทาของฉนอยตรงไหน",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "เท้าของฉันอยู่ตรงไหน",
+    "text": "เท้าของฉันอยู่ตรงไหน\nตอนท้าย EP01 เราทิ้งคำถามไว้ว่า หุ่นจะรู้ได้อย่างไรว่าเท้าของมันอยู่ตรงไหน motor ทุกตัวของ Microduck รู้แค่ว่าตัวเองหมุนไปกี่องศา สะโพกเท่านี้ เข่าเท่านี้ ข้อเท้าเท่านี้ แต่ไม่มี motor ตัวไหนบอกว่าเท้าห่างจากลำตัวกี่เซนติเมตร EP นี้เปลี่ยนมุมพวกนั้นให้เป็นตำแหน่งของเท้า ด้วยเครื่องมือสามอย่าง: vector, frame และ rotation",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#vector-และ-reference-frame",
+    "href": "ep02-coordinates-rotation/index.html#vector-และ-reference-frame",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "Vector และ reference frame",
+    "text": "Vector และ reference frame\nถ้ามีคนถามทางไปร้านกาแฟ เราอาจตอบว่า “เดินตรงไปสามช่วงตึก แล้วเลี้ยวขวาไปอีกสอง” คำตอบนี้ถูก แต่ใช้ได้กับคนที่ยืนตรงจุดเดียวกับเราและหันไปทางเดียวกันเท่านั้น ถ้าอีกคนยืนอยู่หัวมุมอื่น ร้านเดิมต้องใช้ตัวเลขคู่ใหม่\n\nVector คือลูกศรที่มีทั้งความยาวและทิศทาง\nReference frame (หรือ frame) คือจุดที่เราวัดจากมัน พร้อมแกนที่บอกว่าทางไหนคือหน้า ทางไหนคือขวา\n\nตำราย้ำว่า vector เป็นของจริงหนึ่งอย่าง แต่ตัวเลขที่ใช้เขียนมัน (coordinate) ขึ้นกับว่าวัดจาก frame ไหน (Herath และ St-Onge 2022, หมวด 6.3) เท้าข้างเดียวกันของ Microduck มีตัวเลขชุดหนึ่งเมื่อวัดจากสะโพก และอีกชุดเมื่อวัดจากพื้น งานของ EP นี้คือแปลงตัวเลขจาก frame หนึ่งไปอีก frame",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#translation-เลอน-frame",
+    "href": "ep02-coordinates-rotation/index.html#translation-เลอน-frame",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "Translation: เลื่อน frame",
+    "text": "Translation: เลื่อน frame\nกรณีง่ายที่สุด สะโพกสูงจากพื้น 10 cm และเท้าอยู่ต่ำกว่าสะโพก 8 cm เท้าจึงสูงจากพื้น 10 − 8 = 2 cm การย้ายจากจุดหนึ่งไปอีกจุดโดยไม่หมุนอะไรเลยแบบนี้เรียกว่า translation ในทางคณิตศาสตร์ก็คือการบวก vector หนึ่งตัว แต่ขาของหุ่นไม่ได้ตั้งตรงตลอดเวลา พอสะโพกหมุน ทั้งขาก็เอียงตาม การบวกอย่างเดียวจึงไม่พอ ต้องหมุนด้วย",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#rotation-ในสองมต",
+    "href": "ep02-coordinates-rotation/index.html#rotation-ในสองมต",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "Rotation ในสองมิติ",
+    "text": "Rotation ในสองมิติ\nนึกถึงเข็มนาฬิกาที่ปลายชี้เลขสาม ตำแหน่งปลายเข็มคือ (1, 0) หมุนทวนเข็มไปหนึ่งในสี่รอบ (90°) ปลายเข็มจะชี้เลขสิบสอง ที่ (0, 1) เข็มยาวเท่าเดิม เปลี่ยนแค่ทิศ นี่คือ rotation\nสำหรับมุมใดก็ได้ เราใช้ rotation matrix ตาราง 2 × 2 ที่มีแค่ cos กับ sin ของมุมที่หมุน:\n\\[\nR(\\theta) = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}, \\qquad\nR(90^\\circ)\\begin{bmatrix}1\\\\0\\end{bmatrix} = \\begin{bmatrix}0 & -1\\\\1 & 0\\end{bmatrix}\\begin{bmatrix}1\\\\0\\end{bmatrix} = \\begin{bmatrix}0\\\\1\\end{bmatrix}\n\\]\nข้อตกลงที่ต้องจำ: มุมบวกคือหมุนทวนเข็มนาฬิกา ถ้าลืม ขาของหุ่นจะงอผิดทางทันที",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#ลำดบสำคญ-หมนกอนหรอเลอนกอน",
+    "href": "ep02-coordinates-rotation/index.html#ลำดบสำคญ-หมนกอนหรอเลอนกอน",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "ลำดับสำคัญ: หมุนก่อนหรือเลื่อนก่อน",
+    "text": "ลำดับสำคัญ: หมุนก่อนหรือเลื่อนก่อน\nหุ่นตัวหนึ่ง “เลี้ยวซ้ายแล้วเดินสองก้าว” อีกตัว “เดินสองก้าวแล้วเลี้ยวซ้าย” คำสั่งเหมือนกันทุกคำ แต่จบคนละที่ ตำราย้ำว่าการคูณ matrix สลับลำดับไม่ได้ \\(AB\\) ไม่จำเป็นต้องเท่ากับ \\(BA\\) (Herath และ St-Onge 2022, หมวด 6.3) การหมุนกับการเลื่อนที่รวมเป็นขั้นเดียวเรียกว่า transform หนึ่ง transform บอกวิธีไปจาก frame นี้สู่ frame ถัดไป และเป็นชิ้นส่วนที่เราใช้ต่อขาทั้งขา",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#forward-kinematics-จากมม-joint-ไปตำแหนงเทา",
+    "href": "ep02-coordinates-rotation/index.html#forward-kinematics-จากมม-joint-ไปตำแหนงเทา",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "Forward kinematics: จากมุม joint ไปตำแหน่งเท้า",
+    "text": "Forward kinematics: จากมุม joint ไปตำแหน่งเท้า\nหลับตาแล้วยกแขน เรายังรู้ว่ามือไปอยู่ตรงไหน เพราะสมองรู้ว่าไหล่หมุนไปเท่าไรและศอกงอไปเท่าไร หุ่นก็ทำแบบเดียวกันได้ ใน model ของ Microduck เมื่อมองจากด้านข้าง ต้นขาและหน้าแข้งยาวเท่ากันคือ 4.2 cm\n\n\n\n\n\n\nflowchart LR\n  H[\"สะโพก&lt;br/&gt;หมุนตามมุม hip\"] --&gt; K[\"เข่า&lt;br/&gt;เลื่อนตามต้นขา&lt;br/&gt;แล้วหมุนตามมุม knee\"] --&gt; A[\"ข้อเท้า&lt;br/&gt;เลื่อนตามหน้าแข้ง\"]\n\n\n Forward kinematics ของขาสอง joint: หมุน เลื่อน หมุน เลื่อน \n\n\n\nมุมเข่าวัดจากแนวต้นขา ไม่ได้วัดจากพื้น สำหรับขาบนกระดาษที่ต้นขาและหน้าแข้งชี้ลงตรงที่มุมศูนย์:\n\\[\np_\\text{knee} = R(\\theta_\\text{hip})\\begin{bmatrix}0\\\\-L_1\\end{bmatrix}, \\qquad\np_\\text{ankle} = p_\\text{knee} + R(\\theta_\\text{hip} + \\theta_\\text{knee})\\begin{bmatrix}0\\\\-L_2\\end{bmatrix}\n\\]\nการคำนวณตำแหน่งจากมุม joint แบบนี้เรียกว่า forward kinematics ตำราบอกว่า kinematics อธิบายการเคลื่อนที่โดยยังไม่สนใจแรงที่ทำให้เกิด จึงเป็นโจทย์เรขาคณิตล้วนๆ (Herath และ St-Onge 2022, บทที่ 10)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#สามมต-roll-pitch-yaw-และ-gimbal-lock",
+    "href": "ep02-coordinates-rotation/index.html#สามมต-roll-pitch-yaw-และ-gimbal-lock",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "สามมิติ: roll, pitch, yaw และ gimbal lock",
+    "text": "สามมิติ: roll, pitch, yaw และ gimbal lock\nขาที่ดูข้างบนอยู่ในระนาบเดียว แต่ลำตัวของ Microduck อยู่ในสามมิติ นึกถึงเครื่องบินกระดาษ:\n\n\n\nตารางที่ 2.1: มุมออยเลอร์ (Euler angles) สามมุม\n\n\n\n\n\nมุม\nเครื่องบินกระดาษ\nMicroduck\n\n\n\n\nRoll\nเอียงปีก\nลำตัวเอียงข้าง\n\n\nPitch\nเชิดหรือก้มหัว\nลำตัวโน้มไปข้างหน้า (การล้มใน EP01)\n\n\nYaw\nหันหัวซ้ายขวา\nหันไปทางอื่น\n\n\n\n\n\n\nมุมสามตัวนี้คนเข้าใจง่ายที่สุด แต่มีปัญหาสองข้อ (Herath และ St-Onge 2022, หมวด 6.4) ข้อแรกคือลำดับ ต้องตกลงกันว่าหมุนแกนไหนก่อน ตำราบอกว่ามีให้เลือก 12 แบบ และผู้ผลิตหุ่นแต่ละรายเลือกไม่เหมือนกัน ข้อสองแย่กว่า: เมื่อแกนกลางหมุนไป 90° อีกสองแกนจะมาอยู่ในระนาบเดียวกัน หมุนแกนไหนก็ได้ผลเหมือนกัน ทิศการหมุนหายไปหนึ่งทิศ เรียกว่า gimbal lock ซึ่งตำราเล่าว่าภารกิจ Apollo ก็เคยเจอ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#quaternion-imu-รไดอยางไรวาทางไหนคอขางบน",
+    "href": "ep02-coordinates-rotation/index.html#quaternion-imu-รไดอยางไรวาทางไหนคอขางบน",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "Quaternion: IMU รู้ได้อย่างไรว่าทางไหนคือข้างบน",
+    "text": "Quaternion: IMU รู้ได้อย่างไรว่าทางไหนคือข้างบน\nทางแก้ที่หุ่นส่วนใหญ่ใช้คือ quaternion ลองนึกภาพเสียบไม้เสียบลูกชิ้นผ่านลำตัวหุ่น แล้วบอกว่าหมุนรอบไม้นั้นไปเท่าไร ท่าทางใดๆ ในสามมิติบอกได้ด้วยไม้หนึ่งอันกับมุมหนึ่งมุมเสมอ quaternion เก็บสิ่งนี้ไว้ในตัวเลขสี่ตัว:\n\\[\nq = (w, x, y, z) = \\left(\\cos\\tfrac{\\theta}{2},\\; \\sin\\tfrac{\\theta}{2}\\,\\hat{u}\\right)\n\\]\nตัวหนึ่งบอกว่าหมุนมากแค่ไหน อีกสามตัวบอกว่าหมุนรอบแกนไหน (\\(\\hat u\\)) ข้อดีคือไม่มี gimbal lock เปลี่ยนจากท่าหนึ่งไปอีกท่าได้นุ่มนวล และรวมการหมุนหลายครั้งได้ง่าย IMU ชิปเล็กๆ ที่วัดว่าลำตัวเอียงและหมุนไปเท่าไร จึงมักรายงานท่าของลำตัวเป็น quaternion และ ROS ก็เลือก quaternion เป็นมาตรฐาน (Herath และ St-Onge 2022, หมวด 6.4) sensor ชื่อ orientation ของ Microduck ส่งตัวเลขสี่ตัวนี้ออกมา ตอนลำตัวตั้งตรงค่าคือ (1, 0, 0, 0) แปลว่าไม่ได้หมุนเลย",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#ผลทเหนใน-lab",
+    "href": "ep02-coordinates-rotation/index.html#ผลทเหนใน-lab",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "ผลที่เห็นใน Lab",
+    "text": "ผลที่เห็นใน Lab\n\nLab 1 — Rotation matrix ด้วย NumPy: \\(R(90^\\circ)\\) หมุน (1, 0) ได้ [6.1e-17, 1.0] ซึ่ง 6.1e-17 คือเศษทศนิยมของศูนย์ จุด (3, 4) หมุน 30° ได้ (0.598, 4.964) และยังยาว 5 เท่าเดิม หมุนกลับ −30° ก็ได้ (3, 4) คืน แล้วหมุนสามเหลี่ยมทั้งรูปและ plot ก่อนกับหลัง สุดท้ายลองสองลำดับ: มุมแรกของสามเหลี่ยมไปจบที่ (3, 0) ในลำดับหนึ่ง และ (2.298, 1.928) ในอีกลำดับ\n\n\nLab 2 — Forward kinematics บนกระดาษและใน MuJoCo: ขาบนกระดาษที่สะโพก 30° เข่า −45° เข่าอยู่ที่ (2.10, −3.64) ข้อเท้าอยู่ที่ (1.01, −7.69) cm ขาซ้ายจริงของ Microduck: ต้นขา (−3.58, −2.20) หน้าแข้ง (0, −4.20) ยาว 4.2 cm ทั้งคู่ รอบแรกของเราไม่ตรง (ของเรา (−3.09, −7.75) กับ MuJoCo (−8.26, −1.20)) เพราะแกนของสะโพกคือ +y แต่ของเข่าคือ −y พอกลับทิศมุมสะโพก ผลต่างเหลือ 0.0 cm ในท่ายืน STAND ข้อเท้าอยู่ที่ (−0.4, −7.33) cm จากสะโพก\n\n\nLab 3 — Workspace: joint ละ 91 มุม (−90° ถึง 90° ทีละ 2°) ได้ 8,281 ท่า ขาบนกระดาษไปได้ 5.94–8.40 cm จากสะโพก ขาจริงของ Microduck ซึ่งมี limit ±90° เท่ากัน ไปได้ 2.29–8.40 cm เพราะที่มุมศูนย์ต้นขาเอียงไปข้างหลังอยู่แล้ว 58.4° เข่ากำหนดว่าไกลแค่ไหน สะโพกกำหนดว่าไปทางไหน เป้า (0, −6) ไปถึงทั้งสองขา, (0, −9) ไม่ถึงทั้งคู่ (ขาด 0.6 cm) และ (0, −3) ถึงแค่ Microduck (ขาบนกระดาษขาด 2.94 cm) การกวาดนี้รู้แค่ joint limit ไม่รู้ว่าขาชนลำตัวหรือพื้น บน plot ข้อเท้าของ Microduck ขึ้นไปได้สูงกว่าสะโพก 7.78 cm ซึ่งหุ่นจริงทำไม่ได้\n\n\nLab 4 — Quaternion จาก IMU ด้วย SciPy: ในท่ายืน IMU อ่านได้ (1, 0, 0, 0) quaternion ที่สร้างเองของการหมุน 10° รอบแกน y คือ (cos 5°, 0, sin 5°, 0) = (0.9962, 0, 0.0872, 0) และ IMU อ่านกลับมาได้ตรงกัน MuJoCo เรียง (w, x, y, z) แต่ Rotation.from_quat ของ SciPy รอรับ (x, y, z, w) ส่งเข้าไปตรงๆ ได้ roll 180° โดยไม่มี error ใส่ scalar_first=True แล้วได้ pitch 10° ที่ pitch 90° SciPy แปลง (20°, 90°, 30°) ไปแล้วกลับมาได้ (−10°, 90°, 0°) พร้อมเตือนเรื่อง gimbal lock ซึ่งเป็นการหมุนเดียวกัน สุดท้ายวัดการล้มของ EP01: pitch เกิน 10° ที่ 0.40 วินาที ตอนลำตัวยังสูง 11.36 cm ก่อนความสูงจะต่ำกว่า 9 cm (0.86 วินาที) เกือบครึ่งวินาที",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#lab",
+    "href": "ep02-coordinates-rotation/index.html#lab",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 2.2: notebook ของ EP02 (ทุก lab มีส่วนเตรียมตัวของตัวเอง Lab 2–4 ตรึง MuJoCo 3.17.0 และ model ของ Microduck ที่ commit bae39f5 ส่วน Lab 4 ตรึง SciPy 1.16.3 ด้วย)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n🇬🇧 English\n\n\n\n\nLab 1 — Rotation matrix ด้วย NumPy\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 2 — Forward kinematics บนกระดาษและใน MuJoCo\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 4 — อ่าน quaternion จาก IMU ด้วย SciPy\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\n\n\n\n\nผลลัพธ์ทั้งหมดข้างบนมาจากการรันจริง model และ 3D mesh ของ Microduck เป็นลิขสิทธิ์ของ Pollen Robotics (microduck_rl, mesh ใช้ CC BY-NC-SA 4.0)\nCheckpoint ของ Class 2: หมุนสามเหลี่ยมแล้ว plot เทียบก่อนและหลัง (Lab 1), คำนวณตำแหน่งเท้าที่สะโพก 30° เข่า −45° (Lab 2), อธิบายว่าทำไมบางจุดเท้าไปไม่ถึง (Lab 3) และตรวจว่า quaternion ที่สร้างเองสำหรับการเอียง 10° กลับมาเป็น 10° ใน SciPy จริง (Lab 4)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#คำถามทบทวน",
+    "href": "ep02-coordinates-rotation/index.html#คำถามทบทวน",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nทำไมเท้าข้างเดียวกันของ Microduck จึงมี coordinate สองชุด เมื่อวัดจากสะโพกกับวัดจากพื้น?\nหมุนจุด (1, 0) ไป 90° ได้จุดใด และถ้าใช้มุมลบจะได้จุดใด?\nทำไม “เลี้ยวซ้ายแล้วเดินสองก้าว” กับ “เดินสองก้าวแล้วเลี้ยวซ้าย” จึงจบคนละที่ และเกี่ยวกับการคูณ matrix อย่างไร?\nใน Lab 2 ทำไม forward kinematics รอบแรกจึงไม่ตรงกับ MuJoCo และแก้อย่างไร?\nขาบนกระดาษกับขาของ Microduck มี limit ±90° เท่ากัน ทำไม workspace จึงต่างกัน?\ngimbal lock คืออะไร และทำไม quaternion จึงไม่มีปัญหานี้?\nถ้าลืม scalar_first=True ตอนส่ง quaternion ของ MuJoCo เข้า SciPy จะเกิดอะไรขึ้น และทำไมจึงอันตราย?",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#อานเพม",
+    "href": "ep02-coordinates-rotation/index.html#อานเพม",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nFoundations of Robotics §6.3–6.4 (coordinate system, vector, rotation, quaternion) และบทที่ 10 (direct kinematics) — open access (Herath และ St-Onge 2022)\nเอกสาร MuJoCo: mujoco.readthedocs.io\nSciPy Rotation: scipy.spatial.transform.Rotation\nMicroduck: microduck_rl ของ Pollen Robotics",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#อางอง",
+    "href": "ep02-coordinates-rotation/index.html#อางอง",
+    "title": "EP02 Coordinate และ Rotation",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nHerath, Damith, และ David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinate และ Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html",
+    "title": "Lab 1 — Rotation matrix ด้วย NumPy",
+    "section": "",
+    "text": "เตรียมตัว\nEP02 · Coordinate และ Rotation · คลิปก่อนหน้า: ทฤษฎี EP02\nในคลิปทฤษฎี เราหมุนเข็มนาฬิกาจาก (1, 0) ไป (0, 1) ด้วย rotation matrix ใน Lab นี้เราจะเขียนมันเองด้วย NumPy เป้าหมาย: เขียน rotation matrix · หมุนจุดและรูปสามเหลี่ยม แล้ววาดก่อน/หลัง · เห็นกับตาว่าหมุนก่อนหรือเลื่อนก่อนให้ผลต่างกัน",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrix ด้วย NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#เตรยมตว",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#เตรยมตว",
+    "title": "Lab 1 — Rotation matrix ด้วย NumPy",
+    "section": "",
+    "text": "เปิด notebook นี้ด้วยลิงก์ Open in Colab ใต้คลิป · รัน cell ด้วย Shift + Enter\nLab นี้ใช้แค่ NumPy กับ matplotlib ซึ่ง Colab มีอยู่แล้ว ไม่ต้องติดตั้งอะไร · Lab 2 และ Lab 4 จะติดตั้ง MuJoCo (และ SciPy ใน Lab 4) เพิ่ม โดยตรึงเวอร์ชันไว้\nรันบนเครื่องตัวเอง: Python 3.10 ขึ้นไป + pip install numpy matplotlib jupyter\nหน่วยของมุม: เราเขียนมุมเป็น องศา ให้คนอ่านง่าย แต่ np.cos / np.sin รับ เรเดียน จึงต้องแปลงทุกครั้ง\n\nimport numpy as np\nimport matplotlib.pyplot as plt\nprint(\"NumPy\", np.__version__)\nNumPy 2.3.4",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrix ด้วย NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#จดหนงจด-vector-หนงตว",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#จดหนงจด-vector-หนงตว",
+    "title": "Lab 1 — Rotation matrix ด้วย NumPy",
+    "section": "1. จุดหนึ่งจุด = vector หนึ่งตัว",
+    "text": "1. จุดหนึ่งจุด = vector หนึ่งตัว\nจุด (1, 0) คือปลายเข็มนาฬิกาที่ชี้เลข 3\np = np.array([1.0, 0.0])\nprint(p, \"length =\", np.linalg.norm(p))\n[1. 0.] length = 1.0",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrix ด้วย NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#เขยน-rotation-matrix",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#เขยน-rotation-matrix",
+    "title": "Lab 1 — Rotation matrix ด้วย NumPy",
+    "section": "2. เขียน rotation matrix",
+    "text": "2. เขียน rotation matrix\n\\[R(\\theta) = \\begin{bmatrix}\\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta\\end{bmatrix}\\]\nมุมบวก = หมุนทวนเข็มนาฬิกา\ndef rotation_matrix(theta_deg):\n    t = np.radians(theta_deg)\n    # ✏️ TODO 1 (▶ วิดีโอ 1:46): สร้าง rotation matrix 2×2 จาก c และ s (ระวังตำแหน่งเครื่องหมายลบ)\n    c, s = np.cos(t), np.sin(t)\n    return np.array([[___, ___],\n                     [___, ___]])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef rotation_matrix(theta_deg):\n    t = np.radians(theta_deg)\n    c, s = np.cos(t), np.sin(t)\n    return np.array([[c, -s],\n                     [s,  c]])\n\n\n\nR90 = rotation_matrix(90)\nprint(R90 @ p)\nprint(np.round(R90 @ p, 6))\n[6.123234e-17 1.000000e+00]\n[0. 1.]",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrix ด้วย NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#หมนแลว-ความยาวตองเทาเดม",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#หมนแลว-ความยาวตองเทาเดม",
+    "title": "Lab 1 — Rotation matrix ด้วย NumPy",
+    "section": "3. หมุนแล้ว ความยาวต้องเท่าเดิม",
+    "text": "3. หมุนแล้ว ความยาวต้องเท่าเดิม\nลองกับจุด (3, 4) ซึ่งยาว 5 หน่วย หมุนไป 30° แล้วหมุนกลับ −30°\nq = np.array([3.0, 4.0])\nq30 = rotation_matrix(30) @ q\nprint(\"rotated:\", np.round(q30, 3), \"length =\", round(np.linalg.norm(q30), 6))\n# ✏️ TODO 2 (▶ วิดีโอ 2:57): หมุน q30 กลับไปที่เดิม\nback = ___ @ q30\nprint(\"back:\", np.round(back, 6))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nq = np.array([3.0, 4.0])\nq30 = rotation_matrix(30) @ q\nprint(\"rotated:\", np.round(q30, 3), \"length =\", round(np.linalg.norm(q30), 6))\nback = rotation_matrix(-30) @ q30\nprint(\"back:\", np.round(back, 6))\n\n\n\nrotated: [0.598 4.964] length = 5.0\nback: [3. 4.]",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrix ด้วย NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#หมนรปสามเหลยม",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#หมนรปสามเหลยม",
+    "title": "Lab 1 — Rotation matrix ด้วย NumPy",
+    "section": "4. หมุนรูปสามเหลี่ยม",
+    "text": "4. หมุนรูปสามเหลี่ยม\nรูปหนึ่งรูปคือจุดหลายจุด · เก็บจุดเป็น คอลัมน์ ของ matrix ขนาด 2×N แล้วคูณครั้งเดียว ได้ทุกจุดพร้อมกัน\ntri = np.array([[0.0, 2.0, 0.5],\n                [0.0, 0.0, 1.5]])\nprint(tri.shape)\n# ✏️ TODO 3 (▶ วิดีโอ 3:36): หมุนสามเหลี่ยม tri ไป 40 องศาด้วยการคูณครั้งเดียว\ntri_rot = ___\nprint(np.round(tri_rot, 3))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ntri = np.array([[0.0, 2.0, 0.5],\n                [0.0, 0.0, 1.5]])\nprint(tri.shape)\ntri_rot = rotation_matrix(40) @ tri\nprint(np.round(tri_rot, 3))\n\n\n\n(2, 3)\n[[ 0.     1.532 -0.581]\n [ 0.     1.286  1.47 ]]\ndef draw(pts, label, color):\n    closed = np.hstack([pts, pts[:, :1]])\n    plt.fill(closed[0], closed[1], alpha=0.3, color=color)\n    plt.plot(closed[0], closed[1], color=color, label=label)\n\nplt.figure(figsize=(5, 5))\ndraw(tri, \"before\", \"tab:blue\")\ndraw(tri_rot, \"after: 40°\", \"tab:orange\")\nplt.scatter([0], [0], color=\"black\", zorder=3)\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrix ด้วย NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#หมนกอน-หรอเลอนกอน",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#หมนกอน-หรอเลอนกอน",
+    "title": "Lab 1 — Rotation matrix ด้วย NumPy",
+    "section": "5. หมุนก่อน หรือเลื่อนก่อน?",
+    "text": "5. หมุนก่อน หรือเลื่อนก่อน?\nเลื่อน = บวก vector shift · ลองสองลำดับกับสามเหลี่ยมเดิม\n\nA: หมุน 40° ก่อน แล้วเลื่อนไป (3, 0)\nB: เลื่อนไป (3, 0) ก่อน แล้วหมุน 40°\n\nR40 = rotation_matrix(40)\nshift = np.array([[3.0], [0.0]])\n# ✏️ TODO 4 (▶ วิดีโอ 4:46): เขียนสองลำดับ: A = หมุนก่อนแล้วเลื่อน, B = เลื่อนก่อนแล้วหมุน\nA = ___\nB = ___\nprint(\"A corner 0:\", np.round(A[:, 0], 3))\nprint(\"B corner 0:\", np.round(B[:, 0], 3))\n\nplt.figure(figsize=(6, 5))\ndraw(tri, \"start\", \"tab:gray\")\ndraw(A, \"A: rotate, then move\", \"tab:blue\")\ndraw(B, \"B: move, then rotate\", \"tab:red\")\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(loc=\"upper left\"); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nR40 = rotation_matrix(40)\nshift = np.array([[3.0], [0.0]])\nA = R40 @ tri + shift\nB = R40 @ (tri + shift)\nprint(\"A corner 0:\", np.round(A[:, 0], 3))\nprint(\"B corner 0:\", np.round(B[:, 0], 3))\n\nplt.figure(figsize=(6, 5))\ndraw(tri, \"start\", \"tab:gray\")\ndraw(A, \"A: rotate, then move\", \"tab:blue\")\ndraw(B, \"B: move, then rotate\", \"tab:red\")\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(loc=\"upper left\"); plt.show()\n\n\n\nA corner 0: [3. 0.]\nB corner 0: [2.298 1.928]",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrix ด้วย NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#สรป-แบบฝกหด",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#สรป-แบบฝกหด",
+    "title": "Lab 1 — Rotation matrix ด้วย NumPy",
+    "section": "สรุป + แบบฝึกหัด",
+    "text": "สรุป + แบบฝึกหัด\n\nrotation_matrix(θ) = ตาราง 2×2 ของ cos/sin · มุมบวก = ทวนเข็มนาฬิกา · np.cos/np.sin รับเรเดียน\nR90 @ (1, 0) = (0, 1) · หมุนแล้วความยาวเท่าเดิม (5 → 5) · หมุน −θ คือหมุนกลับ\nเก็บจุดเป็นคอลัมน์ → คูณครั้งเดียวหมุนได้ทั้งรูป\nหมุนก่อนแล้วเลื่อน ≠ เลื่อนก่อนแล้วหมุน\n\nแบบฝึกหัด: (1) หมุนสามเหลี่ยม 90° ซ้ำสี่ครั้ง แล้วเช็กว่ากลับมาที่เดิม · (2) หามุมที่ส่ง (1, 0) ไปที่ (0, −1) · (3) หมุนสามเหลี่ยมรอบมุม (2, 0) แทนจุดกำเนิด (ใบ้: เลื่อน → หมุน → เลื่อนกลับ)\nถัดไป: Lab 2 — Forward kinematics ของขาสอง joint",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrix ด้วย NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html",
+    "title": "Lab 2 — Forward kinematics ของขาสอง joint",
+    "section": "",
+    "text": "เตรียมตัว\nEP02 · Coordinate และ Rotation · คลิปก่อนหน้า: Lab 1 Rotation matrix ด้วย NumPy\nใน Lab 1 เราหมุนรูปสามเหลี่ยมได้แล้ว Lab นี้เอา rotation matrix ตัวเดิมมาต่อกันเป็นขา แล้วตอบคำถามที่ค้างไว้: เท้าอยู่ตรงไหน เป้าหมาย: เขียน forward kinematics ของขาบนกระดาษ · ดึงขนาดขาจริงของ Microduck จาก MuJoCo · คำนวณเองแล้วเทียบกับ MuJoCo ให้ตรงกัน",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics ของขาสอง joint</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#เตรยมตว",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#เตรยมตว",
+    "title": "Lab 2 — Forward kinematics ของขาสอง joint",
+    "section": "",
+    "text": "ติดตั้ง MuJoCo 3.17.0 และดึง model ของ Microduck จาก pollen-robotics/microduck_rl ที่ commit bae39f5 — ตรึงทั้งสองอย่างไว้ทั้งเทอม ตัวเลขจะได้ตรงกับวิดีโอ (ชุดเดียวกับ EP01 Lab 3)\nNumPy และ matplotlib มีใน Colab อยู่แล้ว · ทุกอย่างรันบน Colab ได้ ไม่ต้องใช้ GPU\nLab นี้ ไม่จำลองฟิสิกส์: เราแค่ตั้งมุม joint แล้วให้ MuJoCo คำนวณตำแหน่ง (เรขาคณิตล้วน ตามที่ตำราบอกว่า kinematics ไม่สนใจแรง)\nไฟล์ 3D ของ Microduck © Pollen Robotics, CC BY-NC-SA 4.0\n\n%pip install -q --disable-pip-version-check mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nprint(\"MuJoCo\", mujoco.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics ของขาสอง joint</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#ขาบนกระดาษ",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#ขาบนกระดาษ",
+    "title": "Lab 2 — Forward kinematics ของขาสอง joint",
+    "section": "1. ขาบนกระดาษ",
+    "text": "1. ขาบนกระดาษ\nมองจากด้านข้าง: x = ไปข้างหน้า, z = ขึ้นบน · สะโพกอยู่ที่ (0, 0) ต้นขากับหน้าแข้งยาว 4.2 cm เท่ากัน (ขนาดเดียวกับ Microduck) · มุม 0° = ห้อยตรงลง · มุมบวก = หมุนทวนเข็มนาฬิกา (Lab 1) มุมเข่าวัดจากแนวต้นขา ไม่ใช่จากพื้น\ndef rotation_matrix(theta_deg):\n    t = np.radians(theta_deg)\n    c, s = np.cos(t), np.sin(t)\n    return np.array([[c, -s],\n                     [s,  c]])\nL_THIGH, L_SHIN = 4.2, 4.2          # cm\nDOWN = np.array([0.0, -1.0])        # 0 deg = hanging straight down\n\n# ✏️ TODO 1 (▶ วิดีโอ 2:07): คำนวณตำแหน่งเข่าและข้อเท้า (หน้าแข้งหมุนด้วยมุมสะโพก + มุมเข่า)\n\ndef fk_leg(hip_deg, knee_deg):\n    knee = ___\n    ankle = ___\n    return knee, ankle\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nL_THIGH, L_SHIN = 4.2, 4.2          # cm\nDOWN = np.array([0.0, -1.0])        # 0 deg = hanging straight down\n\ndef fk_leg(hip_deg, knee_deg):\n    knee = rotation_matrix(hip_deg) @ (L_THIGH * DOWN)\n    ankle = knee + rotation_matrix(hip_deg + knee_deg) @ (L_SHIN * DOWN)\n    return knee, ankle\n\n\n\nknee, ankle = fk_leg(30, -45)\nprint(\"knee :\", np.round(knee, 2))\nprint(\"ankle:\", np.round(ankle, 2))\nknee : [ 2.1  -3.64]\nankle: [ 1.01 -7.69]\ndef draw_leg(knee, ankle, label, color):\n    xs = [0, knee[0], ankle[0]]\n    zs = [0, knee[1], ankle[1]]\n    plt.plot(xs, zs, \"o-\", lw=4, color=color, label=label)\n\nplt.figure(figsize=(4, 5))\ndraw_leg(*fk_leg(0, 0), \"hip 0°, knee 0°\", \"tab:gray\")\ndraw_leg(*fk_leg(30, -45), \"hip 30°, knee −45°\", \"tab:orange\")\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(loc=\"upper right\")\nplt.xlabel(\"x forward (cm)\"); plt.ylabel(\"z up (cm)\"); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics ของขาสอง joint</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#ขาจรงของ-microduck-ใน-mujoco",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#ขาจรงของ-microduck-ใน-mujoco",
+    "title": "Lab 2 — Forward kinematics ของขาสอง joint",
+    "section": "2. ขาจริงของ Microduck ใน MuJoCo",
+    "text": "2. ขาจริงของ Microduck ใน MuJoCo\nโหลด model แล้วอ่านตำแหน่งของ joint สามตัวในขาซ้าย: left_hip_pitch, left_knee, left_ankle ใช้แค่แกน x (หน้า) กับ z (บน) · หน่วยของ MuJoCo คือเมตร เราคูณ 100 เป็นเซนติเมตร\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nJOINTS = [\"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\n\n# ✏️ TODO 2 (▶ วิดีโอ 3:42): ใส่มุม (เรเดียน) ลงใน qpos ของ joint นั้น แล้วให้ MuJoCo คำนวณตำแหน่ง\n\ndef set_leg(hip_deg, knee_deg):\n    data.qpos[:] = model.key(\"INIT\").qpos\n    for name, deg in [(\"left_hip_pitch\", hip_deg), (\"left_knee\", knee_deg)]:\n        data.qpos[model.joint(name).qposadr[0]] = ___\n    mujoco.mj_kinematics(model, data)\n\ndef joint_xz(name):\n    p = data.xanchor[model.joint(name).id]\n    return np.array([p[0], p[2]]) * 100   # side view (x, z), in cm\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nJOINTS = [\"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\n\ndef set_leg(hip_deg, knee_deg):\n    data.qpos[:] = model.key(\"INIT\").qpos\n    for name, deg in [(\"left_hip_pitch\", hip_deg), (\"left_knee\", knee_deg)]:\n        data.qpos[model.joint(name).qposadr[0]] = np.radians(deg)\n    mujoco.mj_kinematics(model, data)\n\ndef joint_xz(name):\n    p = data.xanchor[model.joint(name).id]\n    return np.array([p[0], p[2]]) * 100   # side view (x, z), in cm\n\n\n\nset_leg(0, 0)\nhip, knee0, ankle0 = [joint_xz(n) for n in JOINTS]\nthigh = knee0 - hip\nshin = ankle0 - knee0\nprint(\"thigh:\", np.round(thigh, 2), \"length\", round(np.linalg.norm(thigh), 2))\nprint(\"shin :\", np.round(shin, 2), \"length\", round(np.linalg.norm(shin), 2))\nthigh: [-3.58 -2.2 ] length 4.2\nshin : [ 0.  -4.2] length 4.2",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics ของขาสอง joint</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#คำนวณเอง-เทยบกบ-mujoco",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#คำนวณเอง-เทยบกบ-mujoco",
+    "title": "Lab 2 — Forward kinematics ของขาสอง joint",
+    "section": "3. คำนวณเอง เทียบกับ MuJoCo",
+    "text": "3. คำนวณเอง เทียบกับ MuJoCo\nใช้สูตรเดิม (หมุน → เลื่อน → หมุน → เลื่อน) แต่ใช้ thigh, shin ที่วัดจริง แล้วเทียบข้อเท้ากับที่ MuJoCo คำนวณ\ndef fk_duck(hip_deg, knee_deg, hip_sign=1, knee_sign=1):\n    h, k = hip_sign * hip_deg, knee_sign * knee_deg\n    return rotation_matrix(h) @ (thigh + rotation_matrix(k) @ shin)\n\nset_leg(30, -45)\nankle_mj = joint_xz(\"left_ankle\") - hip\nprint(\"MuJoCo     :\", np.round(ankle_mj, 2))\nprint(\"ours, as-is:\", np.round(fk_duck(30, -45), 2))\nMuJoCo     : [-8.26 -1.2 ]\nours, as-is: [-3.09 -7.75]\nfor n in JOINTS:\n    print(n, \"axis:\", data.xaxis[model.joint(n).id].round(3))\nleft_hip_pitch axis: [-0.  1.  0.]\nleft_knee axis: [-0. -1.  0.]\nleft_ankle axis: [-0.  1.  0.]\n# ✏️ TODO 3 (▶ วิดีโอ 6:19): เลือกทิศของมุมให้ตรงกับแกนหมุนของ MuJoCo\nours = fk_duck(30, -45, hip_sign=___, knee_sign=___)\nprint(\"MuJoCo:\", np.round(ankle_mj, 2))\nprint(\"ours  :\", np.round(ours, 2))\nprint(\"difference (cm):\", round(np.linalg.norm(ours - ankle_mj), 4))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nours = fk_duck(30, -45, hip_sign=-1)\nprint(\"MuJoCo:\", np.round(ankle_mj, 2))\nprint(\"ours  :\", np.round(ours, 2))\nprint(\"difference (cm):\", round(np.linalg.norm(ours - ankle_mj), 4))\n\n\n\nMuJoCo: [-8.26 -1.2 ]\nours  : [-8.26 -1.2 ]\ndifference (cm): 0.0",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics ของขาสอง joint</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#ทายนจรงของ-microduck",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#ทายนจรงของ-microduck",
+    "title": "Lab 2 — Forward kinematics ของขาสอง joint",
+    "section": "4. ท่ายืนจริงของ Microduck",
+    "text": "4. ท่ายืนจริงของ Microduck\nท่า STAND (จาก EP01): สะโพก −26.2°, เข่า −0.3° · ใช้ FK ของเราหาข้อเท้า แล้วดูภาพจาก MuJoCo เทียบกับท่าของโจทย์\nstand = fk_duck(-26.2, -0.3, hip_sign=-1)\nprint(\"STAND ankle (cm from hip):\", np.round(stand, 2))\nSTAND ankle (cm from hip): [-0.4  -7.33]\nrenderer = mujoco.Renderer(model, height=360, width=640)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.12]\ncam.distance, cam.azimuth, cam.elevation = 0.5, 90, -5\n\ndef side_view(hip_deg, knee_deg):\n    set_leg(hip_deg, knee_deg)\n    # the right leg's axes are mirrored (hip -y, knee +y): negate to get the same pose\n    data.qpos[model.joint(\"right_hip_pitch\").qposadr[0]] = np.radians(-hip_deg)\n    data.qpos[model.joint(\"right_knee\").qposadr[0]] = np.radians(-knee_deg)\n    mujoco.mj_forward(model, data)\n    renderer.update_scene(data, camera=cam)\n    return renderer.render()\n\npics = [side_view(-26.2, -0.3), side_view(30, -45)]\nplt.figure(figsize=(10, 3))\nplt.imshow(np.hstack(pics)); plt.axis(\"off\")\nplt.title(\"left: STAND hip/knee (−26.2°, −0.3°)   ·   right: hip 30°, knee −45°\"); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics ของขาสอง joint</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#สรป-แบบฝกหด",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#สรป-แบบฝกหด",
+    "title": "Lab 2 — Forward kinematics ของขาสอง joint",
+    "section": "สรุป + แบบฝึกหัด",
+    "text": "สรุป + แบบฝึกหัด\n\nForward kinematics = หมุน → เลื่อน → หมุน → เลื่อน · หน้าแข้งหมุนด้วย มุมสะโพก + มุมเข่า\nขากระดาษ: สะโพก 30°, เข่า −45° → ข้อเท้า (1.01, −7.69) cm\nMicroduck: ต้นขาที่มุมศูนย์เฉียงไปข้างหลัง (−3.58, −2.20) · สะโพกหมุนรอบ +y เข่ารอบ −y → ต้องกลับทิศมุมสะโพก แล้วจึงตรงกับ MuJoCo (ห่าง 0 cm)\nท่า STAND: ข้อเท้าอยู่หลังสะโพก 0.40 cm ต่ำลง 7.33 cm\n\nแบบฝึกหัด: (1) เพิ่มข้อเท้า: vector จากข้อเท้าถึง site left_foot แล้วเทียบกับ MuJoCo (แกนข้อเท้าชี้ทางไหน?) · (2) วาดขาของ Microduck (สะโพก → เข่า → ข้อเท้า) ที่ท่า STAND และท่าโจทย์ด้วย draw_leg (ใบ้: เข่า = rotation_matrix(-hip) @ thigh) · (3) หาท่าที่ข้อเท้าอยู่ใต้สะโพกพอดีและสูงจากสะโพก 6 cm\nถัดไป: Lab 3 — กวาดมุม joint แล้ววาดพื้นที่ที่เท้าไปถึง",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics ของขาสอง joint</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html",
+    "title": "Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง",
+    "section": "",
+    "text": "เตรียมตัว\nEP02 · Coordinate และ Rotation · คลิปก่อนหน้า: Lab 2 Forward kinematics ของขาสอง joint\nLab 2 ตอบได้ว่า มุมชุดหนึ่ง พาเท้าไปอยู่ตรงไหน Lab นี้ถามกลับว่า ถ้าลอง ทุกมุม ที่หุ่นทำได้ เท้าจะไปถึงตรงไหนบ้าง พื้นที่ทั้งหมดที่เท้าไปถึงได้เรียกว่า workspace เป้าหมาย: กวาดมุมของขาบนกระดาษแล้ววาด workspace · อ่าน joint limit ของ Microduck จาก MuJoCo แล้วกวาดขาจริง · เช็กว่าจุดที่เราอยากให้เท้าไปถึงได้หรือไม่ และทำไม",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#เตรยมตว",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#เตรยมตว",
+    "title": "Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง",
+    "section": "",
+    "text": "ติดตั้ง MuJoCo 3.17.0 และดึง model ของ Microduck จาก pollen-robotics/microduck_rl ที่ commit bae39f5 (ชุดเดียวกับ Lab 2)\nNumPy และ matplotlib มีใน Colab อยู่แล้ว · ไม่ต้องใช้ GPU · ไม่จำลองฟิสิกส์ คำนวณ FK ล้วนๆ\nไฟล์ 3D ของ Microduck © Pollen Robotics, CC BY-NC-SA 4.0\n\n%pip install -q --disable-pip-version-check mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nprint(\"MuJoCo\", mujoco.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#กวาดมมของขาบนกระดาษ",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#กวาดมมของขาบนกระดาษ",
+    "title": "Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง",
+    "section": "1. กวาดมุมของขาบนกระดาษ",
+    "text": "1. กวาดมุมของขาบนกระดาษ\nขาเดิมจาก Lab 2: ต้นขาและหน้าแข้งยาว 4.2 cm · มุม 0° = ห้อยตรงลง · มุมบวก = ทวนเข็มนาฬิกา ให้สะโพกและเข่าหมุนได้ −90° ถึง 90° (เท่ากับ limit ของ Microduck ที่เราจะอ่านในข้อ 2) · ลองทุกคู่มุม ทีละ 2°\ndef rotation_matrix(theta_deg):\n    t = np.radians(theta_deg)\n    c, s = np.cos(t), np.sin(t)\n    return np.array([[c, -s],\n                     [s,  c]])\n\nL_THIGH, L_SHIN = 4.2, 4.2          # cm\nDOWN = np.array([0.0, -1.0])        # 0 deg = hanging straight down\n\ndef fk_leg(hip_deg, knee_deg):\n    knee = rotation_matrix(hip_deg) @ (L_THIGH * DOWN)\n    ankle = knee + rotation_matrix(hip_deg + knee_deg) @ (L_SHIN * DOWN)\n    return knee, ankle\nangles = np.arange(-90, 91, 2)      # -90, -88, ..., 90\nprint(len(angles), \"angles per joint\")\n91 angles per joint\n# ✏️ TODO 1 (▶ วิดีโอ 1:44): ลองทุกคู่มุม (สะโพก h, เข่า k) แล้วเก็บตำแหน่งข้อเท้าจาก fk_leg\npaper = np.array([___ for h in angles for k in angles])\nprint(paper.shape)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\npaper = np.array([fk_leg(h, k)[1] for h in angles for k in angles])\nprint(paper.shape)\n\n\n\n(8281, 2)\nplt.figure(figsize=(5, 5))\nplt.scatter(paper[:, 0], paper[:, 1], s=1, color=\"tab:orange\", label=\"ankle can reach\")\nplt.plot(0, 0, \"kx\", ms=10, mew=2, label=\"hip\")\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(loc=\"upper right\")\nplt.xlabel(\"x forward (cm)\"); plt.ylabel(\"z up (cm)\"); plt.show()\n\nr = np.linalg.norm(paper, axis=1)\nprint(\"distance from hip: min\", r.min().round(2), \"max\", r.max().round(2))\ndistance from hip: min 5.94 max 8.4",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#workspace-ของขาจรงของ-microduck",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#workspace-ของขาจรงของ-microduck",
+    "title": "Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง",
+    "section": "2. Workspace ของขาจริงของ Microduck",
+    "text": "2. Workspace ของขาจริงของ Microduck\nโหลด model แล้วอ่าน joint limit จาก model.jnt_range (หน่วยเรเดียน) · แล้วกวาดด้วย FK ที่ตรงกับ MuJoCo จาก Lab 2 (กลับทิศมุมสะโพกแล้ว)\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nJOINTS = [\"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\n\n# ✏️ TODO 2 (▶ วิดีโอ 3:28): อ่าน limit ของ joint นั้นจาก model.jnt_range แล้วแปลงเป็นองศา\n\nfor name in JOINTS:\n    lo, hi = ___\n    print(f\"{name:15s} {lo:6.1f}° to {hi:5.1f}°\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nJOINTS = [\"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\n\nfor name in JOINTS:\n    lo, hi = np.degrees(model.jnt_range[model.joint(name).id])\n    print(f\"{name:15s} {lo:6.1f}° to {hi:5.1f}°\")\n\n\n\nleft_hip_pitch   -90.0° to  90.0°\nleft_knee        -90.0° to  90.0°\nleft_ankle       -90.0° to  90.0°\ndef joint_xz(name):\n    p = data.xanchor[model.joint(name).id]\n    return np.array([p[0], p[2]]) * 100   # side view (x, z), in cm\n\nmujoco.mj_kinematics(model, data)          # all joints at 0\nhip, knee0, ankle0 = [joint_xz(n) for n in JOINTS]\nthigh, shin = knee0 - hip, ankle0 - knee0\n\ndef fk_duck(hip_deg, knee_deg):\n    # Lab 2: the hip turns around +y, so its angle is flipped\n    return rotation_matrix(-hip_deg) @ (thigh + rotation_matrix(knee_deg) @ shin)\n\nduck = np.array([fk_duck(h, k) for h in angles for k in angles])\nstand = fk_duck(-26.2, -0.3)\nfig, axes = plt.subplots(1, 2, figsize=(10, 5), sharex=True, sharey=True)\nfor ax, pts, title in [(axes[0], paper, \"paper leg\"), (axes[1], duck, \"Microduck\")]:\n    ax.scatter(pts[:, 0], pts[:, 1], s=1, color=\"tab:orange\")\n    ax.plot(0, 0, \"kx\", ms=10, mew=2, label=\"hip\")\n    ax.set_title(title); ax.set_aspect(\"equal\"); ax.grid(alpha=0.3)\n    ax.set_xlabel(\"x forward (cm)\")\naxes[0].set_ylabel(\"z up (cm)\")\naxes[1].plot(*stand, \"b*\", ms=14, label=\"STAND ankle\")\naxes[1].legend(loc=\"upper right\"); plt.show()\nrd = np.linalg.norm(duck, axis=1)\nprint(\"distance from hip: min\", rd.min().round(2), \"max\", rd.max().round(2))\nprint(\"thigh at 0°:\", np.degrees(np.arctan2(-thigh[0], -thigh[1])).round(1), \"° behind straight down\")\ndistance from hip: min 2.29 max 8.4\nthigh at 0°: 58.4 ° behind straight down",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#จดนเทาไปถงไหม",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#จดนเทาไปถงไหม",
+    "title": "Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง",
+    "section": "3. จุดนี้เท้าไปถึงไหม",
+    "text": "3. จุดนี้เท้าไปถึงไหม\nจุดเป้าหมายไปถึงได้ ถ้ามีจุดในการกวาดอยู่ใกล้กว่า 0.2 cm (การกวาดทีละ 2° ทำให้จุดห่างกันไม่เกินราว 0.3 cm)\n# ✏️ TODO 3 (▶ วิดีโอ 5:42): หาระยะจากจุดเป้าหมายไปยังจุดในการกวาดที่ใกล้ที่สุด\ndef reachable(pts, target, tol=0.2):\n    gap = ___\n    return bool(gap &lt; tol), round(float(gap), 2)\n\nfor target in [(0, -6), (0, -9), (0, -3)]:\n    t = np.array(target)\n    print(target, \"paper:\", reachable(paper, t), \" Microduck:\", reachable(duck, t))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef reachable(pts, target, tol=0.2):\n    gap = np.linalg.norm(pts - target, axis=1).min()\n    return bool(gap &lt; tol), round(float(gap), 2)\n\nfor target in [(0, -6), (0, -9), (0, -3)]:\n    t = np.array(target)\n    print(target, \"paper:\", reachable(paper, t), \" Microduck:\", reachable(duck, t))\n\n\n\n(0, -6) paper: (True, 0.04)  Microduck: (True, 0.03)\n(0, -9) paper: (False, 0.6)  Microduck: (False, 0.6)\n(0, -3) paper: (False, 2.94)  Microduck: (True, 0.05)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#สรป-แบบฝกหด",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#สรป-แบบฝกหด",
+    "title": "Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง",
+    "section": "สรุป + แบบฝึกหัด",
+    "text": "สรุป + แบบฝึกหัด\n\nWorkspace = ทุกจุดที่เท้าไปถึงได้ เมื่อลองทุกมุมภายใน joint limit\nขาสอง joint: เข่ากำหนดว่าไกลแค่ไหน สะโพกกำหนดว่าไปทางไหน · ขากระดาษ 5.94–8.40 cm · Microduck 2.29–8.40 cm\nLimit ตัวเลขเดียวกัน (±90°) แต่ท่ามุมศูนย์ต่างกัน → workspace ต่างกัน\nไปไม่ถึงเพราะ (1) ไกลเกินความยาวขา (2) joint limit ไม่ให้งอพอ\nข้อควรระวัง: การกวาดนี้รู้แค่ limit ของ joint ไม่รู้ว่าขาจะชนลำตัวหรือพื้น (Microduck บนกราฟยกข้อเท้าได้สูงกว่าสะโพก 7.78 cm ซึ่งหุ่นจริงทำไม่ได้)\n\nแบบฝึกหัด: (1) เปลี่ยน limit ของเข่าเป็น 0° ถึง 90° (งอได้ทางเดียว เหมือนเข่าคน) แล้ววาด workspace ใหม่ · (2) ระบายสีจุดตามมุมเข่า (c= ใน scatter) แล้วดูว่าระยะจากสะโพกขึ้นกับเข่าจริงไหม · (3) เพิ่มเงื่อนไข “ข้อเท้าต้องต่ำกว่าสะโพก” แล้วนับว่าเหลือกี่ท่า\nถัดไป: Lab 4 — อ่าน quaternion จาก IMU ของ Microduck แล้วแปลงเป็นมุม roll/pitch ด้วย SciPy",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html",
+    "title": "Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy",
+    "section": "",
+    "text": "เตรียมตัว\nEP02 · Coordinate และ Rotation · คลิปก่อนหน้า: Lab 3 Workspace\nใน EP01 เราเห็น Microduck ค่อยๆ เอียงแล้วล้ม และบอกว่า ถ้ามีอะไรวัดได้ทัน มันอาจไม่ล้ม · ตัววัดนั้นคือ IMU ซึ่งรายงานการหมุนของลำตัวเป็น quaternion เป้าหมาย: อ่าน quaternion จาก IMU ใน MuJoCo · สร้าง quaternion เองด้วยมือ · แปลงเป็นมุม roll/pitch ด้วย SciPy (และระวังลำดับตัวเลข) · วัดการล้มของ EP01 ด้วย IMU",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#เตรยมตว",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#เตรยมตว",
+    "title": "Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy",
+    "section": "",
+    "text": "ติดตั้ง MuJoCo 3.17.0 และ SciPy 1.16.3 · ดึง model ของ Microduck จาก pollen-robotics/microduck_rl ที่ commit bae39f5 — ตรึงทั้งหมด ตัวเลขจะได้ตรงกับวิดีโอ\nSciPy คือ library คำนวณทางวิทยาศาสตร์ · เราใช้ส่วน scipy.spatial.transform.Rotation ที่แปลงการหมุนไปมาระหว่าง quaternion, matrix และมุม\nทุกอย่างรันบน Colab ได้ ไม่ต้องใช้ GPU · ไฟล์ 3D ของ Microduck © Pollen Robotics, CC BY-NC-SA 4.0\n\n%pip install -q --disable-pip-version-check mujoco==3.17.0 scipy==1.16.3\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco, scipy\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom scipy.spatial.transform import Rotation\nprint(\"MuJoCo\", mujoco.__version__, \"· SciPy\", scipy.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#อาน-imu-ในทายน",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#อาน-imu-ในทายน",
+    "title": "Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy",
+    "section": "1. อ่าน IMU ในท่ายืน",
+    "text": "1. อ่าน IMU ในท่ายืน\nModel ของ Microduck มี sensor ชื่อ orientation ติดอยู่ที่ site imu บนลำตัว · มันรายงานการหมุนของลำตัวเทียบกับโลก เป็น quaternion 4 ตัว เรียงแบบ (w, x, y, z)\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nmujoco.mj_resetDataKeyframe(model, data, model.key(\"STAND\").id)\nmujoco.mj_forward(model, data)\n\ndef imu_quat():\n    return data.sensor(\"orientation\").data.copy()   # (w, x, y, z)\n\nprint(\"IMU quaternion:\", imu_quat().round(4))\nIMU quaternion: [1. 0. 0. 0.]",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#สราง-quaternion-ดวยมอ",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#สราง-quaternion-ดวยมอ",
+    "title": "Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy",
+    "section": "2. สร้าง quaternion ด้วยมือ",
+    "text": "2. สร้าง quaternion ด้วยมือ\nเอียงลำตัวไปข้างหน้า 10° คือหมุนรอบแกน y 10° · quaternion = (cos 5°, 0, sin 5°, 0) — ใช้ ครึ่งมุม การหมุนของลำตัวอยู่ใน data.qpos[3:7] (free joint ของลำตัว เรียง w, x, y, z เหมือนกัน)\n# ✏️ TODO 1 (▶ วิดีโอ 2:33): สร้าง quaternion (w, x, y, z) ของการหมุนรอบแกน y ด้วยครึ่งมุม\nhalf = np.radians(10) / 2\nq = np.array([___, ___, ___, ___])   # 10 deg around y\n\ndata.qpos[3:7] = q\nmujoco.mj_forward(model, data)\nprint(\"IMU quaternion:\", imu_quat().round(4))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nhalf = np.radians(10) / 2\nq = np.array([np.cos(half), 0, np.sin(half), 0])   # 10 deg around y\n\ndata.qpos[3:7] = q\nmujoco.mj_forward(model, data)\nprint(\"IMU quaternion:\", imu_quat().round(4))\n\n\n\nIMU quaternion: [0.9962 0.     0.0872 0.    ]",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#แปลงเปน-roll-pitch-ดวย-scipy-ระวงลำดบ",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#แปลงเปน-roll-pitch-ดวย-scipy-ระวงลำดบ",
+    "title": "Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy",
+    "section": "3. แปลงเป็น roll / pitch ด้วย SciPy — ระวังลำดับ",
+    "text": "3. แปลงเป็น roll / pitch ด้วย SciPy — ระวังลำดับ\nquaternion อ่านยากสำหรับคน · Rotation ของ SciPy แปลงเป็นมุม roll (รอบ x), pitch (รอบ y), yaw (รอบ z) ให้ กับดัก: MuJoCo เรียง (w, x, y, z) แต่ SciPy เรียง (x, y, z, w) โดย default\nq = imu_quat()\nwrong = Rotation.from_quat(q)\nprint(\"as-is :\", wrong.as_euler(\"xyz\", degrees=True).round(2))\nas-is : [180. -10.   0.]\n# ✏️ TODO 2 (▶ วิดีโอ 4:05): บอก SciPy ว่า quaternion ของ MuJoCo มี w อยู่หน้าสุด\nright = Rotation.from_quat(q, ___)\nprint(\"w first:\", right.as_euler(\"xyz\", degrees=True).round(2))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nright = Rotation.from_quat(q, scalar_first=True)\nprint(\"w first:\", right.as_euler(\"xyz\", degrees=True).round(2))\n\n\n\nw first: [ 0. 10.  0.]\ntilt = Rotation.from_euler(\"xyz\", [15, 10, 0], degrees=True)\ndata.qpos[3:7] = tilt.as_quat(scalar_first=True)\nmujoco.mj_forward(model, data)\nback = Rotation.from_quat(imu_quat(), scalar_first=True)\nprint(\"quaternion:\", imu_quat().round(4))\nprint(\"roll, pitch, yaw:\", back.as_euler(\"xyz\", degrees=True).round(2))\nquaternion: [ 0.9877  0.13    0.0864 -0.0114]\nroll, pitch, yaw: [15. 10.  0.]",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#gimbal-lock-ใน-scipy",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#gimbal-lock-ใน-scipy",
+    "title": "Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy",
+    "section": "4. Gimbal lock ใน SciPy",
+    "text": "4. Gimbal lock ใน SciPy\nคลิปทฤษฎี: ถ้า pitch = 90° แกน roll กับ yaw จะซ้อนกัน แยกไม่ออก · ลองให้ SciPy แปลงมุม (20°, 90°, 30°) ไปแล้วกลับ\nimport warnings\nr = Rotation.from_euler(\"xyz\", [20, 90, 30], degrees=True)\nwith warnings.catch_warnings(record=True) as caught:\n    warnings.simplefilter(\"always\")\n    angles = r.as_euler(\"xyz\", degrees=True)\nprint(\"back:\", angles.round(2))\nprint(\"SciPy says:\", caught[0].message)\nback: [-10.  90.   0.]\nSciPy says: Gimbal lock detected. Setting third angle to zero since it is not possible to uniquely determine all angles.",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#วดการลมของ-ep01-ดวย-imu",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#วดการลมของ-ep01-ดวย-imu",
+    "title": "Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy",
+    "section": "5. วัดการล้มของ EP01 ด้วย IMU",
+    "text": "5. วัดการล้มของ EP01 ด้วย IMU\nทำการทดลองเดิมของ EP01 Lab 3: ตั้งท่า STAND สั่งทุก motor ค้างมุม แล้วปล่อยให้ฟิสิกส์ทำงาน 1.5 วินาที · คราวนี้เก็บ pitch จาก IMU คู่กับความสูงของลำตัว\n# ✏️ TODO 3 (▶ วิดีโอ 6:06): อ่าน IMU แล้วแปลงเป็นมุม roll, pitch, yaw (องศา)\nmujoco.mj_resetDataKeyframe(model, data, model.key(\"STAND\").id)\ntimes, heights, pitches = [], [], []\nwhile data.time &lt; 1.5:\n    mujoco.mj_step(model, data)\n    rpy = ___\n    times.append(data.time)\n    heights.append(data.qpos[2] * 100)    # trunk height (cm)\n    pitches.append(rpy[1])\n\ntimes, heights, pitches = map(np.array, (times, heights, pitches))\nt_tilt = times[pitches &gt; 10][0]\nt_low = times[heights &lt; 9][0]\nprint(f\"pitch &gt; 10° at {t_tilt:.2f} s (trunk {heights[pitches &gt; 10][0]:.2f} cm)\")\nprint(f\"trunk &lt; 9 cm at {t_low:.2f} s\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmujoco.mj_resetDataKeyframe(model, data, model.key(\"STAND\").id)\ntimes, heights, pitches = [], [], []\nwhile data.time &lt; 1.5:\n    mujoco.mj_step(model, data)\n    rpy = Rotation.from_quat(imu_quat(), scalar_first=True).as_euler(\"xyz\", degrees=True)\n    times.append(data.time)\n    heights.append(data.qpos[2] * 100)    # trunk height (cm)\n    pitches.append(rpy[1])\n\ntimes, heights, pitches = map(np.array, (times, heights, pitches))\nt_tilt = times[pitches &gt; 10][0]\nt_low = times[heights &lt; 9][0]\nprint(f\"pitch &gt; 10° at {t_tilt:.2f} s (trunk {heights[pitches &gt; 10][0]:.2f} cm)\")\nprint(f\"trunk &lt; 9 cm at {t_low:.2f} s\")\n\n\n\npitch &gt; 10° at 0.40 s (trunk 11.36 cm)\ntrunk &lt; 9 cm at 0.86 s\nfig, (a1, a2) = plt.subplots(2, 1, figsize=(7, 5), sharex=True)\na1.plot(times, heights); a1.set_ylabel(\"trunk height (cm)\")\na2.plot(times, pitches, color=\"tab:red\"); a2.set_ylabel(\"IMU pitch (°)\")\nfor ax in (a1, a2):\n    ax.axvline(t_tilt, ls=\"--\", color=\"gray\"); ax.grid(alpha=0.3)\na2.set_xlabel(\"time (s)\"); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#สรป-แบบฝกหด",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#สรป-แบบฝกหด",
+    "title": "Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy",
+    "section": "สรุป + แบบฝึกหัด",
+    "text": "สรุป + แบบฝึกหัด\n\nIMU ของ Microduck (sensor orientation) รายงานการหมุนของลำตัวเป็น quaternion (w, x, y, z) · ตั้งตรง = (1, 0, 0, 0)\nการหมุนรอบแกนหนึ่งด้วยมุม θ: w = cos(θ/2), ส่วนแกน × sin(θ/2) · 10° รอบ y → (0.9962, 0, 0.0872, 0)\nSciPy เรียง (x, y, z, w) โดย default → ต้องใช้ scalar_first=True · ถ้าลืม ได้ roll 180° (กลับหัว) โดยไม่มี error\nที่ pitch 90° มุม Euler แยก roll กับ yaw ไม่ออก (gimbal lock) แต่ quaternion ไม่มีปัญหานี้\nการล้มของ EP01: IMU เห็น pitch &gt; 10° ที่ 0.40 s ขณะที่ความสูงต่ำกว่า 9 cm ที่ 0.86 s\n\nแบบฝึกหัด: (1) อ่าน sensor angular-velocity (gyro) ระหว่างล้ม แล้ววาดความเร็วการหมุนรอบ y · (2) เขียน is_tipping(quat, limit_deg=10) ที่คืน True เมื่อ roll หรือ pitch เกิน limit · (3) ลองเปลี่ยน \"xyz\" เป็น \"XYZ\" (ตัวใหญ่ = หมุนรอบแกนของลำตัว) กับท่า roll 15°, pitch 10° แล้วดูว่าตัวเลขเปลี่ยนไหม\nถัดไป: Recap ของ EP02 — แล้ว EP03 ร่างกายของหุ่นยนต์ใน MuJoCo",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
     ]
   }
 ]

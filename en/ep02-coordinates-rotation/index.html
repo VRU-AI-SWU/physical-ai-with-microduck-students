@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>EP02 Coordinates and Rotation – Physical AI: From Zero to Microduck</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html" rel="next">
+<link href="../ep01-what-is-physical-ai/index.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-163ef9275c2a66b11cebe983e0e85afc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../assets/home.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep01-what-is-physical-ai/index.html">Season 1 · The Body (EP01–EP05)</a></li><li class="breadcrumb-item"><a href="../ep02-coordinates-rotation/index.html"><span class="chapter-title">EP02 Coordinates and Rotation</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Physical AI: From Zero to Microduck</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Season 1 · The Body (EP01–EP05)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-what-is-physical-ai/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP01 What is Physical AI?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/index.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">EP02 Coordinates and Rotation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Rotation matrices with NumPy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Forward kinematics of a two-joint leg</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab3-workspace.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Workspace: where can the foot reach?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — Read Microduck’s IMU quaternion with SciPy</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#where-are-my-feet" id="toc-where-are-my-feet" class="nav-link" data-scroll-target="#where-are-my-feet">Where are my feet?</a></li>
+  <li><a href="#vectors-and-reference-frames" id="toc-vectors-and-reference-frames" class="nav-link" data-scroll-target="#vectors-and-reference-frames">Vectors and reference frames</a></li>
+  <li><a href="#translation-moving-a-frame" id="toc-translation-moving-a-frame" class="nav-link" data-scroll-target="#translation-moving-a-frame">Translation: moving a frame</a></li>
+  <li><a href="#rotation-in-2d" id="toc-rotation-in-2d" class="nav-link" data-scroll-target="#rotation-in-2d">Rotation in 2D</a></li>
+  <li><a href="#order-matters-rotate-first-or-move-first" id="toc-order-matters-rotate-first-or-move-first" class="nav-link" data-scroll-target="#order-matters-rotate-first-or-move-first">Order matters: rotate first or move first?</a></li>
+  <li><a href="#forward-kinematics-from-joint-angles-to-the-foot" id="toc-forward-kinematics-from-joint-angles-to-the-foot" class="nav-link" data-scroll-target="#forward-kinematics-from-joint-angles-to-the-foot">Forward kinematics: from joint angles to the foot</a></li>
+  <li><a href="#d-roll-pitch-yaw-and-gimbal-lock" id="toc-d-roll-pitch-yaw-and-gimbal-lock" class="nav-link" data-scroll-target="#d-roll-pitch-yaw-and-gimbal-lock">3D: roll, pitch, yaw and gimbal lock</a></li>
+  <li><a href="#quaternions-how-the-imu-knows-which-way-is-up" id="toc-quaternions-how-the-imu-knows-which-way-is-up" class="nav-link" data-scroll-target="#quaternions-how-the-imu-knows-which-way-is-up">Quaternions: how the IMU knows which way is up</a></li>
+  <li><a href="#what-the-labs-showed" id="toc-what-the-labs-showed" class="nav-link" data-scroll-target="#what-the-labs-showed">What the labs showed</a></li>
+  <li><a href="#lab" id="toc-lab" class="nav-link" data-scroll-target="#lab">Labs</a></li>
+  <li><a href="#review-questions" id="toc-review-questions" class="nav-link" data-scroll-target="#review-questions">Review questions</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading">Further reading</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep01-what-is-physical-ai/index.html">Season 1 · The Body (EP01–EP05)</a></li><li class="breadcrumb-item"><a href="../ep02-coordinates-rotation/index.html"><span class="chapter-title">EP02 Coordinates and Rotation</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">EP02 Coordinates and Rotation</span></h1>
+<p class="subtitle lead">Class 2 · FR §6.3–6.4, Ch. 10 · Vectors and frames · Rotation matrices · Forward kinematics · Workspace · Roll, pitch, yaw · Quaternions from the IMU</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>🎬 Videos and notebooks
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Videos:</strong> theory (≈9 min) → Labs 1–4 (6–9 min) → recap (≈4 min) in the playlist <em>Physical AI with Microduck</em> on the <a href="https://www.youtube.com/@cogito-space">Cogito-Space channel</a>, in English with English and Thai subtitles (switch in ⚙️); the Thai audio track is coming</li>
+<li><strong>Notebooks:</strong> English notebooks for every lab in the <a href="#lab">Labs</a> table, each with a ✏️ starter (fill in the TODOs) and a ✅ solution</li>
+<li><strong>You need:</strong> Google Colab (or Python 3.10+); the Lab 2–4 notebooks install MuJoCo 3.17.0, SciPy 1.16.3 and Microduck’s model themselves</li>
+</ul>
+</div>
+</div>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<p>By the end of this EP you will be able to</p>
+<ol type="1">
+<li>explain why the same point has different coordinates in different reference frames</li>
+<li>rotate and move points in 2D with a rotation matrix, and say why the order of rotating and moving matters</li>
+<li>compute the foot position from joint angles (forward kinematics) and check the answer against MuJoCo</li>
+<li>sweep the joint angles within the joint limits and explain why the foot can’t reach some points</li>
+<li>explain roll, pitch, yaw and the gimbal-lock problem</li>
+<li>read the quaternion from Microduck’s IMU and turn it into roll and pitch with SciPy, without falling into the (w, x, y, z) order trap</li>
+</ol>
+</section>
+<section id="where-are-my-feet" class="level2">
+<h2 class="anchored" data-anchor-id="where-are-my-feet">Where are my feet?</h2>
+<p>At the end of EP01 we left a question open: how can a robot know where its feet are? Each of Microduck’s motors only knows how many degrees it has turned: the hip this much, the knee this much, the ankle this much. No motor says how many centimetres the foot is from the body. This EP turns those angles into the position of the foot, with three tools: vectors, frames and rotation.</p>
+</section>
+<section id="vectors-and-reference-frames" class="level2">
+<h2 class="anchored" data-anchor-id="vectors-and-reference-frames">Vectors and reference frames</h2>
+<p>If someone asks the way to a coffee shop, we might say “walk straight for three blocks, then two blocks to the right”. The answer is correct, but only for someone standing on our spot and facing our way. From another corner, the same shop needs a new pair of numbers.</p>
+<ul>
+<li>A <strong>vector</strong> is an arrow with both a length and a direction.</li>
+<li>A <strong>reference frame</strong> (or <strong>frame</strong>) is the point we measure from, together with the axes that say which way is forward and which way is right.</li>
+</ul>
+<p>The textbook stresses that a vector is one real thing, but the numbers we write it with, its coordinates, depend on the frame we measure it from <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath and St-Onge 2022, sec. 6.3</a>)</span>. Microduck’s foot has one set of numbers measured from the hip and another measured from the floor. This EP’s job is to convert numbers from one frame to another.</p>
+</section>
+<section id="translation-moving-a-frame" class="level2">
+<h2 class="anchored" data-anchor-id="translation-moving-a-frame">Translation: moving a frame</h2>
+<p>The simplest case: the hip is 10 cm above the floor and the foot is 8 cm below the hip, so the foot is 10 − 8 = 2 cm above the floor. Moving from one point to another without turning anything is a <strong>translation</strong>; in maths it is just adding a vector. But a robot’s leg isn’t straight up and down all the time. When the hip turns, the whole leg tilts with it, so adding alone isn’t enough: we need to rotate as well.</p>
+</section>
+<section id="rotation-in-2d" class="level2">
+<h2 class="anchored" data-anchor-id="rotation-in-2d">Rotation in 2D</h2>
+<p>Picture a clock hand whose tip points at three o’clock, at (1, 0). Turn it counter-clockwise by a quarter turn (90°) and the tip points at twelve, at (0, 1). The hand is just as long as before; only its direction changed. That is a <strong>rotation</strong>.</p>
+<p>For any angle we use a <strong>rotation matrix</strong>, a 2 × 2 table holding only the cos and sin of the angle:</p>
+<p><span class="math display">\[
+R(\theta) = \begin{bmatrix} \cos\theta &amp; -\sin\theta \\ \sin\theta &amp; \cos\theta \end{bmatrix}, \qquad
+R(90^\circ)\begin{bmatrix}1\\0\end{bmatrix} = \begin{bmatrix}0 &amp; -1\\1 &amp; 0\end{bmatrix}\begin{bmatrix}1\\0\end{bmatrix} = \begin{bmatrix}0\\1\end{bmatrix}
+\]</span></p>
+<p>One convention to remember: <strong>a positive angle turns counter-clockwise</strong>. Forget it and the robot’s leg bends the wrong way at once.</p>
+</section>
+<section id="order-matters-rotate-first-or-move-first" class="level2">
+<h2 class="anchored" data-anchor-id="order-matters-rotate-first-or-move-first">Order matters: rotate first or move first?</h2>
+<p>One robot “turns left, then walks two steps”; another “walks two steps, then turns left”. Every instruction is the same, yet they end up in different places. The textbook stresses that matrix multiplication can’t be swapped around: <span class="math inline">\(AB\)</span> isn’t necessarily equal to <span class="math inline">\(BA\)</span> <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath and St-Onge 2022, sec. 6.3</a>)</span>. A rotation and a translation combined into one step is a <strong>transform</strong>. One transform says how to get from this frame to the next, and it is the piece we chain together to build a whole leg.</p>
+</section>
+<section id="forward-kinematics-from-joint-angles-to-the-foot" class="level2">
+<h2 class="anchored" data-anchor-id="forward-kinematics-from-joint-angles-to-the-foot">Forward kinematics: from joint angles to the foot</h2>
+<p>Close your eyes and lift your arm: you still know where your hand is, because your brain knows how far your shoulder has turned and your elbow has bent. A robot can do the same. In Microduck’s model, seen from the side, the thigh and the shin are the same length: <strong>4.2 cm</strong>.</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart LR
+  H["Hip&lt;br/&gt;rotate by the hip angle"] --&gt; K["Knee&lt;br/&gt;move along the thigh,&lt;br/&gt;rotate by the knee angle"] --&gt; A["Ankle&lt;br/&gt;move along the shin"]
+</pre>
+</div>
+<p></p><figcaption> Forward kinematics of a two-joint leg: rotate, move, rotate, move</figcaption> </figure><p></p>
+</div>
+</div>
+</div>
+<p>The knee angle is measured from the line of the thigh, not from the floor. For the paper leg, whose thigh and shin point straight down at zero angles:</p>
+<p><span class="math display">\[
+p_\text{knee} = R(\theta_\text{hip})\begin{bmatrix}0\\-L_1\end{bmatrix}, \qquad
+p_\text{ankle} = p_\text{knee} + R(\theta_\text{hip} + \theta_\text{knee})\begin{bmatrix}0\\-L_2\end{bmatrix}
+\]</span></p>
+<p>Computing a position from joint angles like this is <strong>forward kinematics</strong>. The textbook says kinematics describes motion without caring yet about the forces that cause it, so it is a pure geometry problem <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath and St-Onge 2022</a>, Ch. 10)</span>.</p>
+</section>
+<section id="d-roll-pitch-yaw-and-gimbal-lock" class="level2">
+<h2 class="anchored" data-anchor-id="d-roll-pitch-yaw-and-gimbal-lock">3D: roll, pitch, yaw and gimbal lock</h2>
+<p>The leg above lies in one plane, but Microduck’s body lives in three dimensions. Think of a paper airplane:</p>
+<div id="tbl-euler" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-euler-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2.1: The three Euler angles
+</figcaption>
+<div aria-describedby="tbl-euler-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Angle</th>
+<th>Paper airplane</th>
+<th>Microduck</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Roll</strong></td>
+<td>tilts its wings</td>
+<td>the trunk leans sideways</td>
+</tr>
+<tr class="even">
+<td><strong>Pitch</strong></td>
+<td>raises or lowers its nose</td>
+<td>the trunk tips forward (EP01’s fall)</td>
+</tr>
+<tr class="odd">
+<td><strong>Yaw</strong></td>
+<td>turns its nose left or right</td>
+<td>it faces another way</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>These three angles are the easiest for people to understand, but they have two problems <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath and St-Onge 2022, sec. 6.4</a>)</span>. The first is order: we must agree which axis turns first, and the textbook says there are 12 orders to choose from, with different robot makers choosing differently. The second is worse: when the middle axis turns 90°, the other two end up in the same plane, turning either gives the same result, and one direction of turning is lost. This is <strong>gimbal lock</strong>, which the textbook notes the Apollo missions ran into too.</p>
+</section>
+<section id="quaternions-how-the-imu-knows-which-way-is-up" class="level2">
+<h2 class="anchored" data-anchor-id="quaternions-how-the-imu-knows-which-way-is-up">Quaternions: how the IMU knows which way is up</h2>
+<p>The fix most robots use is the <strong>quaternion</strong>. Picture a skewer pushed through the robot’s body, and say how far it turns around that skewer: any orientation in 3D can always be described by one skewer and one angle. A quaternion keeps this in four numbers:</p>
+<p><span class="math display">\[
+q = (w, x, y, z) = \left(\cos\tfrac{\theta}{2},\; \sin\tfrac{\theta}{2}\,\hat{u}\right)
+\]</span></p>
+<p>One number says how much to turn, three say around which axis (<span class="math inline">\(\hat u\)</span>). It has no gimbal lock, moves smoothly from one orientation to another, and combines several rotations easily. So an <strong>IMU</strong>, the small chip that measures how far the body tilts and turns, usually reports the body’s orientation as a quaternion, and ROS chose quaternions as its standard too <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath and St-Onge 2022, sec. 6.4</a>)</span>. Microduck’s sensor named <code>orientation</code> sends out these four numbers; with the trunk upright the value is <strong>(1, 0, 0, 0)</strong>, no turn at all.</p>
+</section>
+<section id="what-the-labs-showed" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-labs-showed">What the labs showed</h2>
+<blockquote class="blockquote">
+<p><strong>Lab 1 — Rotation matrices with NumPy:</strong> <span class="math inline">\(R(90^\circ)\)</span> turns (1, 0) into <code>[6.1e-17, 1.0]</code>, where 6.1e-17 is floating-point noise for zero. The point (3, 4) turned by 30° lands at <strong>(0.598, 4.964)</strong> and is still <strong>5</strong> long; turning back by −30° gives (3, 4) again. Then a whole triangle is rotated and plotted before and after. Last, the two orders: the triangle’s first corner ends at (3, 0) in one order and at (2.298, 1.928) in the other.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 2 — Forward kinematics on paper and in MuJoCo:</strong> the paper leg at hip 30°, knee −45° puts the knee at (2.10, −3.64) and the ankle at <strong>(1.01, −7.69) cm</strong>. Microduck’s real left leg: thigh (−3.58, −2.20) and shin (0, −4.20), both 4.2 cm. Our first try misses (ours (−3.09, −7.75) vs MuJoCo (−8.26, −1.20)) because the hip’s axis is +y while the knee’s is −y; flip the hip angle and the difference is <strong>0.0 cm</strong>. In the STAND pose the ankle sits at (−0.4, −7.33) cm from the hip.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 3 — Workspace:</strong> 91 angles per joint (−90° to 90° in 2° steps) give 8,281 poses. The paper leg reaches <strong>5.94–8.40 cm</strong> from the hip; Microduck’s real leg, with the same ±90° limits, reaches <strong>2.29–8.40 cm</strong>, because at zero degrees its thigh already slants 58.4° back. The knee decides how far, the hip decides which way. The target (0, −6) is reachable by both legs, (0, −9) by neither (0.6 cm short), and (0, −3) only by Microduck (the paper leg is 2.94 cm off). The sweep only knows the joint limits, not whether the leg hits the body or the floor: on the plot, Microduck’s ankle rises 7.78 cm above the hip, which the real robot can’t do.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 4 — The IMU quaternion with SciPy:</strong> standing, the IMU reads (1, 0, 0, 0). A quaternion built by hand for 10° around y, (cos 5°, 0, sin 5°, 0) = <strong>(0.9962, 0, 0.0872, 0)</strong>, reads back exactly. MuJoCo orders (w, x, y, z) but SciPy’s <code>Rotation.from_quat</code> expects (x, y, z, w): pass it as-is and you get <strong>roll 180°</strong> with no error; <code>scalar_first=True</code> gives pitch 10°. At pitch 90°, SciPy turns (20°, 90°, 30°) there and back into <strong>(−10°, 90°, 0°)</strong> with a gimbal-lock warning: the same rotation. Last, EP01’s fall: pitch passes 10° at <strong>0.40 s</strong> while the trunk is still 11.36 cm high, almost half a second before the height drops below 9 cm (0.86 s).</p>
+</blockquote>
+</section>
+<section id="lab" class="level2">
+<h2 class="anchored" data-anchor-id="lab">Labs</h2>
+<div id="tbl-labs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2.2: EP02 notebooks (each lab has its own setup section; Labs 2–4 pin MuJoCo 3.17.0 and the Microduck model at commit bae39f5, and Lab 4 also pins SciPy 1.16.3)
+</figcaption>
+<div aria-describedby="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Lab</th>
+<th>📖 On this site</th>
+<th>✏️ Starter</th>
+<th>✅ Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lab 1 — Rotation matrices with NumPy</td>
+<td><a href="../ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep02-coordinates-rotation/ep02-lab1-rotation-numpy.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep02-coordinates-rotation/ep02-lab1-rotation-numpy.en.ipynb">Colab</a></td>
+</tr>
+<tr class="even">
+<td>Lab 2 — Forward kinematics on paper and in MuJoCo</td>
+<td><a href="../ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep02-coordinates-rotation/ep02-lab2-forward-kinematics.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep02-coordinates-rotation/ep02-lab2-forward-kinematics.en.ipynb">Colab</a></td>
+</tr>
+<tr class="odd">
+<td>Lab 3 — Workspace: where can the foot reach?</td>
+<td><a href="../ep02-coordinates-rotation/ep02-lab3-workspace.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep02-coordinates-rotation/ep02-lab3-workspace.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep02-coordinates-rotation/ep02-lab3-workspace.en.ipynb">Colab</a></td>
+</tr>
+<tr class="even">
+<td>Lab 4 — Read Microduck’s IMU quaternion with SciPy</td>
+<td><a href="../ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep02-coordinates-rotation/ep02-lab4-imu-quaternion.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep02-coordinates-rotation/ep02-lab4-imu-quaternion.en.ipynb">Colab</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>All results above come from real runs. The Microduck model and its 3D meshes are © Pollen Robotics (<a href="https://github.com/pollen-robotics/microduck_rl">microduck_rl</a>; meshes CC BY-NC-SA 4.0).</p>
+<p><strong>Class 2 checkpoints:</strong> rotate a triangle and plot it before and after (Lab 1); compute the foot position at hip 30°, knee −45° (Lab 2); explain why the foot can’t reach some points (Lab 3); and check that the quaternion you built for a 10° tilt really comes back as 10° in SciPy (Lab 4).</p>
+</section>
+<section id="review-questions" class="level2">
+<h2 class="anchored" data-anchor-id="review-questions">Review questions</h2>
+<ol type="1">
+<li>Why does the same foot of Microduck have two sets of coordinates, measured from the hip and from the floor?</li>
+<li>Where does the point (1, 0) land after a 90° rotation, and where with a negative angle?</li>
+<li>Why do “turn left, then walk two steps” and “walk two steps, then turn left” end in different places, and what does that have to do with matrix multiplication?</li>
+<li>In Lab 2, why did the first forward kinematics miss MuJoCo, and how was it fixed?</li>
+<li>The paper leg and Microduck’s leg have the same ±90° limits. Why are their workspaces different?</li>
+<li>What is gimbal lock, and why don’t quaternions have it?</li>
+<li>What happens if you forget <code>scalar_first=True</code> when passing MuJoCo’s quaternion to SciPy, and why is that dangerous?</li>
+</ol>
+</section>
+<section id="further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="further-reading">Further reading</h2>
+<ul>
+<li><strong>Foundations of Robotics</strong> §6.3–6.4 (coordinate systems, vectors, rotations, quaternions) and Ch. 10 (direct kinematics) — open access <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath and St-Onge 2022</a>)</span></li>
+<li><strong>MuJoCo documentation:</strong> <a href="https://mujoco.readthedocs.io">mujoco.readthedocs.io</a></li>
+<li><strong>SciPy Rotation:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.transform.Rotation.html">scipy.spatial.transform.Rotation</a></li>
+<li><strong>Microduck:</strong> Pollen Robotics’ <a href="https://github.com/pollen-robotics/microduck_rl">microduck_rl</a></li>
+</ul>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-herath2022foundations" class="csl-entry" role="listitem">
+Herath, Damith, and David St-Onge. 2022. <em>Foundations of Robotics: A Multidisciplinary Approach with Python and ROS</em>. Springer. <a href="https://doi.org/10.1007/978-981-19-1983-1">https://doi.org/10.1007/978-981-19-1983-1</a>.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<!-- Language switch: the Thai book is at the site root, the English book at /en/ with the same page paths. -->
+<style>
+  .lang-switch { display: inline-block; margin: .4rem 0 .2rem; padding: .15rem .6rem; border: 1px solid var(--bs-border-color, #dee2e6);
+                 border-radius: 999px; font-size: .85rem; text-decoration: none; }
+  .lang-switch:hover { background: var(--bs-tertiary-bg, #f1f3f5); }
+</style>
+<script>
+(function () {
+  var lib = document.querySelector('script[src*="site_libs/"], link[href*="site_libs/"]');
+  if (!lib) return;
+  var root = (lib.src || lib.href).split('site_libs/')[0];          // …/physical-ai-with-microduck-students/  or  …/en/
+  var isEn = /\/en\/$/.test(root);
+  var page = location.href.split('#')[0].slice(root.length);        // ch19/19-1-workflow-patterns/index.html
+  var other = isEn ? root.replace(/en\/$/, '') + page : root + 'en/' + page;
+  var a = document.createElement('a');
+  a.className = 'lang-switch';
+  a.href = other;
+  a.lang = isEn ? 'th' : 'en';
+  a.textContent = isEn ? '🇹🇭 ภาษาไทย' : '🇬🇧 English';
+  var spot = document.querySelector('.sidebar-header') || document.querySelector('#title-block-header') || document.body;
+  spot.appendChild(a);
+  // A page that exists in one language only (e.g. the Thai coding demo) → link to the other book's home.
+  fetch(other, { method: 'HEAD' }).then(function (r) {
+    if (!r.ok) a.href = isEn ? root.replace(/en\/$/, '') : root + 'en/';
+  }).catch(function () {});
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../ep01-what-is-physical-ai/index.html" class="pagination-link" aria-label="EP01 What is Physical AI?">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">EP01 What is Physical AI?</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html" class="pagination-link" aria-label="Lab 1 — Rotation matrices with NumPy">
+        <span class="nav-page-text"><span class="chapter-title">Lab 1 — Rotation matrices with NumPy</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

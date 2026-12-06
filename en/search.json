@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP02: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation coming soon frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo coming soon servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF coming soon kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control coming soon feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo coming soon servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF coming soon kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control coming soon feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -200,6 +200,490 @@
     "crumbs": [
       "Season 1 · The Body (EP01–EP05)",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>EP01 What is Physical AI?</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html",
+    "href": "ep02-coordinates-rotation/index.html",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP you will be able to",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#learning-objectives",
+    "href": "ep02-coordinates-rotation/index.html#learning-objectives",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "",
+    "text": "explain why the same point has different coordinates in different reference frames\nrotate and move points in 2D with a rotation matrix, and say why the order of rotating and moving matters\ncompute the foot position from joint angles (forward kinematics) and check the answer against MuJoCo\nsweep the joint angles within the joint limits and explain why the foot can’t reach some points\nexplain roll, pitch, yaw and the gimbal-lock problem\nread the quaternion from Microduck’s IMU and turn it into roll and pitch with SciPy, without falling into the (w, x, y, z) order trap",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#where-are-my-feet",
+    "href": "ep02-coordinates-rotation/index.html#where-are-my-feet",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Where are my feet?",
+    "text": "Where are my feet?\nAt the end of EP01 we left a question open: how can a robot know where its feet are? Each of Microduck’s motors only knows how many degrees it has turned: the hip this much, the knee this much, the ankle this much. No motor says how many centimetres the foot is from the body. This EP turns those angles into the position of the foot, with three tools: vectors, frames and rotation.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#vectors-and-reference-frames",
+    "href": "ep02-coordinates-rotation/index.html#vectors-and-reference-frames",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Vectors and reference frames",
+    "text": "Vectors and reference frames\nIf someone asks the way to a coffee shop, we might say “walk straight for three blocks, then two blocks to the right”. The answer is correct, but only for someone standing on our spot and facing our way. From another corner, the same shop needs a new pair of numbers.\n\nA vector is an arrow with both a length and a direction.\nA reference frame (or frame) is the point we measure from, together with the axes that say which way is forward and which way is right.\n\nThe textbook stresses that a vector is one real thing, but the numbers we write it with, its coordinates, depend on the frame we measure it from (Herath and St-Onge 2022, sec. 6.3). Microduck’s foot has one set of numbers measured from the hip and another measured from the floor. This EP’s job is to convert numbers from one frame to another.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#translation-moving-a-frame",
+    "href": "ep02-coordinates-rotation/index.html#translation-moving-a-frame",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Translation: moving a frame",
+    "text": "Translation: moving a frame\nThe simplest case: the hip is 10 cm above the floor and the foot is 8 cm below the hip, so the foot is 10 − 8 = 2 cm above the floor. Moving from one point to another without turning anything is a translation; in maths it is just adding a vector. But a robot’s leg isn’t straight up and down all the time. When the hip turns, the whole leg tilts with it, so adding alone isn’t enough: we need to rotate as well.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#rotation-in-2d",
+    "href": "ep02-coordinates-rotation/index.html#rotation-in-2d",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Rotation in 2D",
+    "text": "Rotation in 2D\nPicture a clock hand whose tip points at three o’clock, at (1, 0). Turn it counter-clockwise by a quarter turn (90°) and the tip points at twelve, at (0, 1). The hand is just as long as before; only its direction changed. That is a rotation.\nFor any angle we use a rotation matrix, a 2 × 2 table holding only the cos and sin of the angle:\n\\[\nR(\\theta) = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}, \\qquad\nR(90^\\circ)\\begin{bmatrix}1\\\\0\\end{bmatrix} = \\begin{bmatrix}0 & -1\\\\1 & 0\\end{bmatrix}\\begin{bmatrix}1\\\\0\\end{bmatrix} = \\begin{bmatrix}0\\\\1\\end{bmatrix}\n\\]\nOne convention to remember: a positive angle turns counter-clockwise. Forget it and the robot’s leg bends the wrong way at once.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#order-matters-rotate-first-or-move-first",
+    "href": "ep02-coordinates-rotation/index.html#order-matters-rotate-first-or-move-first",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Order matters: rotate first or move first?",
+    "text": "Order matters: rotate first or move first?\nOne robot “turns left, then walks two steps”; another “walks two steps, then turns left”. Every instruction is the same, yet they end up in different places. The textbook stresses that matrix multiplication can’t be swapped around: \\(AB\\) isn’t necessarily equal to \\(BA\\) (Herath and St-Onge 2022, sec. 6.3). A rotation and a translation combined into one step is a transform. One transform says how to get from this frame to the next, and it is the piece we chain together to build a whole leg.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#forward-kinematics-from-joint-angles-to-the-foot",
+    "href": "ep02-coordinates-rotation/index.html#forward-kinematics-from-joint-angles-to-the-foot",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Forward kinematics: from joint angles to the foot",
+    "text": "Forward kinematics: from joint angles to the foot\nClose your eyes and lift your arm: you still know where your hand is, because your brain knows how far your shoulder has turned and your elbow has bent. A robot can do the same. In Microduck’s model, seen from the side, the thigh and the shin are the same length: 4.2 cm.\n\n\n\n\n\n\nflowchart LR\n  H[\"Hip&lt;br/&gt;rotate by the hip angle\"] --&gt; K[\"Knee&lt;br/&gt;move along the thigh,&lt;br/&gt;rotate by the knee angle\"] --&gt; A[\"Ankle&lt;br/&gt;move along the shin\"]\n\n\n Forward kinematics of a two-joint leg: rotate, move, rotate, move \n\n\n\nThe knee angle is measured from the line of the thigh, not from the floor. For the paper leg, whose thigh and shin point straight down at zero angles:\n\\[\np_\\text{knee} = R(\\theta_\\text{hip})\\begin{bmatrix}0\\\\-L_1\\end{bmatrix}, \\qquad\np_\\text{ankle} = p_\\text{knee} + R(\\theta_\\text{hip} + \\theta_\\text{knee})\\begin{bmatrix}0\\\\-L_2\\end{bmatrix}\n\\]\nComputing a position from joint angles like this is forward kinematics. The textbook says kinematics describes motion without caring yet about the forces that cause it, so it is a pure geometry problem (Herath and St-Onge 2022, Ch. 10).",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#d-roll-pitch-yaw-and-gimbal-lock",
+    "href": "ep02-coordinates-rotation/index.html#d-roll-pitch-yaw-and-gimbal-lock",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "3D: roll, pitch, yaw and gimbal lock",
+    "text": "3D: roll, pitch, yaw and gimbal lock\nThe leg above lies in one plane, but Microduck’s body lives in three dimensions. Think of a paper airplane:\n\n\n\nTable 2.1: The three Euler angles\n\n\n\n\n\n\n\n\n\n\nAngle\nPaper airplane\nMicroduck\n\n\n\n\nRoll\ntilts its wings\nthe trunk leans sideways\n\n\nPitch\nraises or lowers its nose\nthe trunk tips forward (EP01’s fall)\n\n\nYaw\nturns its nose left or right\nit faces another way\n\n\n\n\n\n\nThese three angles are the easiest for people to understand, but they have two problems (Herath and St-Onge 2022, sec. 6.4). The first is order: we must agree which axis turns first, and the textbook says there are 12 orders to choose from, with different robot makers choosing differently. The second is worse: when the middle axis turns 90°, the other two end up in the same plane, turning either gives the same result, and one direction of turning is lost. This is gimbal lock, which the textbook notes the Apollo missions ran into too.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#quaternions-how-the-imu-knows-which-way-is-up",
+    "href": "ep02-coordinates-rotation/index.html#quaternions-how-the-imu-knows-which-way-is-up",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Quaternions: how the IMU knows which way is up",
+    "text": "Quaternions: how the IMU knows which way is up\nThe fix most robots use is the quaternion. Picture a skewer pushed through the robot’s body, and say how far it turns around that skewer: any orientation in 3D can always be described by one skewer and one angle. A quaternion keeps this in four numbers:\n\\[\nq = (w, x, y, z) = \\left(\\cos\\tfrac{\\theta}{2},\\; \\sin\\tfrac{\\theta}{2}\\,\\hat{u}\\right)\n\\]\nOne number says how much to turn, three say around which axis (\\(\\hat u\\)). It has no gimbal lock, moves smoothly from one orientation to another, and combines several rotations easily. So an IMU, the small chip that measures how far the body tilts and turns, usually reports the body’s orientation as a quaternion, and ROS chose quaternions as its standard too (Herath and St-Onge 2022, sec. 6.4). Microduck’s sensor named orientation sends out these four numbers; with the trunk upright the value is (1, 0, 0, 0), no turn at all.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#what-the-labs-showed",
+    "href": "ep02-coordinates-rotation/index.html#what-the-labs-showed",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — Rotation matrices with NumPy: \\(R(90^\\circ)\\) turns (1, 0) into [6.1e-17, 1.0], where 6.1e-17 is floating-point noise for zero. The point (3, 4) turned by 30° lands at (0.598, 4.964) and is still 5 long; turning back by −30° gives (3, 4) again. Then a whole triangle is rotated and plotted before and after. Last, the two orders: the triangle’s first corner ends at (3, 0) in one order and at (2.298, 1.928) in the other.\n\n\nLab 2 — Forward kinematics on paper and in MuJoCo: the paper leg at hip 30°, knee −45° puts the knee at (2.10, −3.64) and the ankle at (1.01, −7.69) cm. Microduck’s real left leg: thigh (−3.58, −2.20) and shin (0, −4.20), both 4.2 cm. Our first try misses (ours (−3.09, −7.75) vs MuJoCo (−8.26, −1.20)) because the hip’s axis is +y while the knee’s is −y; flip the hip angle and the difference is 0.0 cm. In the STAND pose the ankle sits at (−0.4, −7.33) cm from the hip.\n\n\nLab 3 — Workspace: 91 angles per joint (−90° to 90° in 2° steps) give 8,281 poses. The paper leg reaches 5.94–8.40 cm from the hip; Microduck’s real leg, with the same ±90° limits, reaches 2.29–8.40 cm, because at zero degrees its thigh already slants 58.4° back. The knee decides how far, the hip decides which way. The target (0, −6) is reachable by both legs, (0, −9) by neither (0.6 cm short), and (0, −3) only by Microduck (the paper leg is 2.94 cm off). The sweep only knows the joint limits, not whether the leg hits the body or the floor: on the plot, Microduck’s ankle rises 7.78 cm above the hip, which the real robot can’t do.\n\n\nLab 4 — The IMU quaternion with SciPy: standing, the IMU reads (1, 0, 0, 0). A quaternion built by hand for 10° around y, (cos 5°, 0, sin 5°, 0) = (0.9962, 0, 0.0872, 0), reads back exactly. MuJoCo orders (w, x, y, z) but SciPy’s Rotation.from_quat expects (x, y, z, w): pass it as-is and you get roll 180° with no error; scalar_first=True gives pitch 10°. At pitch 90°, SciPy turns (20°, 90°, 30°) there and back into (−10°, 90°, 0°) with a gimbal-lock warning: the same rotation. Last, EP01’s fall: pitch passes 10° at 0.40 s while the trunk is still 11.36 cm high, almost half a second before the height drops below 9 cm (0.86 s).",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#lab",
+    "href": "ep02-coordinates-rotation/index.html#lab",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 2.2: EP02 notebooks (each lab has its own setup section; Labs 2–4 pin MuJoCo 3.17.0 and the Microduck model at commit bae39f5, and Lab 4 also pins SciPy 1.16.3)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Rotation matrices with NumPy\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Forward kinematics on paper and in MuJoCo\nanswers + outputs\nColab\nColab\n\n\nLab 3 — Workspace: where can the foot reach?\nanswers + outputs\nColab\nColab\n\n\nLab 4 — Read Microduck’s IMU quaternion with SciPy\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nAll results above come from real runs. The Microduck model and its 3D meshes are © Pollen Robotics (microduck_rl; meshes CC BY-NC-SA 4.0).\nClass 2 checkpoints: rotate a triangle and plot it before and after (Lab 1); compute the foot position at hip 30°, knee −45° (Lab 2); explain why the foot can’t reach some points (Lab 3); and check that the quaternion you built for a 10° tilt really comes back as 10° in SciPy (Lab 4).",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#review-questions",
+    "href": "ep02-coordinates-rotation/index.html#review-questions",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhy does the same foot of Microduck have two sets of coordinates, measured from the hip and from the floor?\nWhere does the point (1, 0) land after a 90° rotation, and where with a negative angle?\nWhy do “turn left, then walk two steps” and “walk two steps, then turn left” end in different places, and what does that have to do with matrix multiplication?\nIn Lab 2, why did the first forward kinematics miss MuJoCo, and how was it fixed?\nThe paper leg and Microduck’s leg have the same ±90° limits. Why are their workspaces different?\nWhat is gimbal lock, and why don’t quaternions have it?\nWhat happens if you forget scalar_first=True when passing MuJoCo’s quaternion to SciPy, and why is that dangerous?",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#further-reading",
+    "href": "ep02-coordinates-rotation/index.html#further-reading",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "Further reading",
+    "text": "Further reading\n\nFoundations of Robotics §6.3–6.4 (coordinate systems, vectors, rotations, quaternions) and Ch. 10 (direct kinematics) — open access (Herath and St-Onge 2022)\nMuJoCo documentation: mujoco.readthedocs.io\nSciPy Rotation: scipy.spatial.transform.Rotation\nMicroduck: Pollen Robotics’ microduck_rl",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/index.html#references",
+    "href": "ep02-coordinates-rotation/index.html#references",
+    "title": "EP02 Coordinates and Rotation",
+    "section": "References",
+    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>EP02 Coordinates and Rotation</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html",
+    "title": "Lab 1 — Rotation matrices with NumPy",
+    "section": "",
+    "text": "Setup\nEP02 · Coordinates and Rotation · Previous video: EP02 theory\nIn the theory video we turned a clock hand from (1, 0) to (0, 1) with a rotation matrix. In this lab we write it ourselves with NumPy. Goals: write a rotation matrix · rotate a point and a triangle, then plot before and after · see that rotating first and moving first give different results.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrices with NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#setup",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#setup",
+    "title": "Lab 1 — Rotation matrices with NumPy",
+    "section": "",
+    "text": "Open this notebook with the Open in Colab link below the video · run a cell with Shift + Enter\nThis lab only uses NumPy and matplotlib, which Colab already has, so there’s nothing to install · Lab 2 and Lab 4 install MuJoCo (and SciPy in Lab 4), with pinned versions\nOn your own computer: Python 3.10 or newer + pip install numpy matplotlib jupyter\nAngle units: we write angles in degrees so they’re easy to read, but np.cos / np.sin take radians, so we always convert\n\nimport numpy as np\nimport matplotlib.pyplot as plt\nprint(\"NumPy\", np.__version__)\nNumPy 2.3.4",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrices with NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#one-point-one-vector",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#one-point-one-vector",
+    "title": "Lab 1 — Rotation matrices with NumPy",
+    "section": "1. One point = one vector",
+    "text": "1. One point = one vector\nThe point (1, 0) is the tip of a clock hand pointing at 3.\np = np.array([1.0, 0.0])\nprint(p, \"length =\", np.linalg.norm(p))\n[1. 0.] length = 1.0",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrices with NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#write-the-rotation-matrix",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#write-the-rotation-matrix",
+    "title": "Lab 1 — Rotation matrices with NumPy",
+    "section": "2. Write the rotation matrix",
+    "text": "2. Write the rotation matrix\n\\[R(\\theta) = \\begin{bmatrix}\\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta\\end{bmatrix}\\]\nA positive angle turns counter-clockwise.\ndef rotation_matrix(theta_deg):\n    t = np.radians(theta_deg)\n    # ✏️ TODO 1 (▶ video 1:46): Build the 2×2 rotation matrix from c and s (watch where the minus sign goes)\n    c, s = np.cos(t), np.sin(t)\n    return np.array([[___, ___],\n                     [___, ___]])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef rotation_matrix(theta_deg):\n    t = np.radians(theta_deg)\n    c, s = np.cos(t), np.sin(t)\n    return np.array([[c, -s],\n                     [s,  c]])\n\n\n\nR90 = rotation_matrix(90)\nprint(R90 @ p)\nprint(np.round(R90 @ p, 6))\n[6.123234e-17 1.000000e+00]\n[0. 1.]",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrices with NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#after-a-rotation-the-length-stays-the-same",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#after-a-rotation-the-length-stays-the-same",
+    "title": "Lab 1 — Rotation matrices with NumPy",
+    "section": "3. After a rotation, the length stays the same",
+    "text": "3. After a rotation, the length stays the same\nTry the point (3, 4), which is 5 units long: rotate it by 30°, then back by −30°.\nq = np.array([3.0, 4.0])\nq30 = rotation_matrix(30) @ q\nprint(\"rotated:\", np.round(q30, 3), \"length =\", round(np.linalg.norm(q30), 6))\n# ✏️ TODO 2 (▶ video 2:57): Rotate q30 back to where it started\nback = ___ @ q30\nprint(\"back:\", np.round(back, 6))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nq = np.array([3.0, 4.0])\nq30 = rotation_matrix(30) @ q\nprint(\"rotated:\", np.round(q30, 3), \"length =\", round(np.linalg.norm(q30), 6))\nback = rotation_matrix(-30) @ q30\nprint(\"back:\", np.round(back, 6))\n\n\n\nrotated: [0.598 4.964] length = 5.0\nback: [3. 4.]",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrices with NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#rotate-a-triangle",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#rotate-a-triangle",
+    "title": "Lab 1 — Rotation matrices with NumPy",
+    "section": "4. Rotate a triangle",
+    "text": "4. Rotate a triangle\nA shape is just several points · store them as the columns of a 2×N matrix, multiply once, and every point is rotated at the same time.\ntri = np.array([[0.0, 2.0, 0.5],\n                [0.0, 0.0, 1.5]])\nprint(tri.shape)\n# ✏️ TODO 3 (▶ video 3:36): Rotate the triangle tri by 40 degrees with a single multiplication\ntri_rot = ___\nprint(np.round(tri_rot, 3))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ntri = np.array([[0.0, 2.0, 0.5],\n                [0.0, 0.0, 1.5]])\nprint(tri.shape)\ntri_rot = rotation_matrix(40) @ tri\nprint(np.round(tri_rot, 3))\n\n\n\n(2, 3)\n[[ 0.     1.532 -0.581]\n [ 0.     1.286  1.47 ]]\ndef draw(pts, label, color):\n    closed = np.hstack([pts, pts[:, :1]])\n    plt.fill(closed[0], closed[1], alpha=0.3, color=color)\n    plt.plot(closed[0], closed[1], color=color, label=label)\n\nplt.figure(figsize=(5, 5))\ndraw(tri, \"before\", \"tab:blue\")\ndraw(tri_rot, \"after: 40°\", \"tab:orange\")\nplt.scatter([0], [0], color=\"black\", zorder=3)\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrices with NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#rotate-first-or-move-first",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#rotate-first-or-move-first",
+    "title": "Lab 1 — Rotation matrices with NumPy",
+    "section": "5. Rotate first, or move first?",
+    "text": "5. Rotate first, or move first?\nMoving = adding a shift vector · try both orders on the same triangle\n\nA: rotate 40° first, then move by (3, 0)\nB: move by (3, 0) first, then rotate 40°\n\nR40 = rotation_matrix(40)\nshift = np.array([[3.0], [0.0]])\n# ✏️ TODO 4 (▶ video 4:46): Write both orders: A = rotate then move, B = move then rotate\nA = ___\nB = ___\nprint(\"A corner 0:\", np.round(A[:, 0], 3))\nprint(\"B corner 0:\", np.round(B[:, 0], 3))\n\nplt.figure(figsize=(6, 5))\ndraw(tri, \"start\", \"tab:gray\")\ndraw(A, \"A: rotate, then move\", \"tab:blue\")\ndraw(B, \"B: move, then rotate\", \"tab:red\")\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(loc=\"upper left\"); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nR40 = rotation_matrix(40)\nshift = np.array([[3.0], [0.0]])\nA = R40 @ tri + shift\nB = R40 @ (tri + shift)\nprint(\"A corner 0:\", np.round(A[:, 0], 3))\nprint(\"B corner 0:\", np.round(B[:, 0], 3))\n\nplt.figure(figsize=(6, 5))\ndraw(tri, \"start\", \"tab:gray\")\ndraw(A, \"A: rotate, then move\", \"tab:blue\")\ndraw(B, \"B: move, then rotate\", \"tab:red\")\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(loc=\"upper left\"); plt.show()\n\n\n\nA corner 0: [3. 0.]\nB corner 0: [2.298 1.928]",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrices with NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#summary-exercises",
+    "href": "ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html#summary-exercises",
+    "title": "Lab 1 — Rotation matrices with NumPy",
+    "section": "Summary + exercises",
+    "text": "Summary + exercises\n\nrotation_matrix(θ) = a 2×2 table of cos/sin · positive angle = counter-clockwise · np.cos/np.sin take radians\nR90 @ (1, 0) = (0, 1) · the length stays the same after a rotation (5 → 5) · rotating by −θ turns it back\nstore points as columns → one multiplication rotates a whole shape\nrotate then move ≠ move then rotate\n\nExercises: (1) rotate the triangle by 90° four times and check it comes back to where it started · (2) find the angle that sends (1, 0) to (0, −1) · (3) rotate the triangle around its corner (2, 0) instead of the origin (hint: move → rotate → move back)\nNext: Lab 2 — Forward kinematics of a two-joint leg",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Lab 1 — Rotation matrices with NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html",
+    "title": "Lab 2 — Forward kinematics of a two-joint leg",
+    "section": "",
+    "text": "Setup\nEP02 · Coordinates and Rotation · Previous video: Lab 1, Rotation matrices with NumPy\nIn Lab 1 we rotated a triangle. This lab chains the same rotation matrix into a leg and answers the open question: where is the foot? Goals: write forward kinematics for a leg on paper · get Microduck’s real leg sizes from MuJoCo · compute it ourselves and make it match MuJoCo.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics of a two-joint leg</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#setup",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#setup",
+    "title": "Lab 2 — Forward kinematics of a two-joint leg",
+    "section": "",
+    "text": "Install MuJoCo 3.17.0 and fetch Microduck’s model from pollen-robotics/microduck_rl at commit bae39f5 — both pinned for the whole term, so the numbers match the video (the same setup as EP01 Lab 3)\nNumPy and matplotlib are already on Colab · everything runs on Colab, no GPU needed\nThis lab doesn’t simulate physics: we only set joint angles and let MuJoCo compute positions (pure geometry; as the textbook says, kinematics ignores forces)\nMicroduck’s 3D files © Pollen Robotics, CC BY-NC-SA 4.0\n\n%pip install -q --disable-pip-version-check mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nprint(\"MuJoCo\", mujoco.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics of a two-joint leg</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#a-leg-on-paper",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#a-leg-on-paper",
+    "title": "Lab 2 — Forward kinematics of a two-joint leg",
+    "section": "1. A leg on paper",
+    "text": "1. A leg on paper\nSeen from the side: x = forward, z = up · the hip is at (0, 0) The thigh and the shin are both 4.2 cm (Microduck’s size) · 0° = hanging straight down · a positive angle turns counter-clockwise (Lab 1) The knee angle is measured from the line of the thigh, not from the floor.\ndef rotation_matrix(theta_deg):\n    t = np.radians(theta_deg)\n    c, s = np.cos(t), np.sin(t)\n    return np.array([[c, -s],\n                     [s,  c]])\nL_THIGH, L_SHIN = 4.2, 4.2          # cm\nDOWN = np.array([0.0, -1.0])        # 0 deg = hanging straight down\n\n# ✏️ TODO 1 (▶ video 2:07): Compute the knee and ankle positions (the shin turns by hip angle + knee angle)\n\ndef fk_leg(hip_deg, knee_deg):\n    knee = ___\n    ankle = ___\n    return knee, ankle\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nL_THIGH, L_SHIN = 4.2, 4.2          # cm\nDOWN = np.array([0.0, -1.0])        # 0 deg = hanging straight down\n\ndef fk_leg(hip_deg, knee_deg):\n    knee = rotation_matrix(hip_deg) @ (L_THIGH * DOWN)\n    ankle = knee + rotation_matrix(hip_deg + knee_deg) @ (L_SHIN * DOWN)\n    return knee, ankle\n\n\n\nknee, ankle = fk_leg(30, -45)\nprint(\"knee :\", np.round(knee, 2))\nprint(\"ankle:\", np.round(ankle, 2))\nknee : [ 2.1  -3.64]\nankle: [ 1.01 -7.69]\ndef draw_leg(knee, ankle, label, color):\n    xs = [0, knee[0], ankle[0]]\n    zs = [0, knee[1], ankle[1]]\n    plt.plot(xs, zs, \"o-\", lw=4, color=color, label=label)\n\nplt.figure(figsize=(4, 5))\ndraw_leg(*fk_leg(0, 0), \"hip 0°, knee 0°\", \"tab:gray\")\ndraw_leg(*fk_leg(30, -45), \"hip 30°, knee −45°\", \"tab:orange\")\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(loc=\"upper right\")\nplt.xlabel(\"x forward (cm)\"); plt.ylabel(\"z up (cm)\"); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics of a two-joint leg</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#microducks-real-leg-in-mujoco",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#microducks-real-leg-in-mujoco",
+    "title": "Lab 2 — Forward kinematics of a two-joint leg",
+    "section": "2. Microduck’s real leg in MuJoCo",
+    "text": "2. Microduck’s real leg in MuJoCo\nLoad the model and read where the three joints of the left leg are: left_hip_pitch, left_knee, left_ankle We keep only x (forward) and z (up) · MuJoCo works in metres, so we multiply by 100 for centimetres\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nJOINTS = [\"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\n\n# ✏️ TODO 2 (▶ video 3:42): Write the angle (in radians) into that joint's qpos, then have MuJoCo compute positions\n\ndef set_leg(hip_deg, knee_deg):\n    data.qpos[:] = model.key(\"INIT\").qpos\n    for name, deg in [(\"left_hip_pitch\", hip_deg), (\"left_knee\", knee_deg)]:\n        data.qpos[model.joint(name).qposadr[0]] = ___\n    mujoco.mj_kinematics(model, data)\n\ndef joint_xz(name):\n    p = data.xanchor[model.joint(name).id]\n    return np.array([p[0], p[2]]) * 100   # side view (x, z), in cm\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nJOINTS = [\"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\n\ndef set_leg(hip_deg, knee_deg):\n    data.qpos[:] = model.key(\"INIT\").qpos\n    for name, deg in [(\"left_hip_pitch\", hip_deg), (\"left_knee\", knee_deg)]:\n        data.qpos[model.joint(name).qposadr[0]] = np.radians(deg)\n    mujoco.mj_kinematics(model, data)\n\ndef joint_xz(name):\n    p = data.xanchor[model.joint(name).id]\n    return np.array([p[0], p[2]]) * 100   # side view (x, z), in cm\n\n\n\nset_leg(0, 0)\nhip, knee0, ankle0 = [joint_xz(n) for n in JOINTS]\nthigh = knee0 - hip\nshin = ankle0 - knee0\nprint(\"thigh:\", np.round(thigh, 2), \"length\", round(np.linalg.norm(thigh), 2))\nprint(\"shin :\", np.round(shin, 2), \"length\", round(np.linalg.norm(shin), 2))\nthigh: [-3.58 -2.2 ] length 4.2\nshin : [ 0.  -4.2] length 4.2",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics of a two-joint leg</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#compute-it-ourselves-and-compare-with-mujoco",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#compute-it-ourselves-and-compare-with-mujoco",
+    "title": "Lab 2 — Forward kinematics of a two-joint leg",
+    "section": "3. Compute it ourselves and compare with MuJoCo",
+    "text": "3. Compute it ourselves and compare with MuJoCo\nSame recipe (rotate → move → rotate → move), but with the measured thigh and shin, then compare the ankle with MuJoCo’s.\ndef fk_duck(hip_deg, knee_deg, hip_sign=1, knee_sign=1):\n    h, k = hip_sign * hip_deg, knee_sign * knee_deg\n    return rotation_matrix(h) @ (thigh + rotation_matrix(k) @ shin)\n\nset_leg(30, -45)\nankle_mj = joint_xz(\"left_ankle\") - hip\nprint(\"MuJoCo     :\", np.round(ankle_mj, 2))\nprint(\"ours, as-is:\", np.round(fk_duck(30, -45), 2))\nMuJoCo     : [-8.26 -1.2 ]\nours, as-is: [-3.09 -7.75]\nfor n in JOINTS:\n    print(n, \"axis:\", data.xaxis[model.joint(n).id].round(3))\nleft_hip_pitch axis: [-0.  1.  0.]\nleft_knee axis: [-0. -1.  0.]\nleft_ankle axis: [-0.  1.  0.]\n# ✏️ TODO 3 (▶ video 6:19): Pick the angle directions that match MuJoCo's joint axes\nours = fk_duck(30, -45, hip_sign=___, knee_sign=___)\nprint(\"MuJoCo:\", np.round(ankle_mj, 2))\nprint(\"ours  :\", np.round(ours, 2))\nprint(\"difference (cm):\", round(np.linalg.norm(ours - ankle_mj), 4))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nours = fk_duck(30, -45, hip_sign=-1)\nprint(\"MuJoCo:\", np.round(ankle_mj, 2))\nprint(\"ours  :\", np.round(ours, 2))\nprint(\"difference (cm):\", round(np.linalg.norm(ours - ankle_mj), 4))\n\n\n\nMuJoCo: [-8.26 -1.2 ]\nours  : [-8.26 -1.2 ]\ndifference (cm): 0.0",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics of a two-joint leg</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#microducks-real-standing-pose",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#microducks-real-standing-pose",
+    "title": "Lab 2 — Forward kinematics of a two-joint leg",
+    "section": "4. Microduck’s real standing pose",
+    "text": "4. Microduck’s real standing pose\nThe STAND pose (from EP01): hip −26.2°, knee −0.3° · use our FK to find the ankle, then look at MuJoCo’s picture next to the checkpoint pose\nstand = fk_duck(-26.2, -0.3, hip_sign=-1)\nprint(\"STAND ankle (cm from hip):\", np.round(stand, 2))\nSTAND ankle (cm from hip): [-0.4  -7.33]\nrenderer = mujoco.Renderer(model, height=360, width=640)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.12]\ncam.distance, cam.azimuth, cam.elevation = 0.5, 90, -5\n\ndef side_view(hip_deg, knee_deg):\n    set_leg(hip_deg, knee_deg)\n    # the right leg's axes are mirrored (hip -y, knee +y): negate to get the same pose\n    data.qpos[model.joint(\"right_hip_pitch\").qposadr[0]] = np.radians(-hip_deg)\n    data.qpos[model.joint(\"right_knee\").qposadr[0]] = np.radians(-knee_deg)\n    mujoco.mj_forward(model, data)\n    renderer.update_scene(data, camera=cam)\n    return renderer.render()\n\npics = [side_view(-26.2, -0.3), side_view(30, -45)]\nplt.figure(figsize=(10, 3))\nplt.imshow(np.hstack(pics)); plt.axis(\"off\")\nplt.title(\"left: STAND hip/knee (−26.2°, −0.3°)   ·   right: hip 30°, knee −45°\"); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics of a two-joint leg</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#summary-exercises",
+    "href": "ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html#summary-exercises",
+    "title": "Lab 2 — Forward kinematics of a two-joint leg",
+    "section": "Summary + exercises",
+    "text": "Summary + exercises\n\nForward kinematics = rotate → move → rotate → move · the shin turns by hip angle + knee angle\nPaper leg: hip 30°, knee −45° → ankle (1.01, −7.69) cm\nMicroduck: at zero angles the thigh slants backward (−3.58, −2.20) · the hip turns around +y and the knee around −y → flip the hip angle, and then we match MuJoCo (0 cm apart)\nSTAND pose: the ankle is 0.40 cm behind and 7.33 cm below the hip\n\nExercises: (1) add the ankle: the vector from the ankle to the left_foot site, then compare with MuJoCo (which way does the ankle’s axis point?) · (2) draw Microduck’s leg (hip → knee → ankle) at STAND and at the checkpoint pose with draw_leg (hint: knee = rotation_matrix(-hip) @ thigh) · (3) find a pose where the ankle is right under the hip, 6 cm below it\nNext: Lab 3 — Sweep joint angles and plot where the foot can reach",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Lab 2 — Forward kinematics of a two-joint leg</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html",
+    "title": "Lab 3 — Workspace: where can the foot reach?",
+    "section": "",
+    "text": "Setup\nEP02 · Coordinates and Rotation · Previous video: Lab 2, Forward kinematics of a two-joint leg\nLab 2 told us where one set of angles puts the foot. This lab turns the question around: if we try every angle the robot can make, where can the foot get to? The whole area the foot can reach is called the workspace. Goals: sweep the paper leg’s angles and plot its workspace · read Microduck’s joint limits from MuJoCo and sweep the real leg · check whether the foot can reach a point we want, and why not.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: where can the foot reach?</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#setup",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#setup",
+    "title": "Lab 3 — Workspace: where can the foot reach?",
+    "section": "",
+    "text": "Install MuJoCo 3.17.0 and fetch Microduck’s model from pollen-robotics/microduck_rl at commit bae39f5 (the same setup as Lab 2)\nNumPy and matplotlib are already on Colab · no GPU needed · no physics, only FK\nMicroduck’s 3D files © Pollen Robotics, CC BY-NC-SA 4.0\n\n%pip install -q --disable-pip-version-check mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nprint(\"MuJoCo\", mujoco.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: where can the foot reach?</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#sweep-the-paper-leg",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#sweep-the-paper-leg",
+    "title": "Lab 3 — Workspace: where can the foot reach?",
+    "section": "1. Sweep the paper leg",
+    "text": "1. Sweep the paper leg\nThe same leg as Lab 2: thigh and shin 4.2 cm · 0° = hanging straight down · positive = counter-clockwise Let the hip and the knee turn from −90° to 90° (the same as Microduck’s limits, which we’ll read in part 2) · try every pair of angles, 2° apart\ndef rotation_matrix(theta_deg):\n    t = np.radians(theta_deg)\n    c, s = np.cos(t), np.sin(t)\n    return np.array([[c, -s],\n                     [s,  c]])\n\nL_THIGH, L_SHIN = 4.2, 4.2          # cm\nDOWN = np.array([0.0, -1.0])        # 0 deg = hanging straight down\n\ndef fk_leg(hip_deg, knee_deg):\n    knee = rotation_matrix(hip_deg) @ (L_THIGH * DOWN)\n    ankle = knee + rotation_matrix(hip_deg + knee_deg) @ (L_SHIN * DOWN)\n    return knee, ankle\nangles = np.arange(-90, 91, 2)      # -90, -88, ..., 90\nprint(len(angles), \"angles per joint\")\n91 angles per joint\n# ✏️ TODO 1 (▶ video 1:44): Try every pair of angles (hip h, knee k) and keep the ankle position from fk_leg\npaper = np.array([___ for h in angles for k in angles])\nprint(paper.shape)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\npaper = np.array([fk_leg(h, k)[1] for h in angles for k in angles])\nprint(paper.shape)\n\n\n\n(8281, 2)\nplt.figure(figsize=(5, 5))\nplt.scatter(paper[:, 0], paper[:, 1], s=1, color=\"tab:orange\", label=\"ankle can reach\")\nplt.plot(0, 0, \"kx\", ms=10, mew=2, label=\"hip\")\nplt.axis(\"equal\"); plt.grid(alpha=0.3); plt.legend(loc=\"upper right\")\nplt.xlabel(\"x forward (cm)\"); plt.ylabel(\"z up (cm)\"); plt.show()\n\nr = np.linalg.norm(paper, axis=1)\nprint(\"distance from hip: min\", r.min().round(2), \"max\", r.max().round(2))\ndistance from hip: min 5.94 max 8.4",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: where can the foot reach?</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#the-workspace-of-microducks-real-leg",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#the-workspace-of-microducks-real-leg",
+    "title": "Lab 3 — Workspace: where can the foot reach?",
+    "section": "2. The workspace of Microduck’s real leg",
+    "text": "2. The workspace of Microduck’s real leg\nLoad the model and read the joint limits from model.jnt_range (in radians) · then sweep with the FK that matches MuJoCo from Lab 2 (hip angle already flipped)\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nJOINTS = [\"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\n\n# ✏️ TODO 2 (▶ video 3:28): Read that joint's limits from model.jnt_range and convert them to degrees\n\nfor name in JOINTS:\n    lo, hi = ___\n    print(f\"{name:15s} {lo:6.1f}° to {hi:5.1f}°\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nJOINTS = [\"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\n\nfor name in JOINTS:\n    lo, hi = np.degrees(model.jnt_range[model.joint(name).id])\n    print(f\"{name:15s} {lo:6.1f}° to {hi:5.1f}°\")\n\n\n\nleft_hip_pitch   -90.0° to  90.0°\nleft_knee        -90.0° to  90.0°\nleft_ankle       -90.0° to  90.0°\ndef joint_xz(name):\n    p = data.xanchor[model.joint(name).id]\n    return np.array([p[0], p[2]]) * 100   # side view (x, z), in cm\n\nmujoco.mj_kinematics(model, data)          # all joints at 0\nhip, knee0, ankle0 = [joint_xz(n) for n in JOINTS]\nthigh, shin = knee0 - hip, ankle0 - knee0\n\ndef fk_duck(hip_deg, knee_deg):\n    # Lab 2: the hip turns around +y, so its angle is flipped\n    return rotation_matrix(-hip_deg) @ (thigh + rotation_matrix(knee_deg) @ shin)\n\nduck = np.array([fk_duck(h, k) for h in angles for k in angles])\nstand = fk_duck(-26.2, -0.3)\nfig, axes = plt.subplots(1, 2, figsize=(10, 5), sharex=True, sharey=True)\nfor ax, pts, title in [(axes[0], paper, \"paper leg\"), (axes[1], duck, \"Microduck\")]:\n    ax.scatter(pts[:, 0], pts[:, 1], s=1, color=\"tab:orange\")\n    ax.plot(0, 0, \"kx\", ms=10, mew=2, label=\"hip\")\n    ax.set_title(title); ax.set_aspect(\"equal\"); ax.grid(alpha=0.3)\n    ax.set_xlabel(\"x forward (cm)\")\naxes[0].set_ylabel(\"z up (cm)\")\naxes[1].plot(*stand, \"b*\", ms=14, label=\"STAND ankle\")\naxes[1].legend(loc=\"upper right\"); plt.show()\nrd = np.linalg.norm(duck, axis=1)\nprint(\"distance from hip: min\", rd.min().round(2), \"max\", rd.max().round(2))\nprint(\"thigh at 0°:\", np.degrees(np.arctan2(-thigh[0], -thigh[1])).round(1), \"° behind straight down\")\ndistance from hip: min 2.29 max 8.4\nthigh at 0°: 58.4 ° behind straight down",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: where can the foot reach?</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#can-the-foot-reach-this-point",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#can-the-foot-reach-this-point",
+    "title": "Lab 3 — Workspace: where can the foot reach?",
+    "section": "3. Can the foot reach this point?",
+    "text": "3. Can the foot reach this point?\nA target counts as reachable if some swept point is closer than 0.2 cm (sweeping 2° apart leaves the points at most about 0.3 cm apart)\n# ✏️ TODO 3 (▶ video 5:42): Find the distance from the target to the nearest swept point\ndef reachable(pts, target, tol=0.2):\n    gap = ___\n    return bool(gap &lt; tol), round(float(gap), 2)\n\nfor target in [(0, -6), (0, -9), (0, -3)]:\n    t = np.array(target)\n    print(target, \"paper:\", reachable(paper, t), \" Microduck:\", reachable(duck, t))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef reachable(pts, target, tol=0.2):\n    gap = np.linalg.norm(pts - target, axis=1).min()\n    return bool(gap &lt; tol), round(float(gap), 2)\n\nfor target in [(0, -6), (0, -9), (0, -3)]:\n    t = np.array(target)\n    print(target, \"paper:\", reachable(paper, t), \" Microduck:\", reachable(duck, t))\n\n\n\n(0, -6) paper: (True, 0.04)  Microduck: (True, 0.03)\n(0, -9) paper: (False, 0.6)  Microduck: (False, 0.6)\n(0, -3) paper: (False, 2.94)  Microduck: (True, 0.05)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: where can the foot reach?</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab3-workspace.html#summary-exercises",
+    "href": "ep02-coordinates-rotation/ep02-lab3-workspace.html#summary-exercises",
+    "title": "Lab 3 — Workspace: where can the foot reach?",
+    "section": "Summary + exercises",
+    "text": "Summary + exercises\n\nWorkspace = every point the foot can reach, trying every angle within the joint limits\nA two-joint leg: the knee decides how far, the hip decides which way · paper leg 5.94–8.40 cm · Microduck 2.29–8.40 cm\nThe same limit numbers (±90°) but a different zero-angle pose → a different workspace\nOut of reach because (1) it’s farther than the leg is long, or (2) the joint limits don’t let it bend enough\nCareful: this sweep only knows the joint limits, not whether the leg hits the body or the floor (on the plot, Microduck lifts its ankle 7.78 cm above the hip, which the real robot can’t do)\n\nExercises: (1) change the knee limit to 0° to 90° (bending one way only, like a human knee) and plot the workspace again · (2) colour the points by knee angle (c= in scatter) and check that the distance from the hip really depends on the knee · (3) add the condition “the ankle must be below the hip” and count how many poses are left\nNext: Lab 4 — Read the quaternion from Microduck’s IMU and turn it into roll/pitch angles with SciPy",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Lab 3 — Workspace: where can the foot reach?</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html",
+    "title": "Lab 4 — Read Microduck’s IMU quaternion with SciPy",
+    "section": "",
+    "text": "Setup\nEP02 · Coordinates and Rotation · Previous video: Lab 3, Workspace\nIn EP01 we watched Microduck slowly tilt and fall, and said that if something measured it in time, it might not fall · That something is the IMU, which reports the body’s rotation as a quaternion Goals: read the quaternion from the IMU in MuJoCo · build a quaternion by hand · turn it into roll/pitch angles with SciPy (and watch the number order) · measure EP01’s fall with the IMU",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#setup",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#setup",
+    "title": "Lab 4 — Read Microduck’s IMU quaternion with SciPy",
+    "section": "",
+    "text": "Install MuJoCo 3.17.0 and SciPy 1.16.3 · fetch Microduck’s model from pollen-robotics/microduck_rl at commit bae39f5 — all pinned, so the numbers match the video\nSciPy is a library for scientific computing · we use scipy.spatial.transform.Rotation, which converts a rotation between quaternions, matrices and angles\nEverything runs on Colab, no GPU needed · Microduck’s 3D files © Pollen Robotics, CC BY-NC-SA 4.0\n\n%pip install -q --disable-pip-version-check mujoco==3.17.0 scipy==1.16.3\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco, scipy\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom scipy.spatial.transform import Rotation\nprint(\"MuJoCo\", mujoco.__version__, \"· SciPy\", scipy.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#read-the-imu-in-the-standing-pose",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#read-the-imu-in-the-standing-pose",
+    "title": "Lab 4 — Read Microduck’s IMU quaternion with SciPy",
+    "section": "1. Read the IMU in the standing pose",
+    "text": "1. Read the IMU in the standing pose\nMicroduck’s model has a sensor called orientation on the imu site on the trunk · it reports how the trunk is rotated relative to the world, as a quaternion of 4 numbers in the order (w, x, y, z)\nmodel = mujoco.MjModel.from_xml_path(SCENE)\ndata = mujoco.MjData(model)\nmujoco.mj_resetDataKeyframe(model, data, model.key(\"STAND\").id)\nmujoco.mj_forward(model, data)\n\ndef imu_quat():\n    return data.sensor(\"orientation\").data.copy()   # (w, x, y, z)\n\nprint(\"IMU quaternion:\", imu_quat().round(4))\nIMU quaternion: [1. 0. 0. 0.]",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#build-a-quaternion-by-hand",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#build-a-quaternion-by-hand",
+    "title": "Lab 4 — Read Microduck’s IMU quaternion with SciPy",
+    "section": "2. Build a quaternion by hand",
+    "text": "2. Build a quaternion by hand\nTilting the trunk forward 10° means rotating 10° around the y axis · quaternion = (cos 5°, 0, sin 5°, 0) — using half the angle The trunk’s rotation lives in data.qpos[3:7] (the trunk’s free joint, also in w, x, y, z order)\n# ✏️ TODO 1 (▶ video 2:33): Build the quaternion (w, x, y, z) for a rotation around y, using half the angle\nhalf = np.radians(10) / 2\nq = np.array([___, ___, ___, ___])   # 10 deg around y\n\ndata.qpos[3:7] = q\nmujoco.mj_forward(model, data)\nprint(\"IMU quaternion:\", imu_quat().round(4))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nhalf = np.radians(10) / 2\nq = np.array([np.cos(half), 0, np.sin(half), 0])   # 10 deg around y\n\ndata.qpos[3:7] = q\nmujoco.mj_forward(model, data)\nprint(\"IMU quaternion:\", imu_quat().round(4))\n\n\n\nIMU quaternion: [0.9962 0.     0.0872 0.    ]",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#turn-it-into-roll-pitch-with-scipy-watch-the-order",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#turn-it-into-roll-pitch-with-scipy-watch-the-order",
+    "title": "Lab 4 — Read Microduck’s IMU quaternion with SciPy",
+    "section": "3. Turn it into roll / pitch with SciPy — watch the order",
+    "text": "3. Turn it into roll / pitch with SciPy — watch the order\nQuaternions are hard for people to read · SciPy’s Rotation turns them into roll (around x), pitch (around y) and yaw (around z) The trap: MuJoCo orders (w, x, y, z), but SciPy orders (x, y, z, w) by default\nq = imu_quat()\nwrong = Rotation.from_quat(q)\nprint(\"as-is :\", wrong.as_euler(\"xyz\", degrees=True).round(2))\nas-is : [180. -10.   0.]\n# ✏️ TODO 2 (▶ video 4:05): Tell SciPy that MuJoCo's quaternion has w first\nright = Rotation.from_quat(q, ___)\nprint(\"w first:\", right.as_euler(\"xyz\", degrees=True).round(2))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nright = Rotation.from_quat(q, scalar_first=True)\nprint(\"w first:\", right.as_euler(\"xyz\", degrees=True).round(2))\n\n\n\nw first: [ 0. 10.  0.]\ntilt = Rotation.from_euler(\"xyz\", [15, 10, 0], degrees=True)\ndata.qpos[3:7] = tilt.as_quat(scalar_first=True)\nmujoco.mj_forward(model, data)\nback = Rotation.from_quat(imu_quat(), scalar_first=True)\nprint(\"quaternion:\", imu_quat().round(4))\nprint(\"roll, pitch, yaw:\", back.as_euler(\"xyz\", degrees=True).round(2))\nquaternion: [ 0.9877  0.13    0.0864 -0.0114]\nroll, pitch, yaw: [15. 10.  0.]",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#gimbal-lock-in-scipy",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#gimbal-lock-in-scipy",
+    "title": "Lab 4 — Read Microduck’s IMU quaternion with SciPy",
+    "section": "4. Gimbal lock in SciPy",
+    "text": "4. Gimbal lock in SciPy\nFrom the theory video: at pitch = 90°, the roll and yaw axes line up and can’t be told apart · let’s have SciPy convert (20°, 90°, 30°) there and back\nimport warnings\nr = Rotation.from_euler(\"xyz\", [20, 90, 30], degrees=True)\nwith warnings.catch_warnings(record=True) as caught:\n    warnings.simplefilter(\"always\")\n    angles = r.as_euler(\"xyz\", degrees=True)\nprint(\"back:\", angles.round(2))\nprint(\"SciPy says:\", caught[0].message)\nback: [-10.  90.   0.]\nSciPy says: Gimbal lock detected. Setting third angle to zero since it is not possible to uniquely determine all angles.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#measure-ep01s-fall-with-the-imu",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#measure-ep01s-fall-with-the-imu",
+    "title": "Lab 4 — Read Microduck’s IMU quaternion with SciPy",
+    "section": "5. Measure EP01’s fall with the IMU",
+    "text": "5. Measure EP01’s fall with the IMU\nRepeat EP01 Lab 3’s experiment: STAND pose, every motor holding its angle, physics running for 1.5 seconds · this time we keep the pitch from the IMU next to the trunk height\n# ✏️ TODO 3 (▶ video 6:06): Read the IMU and turn it into roll, pitch, yaw angles (degrees)\nmujoco.mj_resetDataKeyframe(model, data, model.key(\"STAND\").id)\ntimes, heights, pitches = [], [], []\nwhile data.time &lt; 1.5:\n    mujoco.mj_step(model, data)\n    rpy = ___\n    times.append(data.time)\n    heights.append(data.qpos[2] * 100)    # trunk height (cm)\n    pitches.append(rpy[1])\n\ntimes, heights, pitches = map(np.array, (times, heights, pitches))\nt_tilt = times[pitches &gt; 10][0]\nt_low = times[heights &lt; 9][0]\nprint(f\"pitch &gt; 10° at {t_tilt:.2f} s (trunk {heights[pitches &gt; 10][0]:.2f} cm)\")\nprint(f\"trunk &lt; 9 cm at {t_low:.2f} s\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmujoco.mj_resetDataKeyframe(model, data, model.key(\"STAND\").id)\ntimes, heights, pitches = [], [], []\nwhile data.time &lt; 1.5:\n    mujoco.mj_step(model, data)\n    rpy = Rotation.from_quat(imu_quat(), scalar_first=True).as_euler(\"xyz\", degrees=True)\n    times.append(data.time)\n    heights.append(data.qpos[2] * 100)    # trunk height (cm)\n    pitches.append(rpy[1])\n\ntimes, heights, pitches = map(np.array, (times, heights, pitches))\nt_tilt = times[pitches &gt; 10][0]\nt_low = times[heights &lt; 9][0]\nprint(f\"pitch &gt; 10° at {t_tilt:.2f} s (trunk {heights[pitches &gt; 10][0]:.2f} cm)\")\nprint(f\"trunk &lt; 9 cm at {t_low:.2f} s\")\n\n\n\npitch &gt; 10° at 0.40 s (trunk 11.36 cm)\ntrunk &lt; 9 cm at 0.86 s\nfig, (a1, a2) = plt.subplots(2, 1, figsize=(7, 5), sharex=True)\na1.plot(times, heights); a1.set_ylabel(\"trunk height (cm)\")\na2.plot(times, pitches, color=\"tab:red\"); a2.set_ylabel(\"IMU pitch (°)\")\nfor ax in (a1, a2):\n    ax.axvline(t_tilt, ls=\"--\", color=\"gray\"); ax.grid(alpha=0.3)\na2.set_xlabel(\"time (s)\"); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#summary-exercises",
+    "href": "ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html#summary-exercises",
+    "title": "Lab 4 — Read Microduck’s IMU quaternion with SciPy",
+    "section": "Summary + exercises",
+    "text": "Summary + exercises\n\nMicroduck’s IMU (sensor orientation) reports the trunk’s rotation as a quaternion (w, x, y, z) · upright = (1, 0, 0, 0)\nA rotation by θ around one axis: w = cos(θ/2), axis part × sin(θ/2) · 10° around y → (0.9962, 0, 0.0872, 0)\nSciPy orders (x, y, z, w) by default → use scalar_first=True · forget it and you get roll 180° (upside down) with no error\nAt pitch 90°, Euler angles can’t tell roll from yaw (gimbal lock), but quaternions don’t have this problem\nEP01’s fall: the IMU sees pitch &gt; 10° at 0.40 s, while the height drops below 9 cm at 0.86 s\n\nExercises: (1) read the angular-velocity sensor (gyro) during the fall and plot the turning speed around y · (2) write is_tipping(quat, limit_deg=10) that returns True when roll or pitch passes the limit · (3) change \"xyz\" to \"XYZ\" (uppercase = around the body’s own axes) for the roll 15°, pitch 10° pose and see whether the numbers change\nNext: the EP02 recap — then EP03, the robot’s body in MuJoCo",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
     ]
   }
 ]
