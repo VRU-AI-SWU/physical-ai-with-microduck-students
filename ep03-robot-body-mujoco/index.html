@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="th" xml:lang="th"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>EP03 ร่างกายหุ่นยนต์และ MuJoCo – Physical AI: จากศูนย์สู่ Microduck</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html" rel="next">
+<link href="../ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-7835d1f0ca29b4e891ee73374c94434a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600&amp;display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../assets/home.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep01-what-is-physical-ai/index.html">Season 1 · ร่างกาย (EP01–EP05)</a></li><li class="breadcrumb-item"><a href="../ep03-robot-body-mujoco/index.html"><span class="chapter-title">EP03 ร่างกายหุ่นยนต์และ MuJoCo</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Physical AI: จากศูนย์สู่ Microduck</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">หน้าแรก</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Season 1 · ร่างกาย (EP01–EP05)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-what-is-physical-ai/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP01 Physical AI คืออะไร</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP02 Coordinate และ Rotation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Rotation matrix ด้วย NumPy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Forward kinematics ของขาสอง joint</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab3-workspace.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Workspace: เท้าไปถึงตรงไหนได้บ้าง</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep03-robot-body-mujoco/index.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">EP03 ร่างกายหุ่นยนต์และ MuJoCo</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep03-robot-body-mujoco/ep03-lab2-joint-plot.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep03-robot-body-mujoco/ep03-lab3-timestep.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">สารบัญ</h2>
+   
+  <ul>
+  <li><a href="#จดประสงคการเรยนร" id="toc-จดประสงคการเรยนร" class="nav-link active" data-scroll-target="#จดประสงคการเรยนร">จุดประสงค์การเรียนรู้</a></li>
+  <li><a href="#มมพวกนมาจากไหน" id="toc-มมพวกนมาจากไหน" class="nav-link" data-scroll-target="#มมพวกนมาจากไหน">มุมพวกนี้มาจากไหน</a></li>
+  <li><a href="#sense-think-act-วงจรของหนยนต" id="toc-sense-think-act-วงจรของหนยนต" class="nav-link" data-scroll-target="#sense-think-act-วงจรของหนยนต">Sense, Think, Act: วงจรของหุ่นยนต์</a></li>
+  <li><a href="#แกะ-microduck-sensor-แตละตวบอกอะไร" id="toc-แกะ-microduck-sensor-แตละตวบอกอะไร" class="nav-link" data-scroll-target="#แกะ-microduck-sensor-แตละตวบอกอะไร">แกะ Microduck: sensor แต่ละตัวบอกอะไร</a></li>
+  <li><a href="#sensor-ไมเคยสมบรณ" id="toc-sensor-ไมเคยสมบรณ" class="nav-link" data-scroll-target="#sensor-ไมเคยสมบรณ">Sensor ไม่เคยสมบูรณ์</a></li>
+  <li><a href="#servo-กลามเนอทมสมองเลกๆ-ในตว" id="toc-servo-กลามเนอทมสมองเลกๆ-ในตว" class="nav-link" data-scroll-target="#servo-กลามเนอทมสมองเลกๆ-ในตว">Servo: กล้ามเนื้อที่มีสมองเล็กๆ ในตัว</a></li>
+  <li><a href="#backlash-ระยะคลอนในเฟอง" id="toc-backlash-ระยะคลอนในเฟอง" class="nav-link" data-scroll-target="#backlash-ระยะคลอนในเฟอง">Backlash: ระยะคลอนในเฟือง</a></li>
+  <li><a href="#timestep-simulator-คอสมดภาพพลก" id="toc-timestep-simulator-คอสมดภาพพลก" class="nav-link" data-scroll-target="#timestep-simulator-คอสมดภาพพลก">Timestep: simulator คือสมุดภาพพลิก</a></li>
+  <li><a href="#control-loop-50-hz-คดใหทนจงหวะ" id="toc-control-loop-50-hz-คดใหทนจงหวะ" class="nav-link" data-scroll-target="#control-loop-50-hz-คดใหทนจงหวะ">Control loop 50 Hz: คิดให้ทันจังหวะ</a></li>
+  <li><a href="#mujoco-mjmodel-กบ-mjdata" id="toc-mujoco-mjmodel-กบ-mjdata" class="nav-link" data-scroll-target="#mujoco-mjmodel-กบ-mjdata">MuJoCo: MjModel กับ MjData</a></li>
+  <li><a href="#ผลทเหนใน-lab" id="toc-ผลทเหนใน-lab" class="nav-link" data-scroll-target="#ผลทเหนใน-lab">ผลที่เห็นใน Lab</a></li>
+  <li><a href="#lab" id="toc-lab" class="nav-link" data-scroll-target="#lab">Lab</a></li>
+  <li><a href="#คำถามทบทวน" id="toc-คำถามทบทวน" class="nav-link" data-scroll-target="#คำถามทบทวน">คำถามทบทวน</a></li>
+  <li><a href="#อานเพม" id="toc-อานเพม" class="nav-link" data-scroll-target="#อานเพม">อ่านเพิ่ม</a></li>
+  <li><a href="#อางอง" id="toc-อางอง" class="nav-link" data-scroll-target="#อางอง">อ้างอิง</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep01-what-is-physical-ai/index.html">Season 1 · ร่างกาย (EP01–EP05)</a></li><li class="breadcrumb-item"><a href="../ep03-robot-body-mujoco/index.html"><span class="chapter-title">EP03 ร่างกายหุ่นยนต์และ MuJoCo</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">EP03 ร่างกายหุ่นยนต์และ MuJoCo</span></h1>
+<p class="subtitle lead">Class 3 · FR บทที่ 7 · Sense, Think, Act · Sensor และ error · Servo · Backlash · Timestep · Control loop 50 Hz · MjModel กับ MjData</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">เคล็ดลับ</span>🎬 วิดีโอและ notebook
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>วิดีโอ:</strong> ทฤษฎี (≈11 นาที) → Lab 1–3 (7–12 นาที) → สรุป (≈4 นาที) ใน playlist <em>Physical AI with Microduck</em> บน<a href="https://www.youtube.com/@cogito-space">ช่อง Cogito-Space</a> ตอนนี้เป็นเสียงภาษาอังกฤษพร้อมซับไทยและอังกฤษ (เปลี่ยนได้ที่ ⚙️) เสียงภาษาไทยกำลังตามมา</li>
+<li><strong>Notebook:</strong> ทุก lab อยู่ในตาราง <a href="#lab">Lab</a> มี ✏️ starter (เติม TODO เอง) และ ✅ เฉลย</li>
+<li><strong>ต้องมี:</strong> Google Colab (หรือ Python 3.10+) ไม่ต้องใช้ GPU notebook ติดตั้ง MuJoCo 3.17.0 และ model ของ Microduck ให้เอง</li>
+</ul>
+</div>
+</div>
+<section id="จดประสงคการเรยนร" class="level2">
+<h2 class="anchored" data-anchor-id="จดประสงคการเรยนร">จุดประสงค์การเรียนรู้</h2>
+<p>จบ EP นี้แล้วผู้เรียนจะ</p>
+<ol type="1">
+<li>อธิบายวงจร sense, think, act และบอกได้ว่าขั้นไหนอ่าน state ขั้นไหนเปลี่ยน state</li>
+<li>บอกได้ว่า sensor แต่ละตัวของ Microduck (encoder, IMU, camera, depth sensor) วัดอะไร และแยก error แบบ systematic กับ random ได้</li>
+<li>อธิบายว่า servo ทำงานอย่างไร มีขีดจำกัดอะไร และทำไมมุมที่สั่งกับมุมจริงจึงไม่เท่ากัน (backlash)</li>
+<li>อธิบาย timestep ของ simulator และ control loop 50 Hz ว่าต่างกันอย่างไร</li>
+<li>แยกสิ่งที่อยู่ใน MjModel กับ MjData ของ MuJoCo ได้ และสั่งให้โลกจำลองเดินไปทีละ step</li>
+<li>วัดด้วยตัวเองว่า timestep ใหญ่แค่ไหนจึงพัง และทำไมไม่พังก็ยังไม่ได้แปลว่าถูก</li>
+</ol>
+</section>
+<section id="มมพวกนมาจากไหน" class="level2">
+<h2 class="anchored" data-anchor-id="มมพวกนมาจากไหน">มุมพวกนี้มาจากไหน</h2>
+<p>EP02 เราใช้มุมของสะโพก เข่า และข้อเท้า คำนวณตำแหน่งเท้าของ Microduck แล้วทิ้งคำถามไว้ข้อหนึ่ง: ตัวเลขมุมพวกนี้มาจากไหนในหุ่นจริง EP นี้แกะ Microduck ดูข้างในว่ามีอะไรไว้รับรู้โลก มีอะไรไว้ขยับ และสมองต้องคิดเร็วแค่ไหน จากนั้นเข้าไปในโลกจำลอง MuJoCo เพื่ออ่านและสั่งตัวเลขชุดเดียวกัน</p>
+</section>
+<section id="sense-think-act-วงจรของหนยนต" class="level2">
+<h2 class="anchored" data-anchor-id="sense-think-act-วงจรของหนยนต">Sense, Think, Act: วงจรของหุ่นยนต์</h2>
+<p>เดินอยู่แล้วเห็นเพื่อนอยู่อีกฝั่งถนน (รับรู้) ตัดสินใจว่าจะเรียก (คิด) แล้วโบกมือ (ลงมือ) ตำราอธิบายหุ่นยนต์ด้วยวงจรสามขั้นแบบเดียวกันนี้ <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath และ St-Onge 2022, หมวด 7.2</a>)</span></p>
+<ul>
+<li><strong>Sense:</strong> sensor อ่านค่าจากตัวหุ่นและโลกรอบตัว</li>
+<li><strong>Think:</strong> โปรแกรมในหุ่นตัดสินใจ</li>
+<li><strong>Act:</strong> ส่งคำสั่งไปที่ <strong>actuator</strong> ส่วนที่เปลี่ยนพลังงานเป็นการเคลื่อนที่ ใน Microduck คือ servo ที่ข้อต่อ</li>
+</ul>
+<p>คำที่จะใช้ตลอดคอร์สคือ <strong>state</strong> สภาพของหุ่น ณ ตอนนี้ เช่นมุมทุกข้อต่อ ลำตัวเอียงเท่าไร และเคลื่อนเร็วแค่ไหน ขั้นรับรู้อ่าน state ขั้นลงมือเปลี่ยน state และวงจรนี้วนไม่หยุดตราบที่หุ่นยังเปิดอยู่</p>
+</section>
+<section id="แกะ-microduck-sensor-แตละตวบอกอะไร" class="level2">
+<h2 class="anchored" data-anchor-id="แกะ-microduck-sensor-แตละตวบอกอะไร">แกะ Microduck: sensor แต่ละตัวบอกอะไร</h2>
+<p>ตำราแบ่ง sensor เป็นสองฝั่ง: <strong>proprioceptive</strong> วัดตัวหุ่นเอง (เหมือนหลับตาแล้วยังแตะจมูกได้) และ <strong>exteroceptive</strong> วัดโลกข้างนอก <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath และ St-Onge 2022, หมวด 7.3</a>)</span></p>
+<div id="tbl-sensors" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sensors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+ตารางที่&nbsp;7.1: sensor ของ Microduck
+</figcaption>
+<div aria-describedby="tbl-sensors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sensor</th>
+<th>ฝั่ง</th>
+<th>อยู่ที่</th>
+<th>บอกอะไร</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Encoder</strong></td>
+<td>วัดตัวเอง</td>
+<td>ในทุก servo</td>
+<td>ข้อต่อหมุนไปกี่องศา (มุมสะโพก เข่า ข้อเท้าของ EP02)</td>
+</tr>
+<tr class="even">
+<td><strong>IMU</strong></td>
+<td>วัดตัวเอง</td>
+<td>ลำตัว</td>
+<td>gyro วัดว่าลำตัวหมุนเร็วแค่ไหน accelerometer รู้สึกถึงแรงโน้มถ่วง จึงรู้ว่าทางไหนคือข้างล่าง ชิปส่งท่าของลำตัวเป็น quaternion</td>
+</tr>
+<tr class="odd">
+<td><strong>Camera</strong></td>
+<td>วัดโลก</td>
+<td>หัว</td>
+<td>ภาพ</td>
+</tr>
+<tr class="even">
+<td><strong>Depth sensor (ToF)</strong></td>
+<td>วัดโลก</td>
+<td>หัว</td>
+<td>ระยะถึงสิ่งของ 15 ครั้งต่อวินาที</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>ถ้าถามว่า sensor ตัวไหนบอกว่าลำตัวเอียง คำตอบคือ IMU</p>
+</section>
+<section id="sensor-ไมเคยสมบรณ" class="level2">
+<h2 class="anchored" data-anchor-id="sensor-ไมเคยสมบรณ">Sensor ไม่เคยสมบูรณ์</h2>
+<p>นึกถึงตาชั่งในห้องน้ำสองเครื่อง เครื่องแรกอ่านเกินครึ่งกิโลทุกครั้ง เรียกว่า <strong>systematic error</strong> ผิดแบบเดิมซ้ำๆ ถ้ารู้ว่าเกินเท่าไรก็ลบออกได้ เครื่องที่สองตัวเลขกระพริบขึ้นลง เรียกว่า <strong>random error</strong> หรือ <strong>noise</strong> ทำนายไม่ได้ ทำได้แค่เฉลี่ยหรือกรองออก <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath และ St-Onge 2022, หมวด 7.3</a>)</span></p>
+<p>นอกจาก error ยังมีอีกสองค่าที่ต้องดู:</p>
+<ul>
+<li><strong>Resolution:</strong> วัดได้ละเอียดแค่ไหน encoder ใน servo XL330 ของ Microduck แบ่งหนึ่งรอบเป็น 4096 ขั้น ขั้นละราว 0.09°</li>
+<li><strong>Bandwidth:</strong> อ่านได้กี่ครั้งต่อวินาที (Hz) depth sensor ที่หัวส่งค่า 15 ครั้งต่อวินาที ขณะที่สมองของหุ่นคิด 50 ครั้งต่อวินาที ระยะหนึ่งค่าจึงต้องใช้ไปหลายรอบของการคิด</li>
+</ul>
+</section>
+<section id="servo-กลามเนอทมสมองเลกๆ-ในตว" class="level2">
+<h2 class="anchored" data-anchor-id="servo-กลามเนอทมสมองเลกๆ-ในตว">Servo: กล้ามเนื้อที่มีสมองเล็กๆ ในตัว</h2>
+<p>ตำราบอกว่า servo คือ motor ที่สั่งด้วยสัญญาณไฟฟ้า และควบคุมตำแหน่ง ความเร็ว และแรงได้ <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath และ St-Onge 2022, หมวด 7.5</a>)</span> ข้างในมีสี่อย่าง: motor เล็กๆ, เฟืองที่แลกความเร็วเป็นแรง, encoder และชิปควบคุม เราไม่ต้องขับ motor เอง แค่บอกว่า “ไปที่ 30 องศา” ชิปจะอ่าน encoder แล้วหมุน motor จนถึง แล้วค้างไว้</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TB
+  C["ชิปควบคุม&lt;br/&gt;รับมุมเป้าหมาย"] --&gt; M["motor"] --&gt; G["เฟือง"] --&gt; E["encoder"]
+  E -. "อ่านมุม แล้วแก้" .-&gt; C
+</pre>
+</div>
+<p></p><figcaption> ข้างใน servo: ชิปอ่าน encoder แล้วแก้เองจนถึงมุมที่สั่ง</figcaption> </figure><p></p>
+</div>
+</div>
+</div>
+<p>Microduck มี servo 15 ตัว ขาข้างละ 5 คอและหัว 4 และตัวที่ 15 คือปากซึ่งไม่ได้ใช้เดิน model ใน simulator จึงมี joint ที่มี servo 14 ตัว servo มีขีดจำกัด: <strong>แรงบิด</strong> (torque) ใน model ออกได้ไม่เกิน 0.96 N·m และ <strong>ความเร็ว</strong> ที่หมุนได้ไม่เกินค่าหนึ่ง</p>
+</section>
+<section id="backlash-ระยะคลอนในเฟอง" class="level2">
+<h2 class="anchored" data-anchor-id="backlash-ระยะคลอนในเฟอง">Backlash: ระยะคลอนในเฟือง</h2>
+<p>เรื่องนี้ตำราไม่ได้พูดถึง แต่คนทำหุ่นจริงเจอทุกคน จักรยานเก่าบางคัน เหยียบบันไดแล้วมันขยับไปนิดหนึ่งก่อนโซ่จะตาม ระยะคลอนนั้นคือ <strong>backlash</strong> เกิดจากช่องว่างเล็กๆ ระหว่างฟันเฟือง servo ก็มี และ encoder วัดมุมฝั่งเฟืองของ servo ไม่ใช่ที่ขา servo จึงรายงาน 30° ขณะที่ขาจริงอาจคลอนอยู่ระหว่าง 29° ถึง 31° ทีม Microduck วัดระยะคลอนนี้ได้ราว 2° และใส่ไว้ใน model รุ่นหนึ่งของ microduck_rl ด้วย หนึ่งองศาฟังดูน้อย แต่ขาเป็นโซ่ สะโพก เข่า ข้อเท้า แต่ละข้อคลาดนิดหน่อย ปลายเท้าก็คลาดสะสมไปเรื่อยๆ</p>
+</section>
+<section id="timestep-simulator-คอสมดภาพพลก" class="level2">
+<h2 class="anchored" data-anchor-id="timestep-simulator-คอสมดภาพพลก">Timestep: simulator คือสมุดภาพพลิก</h2>
+<p>คอมพิวเตอร์คำนวณเวลาแบบต่อเนื่องไม่ได้ simulator จึงทำงานเหมือนสมุดภาพพลิก แต่ละหน้าคือโลกทั้งใบ ณ ขณะหนึ่ง หน้าถัดไปคำนวณจากหน้าก่อนด้วยกฎฟิสิกส์ ช่วงเวลาระหว่างสองหน้าเรียกว่า <strong>timestep</strong> Microduck ใน MuJoCo ใช้ 0.005 วินาที (5 ms) ชีวิตหุ่นหนึ่งวินาทีจึงต้องคำนวณ 200 หน้า หน้าถี่ ภาพละเอียดแต่คำนวณช้า หน้าห่าง คำนวณเร็วแต่แต่ละหน้าต้องเดาไกลขึ้น จนถึงจุดหนึ่ง error สะสมจนหุ่นกระเด็นออกนอกจอ Lab 3 หาจุดนั้นจริงๆ</p>
+</section>
+<section id="control-loop-50-hz-คดใหทนจงหวะ" class="level2">
+<h2 class="anchored" data-anchor-id="control-loop-50-hz-คดใหทนจงหวะ">Control loop 50 Hz: คิดให้ทันจังหวะ</h2>
+<p>บนหุ่นจริง วงจร sense, think, act ต้องวนเป็นจังหวะคงที่ เรียกว่า <strong>control loop</strong> ของ Microduck วน 50 ครั้งต่อวินาที (50 Hz) แต่ละรอบจึงมีเวลา 1 ÷ 50 = <strong>20 ms</strong> ให้อ่าน sensor ทุกตัว ให้ policy ตัดสินใจ และส่งมุมเป้าหมายไปที่ servo 14 ตัว เหมือนกระโดดเชือก เชือกไม่รอเรา ถ้าคิดไม่ทัน แรงโน้มถ่วงก็ไม่รอ</p>
+<p>ใน simulator timestep คือ 5 ms แต่ policy คิดทุก 20 ms microduck_rl จึงให้ policy ตัดสินใจหนึ่งครั้ง แล้วปล่อยให้ฟิสิกส์เดิน <strong>4 step</strong> ก่อนถามใหม่ นาฬิกาสองเรือนนี้ต้องแยกกัน: นาฬิกาฟิสิกส์เดินเร็ว นาฬิกาของสมองเดินช้ากว่า</p>
+</section>
+<section id="mujoco-mjmodel-กบ-mjdata" class="level2">
+<h2 class="anchored" data-anchor-id="mujoco-mjmodel-กบ-mjdata">MuJoCo: MjModel กับ MjData</h2>
+<p>MuJoCo เป็น simulator ฟิสิกส์แบบ open source ที่ microduck_rl ใช้ฝึก Microduck ทุกอย่างแยกเป็นสองส่วน เหมือนเกมกระดาน: กฎกับกระดานไม่เปลี่ยนระหว่างเล่น แต่ตำแหน่งตัวหมากเปลี่ยนทุกตา</p>
+<ul>
+<li><strong>MjModel:</strong> สิ่งที่ไม่เปลี่ยนระหว่างรัน ขนาดและมวลของทุกชิ้น joint ขีดจำกัดของ servo และ timestep</li>
+<li><strong>MjData:</strong> สิ่งที่เปลี่ยนทุก step เวลา มุม joint คำสั่งที่ส่งไป servo และค่าจาก sensor</li>
+<li><strong><code>mj_step</code>:</strong> หนึ่งตาของเกม พา MjData ไปข้างหน้าหนึ่ง timestep</li>
+</ul>
+<p>ของจริงที่แกะดูวันนี้มีคู่ใน MjData ทุกตัว:</p>
+<div id="tbl-mjdata" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-mjdata-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+ตารางที่&nbsp;7.2: ของจริงกับคู่ของมันใน MuJoCo
+</figcaption>
+<div aria-describedby="tbl-mjdata-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>หุ่นจริง</th>
+<th>MjData</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>encoder (มุมข้อต่อ)</td>
+<td><code>qpos</code></td>
+</tr>
+<tr class="even">
+<td>มุมเป้าหมายที่ส่งให้ servo</td>
+<td><code>ctrl</code></td>
+</tr>
+<tr class="odd">
+<td>IMU และ sensor อื่น</td>
+<td><code>sensordata</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="ผลทเหนใน-lab" class="level2">
+<h2 class="anchored" data-anchor-id="ผลทเหนใน-lab">ผลที่เห็นใน Lab</h2>
+<blockquote class="blockquote">
+<p><strong>Lab 1 — พื้นฐาน MuJoCo: MjModel, MjData และการเดิน step:</strong> เขียน pendulum เองด้วย MJCF เดิน 200 step ละ 0.005 s ได้ 1.0 s ลูกตุ้มแกว่งจาก 60° ไปที่ <strong>−30.7°</strong> model เดียว สอง data ที่เริ่ม 60° กับ 30° ถึง 1.0 s ทั้งคู่ (−30.7° และ −9.5°) ภาพการแกว่งต้องเรียก <code>mj_forward</code> ก่อน ไม่งั้นภาพแรกว่าง จากนั้นเปิด model ของ Microduck: XML ไม่ได้บอก timestep (ค่า default ของ MuJoCo 0.002 s) เราจึงตั้ง 0.005 s ตาม microduck_rl, servo <strong>14</strong> ตัว แรงบิด ±0.96 N·m น้ำหนักรวม <strong>0.737 kg</strong>, qpos 21 · ctrl 14 · sensordata 19 และ tick 50 Hz หนึ่งครั้ง = 4 step: accelerometer อ่านได้ 0 ตอนลอยอยู่ <strong>17.4</strong> ตอนเท้าแตะพื้น แล้วนิ่งอยู่แถว <strong>9.8 m/s²</strong> (แรงโน้มถ่วง)</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 2 — Plot มุม joint: servo ตามทันไหม:</strong> ยก Microduck ขึ้นขาตั้งด้วย MjSpec (เอา freejoint ออก ยกลำตัวขึ้น 25 cm) แกว่งเข่าซ้าย ±30° วินาทีละรอบ 5 วินาที (250 tick) ขอ ±29.9° (สุ่มตามจังหวะ tick) ได้จริง <strong>±27.4°</strong> และยอดมาช้า <strong>0.08 s</strong> แกว่งเร็วขึ้น servo ไปได้น้อยลง: 0.5 Hz ±28.2° · 1 Hz ±27.4° · 2 Hz ±22.6° · 3 Hz ±15.8° · 5 Hz <strong>±6.9°</strong></p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 3 — ถ้า timestep ใหญ่ขึ้นจะเกิดอะไร:</strong> สั่งเข่า +30° ทีเดียว หน้ายิ่งห่างยิ่งพุ่งเกิน (ยอด 49.6° ที่ dt 0.2 s) ไล่ dt 0.20–0.30 s: ถึง <strong>0.24 s</strong> ยังนิ่ง (ยอด 61.2°) ที่ <strong>0.25 s</strong> พัง (ยอด 91.7° จบที่ −36.2°) แต่ไม่พังไม่ได้แปลว่าถูก เทียบกับคำตอบอ้างอิง dt 0.0005 s: error สูงสุด 0.03° ที่ dt 0.001, <strong>0.22°</strong> ที่ 0.005 (น้อยกว่า backlash ±1°), 0.90° ที่ 0.02 และ 23.64° ที่ 0.2 ส่วน dt ที่เล็กลงครึ่งหนึ่งใช้เวลาคำนวณเกือบสองเท่า</p>
+</blockquote>
+</section>
+<section id="lab" class="level2">
+<h2 class="anchored" data-anchor-id="lab">Lab</h2>
+<div id="tbl-labs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+ตารางที่&nbsp;7.3: notebook ของ EP03 (ทุก lab มีส่วนเตรียมตัวของตัวเอง ตรึง MuJoCo 3.17.0 และ model ของ Microduck ที่ commit bae39f5)
+</figcaption>
+<div aria-describedby="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Lab</th>
+<th>📖 อ่านบนเว็บ</th>
+<th>✏️ Starter</th>
+<th>✅ เฉลย</th>
+<th>🇬🇧 English</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lab 1 — พื้นฐาน MuJoCo: MjModel, MjData และการเดิน step</td>
+<td><a href="../ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html">เฉลย + output</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.en.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.en.ipynb">solution</a></td>
+</tr>
+<tr class="even">
+<td>Lab 2 — Plot มุม joint: servo ตามทันไหม</td>
+<td><a href="../ep03-robot-body-mujoco/ep03-lab2-joint-plot.html">เฉลย + output</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab2-joint-plot.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab2-joint-plot.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab2-joint-plot.en.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab2-joint-plot.en.ipynb">solution</a></td>
+</tr>
+<tr class="odd">
+<td>Lab 3 — ถ้า timestep ใหญ่ขึ้นจะเกิดอะไร</td>
+<td><a href="../ep03-robot-body-mujoco/ep03-lab3-timestep.html">เฉลย + output</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab3-timestep.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab3-timestep.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab3-timestep.en.student.ipynb">starter</a> · <a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep03-robot-body-mujoco/ep03-lab3-timestep.en.ipynb">solution</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>ผลลัพธ์ทั้งหมดข้างบนมาจากการรันจริง model และ 3D mesh ของ Microduck เป็นลิขสิทธิ์ของ Pollen Robotics (<a href="https://github.com/pollen-robotics/microduck_rl">microduck_rl</a>, mesh ใช้ CC BY-NC-SA 4.0)</p>
+<p><strong>Checkpoint ของ Class 3:</strong> sensor ตัวไหนบอกว่าลำตัวเอียง (ทฤษฎี), loop 50 Hz มีเวลากี่ ms ต่อรอบ (ทฤษฎี · Lab 1), ยกตัวอย่างของใน MjModel และ MjData อย่างละสาม (Lab 1) และ timestep ที่การจำลองพัง (Lab 3)</p>
+</section>
+<section id="คำถามทบทวน" class="level2">
+<h2 class="anchored" data-anchor-id="คำถามทบทวน">คำถามทบทวน</h2>
+<ol type="1">
+<li>ในวงจร sense, think, act ขั้นไหนอ่าน state และขั้นไหนเปลี่ยน state?</li>
+<li>ตาชั่งที่อ่านเกินครึ่งกิโลทุกครั้งมี error แบบไหน และแก้ได้อย่างไร?</li>
+<li>depth sensor 15 Hz กับ control loop 50 Hz: ระยะหนึ่งค่าถูกใช้ไปกี่รอบของการคิดโดยประมาณ?</li>
+<li>ทำไม servo รายงาน 30° แต่ขาจริงอาจอยู่ที่ 29° หรือ 31°?</li>
+<li>loop 50 Hz มีเวลากี่ ms ต่อรอบ และใน simulator ที่ timestep 5 ms ฟิสิกส์เดินกี่ step ต่อการตัดสินใจหนึ่งครั้ง?</li>
+<li>ยกตัวอย่างของที่อยู่ใน MjModel สามอย่าง และใน MjData สามอย่าง</li>
+<li>ใน Lab 3 ทำไม dt 0.005 s จึงดีพอ ทั้งที่ dt 0.001 s แม่นกว่า?</li>
+</ol>
+</section>
+<section id="อานเพม" class="level2">
+<h2 class="anchored" data-anchor-id="อานเพม">อ่านเพิ่ม</h2>
+<ul>
+<li><strong>Foundations of Robotics</strong> บทที่ 7 §7.2–7.3 (Sense–Think–Act, sensor) และ §7.5 (actuator และ servo) — open access <span class="citation" data-cites="herath2022foundations">(<a href="../index.html#ref-herath2022foundations" role="doc-biblioref">Herath และ St-Onge 2022</a>)</span></li>
+<li><strong>เอกสาร MuJoCo:</strong> <a href="https://mujoco.readthedocs.io">mujoco.readthedocs.io</a> (Overview, Python bindings, Computation)</li>
+<li><strong>ROBOTIS XL330:</strong> <a href="https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/">e-Manual</a></li>
+<li><strong>Microduck:</strong> <a href="https://github.com/pollen-robotics/microduck_rl">microduck_rl</a> ของ Pollen Robotics</li>
+</ul>
+</section>
+<section id="อางอง" class="level2">
+<h2 class="anchored" data-anchor-id="อางอง">อ้างอิง</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-herath2022foundations" class="csl-entry" role="listitem">
+Herath, Damith, และ David St-Onge. 2022. <em>Foundations of Robotics: A Multidisciplinary Approach with Python and ROS</em>. Springer. <a href="https://doi.org/10.1007/978-981-19-1983-1">https://doi.org/10.1007/978-981-19-1983-1</a>.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<!-- Language switch: the Thai book is at the site root, the English book at /en/ with the same page paths. -->
+<style>
+  .lang-switch { display: inline-block; margin: .4rem 0 .2rem; padding: .15rem .6rem; border: 1px solid var(--bs-border-color, #dee2e6);
+                 border-radius: 999px; font-size: .85rem; text-decoration: none; }
+  .lang-switch:hover { background: var(--bs-tertiary-bg, #f1f3f5); }
+</style>
+<script>
+(function () {
+  var lib = document.querySelector('script[src*="site_libs/"], link[href*="site_libs/"]');
+  if (!lib) return;
+  var root = (lib.src || lib.href).split('site_libs/')[0];          // …/physical-ai-with-microduck-students/  or  …/en/
+  var isEn = /\/en\/$/.test(root);
+  var page = location.href.split('#')[0].slice(root.length);        // ch19/19-1-workflow-patterns/index.html
+  var other = isEn ? root.replace(/en\/$/, '') + page : root + 'en/' + page;
+  var a = document.createElement('a');
+  a.className = 'lang-switch';
+  a.href = other;
+  a.lang = isEn ? 'th' : 'en';
+  a.textContent = isEn ? '🇹🇭 ภาษาไทย' : '🇬🇧 English';
+  var spot = document.querySelector('.sidebar-header') || document.querySelector('#title-block-header') || document.body;
+  spot.appendChild(a);
+  // A page that exists in one language only (e.g. the Thai coding demo) → link to the other book's home.
+  fetch(other, { method: 'HEAD' }).then(function (r) {
+    if (!r.ok) a.href = isEn ? root.replace(/en\/$/, '') : root + 'en/';
+  }).catch(function () {});
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html" class="pagination-link" aria-label="Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html" class="pagination-link" aria-label="Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา">
+        <span class="nav-page-text"><span class="chapter-title">Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

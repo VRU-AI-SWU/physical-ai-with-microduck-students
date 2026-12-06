@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP02: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP03: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo coming soon servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF coming soon kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control coming soon feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF coming soon kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control coming soon feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -684,6 +684,424 @@
     "crumbs": [
       "Season 1 · The Body (EP01–EP05)",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — Read Microduck's IMU quaternion with SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html",
+    "href": "ep03-robot-body-mujoco/index.html",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP you will be able to",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#learning-objectives",
+    "href": "ep03-robot-body-mujoco/index.html#learning-objectives",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "",
+    "text": "explain the sense, think, act loop and say which step reads the state and which step changes it\nsay what each of Microduck’s sensors (encoder, IMU, camera, depth sensor) measures, and tell systematic error from random error\nexplain how a servo works, what limits it has, and why the commanded angle and the real angle differ (backlash)\nexplain how a simulator’s timestep differs from the 50 Hz control loop\nsort what belongs in MuJoCo’s MjModel and what belongs in MjData, and step a simulated world forward\nmeasure for yourself how big the timestep can get before the simulation breaks, and why not broken still doesn’t mean correct",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#where-do-the-angles-come-from",
+    "href": "ep03-robot-body-mujoco/index.html#where-do-the-angles-come-from",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Where do the angles come from?",
+    "text": "Where do the angles come from?\nIn EP02 we used the hip, knee and ankle angles to work out where Microduck’s foot is, and left one question open: where do those angle numbers come from in a real robot? This EP opens Microduck up to see what it has to sense the world, what it has to move, and how fast its brain has to think. Then we step into the simulated world of MuJoCo to read and send the same numbers there.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#sense-think-act-the-robots-loop",
+    "href": "ep03-robot-body-mujoco/index.html#sense-think-act-the-robots-loop",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Sense, think, act: the robot’s loop",
+    "text": "Sense, think, act: the robot’s loop\nYou’re walking along and see a friend across the street (sensing), decide to call out (thinking), and wave (acting). The textbook describes a robot with the same three-step loop (Herath and St-Onge 2022, sec. 7.2):\n\nSense: sensors read the robot itself and the world around it\nThink: a program inside the robot decides\nAct: it sends commands to its actuators, the parts that turn energy into motion; in Microduck, the servos at its joints\n\nThe word we’ll use all through this course is state: the robot’s configuration right now, such as every joint angle, how far the body is tilting and how fast it’s moving. Sensing reads the state, acting changes it, and the loop goes round and round as long as the robot is switched on.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#inside-microduck-what-each-sensor-tells",
+    "href": "ep03-robot-body-mujoco/index.html#inside-microduck-what-each-sensor-tells",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Inside Microduck: what each sensor tells",
+    "text": "Inside Microduck: what each sensor tells\nThe textbook sorts sensors into two kinds: proprioceptive ones sense the robot itself (like touching your nose with your eyes closed), and exteroceptive ones sense the world outside (Herath and St-Onge 2022, sec. 7.3).\n\n\n\nTable 7.1: Microduck’s sensors\n\n\n\n\n\n\n\n\n\n\n\nSensor\nKind\nWhere\nWhat it tells\n\n\n\n\nEncoder\nitself\ninside every servo\nhow many degrees a joint has turned (EP02’s hip, knee and ankle angles)\n\n\nIMU\nitself\nthe body\nthe gyro measures how fast the body is turning; the accelerometer feels gravity, so it knows which way is down; the chip sends the body’s orientation as a quaternion\n\n\nCamera\nthe world\nthe head\npictures\n\n\nDepth sensor (ToF)\nthe world\nthe head\ndistances, 15 times a second\n\n\n\n\n\n\nWhich sensor tells you the body is tilting? The IMU.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#sensors-are-never-perfect",
+    "href": "ep03-robot-body-mujoco/index.html#sensors-are-never-perfect",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Sensors are never perfect",
+    "text": "Sensors are never perfect\nThink of two bathroom scales. The first reads half a kilo too much every time: a systematic error, the same mistake again and again, which we can subtract once we know how much it’s off. On the second the number keeps flickering: a random error, or noise, which we can’t predict, only average or filter out (Herath and St-Onge 2022, sec. 7.3).\nTwo more specs to check:\n\nResolution: how fine it can measure. The encoder in Microduck’s XL330 servos splits one turn into 4096 steps, about 0.09° each.\nBandwidth: how many readings per second (Hz). The depth sensor in the head sends 15 a second while the robot’s brain thinks 50 times a second, so one distance reading has to last several rounds of thinking.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#servos-muscles-with-a-small-brain",
+    "href": "ep03-robot-body-mujoco/index.html#servos-muscles-with-a-small-brain",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Servos: muscles with a small brain",
+    "text": "Servos: muscles with a small brain\nThe textbook describes a servo as a motor commanded by an electrical signal that can control position, speed and force (Herath and St-Onge 2022, sec. 7.5). Inside are four things: a small motor, gears that trade speed for strength, an encoder, and a controller chip. We don’t drive the motor ourselves; we just say “go to 30 degrees”, and the chip reads the encoder and turns the motor until it gets there, then holds it.\n\n\n\n\n\n\nflowchart TB\n  C[\"controller chip&lt;br/&gt;gets the target angle\"] --&gt; M[\"motor\"] --&gt; G[\"gears\"] --&gt; E[\"encoder\"]\n  E -. \"reads the angle, corrects\" .-&gt; C\n\n\n Inside a servo: the chip reads the encoder and corrects until it reaches the commanded angle \n\n\n\nMicroduck has 15 servos: five in each leg, four in the neck and head, and the fifteenth is the mouth, which isn’t used for walking. So the model in the simulator has 14 joints with servos. Servos have limits: torque, at most 0.96 N·m in the model, and the speed they can turn at.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#backlash-the-play-in-the-gears",
+    "href": "ep03-robot-body-mujoco/index.html#backlash-the-play-in-the-gears",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Backlash: the play in the gears",
+    "text": "Backlash: the play in the gears\nThe textbook doesn’t cover this one, but everyone who builds real robots runs into it. On some old bicycles the pedal moves a little before the chain follows; that free play is backlash, and it comes from small gaps between gear teeth. Servos have it too, and the encoder measures the angle on the servo’s gear side, not on the leg. So a servo reports 30° while the real leg may be anywhere between 29° and 31°. The Microduck team measured this play at about 2° and put it into one version of the model in microduck_rl. One degree sounds small, but the leg is a chain: hip, knee, ankle, each a little off, and the foot’s error adds up.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#timestep-a-simulator-is-a-flipbook",
+    "href": "ep03-robot-body-mujoco/index.html#timestep-a-simulator-is-a-flipbook",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Timestep: a simulator is a flipbook",
+    "text": "Timestep: a simulator is a flipbook\nA computer can’t calculate time continuously, so a simulator works like a flipbook: each page is the whole world at one moment, and the next page is calculated from the one before with the laws of physics. The time between two pages is the timestep. Microduck in MuJoCo uses 0.005 s (5 ms), so one second of the robot’s life takes 200 pages. Pages closer together give a finer picture but cost more computing; pages further apart compute faster, but each page has to guess further ahead, until at some point the errors pile up and the robot flies off the screen. Lab 3 finds that point for real.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#the-50-hz-control-loop-thinking-in-time",
+    "href": "ep03-robot-body-mujoco/index.html#the-50-hz-control-loop-thinking-in-time",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "The 50 Hz control loop: thinking in time",
+    "text": "The 50 Hz control loop: thinking in time\nOn a real robot the sense, think, act loop runs at a steady rhythm called the control loop. Microduck’s runs 50 times a second (50 Hz), so each round has 1 ÷ 50 = 20 ms to read every sensor, let the policy decide, and send target angles to 14 servos. Like skipping rope: the rope doesn’t wait, and if the robot can’t finish thinking in time, gravity won’t wait either.\nIn the simulator the timestep is 5 ms but the policy thinks every 20 ms, so microduck_rl lets the policy decide once, then lets the physics run 4 steps before asking again. Keep the two clocks apart: the physics clock ticks fast, the brain’s clock slower.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#mujoco-mjmodel-and-mjdata",
+    "href": "ep03-robot-body-mujoco/index.html#mujoco-mjmodel-and-mjdata",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "MuJoCo: MjModel and MjData",
+    "text": "MuJoCo: MjModel and MjData\nMuJoCo is the open-source physics simulator microduck_rl uses to train Microduck. Everything in it is split in two, like a board game: the rules and the board never change during the game, but where the pieces are changes every turn.\n\nMjModel: everything that doesn’t change while it runs: the size and mass of every part, the joints, the servo limits, the timestep\nMjData: everything that changes every step: the time, the joint angles, the commands sent to the servos, the sensor readings\nmj_step: one move of the game, taking MjData one timestep forward\n\nEverything we opened up in the real robot has a partner in MjData:\n\n\n\nTable 7.2: The real robot and its partners in MuJoCo\n\n\n\n\n\nReal robot\nMjData\n\n\n\n\nencoder (joint angles)\nqpos\n\n\ntarget angles sent to the servos\nctrl\n\n\nIMU and the other sensors\nsensordata",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#what-the-labs-showed",
+    "href": "ep03-robot-body-mujoco/index.html#what-the-labs-showed",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — MuJoCo basics: MjModel, MjData and stepping: a pendulum written by hand in MJCF, stepped 200 times by 0.005 s to 1.0 s, swings from 60° to −30.7°. One model, two datas started at 60° and 30°, both reach 1.0 s (−30.7° and −9.5°). Picturing the swing needs mj_forward first, or the first picture is blank. Then Microduck’s model: its XML says nothing about the timestep (MuJoCo’s default 0.002 s), so we set 0.005 s like microduck_rl; 14 servos with ±0.96 N·m, 0.737 kg in total, qpos 21 · ctrl 14 · sensordata 19; and one 50 Hz tick = 4 steps, where the accelerometer reads 0 in the air, 17.4 when the feet land, then settles near 9.8 m/s² (gravity).\n\n\nLab 2 — Joint-angle plots: does the servo keep up? Microduck goes on a stand with MjSpec (remove the freejoint, raise the trunk to 25 cm), and the left knee swings ±30° once a second for 5 seconds (250 ticks). Asked ±29.9° (sampled on the ticks), reached ±27.4°, and the peak comes 0.08 s late. Swing faster and the servo reaches less: 0.5 Hz ±28.2° · 1 Hz ±27.4° · 2 Hz ±22.6° · 3 Hz ±15.8° · 5 Hz ±6.9°.\n\n\nLab 3 — What happens when the timestep grows? One +30° step for the knee: the bigger the gap between pages, the bigger the overshoot (peak 49.6° at dt 0.2 s). Sweeping dt over 0.20–0.30 s: up to 0.24 s it still settles (peak 61.2°), at 0.25 s it breaks (peak 91.7°, ends at −36.2°). But not broken doesn’t mean correct. Against a dt 0.0005 s reference, the max error is 0.03° at dt 0.001, 0.22° at 0.005 (less than the ±1° backlash), 0.90° at 0.02 and 23.64° at 0.2, while halving dt nearly doubles the computing time.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#lab",
+    "href": "ep03-robot-body-mujoco/index.html#lab",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 7.3: EP03 notebooks (each lab has its own setup section and pins MuJoCo 3.17.0 and the Microduck model at commit bae39f5)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — MuJoCo basics: MjModel, MjData and stepping\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Joint-angle plots: does the servo keep up?\nanswers + outputs\nColab\nColab\n\n\nLab 3 — What happens when the timestep grows?\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nAll results above come from real runs. The Microduck model and its 3D meshes are © Pollen Robotics (microduck_rl; meshes CC BY-NC-SA 4.0).\nClass 3 checkpoints: which sensor tells the body is tilting (theory); how many ms per round a 50 Hz loop has (theory · Lab 1); three examples each of what is in MjModel and in MjData (Lab 1); and the timestep where the simulation broke (Lab 3).",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#review-questions",
+    "href": "ep03-robot-body-mujoco/index.html#review-questions",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Review questions",
+    "text": "Review questions\n\nIn the sense, think, act loop, which step reads the state and which step changes it?\nA scale that reads half a kilo too much every time has which kind of error, and how do we fix it?\nA 15 Hz depth sensor and a 50 Hz control loop: roughly how many rounds of thinking does one distance reading have to last?\nWhy can a servo report 30° while the real leg is at 29° or 31°?\nHow many ms per round does a 50 Hz loop have, and with a 5 ms timestep, how many physics steps run per decision in the simulator?\nGive three things that live in MjModel and three that live in MjData.\nIn Lab 3, why is dt 0.005 s good enough when dt 0.001 s is more accurate?",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#further-reading",
+    "href": "ep03-robot-body-mujoco/index.html#further-reading",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "Further reading",
+    "text": "Further reading\n\nFoundations of Robotics Ch. 7 §7.2–7.3 (sense–think–act, sensors) and §7.5 (actuators and servos), open access (Herath and St-Onge 2022)\nMuJoCo documentation: mujoco.readthedocs.io (Overview, Python bindings, Computation)\nROBOTIS XL330: e-Manual\nMicroduck: microduck_rl by Pollen Robotics",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#references",
+    "href": "ep03-robot-body-mujoco/index.html#references",
+    "title": "EP03 The Robot’s Body and MuJoCo",
+    "section": "References",
+    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 The Robot's Body and MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html",
+    "title": "Lab 1 — MuJoCo basics: MjModel, MjData and stepping",
+    "section": "",
+    "text": "Setup\nEP03 · The Robot’s Body and MuJoCo · Previous video: EP03 theory\nIn the theory video we opened up the real robot, looked at its sensors and servos, and met MjModel and MjData on paper. This lab does it for real. Goals: write a tiny world (a pendulum) in XML ourselves · tell what lives in MjModel and what lives in MjData · move time forward with mj_step · then read the same things in Microduck.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#setup",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#setup",
+    "title": "Lab 1 — MuJoCo basics: MjModel, MjData and stepping",
+    "section": "",
+    "text": "Everything runs on Google Colab (or Python 3.10+ on your own computer) · no GPU needed\nInstall MuJoCo 3.17.0 · pinned for the whole EP, because a newer MuJoCo may compute slightly differently, so the numbers match the video · NumPy and Pillow are already on Colab\nColab has no screen, so we set MUJOCO_GL=egl to let MuJoCo render off-screen\nMicroduck’s model comes from the pollen-robotics/microduck_rl repo at commit bae39f5 (pinned for the whole term) · the MJCF files are Apache-2.0 · the 3D files are © Pollen Robotics, CC BY-NC-SA 4.0\nLabs 2 and 3 of this EP use the same setup\n\n%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#part-1-a-world-we-write-ourselves-one-pendulum",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#part-1-a-world-we-write-ourselves-one-pendulum",
+    "title": "Lab 1 — MuJoCo basics: MjModel, MjData and stepping",
+    "section": "Part 1: a world we write ourselves — one pendulum",
+    "text": "Part 1: a world we write ourselves — one pendulum\nMuJoCo reads a world from an MJCF (XML) file · &lt;body&gt; = a part · &lt;joint&gt; = a joint that lets it move · &lt;geom&gt; = shape and mass · &lt;option timestep&gt; = the gap between flipbook pages\nPENDULUM = \"\"\"\n&lt;mujoco&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom type=\"box\" pos=\"0 0 1\" size=\"0.08 0.04 0.02\" rgba=\"0.3 0.3 0.3 1\"/&gt;\n    &lt;body name=\"pole\" pos=\"0 0 1\"&gt;\n      &lt;joint name=\"hinge\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.5\" size=\"0.015\" mass=\"0.1\"/&gt;\n      &lt;geom type=\"sphere\" pos=\"0 0 -0.5\" size=\"0.06\" mass=\"1\" rgba=\"1 0.5 0 1\"/&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\n# ✏️ TODO 1 (▶ video 2:16): Build an MjModel from the PENDULUM string\n\nmodel = ___\ndata = mujoco.MjData(model)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPENDULUM = \"\"\"\n&lt;mujoco&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom type=\"box\" pos=\"0 0 1\" size=\"0.08 0.04 0.02\" rgba=\"0.3 0.3 0.3 1\"/&gt;\n    &lt;body name=\"pole\" pos=\"0 0 1\"&gt;\n      &lt;joint name=\"hinge\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.5\" size=\"0.015\" mass=\"0.1\"/&gt;\n      &lt;geom type=\"sphere\" pos=\"0 0 -0.5\" size=\"0.06\" mass=\"1\" rgba=\"1 0.5 0 1\"/&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\nmodel = mujoco.MjModel.from_xml_string(PENDULUM)\ndata = mujoco.MjData(model)\n\n\n\nprint(\"model.opt.timestep:\", model.opt.timestep)\nprint(\"model.nq:\", model.nq, \"| model.body_mass:\", model.body_mass)\nmodel.opt.timestep: 0.005\nmodel.nq: 1 | model.body_mass: [0.  1.1]\nprint(\"data.time:\", data.time, \"| data.qpos:\", data.qpos)\ndata.time: 0.0 | data.qpos: [0.]\n# ✏️ TODO 2 (▶ video 3:23): Advance the simulated world by one step\ndata.qpos[0] = np.radians(60)\n___\nprint(\"data.time:\", data.time, \"| angle (deg):\", np.degrees(data.qpos[0]))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndata.qpos[0] = np.radians(60)\nmujoco.mj_step(model, data)\nprint(\"data.time:\", data.time, \"| angle (deg):\", np.degrees(data.qpos[0]))\n\n\n\ndata.time: 0.005 | angle (deg): 59.975442055269184\n\nsteps = 1\nwhile data.time &lt; 1.0:\n    mujoco.mj_step(model, data)\n    steps += 1\nprint(steps, \"steps | time:\", round(data.time, 3), \"| angle (deg):\", np.degrees(data.qpos[0]).round(1))\n200 steps | time: 1.0 | angle (deg): -30.7",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#one-model-many-datas",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#one-model-many-datas",
+    "title": "Lab 1 — MuJoCo basics: MjModel, MjData and stepping",
+    "section": "One model, many datas",
+    "text": "One model, many datas\nThe model is the rules and the board, the data is one game · one model can run many games at once\ndata_a = mujoco.MjData(model)\ndata_b = mujoco.MjData(model)\ndata_a.qpos[0] = np.radians(60)\ndata_b.qpos[0] = np.radians(30)\n\nfor _ in range(200):\n    mujoco.mj_step(model, data_a)\n    mujoco.mj_step(model, data_b)\nprint(\"a:\", np.degrees(data_a.qpos[0]).round(1), \"| b:\", np.degrees(data_b.qpos[0]).round(1))\nprint(\"time a:\", round(data_a.time, 3), \"| time b:\", round(data_b.time, 3))\na: -30.7 | b: -9.5\ntime a: 1.0 | time b: 1.0",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#see-the-swing",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#see-the-swing",
+    "title": "Lab 1 — MuJoCo basics: MjModel, MjData and stepping",
+    "section": "See the swing",
+    "text": "See the swing\nThe Renderer takes pictures from data · before picturing a pose we set ourselves, call mj_forward so MuJoCo computes where every part is from qpos\nrenderer = mujoco.Renderer(model, height=360, width=360)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.7]\ncam.distance, cam.azimuth, cam.elevation = 1.5, 90, 0\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return renderer.render()\n\ndata = mujoco.MjData(model)\ndata.qpos[0] = np.radians(60)\nmujoco.mj_forward(model, data)\nframes = [snapshot(data)]\n\nwhile data.time &lt; 1.0:\n    mujoco.mj_step(model, data)\n    if round(data.time / model.opt.timestep) % 50 == 0:\n        frames.append(snapshot(data))   # a picture every 0.25 s\nImage.fromarray(np.hstack(frames))\n[8]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#part-2-microducks-mjmodel-and-mjdata",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#part-2-microducks-mjmodel-and-mjdata",
+    "title": "Lab 1 — MuJoCo basics: MjModel, MjData and stepping",
+    "section": "Part 2: Microduck’s MjModel and MjData",
+    "text": "Part 2: Microduck’s MjModel and MjData\nThe same pair, in a bigger world · we look for what we saw in the theory video: the timestep, 14 servos, the maximum torque, encoder ↔︎ qpos, target angle ↔︎ ctrl, IMU ↔︎ sensordata\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"\n\nduck = mujoco.MjModel.from_xml_path(SCENE)\nduck_data = mujoco.MjData(duck)\nprint(\"timestep in the XML:\", duck.opt.timestep)\ntimestep in the XML: 0.002\n# ✏️ TODO 3 (▶ video 7:25): Set Microduck's timestep to 0.005, as microduck_rl does\n___ = 0.005   # what microduck_rl uses (policy every 4 steps = 50 Hz)\nprint(\"timestep now:\", duck.opt.timestep)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nduck.opt.timestep = 0.005   # what microduck_rl uses (policy every 4 steps = 50 Hz)\nprint(\"timestep now:\", duck.opt.timestep)\n\n\n\ntimestep now: 0.005\nprint(\"servos (actuators):\", duck.nu)\nprint([duck.actuator(i).name for i in range(duck.nu)])\nservos (actuators): 14\n['left_hip_yaw', 'left_hip_roll', 'left_hip_pitch', 'left_knee', 'left_ankle', 'neck_pitch', 'head_pitch', 'head_yaw', 'head_roll', 'right_hip_yaw', 'right_hip_roll', 'right_hip_pitch', 'right_knee', 'right_ankle']\nprint(\"torque limit (N·m):\", duck.actuator_forcerange[0])\nprint(\"total mass (kg):\", duck.body_mass.sum().round(3))\ntorque limit (N·m): [-0.96  0.96]\ntotal mass (kg): 0.737\nprint(\"qpos:\", duck_data.qpos.size, \"| ctrl:\", duck_data.ctrl.size, \"| sensordata:\", duck_data.sensordata.size)\nqpos: 21 | ctrl: 14 | sensordata: 19\nmujoco.mj_resetDataKeyframe(duck, duck_data, duck.key(\"STAND\").id)\nmujoco.mj_forward(duck, duck_data)\n# ✏️ TODO 4 (▶ video 9:16): Read the left knee's angle by its joint name\nprint(\"encoder  -&gt; qpos :\", ___)\nprint(\"target   -&gt; ctrl :\", duck_data.actuator(\"left_knee\").ctrl)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmujoco.mj_resetDataKeyframe(duck, duck_data, duck.key(\"STAND\").id)\nmujoco.mj_forward(duck, duck_data)\nprint(\"encoder  -&gt; qpos :\", duck_data.joint(\"left_knee\").qpos)\nprint(\"target   -&gt; ctrl :\", duck_data.actuator(\"left_knee\").ctrl)\n\n\n\nencoder  -&gt; qpos : [-0.00494]\ntarget   -&gt; ctrl : [-0.00494]",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#one-control-loop-tick-4-steps",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#one-control-loop-tick-4-steps",
+    "title": "Lab 1 — MuJoCo basics: MjModel, MjData and stepping",
+    "section": "One control-loop tick = 4 steps",
+    "text": "One control-loop tick = 4 steps\ntimestep 5 ms · the policy thinks every 20 ms (50 Hz) → one tick = 4 × mj_step · watch the IMU while the robot drops onto the floor\n# ✏️ TODO 5 (▶ video 10:06): Fill in the number of steps in one 50 Hz tick\ndef control_tick():\n    for _ in range(___):                # 4 x 5 ms = 20 ms = one 50 Hz tick\n        mujoco.mj_step(duck, duck_data)\n\nfor tick in range(1, 12):\n    control_tick()\n    acc = duck_data.sensor(\"imu_accel\").data\n    print(f\"tick {tick:2d} | time {duck_data.time:.2f} s | contacts {duck_data.ncon} | accel z {acc[2]:5.1f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef control_tick():\n    for _ in range(4):                # 4 x 5 ms = 20 ms = one 50 Hz tick\n        mujoco.mj_step(duck, duck_data)\n\nfor tick in range(1, 12):\n    control_tick()\n    acc = duck_data.sensor(\"imu_accel\").data\n    print(f\"tick {tick:2d} | time {duck_data.time:.2f} s | contacts {duck_data.ncon} | accel z {acc[2]:5.1f}\")\n\n\n\ntick  1 | time 0.02 s | contacts 0 | accel z  -0.0\ntick  2 | time 0.04 s | contacts 8 | accel z  17.4\ntick  3 | time 0.06 s | contacts 6 | accel z   9.7\ntick  4 | time 0.08 s | contacts 8 | accel z   9.4\ntick  5 | time 0.10 s | contacts 8 | accel z   9.5\ntick  6 | time 0.12 s | contacts 6 | accel z   9.7\ntick  7 | time 0.14 s | contacts 8 | accel z   9.8\ntick  8 | time 0.16 s | contacts 8 | accel z   9.8\ntick  9 | time 0.18 s | contacts 7 | accel z   9.8\ntick 10 | time 0.20 s | contacts 7 | accel z   9.7\ntick 11 | time 0.22 s | contacts 7 | accel z   9.9",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#summary-assignment",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#summary-assignment",
+    "title": "Lab 1 — MuJoCo basics: MjModel, MjData and stepping",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nMjModel = what stays fixed while it runs (timestep, masses, 14 servos at ±0.96 N·m) · MjData = what changes every step (time, qpos, ctrl, sensordata)\nmj_step moves one timestep · 0.005 s × 200 = 1 second · one 50 Hz tick = 4 steps\none model works with many datas · Microduck’s file uses the default timestep 0.002 until microduck_rl sets 0.005\n\nTry it: change the pendulum’s starting angle to 90°, or change the ball’s mass, and see whether the angle at 1 second changes\nClass 3 assignment: explain in your own words how MjModel differs from MjData, with three examples of each from Microduck\nNext: Lab 2, read joint angles and plot them",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html",
+    "title": "Lab 2 — Read joint angles and plot them: does the servo keep up?",
+    "section": "",
+    "text": "Setup\nEP03 · The Robot’s Body and MuJoCo · Previous video: Lab 1, MuJoCo basics\nIn Lab 1 we saw that ctrl is the angle we ask for, and qpos is the angle that really happens. In this lab we tell the knee to swing, read the real angle on every 50 Hz tick for 5 seconds, and plot the two against each other. Goals: put Microduck on a stand · record the angles every tick · plot 5 seconds of joint angles · measure how well the servo keeps up\nThe same as Lab 1: MuJoCo 3.17.0 · Microduck from microduck_rl @ bae39f5 · runs on Colab · plus matplotlib (already on Colab) for the plots · why the versions are pinned is in Lab 1",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — Read joint angles and plot them: does the servo keep up?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#setup",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#setup",
+    "title": "Lab 2 — Read joint angles and plot them: does the servo keep up?",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — Read joint angles and plot them: does the servo keep up?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#put-microduck-on-a-stand",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#put-microduck-on-a-stand",
+    "title": "Lab 2 — Read joint angles and plot them: does the servo keep up?",
+    "section": "Put Microduck on a stand",
+    "text": "Put Microduck on a stand\nIn Lab 1 the robot stood on the floor and fell in under a second · to watch the joints for longer, we first lift it onto a stand, as you would with the real robot when testing servos We edit the model with MjSpec: remove the trunk’s freejoint (so the trunk is fixed to the world), then raise the trunk to 25 cm\nspec = mujoco.MjSpec.from_file(SCENE)\nstand = np.array(spec.key(\"STAND\").ctrl)      # the servo targets of the STAND pose\n\nspec.delete(spec.joint(\"trunk_base_freejoint\"))   # trunk no longer floats: it is fixed to the world\nfor key in list(spec.keys):\n    spec.delete(key)                               # saved poses include the freejoint's 7 numbers\nspec.body(\"trunk_base\").pos = [0, 0, 0.25]         # raise the trunk to 25 cm: feet in the air\n\n# ✏️ TODO 1 (▶ video 1:57): Build the MjModel from the spec draft\n\nduck = ___\nduck.opt.timestep = 0.005                          # as in microduck_rl (Lab 1)\nduck_data = mujoco.MjData(duck)\nduck_data.qpos[:] = stand                          # on the stand, joint i goes with servo i\nduck_data.ctrl[:] = stand\nprint(\"qpos:\", duck.nq, \"| servos:\", duck.nu)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nspec = mujoco.MjSpec.from_file(SCENE)\nstand = np.array(spec.key(\"STAND\").ctrl)      # the servo targets of the STAND pose\n\nspec.delete(spec.joint(\"trunk_base_freejoint\"))   # trunk no longer floats: it is fixed to the world\nfor key in list(spec.keys):\n    spec.delete(key)                               # saved poses include the freejoint's 7 numbers\nspec.body(\"trunk_base\").pos = [0, 0, 0.25]         # raise the trunk to 25 cm: feet in the air\n\nduck = spec.compile()\nduck.opt.timestep = 0.005                          # as in microduck_rl (Lab 1)\nduck_data = mujoco.MjData(duck)\nduck_data.qpos[:] = stand                          # on the stand, joint i goes with servo i\nduck_data.ctrl[:] = stand\nprint(\"qpos:\", duck.nq, \"| servos:\", duck.nu)\n\n\n\nqpos: 14 | servos: 14\nrenderer = mujoco.Renderer(duck, height=360, width=360)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.21]\ncam.distance, cam.azimuth, cam.elevation = 0.6, 120, -5\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return renderer.render()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — Read joint angles and plot them: does the servo keep up?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#experiment-swing-the-left-knee-30-once-a-second",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#experiment-swing-the-left-knee-30-once-a-second",
+    "title": "Lab 2 — Read joint angles and plot them: does the servo keep up?",
+    "section": "Experiment: swing the left knee ±30°, once a second",
+    "text": "Experiment: swing the left knee ±30°, once a second\ntarget = the STAND angle + 30° × sin(2π · 1 Hz · t) · every tick (20 ms) set a new ctrl, take 4 steps, then record the time, the target and the whole qpos row · 5 seconds = 250 ticks\nKNEE = duck.actuator(\"left_knee\").id\ntimes, targets, qs, frames = [], [], [], []\n\n# ✏️ TODO 2 (▶ video 3:07): Put in the number of ticks in 5 seconds (20 ms per tick)\n\nfor tick in range(___):                            # 250 ticks x 20 ms = 5 s\n    target = stand[KNEE] + np.radians(30) * np.sin(2 * np.pi * 1.0 * duck_data.time)\n    duck_data.ctrl[KNEE] = target\n    for _ in range(4):\n        mujoco.mj_step(duck, duck_data)             # one 50 Hz tick\n    # ✏️ TODO 3 (▶ video 3:27): Record the whole qpos row as a copy\n    times.append(duck_data.time)\n    targets.append(target)\n    qs.append(___)               # copy! qpos keeps changing\n    if tick + 1 in (100, 113, 125, 138):\n        frames.append(snapshot(duck_data))          # 4 pictures across one swing\n\ntimes, targets, qs = np.array(times), np.array(targets), np.array(qs)\nprint(times.shape, targets.shape, qs.shape)\nImage.fromarray(np.hstack(frames))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nKNEE = duck.actuator(\"left_knee\").id\ntimes, targets, qs, frames = [], [], [], []\n\nfor tick in range(250):                            # 250 ticks x 20 ms = 5 s\n    target = stand[KNEE] + np.radians(30) * np.sin(2 * np.pi * 1.0 * duck_data.time)\n    duck_data.ctrl[KNEE] = target\n    for _ in range(4):\n        mujoco.mj_step(duck, duck_data)             # one 50 Hz tick\n    times.append(duck_data.time)\n    targets.append(target)\n    qs.append(duck_data.qpos.copy())               # copy! qpos keeps changing\n    if tick + 1 in (100, 113, 125, 138):\n        frames.append(snapshot(duck_data))          # 4 pictures across one swing\n\ntimes, targets, qs = np.array(times), np.array(targets), np.array(qs)\nprint(times.shape, targets.shape, qs.shape)\nImage.fromarray(np.hstack(frames))\n\n\n\n(250,) (250,) (250, 14)\n\n[4]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — Read joint angles and plot them: does the servo keep up?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#plot-asked-for-vs-really-happened",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#plot-asked-for-vs-really-happened",
+    "title": "Lab 2 — Read joint angles and plot them: does the servo keep up?",
+    "section": "Plot: asked for vs really happened",
+    "text": "Plot: asked for vs really happened\nThe left knee’s column in qs is duck.joint(\"left_knee\").qposadr[0]\n# ✏️ TODO 4 (▶ video 4:18): Take the left knee's column from every row of qs\nknee_col = duck.joint(\"left_knee\").qposadr[0]\nactual = ___\n\nplt.figure(figsize=(9, 3))\nplt.plot(times, np.degrees(targets), \"--\", label=\"target (ctrl)\")\nplt.plot(times, np.degrees(actual), label=\"actual (qpos)\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"left knee (deg)\")\nplt.legend(); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nknee_col = duck.joint(\"left_knee\").qposadr[0]\nactual = qs[:, knee_col]\n\nplt.figure(figsize=(9, 3))\nplt.plot(times, np.degrees(targets), \"--\", label=\"target (ctrl)\")\nplt.plot(times, np.degrees(actual), label=\"actual (qpos)\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"left knee (deg)\")\nplt.legend(); plt.show()\n\n\n\nlater = times &gt; 1.0                                # skip the first second (start-up)\nprint(\"asked  : ±\", np.degrees(np.ptp(targets[later]) / 2).round(1), \"deg\")\nprint(\"reached: ±\", np.degrees(np.ptp(actual[later]) / 2).round(1), \"deg\")\nwin = (times &gt;= 2.0) & (times &lt; 3.0)               # one swing\nlag = times[win][np.argmax(actual[win])] - times[win][np.argmax(targets[win])]\nprint(\"peak comes late by:\", round(lag, 2), \"s\")\nasked  : ± 29.9 deg\nreached: ± 27.4 deg\npeak comes late by: 0.08 s",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — Read joint angles and plot them: does the servo keep up?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#five-seconds-of-joint-angles-for-the-whole-left-leg",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#five-seconds-of-joint-angles-for-the-whole-left-leg",
+    "title": "Lab 2 — Read joint angles and plot them: does the servo keep up?",
+    "section": "Five seconds of joint angles for the whole left leg",
+    "text": "Five seconds of joint angles for the whole left leg\nLEFT_LEG = [\"left_hip_yaw\", \"left_hip_roll\", \"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\nplt.figure(figsize=(9, 3))\nfor name in LEFT_LEG:\n    plt.plot(times, np.degrees(qs[:, duck.joint(name).qposadr[0]]), label=name)\nplt.xlabel(\"time (s)\"); plt.ylabel(\"angle (deg)\")\nplt.legend(fontsize=8, loc=\"upper left\", bbox_to_anchor=(1, 1))\nplt.tight_layout(); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — Read joint angles and plot them: does the servo keep up?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#what-if-we-swing-faster",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#what-if-we-swing-faster",
+    "title": "Lab 2 — Read joint angles and plot them: does the servo keep up?",
+    "section": "What if we swing faster?",
+    "text": "What if we swing faster?\nIn the theory video, servos have a limited speed · let’s swing at 0.5, 1, 2, 3 and 5 swings per second and measure how many degrees we really get\ndef swing(freq):\n    data = mujoco.MjData(duck)\n    data.qpos[:] = stand; data.ctrl[:] = stand\n    knee = []\n    for tick in range(250):\n        data.ctrl[KNEE] = stand[KNEE] + np.radians(30) * np.sin(2 * np.pi * freq * data.time)\n        for _ in range(4):\n            mujoco.mj_step(duck, data)\n        if data.time &gt; 1.0:\n            knee.append(data.qpos[knee_col])\n    return np.degrees(np.ptp(knee) / 2)\n\nfor freq in [0.5, 1, 2, 3, 5]:\n    print(f\"{freq:&gt;3} Hz: asked ±30, reached ±{swing(freq):.1f} deg\")\n0.5 Hz: asked ±30, reached ±28.2 deg\n  1 Hz: asked ±30, reached ±27.4 deg\n  2 Hz: asked ±30, reached ±22.6 deg\n  3 Hz: asked ±30, reached ±15.8 deg\n  5 Hz: asked ±30, reached ±6.9 deg",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — Read joint angles and plot them: does the servo keep up?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#summary-assignment",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#summary-assignment",
+    "title": "Lab 2 — Read joint angles and plot them: does the servo keep up?",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nRecord every tick: time · target · qpos.copy() → a 250 × 14 table · find a column with qposadr\nThe servo follows the target, but later and with a smaller swing than asked · the faster we ask, the less we get\nMjSpec edits a model before it is compiled, e.g. to put the robot on a stand\n\nTry it: change ±30° to ±60° at 1 Hz · does the servo still get as close, or does it hit the 0.96 N·m torque limit?\nClass 3 assignment: plot 5 seconds of joint angles for the right leg while swinging the right knee, and write two lines on how well the servo keeps up\nNext: Lab 3, what happens when the timestep grows?",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — Read joint angles and plot them: does the servo keep up?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html",
+    "title": "Lab 3 — What happens when the timestep grows?",
+    "section": "",
+    "text": "Setup\nEP03 · The Robot’s Body and MuJoCo · Previous video: Lab 2, read joint angles and plot them\nIn the theory video we compared a simulator to a flipbook and asked how far apart the pages can be before the picture breaks. This lab finds out for real. Goals: command Microduck’s knee on the stand with several timesteps · find the timestep where the simulation breaks · weigh accuracy against computing time\nThe same as Labs 1 and 2 · the next cell builds Microduck on its stand exactly as in Lab 2 (already written for you)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — What happens when the timestep grows?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#setup",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#setup",
+    "title": "Lab 3 — What happens when the timestep grows?",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys, time\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nprint(mujoco.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"\n\nspec = mujoco.MjSpec.from_file(SCENE)\nstand = np.array(spec.key(\"STAND\").ctrl)\nspec.delete(spec.joint(\"trunk_base_freejoint\"))    # on a stand (Lab 2)\nfor key in list(spec.keys):\n    spec.delete(key)\nspec.body(\"trunk_base\").pos = [0, 0, 0.25]\nduck = spec.compile()\nKNEE = duck.actuator(\"left_knee\").id                # on the stand, joint i goes with servo i",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — What happens when the timestep grows?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#experiment-one-30-step-for-the-knee-and-how-it-gets-there",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#experiment-one-30-step-for-the-knee-and-how-it-gets-there",
+    "title": "Lab 3 — What happens when the timestep grows?",
+    "section": "Experiment: one +30° step for the knee, and how it gets there",
+    "text": "Experiment: one +30° step for the knee, and how it gets there\nStart from STAND, then change the left knee’s target at once by +30° (a step command) · run for 2 seconds · change only the timestep\n# ✏️ TODO 1 (▶ video 1:12): Set the model's timestep to dt\ndef step_response(dt, seconds=2.0):\n    ___ = dt\n    data = mujoco.MjData(duck)\n    data.qpos[:] = stand; data.ctrl[:] = stand\n    data.ctrl[KNEE] += np.radians(30)              # the step command\n    times, knee = [], []\n    while data.time &lt; seconds - 1e-9:\n        mujoco.mj_step(duck, data)\n        times.append(data.time)\n        knee.append(np.degrees(data.qpos[KNEE]))\n    return np.array(times), np.array(knee)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef step_response(dt, seconds=2.0):\n    duck.opt.timestep = dt\n    data = mujoco.MjData(duck)\n    data.qpos[:] = stand; data.ctrl[:] = stand\n    data.ctrl[KNEE] += np.radians(30)              # the step command\n    times, knee = [], []\n    while data.time &lt; seconds - 1e-9:\n        mujoco.mj_step(duck, data)\n        times.append(data.time)\n        knee.append(np.degrees(data.qpos[KNEE]))\n    return np.array(times), np.array(knee)\n\n\n\nplt.figure(figsize=(9, 3))\nfor dt in [0.005, 0.1, 0.2]:\n    t, k = step_response(dt)\n    plt.plot(t, k, \".-\", label=f\"dt = {dt} s (peak {k.max():.1f}°)\")\nplt.axhline(np.degrees(stand[KNEE]) + 30, color=\"gray\", ls=\"--\", label=\"target\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"left knee (deg)\")\nplt.legend(); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — What happens when the timestep grows?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#find-the-breaking-point",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#find-the-breaking-point",
+    "title": "Lab 3 — What happens when the timestep grows?",
+    "section": "Find the breaking point",
+    "text": "Find the breaking point\nGrow dt by 0.01 s from 0.20 to 0.30 · run for 4 seconds · call it broken when the knee turns past ±90°, the knee’s range in the model\n# ✏️ TODO 2 (▶ video 2:58): Write the condition: broken when the largest angle passes 90°\nfor dt in np.round(np.arange(0.20, 0.305, 0.01), 2):\n    t, k = step_response(dt, seconds=4.0)\n    peak = np.abs(k).max()\n    verdict = \"BROKEN\" if ___ else \"ok\"\n    print(f\"dt {dt:.2f} s | peak {peak:6.1f}° | end {k[-1]:6.1f}° | {verdict}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfor dt in np.round(np.arange(0.20, 0.305, 0.01), 2):\n    t, k = step_response(dt, seconds=4.0)\n    peak = np.abs(k).max()\n    verdict = \"BROKEN\" if peak &gt; 90 else \"ok\"\n    print(f\"dt {dt:.2f} s | peak {peak:6.1f}° | end {k[-1]:6.1f}° | {verdict}\")\n\n\n\ndt 0.20 s | peak   49.6° | end   27.9° | ok\ndt 0.21 s | peak   52.5° | end   27.9° | ok\ndt 0.22 s | peak   55.4° | end   27.8° | ok\ndt 0.23 s | peak   58.3° | end   28.1° | ok\ndt 0.24 s | peak   61.2° | end   27.9° | ok\ndt 0.25 s | peak   91.7° | end  -36.2° | BROKEN\ndt 0.26 s | peak  301.0° | end   91.0° | BROKEN\ndt 0.27 s | peak  307.3° | end   80.8° | BROKEN\ndt 0.28 s | peak  243.9° | end   56.8° | BROKEN\ndt 0.29 s | peak  293.0° | end  293.0° | BROKEN\ndt 0.30 s | peak  457.1° | end  143.3° | BROKEN\nplt.figure(figsize=(9, 3))\nfor dt in [0.24, 0.25]:\n    t, k = step_response(dt, seconds=4.0)\n    plt.plot(t, k, \".-\", label=f\"dt = {dt} s\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"left knee (deg)\")\nplt.legend(); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — What happens when the timestep grows?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#so-why-not-use-a-big-timestep",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#so-why-not-use-a-big-timestep",
+    "title": "Lab 3 — What happens when the timestep grows?",
+    "section": "So why not use a big timestep?",
+    "text": "So why not use a big timestep?\n0.24 s doesn’t break, but not broken ≠ correct · compare each dt with a very fine reference answer (dt = 0.0005), and time the computation too\nt_ref, k_ref = step_response(0.0005)               # very fine: our reference answer\n\nfor dt in [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2]:\n    start = time.perf_counter()\n    t, k = step_response(dt)\n    ms = (time.perf_counter() - start) * 1000 / 2      # per simulated second\n    # ✏️ TODO 3 (▶ video 5:02): Read the reference answer at times t with np.interp\n    error = np.abs(k - ___).max()\n    print(f\"dt {dt:&lt;5} | {1/dt:6.0f} pages/s | {ms:5.1f} ms per sim-second | max error {error:5.2f}°\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nt_ref, k_ref = step_response(0.0005)               # very fine: our reference answer\n\nfor dt in [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2]:\n    start = time.perf_counter()\n    t, k = step_response(dt)\n    ms = (time.perf_counter() - start) * 1000 / 2      # per simulated second\n    error = np.abs(k - np.interp(t, t_ref, k_ref)).max()\n    print(f\"dt {dt:&lt;5} | {1/dt:6.0f} pages/s | {ms:5.1f} ms per sim-second | max error {error:5.2f}°\")\n\n\n\ndt 0.001 |   1000 pages/s |   8.9 ms per sim-second | max error  0.03°\ndt 0.002 |    500 pages/s |   4.5 ms per sim-second | max error  0.07°\ndt 0.005 |    200 pages/s |   1.8 ms per sim-second | max error  0.22°\ndt 0.01  |    100 pages/s |   0.9 ms per sim-second | max error  0.45°\ndt 0.02  |     50 pages/s |   0.6 ms per sim-second | max error  0.90°\ndt 0.05  |     20 pages/s |   0.3 ms per sim-second | max error  2.71°\ndt 0.1   |     10 pages/s |   0.2 ms per sim-second | max error  6.52°\ndt 0.2   |      5 pages/s |   0.2 ms per sim-second | max error 23.64°",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — What happens when the timestep grows?</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#summary-assignment",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#summary-assignment",
+    "title": "Lab 3 — What happens when the timestep grows?",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nA bigger timestep → the joint overshoots the target more · this experiment breaks at about 0.25 s: the knee turns past ±90°\nNot broken ≠ correct: the error grows with the timestep · at 0.005 s it is only ~0.2° (less than the ±1° backlash)\nHalve the timestep → nearly double the computing time · choosing a timestep is weighing accuracy against time\n\nTry it: use a +60° target instead of +30° · does the breaking point move?\nClass 3 assignment: a short report: the timestep where the simulation broke in this experiment · the 0.24 vs 0.25 plot · and one paragraph on why we don’t just use the largest timestep that doesn’t break\nNext: EP03 recap",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — What happens when the timestep grows?</span>"
     ]
   }
 ]

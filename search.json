@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP02 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP03 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo เร็วๆ นี้ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF เร็วๆ นี้ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control เร็วๆ นี้ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF เร็วๆ นี้ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control เร็วๆ นี้ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -684,6 +684,424 @@
     "crumbs": [
       "Season 1 · ร่างกาย (EP01–EP05)",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Lab 4 — อ่าน quaternion จาก IMU ของ Microduck ด้วย SciPy</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html",
+    "href": "ep03-robot-body-mujoco/index.html",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้วผู้เรียนจะ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#จดประสงคการเรยนร",
+    "href": "ep03-robot-body-mujoco/index.html#จดประสงคการเรยนร",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "",
+    "text": "อธิบายวงจร sense, think, act และบอกได้ว่าขั้นไหนอ่าน state ขั้นไหนเปลี่ยน state\nบอกได้ว่า sensor แต่ละตัวของ Microduck (encoder, IMU, camera, depth sensor) วัดอะไร และแยก error แบบ systematic กับ random ได้\nอธิบายว่า servo ทำงานอย่างไร มีขีดจำกัดอะไร และทำไมมุมที่สั่งกับมุมจริงจึงไม่เท่ากัน (backlash)\nอธิบาย timestep ของ simulator และ control loop 50 Hz ว่าต่างกันอย่างไร\nแยกสิ่งที่อยู่ใน MjModel กับ MjData ของ MuJoCo ได้ และสั่งให้โลกจำลองเดินไปทีละ step\nวัดด้วยตัวเองว่า timestep ใหญ่แค่ไหนจึงพัง และทำไมไม่พังก็ยังไม่ได้แปลว่าถูก",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#มมพวกนมาจากไหน",
+    "href": "ep03-robot-body-mujoco/index.html#มมพวกนมาจากไหน",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "มุมพวกนี้มาจากไหน",
+    "text": "มุมพวกนี้มาจากไหน\nEP02 เราใช้มุมของสะโพก เข่า และข้อเท้า คำนวณตำแหน่งเท้าของ Microduck แล้วทิ้งคำถามไว้ข้อหนึ่ง: ตัวเลขมุมพวกนี้มาจากไหนในหุ่นจริง EP นี้แกะ Microduck ดูข้างในว่ามีอะไรไว้รับรู้โลก มีอะไรไว้ขยับ และสมองต้องคิดเร็วแค่ไหน จากนั้นเข้าไปในโลกจำลอง MuJoCo เพื่ออ่านและสั่งตัวเลขชุดเดียวกัน",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#sense-think-act-วงจรของหนยนต",
+    "href": "ep03-robot-body-mujoco/index.html#sense-think-act-วงจรของหนยนต",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "Sense, Think, Act: วงจรของหุ่นยนต์",
+    "text": "Sense, Think, Act: วงจรของหุ่นยนต์\nเดินอยู่แล้วเห็นเพื่อนอยู่อีกฝั่งถนน (รับรู้) ตัดสินใจว่าจะเรียก (คิด) แล้วโบกมือ (ลงมือ) ตำราอธิบายหุ่นยนต์ด้วยวงจรสามขั้นแบบเดียวกันนี้ (Herath และ St-Onge 2022, หมวด 7.2)\n\nSense: sensor อ่านค่าจากตัวหุ่นและโลกรอบตัว\nThink: โปรแกรมในหุ่นตัดสินใจ\nAct: ส่งคำสั่งไปที่ actuator ส่วนที่เปลี่ยนพลังงานเป็นการเคลื่อนที่ ใน Microduck คือ servo ที่ข้อต่อ\n\nคำที่จะใช้ตลอดคอร์สคือ state สภาพของหุ่น ณ ตอนนี้ เช่นมุมทุกข้อต่อ ลำตัวเอียงเท่าไร และเคลื่อนเร็วแค่ไหน ขั้นรับรู้อ่าน state ขั้นลงมือเปลี่ยน state และวงจรนี้วนไม่หยุดตราบที่หุ่นยังเปิดอยู่",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#แกะ-microduck-sensor-แตละตวบอกอะไร",
+    "href": "ep03-robot-body-mujoco/index.html#แกะ-microduck-sensor-แตละตวบอกอะไร",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "แกะ Microduck: sensor แต่ละตัวบอกอะไร",
+    "text": "แกะ Microduck: sensor แต่ละตัวบอกอะไร\nตำราแบ่ง sensor เป็นสองฝั่ง: proprioceptive วัดตัวหุ่นเอง (เหมือนหลับตาแล้วยังแตะจมูกได้) และ exteroceptive วัดโลกข้างนอก (Herath และ St-Onge 2022, หมวด 7.3)\n\n\n\nตารางที่ 7.1: sensor ของ Microduck\n\n\n\n\n\n\n\n\n\n\n\nSensor\nฝั่ง\nอยู่ที่\nบอกอะไร\n\n\n\n\nEncoder\nวัดตัวเอง\nในทุก servo\nข้อต่อหมุนไปกี่องศา (มุมสะโพก เข่า ข้อเท้าของ EP02)\n\n\nIMU\nวัดตัวเอง\nลำตัว\ngyro วัดว่าลำตัวหมุนเร็วแค่ไหน accelerometer รู้สึกถึงแรงโน้มถ่วง จึงรู้ว่าทางไหนคือข้างล่าง ชิปส่งท่าของลำตัวเป็น quaternion\n\n\nCamera\nวัดโลก\nหัว\nภาพ\n\n\nDepth sensor (ToF)\nวัดโลก\nหัว\nระยะถึงสิ่งของ 15 ครั้งต่อวินาที\n\n\n\n\n\n\nถ้าถามว่า sensor ตัวไหนบอกว่าลำตัวเอียง คำตอบคือ IMU",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#sensor-ไมเคยสมบรณ",
+    "href": "ep03-robot-body-mujoco/index.html#sensor-ไมเคยสมบรณ",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "Sensor ไม่เคยสมบูรณ์",
+    "text": "Sensor ไม่เคยสมบูรณ์\nนึกถึงตาชั่งในห้องน้ำสองเครื่อง เครื่องแรกอ่านเกินครึ่งกิโลทุกครั้ง เรียกว่า systematic error ผิดแบบเดิมซ้ำๆ ถ้ารู้ว่าเกินเท่าไรก็ลบออกได้ เครื่องที่สองตัวเลขกระพริบขึ้นลง เรียกว่า random error หรือ noise ทำนายไม่ได้ ทำได้แค่เฉลี่ยหรือกรองออก (Herath และ St-Onge 2022, หมวด 7.3)\nนอกจาก error ยังมีอีกสองค่าที่ต้องดู:\n\nResolution: วัดได้ละเอียดแค่ไหน encoder ใน servo XL330 ของ Microduck แบ่งหนึ่งรอบเป็น 4096 ขั้น ขั้นละราว 0.09°\nBandwidth: อ่านได้กี่ครั้งต่อวินาที (Hz) depth sensor ที่หัวส่งค่า 15 ครั้งต่อวินาที ขณะที่สมองของหุ่นคิด 50 ครั้งต่อวินาที ระยะหนึ่งค่าจึงต้องใช้ไปหลายรอบของการคิด",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#servo-กลามเนอทมสมองเลกๆ-ในตว",
+    "href": "ep03-robot-body-mujoco/index.html#servo-กลามเนอทมสมองเลกๆ-ในตว",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "Servo: กล้ามเนื้อที่มีสมองเล็กๆ ในตัว",
+    "text": "Servo: กล้ามเนื้อที่มีสมองเล็กๆ ในตัว\nตำราบอกว่า servo คือ motor ที่สั่งด้วยสัญญาณไฟฟ้า และควบคุมตำแหน่ง ความเร็ว และแรงได้ (Herath และ St-Onge 2022, หมวด 7.5) ข้างในมีสี่อย่าง: motor เล็กๆ, เฟืองที่แลกความเร็วเป็นแรง, encoder และชิปควบคุม เราไม่ต้องขับ motor เอง แค่บอกว่า “ไปที่ 30 องศา” ชิปจะอ่าน encoder แล้วหมุน motor จนถึง แล้วค้างไว้\n\n\n\n\n\n\nflowchart TB\n  C[\"ชิปควบคุม&lt;br/&gt;รับมุมเป้าหมาย\"] --&gt; M[\"motor\"] --&gt; G[\"เฟือง\"] --&gt; E[\"encoder\"]\n  E -. \"อ่านมุม แล้วแก้\" .-&gt; C\n\n\n ข้างใน servo: ชิปอ่าน encoder แล้วแก้เองจนถึงมุมที่สั่ง \n\n\n\nMicroduck มี servo 15 ตัว ขาข้างละ 5 คอและหัว 4 และตัวที่ 15 คือปากซึ่งไม่ได้ใช้เดิน model ใน simulator จึงมี joint ที่มี servo 14 ตัว servo มีขีดจำกัด: แรงบิด (torque) ใน model ออกได้ไม่เกิน 0.96 N·m และ ความเร็ว ที่หมุนได้ไม่เกินค่าหนึ่ง",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#backlash-ระยะคลอนในเฟอง",
+    "href": "ep03-robot-body-mujoco/index.html#backlash-ระยะคลอนในเฟอง",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "Backlash: ระยะคลอนในเฟือง",
+    "text": "Backlash: ระยะคลอนในเฟือง\nเรื่องนี้ตำราไม่ได้พูดถึง แต่คนทำหุ่นจริงเจอทุกคน จักรยานเก่าบางคัน เหยียบบันไดแล้วมันขยับไปนิดหนึ่งก่อนโซ่จะตาม ระยะคลอนนั้นคือ backlash เกิดจากช่องว่างเล็กๆ ระหว่างฟันเฟือง servo ก็มี และ encoder วัดมุมฝั่งเฟืองของ servo ไม่ใช่ที่ขา servo จึงรายงาน 30° ขณะที่ขาจริงอาจคลอนอยู่ระหว่าง 29° ถึง 31° ทีม Microduck วัดระยะคลอนนี้ได้ราว 2° และใส่ไว้ใน model รุ่นหนึ่งของ microduck_rl ด้วย หนึ่งองศาฟังดูน้อย แต่ขาเป็นโซ่ สะโพก เข่า ข้อเท้า แต่ละข้อคลาดนิดหน่อย ปลายเท้าก็คลาดสะสมไปเรื่อยๆ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#timestep-simulator-คอสมดภาพพลก",
+    "href": "ep03-robot-body-mujoco/index.html#timestep-simulator-คอสมดภาพพลก",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "Timestep: simulator คือสมุดภาพพลิก",
+    "text": "Timestep: simulator คือสมุดภาพพลิก\nคอมพิวเตอร์คำนวณเวลาแบบต่อเนื่องไม่ได้ simulator จึงทำงานเหมือนสมุดภาพพลิก แต่ละหน้าคือโลกทั้งใบ ณ ขณะหนึ่ง หน้าถัดไปคำนวณจากหน้าก่อนด้วยกฎฟิสิกส์ ช่วงเวลาระหว่างสองหน้าเรียกว่า timestep Microduck ใน MuJoCo ใช้ 0.005 วินาที (5 ms) ชีวิตหุ่นหนึ่งวินาทีจึงต้องคำนวณ 200 หน้า หน้าถี่ ภาพละเอียดแต่คำนวณช้า หน้าห่าง คำนวณเร็วแต่แต่ละหน้าต้องเดาไกลขึ้น จนถึงจุดหนึ่ง error สะสมจนหุ่นกระเด็นออกนอกจอ Lab 3 หาจุดนั้นจริงๆ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#control-loop-50-hz-คดใหทนจงหวะ",
+    "href": "ep03-robot-body-mujoco/index.html#control-loop-50-hz-คดใหทนจงหวะ",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "Control loop 50 Hz: คิดให้ทันจังหวะ",
+    "text": "Control loop 50 Hz: คิดให้ทันจังหวะ\nบนหุ่นจริง วงจร sense, think, act ต้องวนเป็นจังหวะคงที่ เรียกว่า control loop ของ Microduck วน 50 ครั้งต่อวินาที (50 Hz) แต่ละรอบจึงมีเวลา 1 ÷ 50 = 20 ms ให้อ่าน sensor ทุกตัว ให้ policy ตัดสินใจ และส่งมุมเป้าหมายไปที่ servo 14 ตัว เหมือนกระโดดเชือก เชือกไม่รอเรา ถ้าคิดไม่ทัน แรงโน้มถ่วงก็ไม่รอ\nใน simulator timestep คือ 5 ms แต่ policy คิดทุก 20 ms microduck_rl จึงให้ policy ตัดสินใจหนึ่งครั้ง แล้วปล่อยให้ฟิสิกส์เดิน 4 step ก่อนถามใหม่ นาฬิกาสองเรือนนี้ต้องแยกกัน: นาฬิกาฟิสิกส์เดินเร็ว นาฬิกาของสมองเดินช้ากว่า",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#mujoco-mjmodel-กบ-mjdata",
+    "href": "ep03-robot-body-mujoco/index.html#mujoco-mjmodel-กบ-mjdata",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "MuJoCo: MjModel กับ MjData",
+    "text": "MuJoCo: MjModel กับ MjData\nMuJoCo เป็น simulator ฟิสิกส์แบบ open source ที่ microduck_rl ใช้ฝึก Microduck ทุกอย่างแยกเป็นสองส่วน เหมือนเกมกระดาน: กฎกับกระดานไม่เปลี่ยนระหว่างเล่น แต่ตำแหน่งตัวหมากเปลี่ยนทุกตา\n\nMjModel: สิ่งที่ไม่เปลี่ยนระหว่างรัน ขนาดและมวลของทุกชิ้น joint ขีดจำกัดของ servo และ timestep\nMjData: สิ่งที่เปลี่ยนทุก step เวลา มุม joint คำสั่งที่ส่งไป servo และค่าจาก sensor\nmj_step: หนึ่งตาของเกม พา MjData ไปข้างหน้าหนึ่ง timestep\n\nของจริงที่แกะดูวันนี้มีคู่ใน MjData ทุกตัว:\n\n\n\nตารางที่ 7.2: ของจริงกับคู่ของมันใน MuJoCo\n\n\n\n\n\nหุ่นจริง\nMjData\n\n\n\n\nencoder (มุมข้อต่อ)\nqpos\n\n\nมุมเป้าหมายที่ส่งให้ servo\nctrl\n\n\nIMU และ sensor อื่น\nsensordata",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#ผลทเหนใน-lab",
+    "href": "ep03-robot-body-mujoco/index.html#ผลทเหนใน-lab",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "ผลที่เห็นใน Lab",
+    "text": "ผลที่เห็นใน Lab\n\nLab 1 — พื้นฐาน MuJoCo: MjModel, MjData และการเดิน step: เขียน pendulum เองด้วย MJCF เดิน 200 step ละ 0.005 s ได้ 1.0 s ลูกตุ้มแกว่งจาก 60° ไปที่ −30.7° model เดียว สอง data ที่เริ่ม 60° กับ 30° ถึง 1.0 s ทั้งคู่ (−30.7° และ −9.5°) ภาพการแกว่งต้องเรียก mj_forward ก่อน ไม่งั้นภาพแรกว่าง จากนั้นเปิด model ของ Microduck: XML ไม่ได้บอก timestep (ค่า default ของ MuJoCo 0.002 s) เราจึงตั้ง 0.005 s ตาม microduck_rl, servo 14 ตัว แรงบิด ±0.96 N·m น้ำหนักรวม 0.737 kg, qpos 21 · ctrl 14 · sensordata 19 และ tick 50 Hz หนึ่งครั้ง = 4 step: accelerometer อ่านได้ 0 ตอนลอยอยู่ 17.4 ตอนเท้าแตะพื้น แล้วนิ่งอยู่แถว 9.8 m/s² (แรงโน้มถ่วง)\n\n\nLab 2 — Plot มุม joint: servo ตามทันไหม: ยก Microduck ขึ้นขาตั้งด้วย MjSpec (เอา freejoint ออก ยกลำตัวขึ้น 25 cm) แกว่งเข่าซ้าย ±30° วินาทีละรอบ 5 วินาที (250 tick) ขอ ±29.9° (สุ่มตามจังหวะ tick) ได้จริง ±27.4° และยอดมาช้า 0.08 s แกว่งเร็วขึ้น servo ไปได้น้อยลง: 0.5 Hz ±28.2° · 1 Hz ±27.4° · 2 Hz ±22.6° · 3 Hz ±15.8° · 5 Hz ±6.9°\n\n\nLab 3 — ถ้า timestep ใหญ่ขึ้นจะเกิดอะไร: สั่งเข่า +30° ทีเดียว หน้ายิ่งห่างยิ่งพุ่งเกิน (ยอด 49.6° ที่ dt 0.2 s) ไล่ dt 0.20–0.30 s: ถึง 0.24 s ยังนิ่ง (ยอด 61.2°) ที่ 0.25 s พัง (ยอด 91.7° จบที่ −36.2°) แต่ไม่พังไม่ได้แปลว่าถูก เทียบกับคำตอบอ้างอิง dt 0.0005 s: error สูงสุด 0.03° ที่ dt 0.001, 0.22° ที่ 0.005 (น้อยกว่า backlash ±1°), 0.90° ที่ 0.02 และ 23.64° ที่ 0.2 ส่วน dt ที่เล็กลงครึ่งหนึ่งใช้เวลาคำนวณเกือบสองเท่า",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#lab",
+    "href": "ep03-robot-body-mujoco/index.html#lab",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 7.3: notebook ของ EP03 (ทุก lab มีส่วนเตรียมตัวของตัวเอง ตรึง MuJoCo 3.17.0 และ model ของ Microduck ที่ commit bae39f5)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n🇬🇧 English\n\n\n\n\nLab 1 — พื้นฐาน MuJoCo: MjModel, MjData และการเดิน step\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 2 — Plot มุม joint: servo ตามทันไหม\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\nLab 3 — ถ้า timestep ใหญ่ขึ้นจะเกิดอะไร\nเฉลย + output\nColab\nColab\nstarter · solution\n\n\n\n\n\n\nผลลัพธ์ทั้งหมดข้างบนมาจากการรันจริง model และ 3D mesh ของ Microduck เป็นลิขสิทธิ์ของ Pollen Robotics (microduck_rl, mesh ใช้ CC BY-NC-SA 4.0)\nCheckpoint ของ Class 3: sensor ตัวไหนบอกว่าลำตัวเอียง (ทฤษฎี), loop 50 Hz มีเวลากี่ ms ต่อรอบ (ทฤษฎี · Lab 1), ยกตัวอย่างของใน MjModel และ MjData อย่างละสาม (Lab 1) และ timestep ที่การจำลองพัง (Lab 3)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#คำถามทบทวน",
+    "href": "ep03-robot-body-mujoco/index.html#คำถามทบทวน",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nในวงจร sense, think, act ขั้นไหนอ่าน state และขั้นไหนเปลี่ยน state?\nตาชั่งที่อ่านเกินครึ่งกิโลทุกครั้งมี error แบบไหน และแก้ได้อย่างไร?\ndepth sensor 15 Hz กับ control loop 50 Hz: ระยะหนึ่งค่าถูกใช้ไปกี่รอบของการคิดโดยประมาณ?\nทำไม servo รายงาน 30° แต่ขาจริงอาจอยู่ที่ 29° หรือ 31°?\nloop 50 Hz มีเวลากี่ ms ต่อรอบ และใน simulator ที่ timestep 5 ms ฟิสิกส์เดินกี่ step ต่อการตัดสินใจหนึ่งครั้ง?\nยกตัวอย่างของที่อยู่ใน MjModel สามอย่าง และใน MjData สามอย่าง\nใน Lab 3 ทำไม dt 0.005 s จึงดีพอ ทั้งที่ dt 0.001 s แม่นกว่า?",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#อานเพม",
+    "href": "ep03-robot-body-mujoco/index.html#อานเพม",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nFoundations of Robotics บทที่ 7 §7.2–7.3 (Sense–Think–Act, sensor) และ §7.5 (actuator และ servo) — open access (Herath และ St-Onge 2022)\nเอกสาร MuJoCo: mujoco.readthedocs.io (Overview, Python bindings, Computation)\nROBOTIS XL330: e-Manual\nMicroduck: microduck_rl ของ Pollen Robotics",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/index.html#อางอง",
+    "href": "ep03-robot-body-mujoco/index.html#อางอง",
+    "title": "EP03 ร่างกายหุ่นยนต์และ MuJoCo",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nHerath, Damith, และ David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>EP03 ร่างกายหุ่นยนต์และ MuJoCo</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html",
+    "title": "Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา",
+    "section": "",
+    "text": "เตรียมตัว\nEP03 · ร่างกายหุ่นยนต์และ MuJoCo · คลิปก่อนหน้า: ทฤษฎี EP03\nในคลิปทฤษฎี เราเปิดตัวหุ่นจริงดู sensor กับ servo และรู้จัก MjModel กับ MjData บนกระดาษ Lab นี้ลงมือจริง เป้าหมาย: เขียนโลกเล็กๆ (ลูกตุ้ม) ด้วย XML เอง · แยกให้ออกว่าอะไรอยู่ใน MjModel อะไรอยู่ใน MjData · เดินเวลาด้วย mj_step · แล้วอ่านของเดียวกันใน Microduck",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#เตรยมตว",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#เตรยมตว",
+    "title": "Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา",
+    "section": "",
+    "text": "ทุกอย่างรันบน Google Colab ได้ (หรือ Python 3.10+ บนเครื่องเรา) · ไม่ต้องใช้ GPU\nติดตั้ง MuJoCo 3.17.0 · ตรึงเวอร์ชันไว้ทั้ง EP เพราะ MuJoCo เวอร์ชันใหม่อาจคำนวณต่างไปเล็กน้อย ตัวเลขจะได้ตรงกับวิดีโอ · NumPy, Pillow มีใน Colab อยู่แล้ว\nบน Colab ไม่มีหน้าจอ จึงตั้ง MUJOCO_GL=egl ให้ MuJoCo วาดภาพแบบ off-screen\nmodel ของ Microduck มาจาก repo pollen-robotics/microduck_rl ที่ commit bae39f5 (ตรึงไว้ทั้งเทอม) · ไฟล์ MJCF เป็น Apache-2.0 · ไฟล์ 3 มิติ © Pollen Robotics, CC BY-NC-SA 4.0\nLab 2 และ Lab 3 ของ EP นี้ใช้ชุดเดียวกัน\n\n%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#สวนท-1-โลกทเราเขยนเอง-ลกตมหนงอน",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#สวนท-1-โลกทเราเขยนเอง-ลกตมหนงอน",
+    "title": "Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา",
+    "section": "ส่วนที่ 1: โลกที่เราเขียนเอง — ลูกตุ้มหนึ่งอัน",
+    "text": "ส่วนที่ 1: โลกที่เราเขียนเอง — ลูกตุ้มหนึ่งอัน\nMuJoCo อ่านโลกจากไฟล์ MJCF (XML) · &lt;body&gt; = ชิ้นส่วน · &lt;joint&gt; = ข้อต่อที่ให้มันขยับ · &lt;geom&gt; = รูปร่างและมวล · &lt;option timestep&gt; = ระยะห่างระหว่างหน้าของสมุดภาพพลิก\nPENDULUM = \"\"\"\n&lt;mujoco&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom type=\"box\" pos=\"0 0 1\" size=\"0.08 0.04 0.02\" rgba=\"0.3 0.3 0.3 1\"/&gt;\n    &lt;body name=\"pole\" pos=\"0 0 1\"&gt;\n      &lt;joint name=\"hinge\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.5\" size=\"0.015\" mass=\"0.1\"/&gt;\n      &lt;geom type=\"sphere\" pos=\"0 0 -0.5\" size=\"0.06\" mass=\"1\" rgba=\"1 0.5 0 1\"/&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\n# ✏️ TODO 1 (▶ วิดีโอ 2:16): สร้าง MjModel จากข้อความ PENDULUM\n\nmodel = ___\ndata = mujoco.MjData(model)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nPENDULUM = \"\"\"\n&lt;mujoco&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom type=\"box\" pos=\"0 0 1\" size=\"0.08 0.04 0.02\" rgba=\"0.3 0.3 0.3 1\"/&gt;\n    &lt;body name=\"pole\" pos=\"0 0 1\"&gt;\n      &lt;joint name=\"hinge\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.5\" size=\"0.015\" mass=\"0.1\"/&gt;\n      &lt;geom type=\"sphere\" pos=\"0 0 -0.5\" size=\"0.06\" mass=\"1\" rgba=\"1 0.5 0 1\"/&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\nmodel = mujoco.MjModel.from_xml_string(PENDULUM)\ndata = mujoco.MjData(model)\n\n\n\nprint(\"model.opt.timestep:\", model.opt.timestep)\nprint(\"model.nq:\", model.nq, \"| model.body_mass:\", model.body_mass)\nmodel.opt.timestep: 0.005\nmodel.nq: 1 | model.body_mass: [0.  1.1]\nprint(\"data.time:\", data.time, \"| data.qpos:\", data.qpos)\ndata.time: 0.0 | data.qpos: [0.]\n# ✏️ TODO 2 (▶ วิดีโอ 3:23): เดินโลกจำลองไปหนึ่ง step\ndata.qpos[0] = np.radians(60)\n___\nprint(\"data.time:\", data.time, \"| angle (deg):\", np.degrees(data.qpos[0]))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndata.qpos[0] = np.radians(60)\nmujoco.mj_step(model, data)\nprint(\"data.time:\", data.time, \"| angle (deg):\", np.degrees(data.qpos[0]))\n\n\n\ndata.time: 0.005 | angle (deg): 59.975442055269184\n\nsteps = 1\nwhile data.time &lt; 1.0:\n    mujoco.mj_step(model, data)\n    steps += 1\nprint(steps, \"steps | time:\", round(data.time, 3), \"| angle (deg):\", np.degrees(data.qpos[0]).round(1))\n200 steps | time: 1.0 | angle (deg): -30.7",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#หนง-model-หลาย-data",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#หนง-model-หลาย-data",
+    "title": "Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา",
+    "section": "หนึ่ง model หลาย data",
+    "text": "หนึ่ง model หลาย data\nmodel คือกติกากับกระดาน data คือเกมหนึ่งเกม · ใช้ model เดียวกันเล่นได้หลายเกมพร้อมกัน\ndata_a = mujoco.MjData(model)\ndata_b = mujoco.MjData(model)\ndata_a.qpos[0] = np.radians(60)\ndata_b.qpos[0] = np.radians(30)\n\nfor _ in range(200):\n    mujoco.mj_step(model, data_a)\n    mujoco.mj_step(model, data_b)\nprint(\"a:\", np.degrees(data_a.qpos[0]).round(1), \"| b:\", np.degrees(data_b.qpos[0]).round(1))\nprint(\"time a:\", round(data_a.time, 3), \"| time b:\", round(data_b.time, 3))\na: -30.7 | b: -9.5\ntime a: 1.0 | time b: 1.0",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#ดการแกวงดวยตา",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#ดการแกวงดวยตา",
+    "title": "Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา",
+    "section": "ดูการแกว่งด้วยตา",
+    "text": "ดูการแกว่งด้วยตา\nRenderer ถ่ายภาพจาก data · ก่อนถ่ายภาพท่าที่เราตั้งเอง ต้องเรียก mj_forward ให้ MuJoCo คำนวณตำแหน่งของทุกชิ้นจาก qpos ก่อน\nrenderer = mujoco.Renderer(model, height=360, width=360)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.7]\ncam.distance, cam.azimuth, cam.elevation = 1.5, 90, 0\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return renderer.render()\n\ndata = mujoco.MjData(model)\ndata.qpos[0] = np.radians(60)\nmujoco.mj_forward(model, data)\nframes = [snapshot(data)]\n\nwhile data.time &lt; 1.0:\n    mujoco.mj_step(model, data)\n    if round(data.time / model.opt.timestep) % 50 == 0:\n        frames.append(snapshot(data))   # a picture every 0.25 s\nImage.fromarray(np.hstack(frames))\n[8]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#สวนท-2-mjmodel-และ-mjdata-ของ-microduck",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#สวนท-2-mjmodel-และ-mjdata-ของ-microduck",
+    "title": "Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา",
+    "section": "ส่วนที่ 2: MjModel และ MjData ของ Microduck",
+    "text": "ส่วนที่ 2: MjModel และ MjData ของ Microduck\nคู่เดียวกัน แต่โลกใหญ่ขึ้น · เราจะหาของที่เห็นในคลิปทฤษฎี: timestep, servo 14 ตัว, แรงบิดสูงสุด, encoder ↔︎ qpos, มุมเป้าหมาย ↔︎ ctrl, IMU ↔︎ sensordata\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"\n\nduck = mujoco.MjModel.from_xml_path(SCENE)\nduck_data = mujoco.MjData(duck)\nprint(\"timestep in the XML:\", duck.opt.timestep)\ntimestep in the XML: 0.002\n# ✏️ TODO 3 (▶ วิดีโอ 7:25): ตั้ง timestep ของ Microduck เป็น 0.005 แบบที่ microduck_rl ใช้\n___ = 0.005   # what microduck_rl uses (policy every 4 steps = 50 Hz)\nprint(\"timestep now:\", duck.opt.timestep)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nduck.opt.timestep = 0.005   # what microduck_rl uses (policy every 4 steps = 50 Hz)\nprint(\"timestep now:\", duck.opt.timestep)\n\n\n\ntimestep now: 0.005\nprint(\"servos (actuators):\", duck.nu)\nprint([duck.actuator(i).name for i in range(duck.nu)])\nservos (actuators): 14\n['left_hip_yaw', 'left_hip_roll', 'left_hip_pitch', 'left_knee', 'left_ankle', 'neck_pitch', 'head_pitch', 'head_yaw', 'head_roll', 'right_hip_yaw', 'right_hip_roll', 'right_hip_pitch', 'right_knee', 'right_ankle']\nprint(\"torque limit (N·m):\", duck.actuator_forcerange[0])\nprint(\"total mass (kg):\", duck.body_mass.sum().round(3))\ntorque limit (N·m): [-0.96  0.96]\ntotal mass (kg): 0.737\nprint(\"qpos:\", duck_data.qpos.size, \"| ctrl:\", duck_data.ctrl.size, \"| sensordata:\", duck_data.sensordata.size)\nqpos: 21 | ctrl: 14 | sensordata: 19\nmujoco.mj_resetDataKeyframe(duck, duck_data, duck.key(\"STAND\").id)\nmujoco.mj_forward(duck, duck_data)\n# ✏️ TODO 4 (▶ วิดีโอ 9:16): อ่านมุมของข้อเข่าซ้ายด้วยชื่อ joint\nprint(\"encoder  -&gt; qpos :\", ___)\nprint(\"target   -&gt; ctrl :\", duck_data.actuator(\"left_knee\").ctrl)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmujoco.mj_resetDataKeyframe(duck, duck_data, duck.key(\"STAND\").id)\nmujoco.mj_forward(duck, duck_data)\nprint(\"encoder  -&gt; qpos :\", duck_data.joint(\"left_knee\").qpos)\nprint(\"target   -&gt; ctrl :\", duck_data.actuator(\"left_knee\").ctrl)\n\n\n\nencoder  -&gt; qpos : [-0.00494]\ntarget   -&gt; ctrl : [-0.00494]",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#หนงรอบของ-control-loop-4-step",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#หนงรอบของ-control-loop-4-step",
+    "title": "Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา",
+    "section": "หนึ่งรอบของ control loop = 4 step",
+    "text": "หนึ่งรอบของ control loop = 4 step\ntimestep 5 ms · policy คิดทุก 20 ms (50 Hz) → หนึ่งรอบ = mj_step 4 ครั้ง · ดู IMU ระหว่างที่หุ่นตกลงบนพื้น\n# ✏️ TODO 5 (▶ วิดีโอ 10:06): เติมจำนวน step ในหนึ่งรอบ 50 Hz\ndef control_tick():\n    for _ in range(___):                # 4 x 5 ms = 20 ms = one 50 Hz tick\n        mujoco.mj_step(duck, duck_data)\n\nfor tick in range(1, 12):\n    control_tick()\n    acc = duck_data.sensor(\"imu_accel\").data\n    print(f\"tick {tick:2d} | time {duck_data.time:.2f} s | contacts {duck_data.ncon} | accel z {acc[2]:5.1f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef control_tick():\n    for _ in range(4):                # 4 x 5 ms = 20 ms = one 50 Hz tick\n        mujoco.mj_step(duck, duck_data)\n\nfor tick in range(1, 12):\n    control_tick()\n    acc = duck_data.sensor(\"imu_accel\").data\n    print(f\"tick {tick:2d} | time {duck_data.time:.2f} s | contacts {duck_data.ncon} | accel z {acc[2]:5.1f}\")\n\n\n\ntick  1 | time 0.02 s | contacts 0 | accel z  -0.0\ntick  2 | time 0.04 s | contacts 8 | accel z  17.4\ntick  3 | time 0.06 s | contacts 6 | accel z   9.7\ntick  4 | time 0.08 s | contacts 8 | accel z   9.4\ntick  5 | time 0.10 s | contacts 8 | accel z   9.5\ntick  6 | time 0.12 s | contacts 6 | accel z   9.7\ntick  7 | time 0.14 s | contacts 8 | accel z   9.8\ntick  8 | time 0.16 s | contacts 8 | accel z   9.8\ntick  9 | time 0.18 s | contacts 7 | accel z   9.8\ntick 10 | time 0.20 s | contacts 7 | accel z   9.7\ntick 11 | time 0.22 s | contacts 7 | accel z   9.9",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#สรป-งาน",
+    "href": "ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html#สรป-งาน",
+    "title": "Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\nMjModel = สิ่งที่ไม่เปลี่ยนระหว่างรัน (timestep, มวล, servo 14 ตัว ±0.96 N·m) · MjData = สิ่งที่เปลี่ยนทุก step (time, qpos, ctrl, sensordata)\nmj_step เดินไปหนึ่ง timestep · 0.005 s × 200 = 1 วินาที · หนึ่งรอบ 50 Hz = 4 step\nmodel เดียวใช้กับ data หลายชุดได้ · ไฟล์ของ Microduck ใช้ timestep ตั้งต้น 0.002 จน microduck_rl ตั้งเป็น 0.005\n\nลองเอง: เปลี่ยนมุมเริ่มของลูกตุ้มเป็น 90° หรือเปลี่ยน mass ของลูกกลม แล้วดูว่ามุมที่ 1 วินาทีเปลี่ยนไหม\nงานของ Class 3: อธิบายด้วยคำของตัวเองว่า MjModel ต่างจาก MjData อย่างไร พร้อมตัวอย่างจาก Microduck ข้างละ 3 อย่าง\nถัดไป: Lab 2 อ่านมุมข้อต่อแล้ววาดกราฟ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Lab 1 — MuJoCo เบื้องต้น: MjModel, MjData และการเดินเวลา</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html",
+    "title": "Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม",
+    "section": "",
+    "text": "เตรียมตัว\nEP03 · ร่างกายหุ่นยนต์และ MuJoCo · คลิปก่อนหน้า: Lab 1 MuJoCo เบื้องต้น\nใน Lab 1 เราเห็นว่า ctrl คือมุมที่เราขอ ส่วน qpos คือมุมที่เกิดขึ้นจริง Lab นี้เราจะสั่งข้อเข่าให้แกว่ง อ่านมุมจริงทุกรอบ 50 Hz เป็นเวลา 5 วินาที แล้ววาดกราฟเทียบกัน เป้าหมาย: ตั้ง Microduck บนขาตั้ง · บันทึกมุมทุก tick · วาดกราฟมุมข้อต่อ 5 วินาที · วัดว่า servo ตามทันแค่ไหน\nชุดเดียวกับ Lab 1: MuJoCo 3.17.0 · Microduck จาก microduck_rl @ bae39f5 · รันบน Colab ได้ · เพิ่ม matplotlib (มีใน Colab อยู่แล้ว) ไว้วาดกราฟ · เหตุผลที่ตรึงเวอร์ชันอยู่ใน Lab 1",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#เตรยมตว",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#เตรยมตว",
+    "title": "Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#ตง-microduck-บนขาตง",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#ตง-microduck-บนขาตง",
+    "title": "Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม",
+    "section": "ตั้ง Microduck บนขาตั้ง",
+    "text": "ตั้ง Microduck บนขาตั้ง\nใน Lab 1 หุ่นยืนบนพื้นแล้วล้มในไม่ถึงวินาที · ถ้าอยากดูข้อต่อนานๆ ต้องยกหุ่นขึ้นขาตั้งก่อน เหมือนที่ทำกับหุ่นจริงตอนทดสอบ servo เราจะแก้ model ด้วย MjSpec: เอา freejoint ของลำตัวออก (ลำตัวจึงถูกยึดกับโลก) แล้วยกลำตัวขึ้นสูง 25 cm\nspec = mujoco.MjSpec.from_file(SCENE)\nstand = np.array(spec.key(\"STAND\").ctrl)      # the servo targets of the STAND pose\n\nspec.delete(spec.joint(\"trunk_base_freejoint\"))   # trunk no longer floats: it is fixed to the world\nfor key in list(spec.keys):\n    spec.delete(key)                               # saved poses include the freejoint's 7 numbers\nspec.body(\"trunk_base\").pos = [0, 0, 0.25]         # raise the trunk to 25 cm: feet in the air\n\n# ✏️ TODO 1 (▶ วิดีโอ 1:57): สร้าง MjModel จากแบบร่าง spec\n\nduck = ___\nduck.opt.timestep = 0.005                          # as in microduck_rl (Lab 1)\nduck_data = mujoco.MjData(duck)\nduck_data.qpos[:] = stand                          # on the stand, joint i goes with servo i\nduck_data.ctrl[:] = stand\nprint(\"qpos:\", duck.nq, \"| servos:\", duck.nu)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nspec = mujoco.MjSpec.from_file(SCENE)\nstand = np.array(spec.key(\"STAND\").ctrl)      # the servo targets of the STAND pose\n\nspec.delete(spec.joint(\"trunk_base_freejoint\"))   # trunk no longer floats: it is fixed to the world\nfor key in list(spec.keys):\n    spec.delete(key)                               # saved poses include the freejoint's 7 numbers\nspec.body(\"trunk_base\").pos = [0, 0, 0.25]         # raise the trunk to 25 cm: feet in the air\n\nduck = spec.compile()\nduck.opt.timestep = 0.005                          # as in microduck_rl (Lab 1)\nduck_data = mujoco.MjData(duck)\nduck_data.qpos[:] = stand                          # on the stand, joint i goes with servo i\nduck_data.ctrl[:] = stand\nprint(\"qpos:\", duck.nq, \"| servos:\", duck.nu)\n\n\n\nqpos: 14 | servos: 14\nrenderer = mujoco.Renderer(duck, height=360, width=360)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.21]\ncam.distance, cam.azimuth, cam.elevation = 0.6, 120, -5\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return renderer.render()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#ทดลอง-สงเขาซายใหแกวง-30-วนาทละรอบ",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#ทดลอง-สงเขาซายใหแกวง-30-วนาทละรอบ",
+    "title": "Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม",
+    "section": "ทดลอง: สั่งเข่าซ้ายให้แกว่ง ±30° วินาทีละรอบ",
+    "text": "ทดลอง: สั่งเข่าซ้ายให้แกว่ง ±30° วินาทีละรอบ\nมุมเป้าหมาย = มุมของท่า STAND + 30° × sin(2π · 1 Hz · t) · ทุก tick (20 ms) ตั้ง ctrl ใหม่ เดิน 4 step แล้ว บันทึก เวลา มุมเป้าหมาย และ qpos ทั้งแถว · 5 วินาที = 250 tick\nKNEE = duck.actuator(\"left_knee\").id\ntimes, targets, qs, frames = [], [], [], []\n\n# ✏️ TODO 2 (▶ วิดีโอ 3:07): ใส่จำนวน tick ใน 5 วินาที (tick ละ 20 ms)\n\nfor tick in range(___):                            # 250 ticks x 20 ms = 5 s\n    target = stand[KNEE] + np.radians(30) * np.sin(2 * np.pi * 1.0 * duck_data.time)\n    duck_data.ctrl[KNEE] = target\n    for _ in range(4):\n        mujoco.mj_step(duck, duck_data)             # one 50 Hz tick\n    # ✏️ TODO 3 (▶ วิดีโอ 3:27): จด qpos ทั้งแถวแบบ copy\n    times.append(duck_data.time)\n    targets.append(target)\n    qs.append(___)               # copy! qpos keeps changing\n    if tick + 1 in (100, 113, 125, 138):\n        frames.append(snapshot(duck_data))          # 4 pictures across one swing\n\ntimes, targets, qs = np.array(times), np.array(targets), np.array(qs)\nprint(times.shape, targets.shape, qs.shape)\nImage.fromarray(np.hstack(frames))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nKNEE = duck.actuator(\"left_knee\").id\ntimes, targets, qs, frames = [], [], [], []\n\nfor tick in range(250):                            # 250 ticks x 20 ms = 5 s\n    target = stand[KNEE] + np.radians(30) * np.sin(2 * np.pi * 1.0 * duck_data.time)\n    duck_data.ctrl[KNEE] = target\n    for _ in range(4):\n        mujoco.mj_step(duck, duck_data)             # one 50 Hz tick\n    times.append(duck_data.time)\n    targets.append(target)\n    qs.append(duck_data.qpos.copy())               # copy! qpos keeps changing\n    if tick + 1 in (100, 113, 125, 138):\n        frames.append(snapshot(duck_data))          # 4 pictures across one swing\n\ntimes, targets, qs = np.array(times), np.array(targets), np.array(qs)\nprint(times.shape, targets.shape, qs.shape)\nImage.fromarray(np.hstack(frames))\n\n\n\n(250,) (250,) (250, 14)\n\n[4]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#กราฟ-ขอ-vs-ไดจรง",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#กราฟ-ขอ-vs-ไดจรง",
+    "title": "Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม",
+    "section": "กราฟ: ขอ vs ได้จริง",
+    "text": "กราฟ: ขอ vs ได้จริง\nคอลัมน์ของเข่าซ้ายใน qs หาได้จาก duck.joint(\"left_knee\").qposadr[0]\n# ✏️ TODO 4 (▶ วิดีโอ 4:18): ดึงคอลัมน์ของเข่าซ้ายจาก qs ทุกแถว\nknee_col = duck.joint(\"left_knee\").qposadr[0]\nactual = ___\n\nplt.figure(figsize=(9, 3))\nplt.plot(times, np.degrees(targets), \"--\", label=\"target (ctrl)\")\nplt.plot(times, np.degrees(actual), label=\"actual (qpos)\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"left knee (deg)\")\nplt.legend(); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nknee_col = duck.joint(\"left_knee\").qposadr[0]\nactual = qs[:, knee_col]\n\nplt.figure(figsize=(9, 3))\nplt.plot(times, np.degrees(targets), \"--\", label=\"target (ctrl)\")\nplt.plot(times, np.degrees(actual), label=\"actual (qpos)\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"left knee (deg)\")\nplt.legend(); plt.show()\n\n\n\nlater = times &gt; 1.0                                # skip the first second (start-up)\nprint(\"asked  : ±\", np.degrees(np.ptp(targets[later]) / 2).round(1), \"deg\")\nprint(\"reached: ±\", np.degrees(np.ptp(actual[later]) / 2).round(1), \"deg\")\nwin = (times &gt;= 2.0) & (times &lt; 3.0)               # one swing\nlag = times[win][np.argmax(actual[win])] - times[win][np.argmax(targets[win])]\nprint(\"peak comes late by:\", round(lag, 2), \"s\")\nasked  : ± 29.9 deg\nreached: ± 27.4 deg\npeak comes late by: 0.08 s",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#กราฟมมขอตอ-5-วนาทของขาซายทงขา",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#กราฟมมขอตอ-5-วนาทของขาซายทงขา",
+    "title": "Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม",
+    "section": "กราฟมุมข้อต่อ 5 วินาทีของขาซ้ายทั้งขา",
+    "text": "กราฟมุมข้อต่อ 5 วินาทีของขาซ้ายทั้งขา\nLEFT_LEG = [\"left_hip_yaw\", \"left_hip_roll\", \"left_hip_pitch\", \"left_knee\", \"left_ankle\"]\nplt.figure(figsize=(9, 3))\nfor name in LEFT_LEG:\n    plt.plot(times, np.degrees(qs[:, duck.joint(name).qposadr[0]]), label=name)\nplt.xlabel(\"time (s)\"); plt.ylabel(\"angle (deg)\")\nplt.legend(fontsize=8, loc=\"upper left\", bbox_to_anchor=(1, 1))\nplt.tight_layout(); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#ถาสงใหแกวงเรวขนละ",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#ถาสงใหแกวงเรวขนละ",
+    "title": "Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม",
+    "section": "ถ้าสั่งให้แกว่งเร็วขึ้นล่ะ?",
+    "text": "ถ้าสั่งให้แกว่งเร็วขึ้นล่ะ?\nในคลิปทฤษฎี servo มีความเร็วจำกัด · ลองแกว่งที่ 0.5, 1, 2, 3 และ 5 รอบต่อวินาที แล้ววัดว่าได้จริงกี่องศา\ndef swing(freq):\n    data = mujoco.MjData(duck)\n    data.qpos[:] = stand; data.ctrl[:] = stand\n    knee = []\n    for tick in range(250):\n        data.ctrl[KNEE] = stand[KNEE] + np.radians(30) * np.sin(2 * np.pi * freq * data.time)\n        for _ in range(4):\n            mujoco.mj_step(duck, data)\n        if data.time &gt; 1.0:\n            knee.append(data.qpos[knee_col])\n    return np.degrees(np.ptp(knee) / 2)\n\nfor freq in [0.5, 1, 2, 3, 5]:\n    print(f\"{freq:&gt;3} Hz: asked ±30, reached ±{swing(freq):.1f} deg\")\n0.5 Hz: asked ±30, reached ±28.2 deg\n  1 Hz: asked ±30, reached ±27.4 deg\n  2 Hz: asked ±30, reached ±22.6 deg\n  3 Hz: asked ±30, reached ±15.8 deg\n  5 Hz: asked ±30, reached ±6.9 deg",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#สรป-งาน",
+    "href": "ep03-robot-body-mujoco/ep03-lab2-joint-plot.html#สรป-งาน",
+    "title": "Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\nบันทึกทุก tick: เวลา · มุมเป้าหมาย · qpos.copy() → ตาราง 250 × 14 · หาคอลัมน์ด้วย qposadr\nservo ตามเป้าหมายได้ แต่ ช้ากว่า และ แกว่งได้น้อยกว่า ที่ขอ · ยิ่งสั่งเร็ว ยิ่งได้น้อย\nMjSpec แก้ model ก่อน compile ได้ เช่น ตั้งหุ่นบนขาตั้ง\n\nลองเอง: เปลี่ยนจาก ±30° เป็น ±60° ที่ 1 Hz · servo ยังตามได้ ±27° แบบเดิมไหม หรือชนแรงบิด 0.96 N·m\nงานของ Class 3: วาดกราฟมุมข้อต่อ 5 วินาทีของ ขาขวา ขณะสั่งเข่าขวาให้แกว่ง แล้วเขียนสองบรรทัดว่า servo ตามทันแค่ไหน\nถัดไป: Lab 3 ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Lab 2 — อ่านมุมข้อต่อแล้ววาดกราฟ: servo ตามคำสั่งทันไหม</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html",
+    "title": "Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น",
+    "section": "",
+    "text": "เตรียมตัว\nEP03 · ร่างกายหุ่นยนต์และ MuJoCo · คลิปก่อนหน้า: Lab 2 อ่านมุมข้อต่อแล้ววาดกราฟ\nในคลิปทฤษฎี เราเปรียบ simulator กับสมุดภาพพลิก และถามว่าหน้าห่างกันได้แค่ไหนก่อนที่ภาพจะพัง Lab นี้หาคำตอบจริง เป้าหมาย: สั่งเข่าของ Microduck บนขาตั้งด้วย timestep หลายขนาด · หา timestep ที่ simulation พัง · ชั่งความแม่นกับเวลาคำนวณ\nชุดเดียวกับ Lab 1 และ Lab 2 · cell ถัดไปสร้าง Microduck บนขาตั้งแบบเดียวกับ Lab 2 (เขียนไว้ให้แล้ว)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#เตรยมตว",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#เตรยมตว",
+    "title": "Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys, time\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nprint(mujoco.__version__)\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nSCENE = \"microduck_rl/src/mjlab_microduck/robot/microduck/scene.xml\"\n\nspec = mujoco.MjSpec.from_file(SCENE)\nstand = np.array(spec.key(\"STAND\").ctrl)\nspec.delete(spec.joint(\"trunk_base_freejoint\"))    # on a stand (Lab 2)\nfor key in list(spec.keys):\n    spec.delete(key)\nspec.body(\"trunk_base\").pos = [0, 0, 0.25]\nduck = spec.compile()\nKNEE = duck.actuator(\"left_knee\").id                # on the stand, joint i goes with servo i",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#ทดลอง-สงเขา-30-ทเดยว-แลวดวามนไปถงอยางไร",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#ทดลอง-สงเขา-30-ทเดยว-แลวดวามนไปถงอยางไร",
+    "title": "Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น",
+    "section": "ทดลอง: สั่งเข่า +30° ทีเดียว แล้วดูว่ามันไปถึงอย่างไร",
+    "text": "ทดลอง: สั่งเข่า +30° ทีเดียว แล้วดูว่ามันไปถึงอย่างไร\nเริ่มจากท่า STAND แล้วเปลี่ยนเป้าหมายของเข่าซ้าย ทันที +30° (step command) · เดินไป 2 วินาที · เปลี่ยนแค่ timestep อย่างเดียว\n# ✏️ TODO 1 (▶ วิดีโอ 1:12): ตั้ง timestep ของ model เป็น dt\ndef step_response(dt, seconds=2.0):\n    ___ = dt\n    data = mujoco.MjData(duck)\n    data.qpos[:] = stand; data.ctrl[:] = stand\n    data.ctrl[KNEE] += np.radians(30)              # the step command\n    times, knee = [], []\n    while data.time &lt; seconds - 1e-9:\n        mujoco.mj_step(duck, data)\n        times.append(data.time)\n        knee.append(np.degrees(data.qpos[KNEE]))\n    return np.array(times), np.array(knee)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef step_response(dt, seconds=2.0):\n    duck.opt.timestep = dt\n    data = mujoco.MjData(duck)\n    data.qpos[:] = stand; data.ctrl[:] = stand\n    data.ctrl[KNEE] += np.radians(30)              # the step command\n    times, knee = [], []\n    while data.time &lt; seconds - 1e-9:\n        mujoco.mj_step(duck, data)\n        times.append(data.time)\n        knee.append(np.degrees(data.qpos[KNEE]))\n    return np.array(times), np.array(knee)\n\n\n\nplt.figure(figsize=(9, 3))\nfor dt in [0.005, 0.1, 0.2]:\n    t, k = step_response(dt)\n    plt.plot(t, k, \".-\", label=f\"dt = {dt} s (peak {k.max():.1f}°)\")\nplt.axhline(np.degrees(stand[KNEE]) + 30, color=\"gray\", ls=\"--\", label=\"target\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"left knee (deg)\")\nplt.legend(); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#หาจดทพง",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#หาจดทพง",
+    "title": "Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น",
+    "section": "หาจุดที่พัง",
+    "text": "หาจุดที่พัง\nค่อยๆ เพิ่ม dt ทีละ 0.01 s จาก 0.20 ถึง 0.30 · เดิน 4 วินาที · ถือว่า พัง เมื่อเข่าหมุนเกิน ±90° ซึ่งเป็นขอบเขตของข้อเข่าใน model\n# ✏️ TODO 2 (▶ วิดีโอ 2:58): เขียนเงื่อนไขว่าพังเมื่อมุมไกลสุดเกิน 90°\nfor dt in np.round(np.arange(0.20, 0.305, 0.01), 2):\n    t, k = step_response(dt, seconds=4.0)\n    peak = np.abs(k).max()\n    verdict = \"BROKEN\" if ___ else \"ok\"\n    print(f\"dt {dt:.2f} s | peak {peak:6.1f}° | end {k[-1]:6.1f}° | {verdict}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nfor dt in np.round(np.arange(0.20, 0.305, 0.01), 2):\n    t, k = step_response(dt, seconds=4.0)\n    peak = np.abs(k).max()\n    verdict = \"BROKEN\" if peak &gt; 90 else \"ok\"\n    print(f\"dt {dt:.2f} s | peak {peak:6.1f}° | end {k[-1]:6.1f}° | {verdict}\")\n\n\n\ndt 0.20 s | peak   49.6° | end   27.9° | ok\ndt 0.21 s | peak   52.5° | end   27.9° | ok\ndt 0.22 s | peak   55.4° | end   27.8° | ok\ndt 0.23 s | peak   58.3° | end   28.1° | ok\ndt 0.24 s | peak   61.2° | end   27.9° | ok\ndt 0.25 s | peak   91.7° | end  -36.2° | BROKEN\ndt 0.26 s | peak  301.0° | end   91.0° | BROKEN\ndt 0.27 s | peak  307.3° | end   80.8° | BROKEN\ndt 0.28 s | peak  243.9° | end   56.8° | BROKEN\ndt 0.29 s | peak  293.0° | end  293.0° | BROKEN\ndt 0.30 s | peak  457.1° | end  143.3° | BROKEN\nplt.figure(figsize=(9, 3))\nfor dt in [0.24, 0.25]:\n    t, k = step_response(dt, seconds=4.0)\n    plt.plot(t, k, \".-\", label=f\"dt = {dt} s\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"left knee (deg)\")\nplt.legend(); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#แลวทำไมไมใช-timestep-ใหญๆ-ไปเลย",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#แลวทำไมไมใช-timestep-ใหญๆ-ไปเลย",
+    "title": "Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น",
+    "section": "แล้วทำไมไม่ใช้ timestep ใหญ่ๆ ไปเลย?",
+    "text": "แล้วทำไมไม่ใช้ timestep ใหญ่ๆ ไปเลย?\n0.24 s ยังไม่พัง แต่ ไม่พัง ≠ ถูก · เทียบแต่ละ dt กับคำตอบอ้างอิงที่ละเอียดมาก (dt = 0.0005) แล้วจับเวลาคำนวณด้วย\nt_ref, k_ref = step_response(0.0005)               # very fine: our reference answer\n\nfor dt in [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2]:\n    start = time.perf_counter()\n    t, k = step_response(dt)\n    ms = (time.perf_counter() - start) * 1000 / 2      # per simulated second\n    # ✏️ TODO 3 (▶ วิดีโอ 5:02): อ่านคำตอบอ้างอิงที่เวลา t ด้วย np.interp\n    error = np.abs(k - ___).max()\n    print(f\"dt {dt:&lt;5} | {1/dt:6.0f} pages/s | {ms:5.1f} ms per sim-second | max error {error:5.2f}°\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nt_ref, k_ref = step_response(0.0005)               # very fine: our reference answer\n\nfor dt in [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2]:\n    start = time.perf_counter()\n    t, k = step_response(dt)\n    ms = (time.perf_counter() - start) * 1000 / 2      # per simulated second\n    error = np.abs(k - np.interp(t, t_ref, k_ref)).max()\n    print(f\"dt {dt:&lt;5} | {1/dt:6.0f} pages/s | {ms:5.1f} ms per sim-second | max error {error:5.2f}°\")\n\n\n\ndt 0.001 |   1000 pages/s |   8.9 ms per sim-second | max error  0.03°\ndt 0.002 |    500 pages/s |   4.5 ms per sim-second | max error  0.07°\ndt 0.005 |    200 pages/s |   1.8 ms per sim-second | max error  0.22°\ndt 0.01  |    100 pages/s |   0.9 ms per sim-second | max error  0.45°\ndt 0.02  |     50 pages/s |   0.6 ms per sim-second | max error  0.90°\ndt 0.05  |     20 pages/s |   0.3 ms per sim-second | max error  2.71°\ndt 0.1   |     10 pages/s |   0.2 ms per sim-second | max error  6.52°\ndt 0.2   |      5 pages/s |   0.2 ms per sim-second | max error 23.64°",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#สรป-งาน",
+    "href": "ep03-robot-body-mujoco/ep03-lab3-timestep.html#สรป-งาน",
+    "title": "Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\ntimestep ใหญ่ขึ้น → ข้อต่อพุ่งเลยเป้าหมายมากขึ้น · การทดลองนี้พังที่ ราว 0.25 s: เข่าหมุนเกิน ±90°\nไม่พัง ≠ ถูก: ความคลาดเคลื่อนโตตาม timestep · ที่ 0.005 s คลาดแค่ ~0.2° (น้อยกว่า backlash ±1°)\ntimestep ลดครึ่ง → เวลาคำนวณเกือบเท่าตัว · การเลือก timestep คือการชั่งความแม่นกับเวลา\n\nลองเอง: ใช้เป้าหมาย +60° แทน +30° · จุดพังเลื่อนไปไหม\nงานของ Class 3: รายงานสั้นๆ: timestep ที่ simulation พังในการทดลองนี้ · กราฟ 0.24 กับ 0.25 · และเหตุผลหนึ่งย่อหน้าว่าทำไมไม่ใช้ timestep ใหญ่ที่สุดที่ยังไม่พัง\nถัดไป: สรุป EP03",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น</span>"
     ]
   }
 ]
