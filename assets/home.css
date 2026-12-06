@@ -130,3 +130,9 @@ pre.lab-output code { white-space: inherit; color: inherit; }
 body.quarto-dark { --mermaid-label-fg-color: #e8edf2; --mermaid-node-bg-color: rgba(90, 162, 240, .16);
   --mermaid-node-fg-color: #8fb6e0; --mermaid-edge-color: #9aa6b2; --mermaid-fg-color: #e8edf2; }
 body.quarto-dark svg[id^="mermaid"] .labelBkg { background-color: #222 !important; }  /* mermaid paints it light grey inline */
+
+/* ▶ on each live EP: links to that EP's theory video on YouTube (YouTube red, white triangle) */
+.course-home .ep a.ep-video { display: inline-flex; align-items: center; justify-content: center; width: 1.75rem; height: 1.2rem;
+  margin-left: .35rem; border-radius: 6px; background: #ff0033; color: #fff; font-size: .62rem; font-weight: 400;
+  text-decoration: none; vertical-align: .08em; line-height: 1; }
+.course-home .ep a.ep-video:hover { background: #cc0029; color: #fff; }
