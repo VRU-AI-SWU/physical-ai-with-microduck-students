@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP03: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP04: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF coming soon kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control coming soon feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control coming soon feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -1102,6 +1102,446 @@
     "crumbs": [
       "Season 1 · The Body (EP01–EP05)",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — What happens when the timestep grows?</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html",
+    "href": "ep04-build-robot-mjcf/index.html",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP you will be able to",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#learning-objectives",
+    "href": "ep04-build-robot-mjcf/index.html#learning-objectives",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "",
+    "text": "explain a robot as a kinematic tree of bodies, and draw the tree of a two-joint leg\nwrite that tree in MJCF as nested &lt;body&gt; tags under &lt;worldbody&gt;\nchoose the right kind of joint (hinge, slide, ball, free) and say what Microduck’s joints are\nsay what a geom does besides being drawn: detect touching and work out the mass\ndrive a joint with a position actuator, and explain what a contact is and why the foot sinks in a little\nname the values a simulator has to guess (mass, inertia, friction), and show what changes when they are wrong\nbuild the same model in Python with MjSpec",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#how-does-the-simulator-know-the-robot",
+    "href": "ep04-build-robot-mjcf/index.html#how-does-the-simulator-know-the-robot",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "How does the simulator know the robot?",
+    "text": "How does the simulator know the robot?\nIn EP03 we opened Microduck in MuJoCo, read its joint angles and made it move. One question was left open: how does the simulator know what the robot looks like, how long its legs are, how heavy it is, and which way each joint turns? Someone wrote it all down in a file. That file is called MJCF, MuJoCo’s XML format. This EP looks at what goes into it, and in the labs we write a robot of our own from the very first line.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#the-kinematic-tree-a-robot-is-a-tree-of-bodies",
+    "href": "ep04-build-robot-mjcf/index.html#the-kinematic-tree-a-robot-is-a-tree-of-bodies",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "The kinematic tree: a robot is a tree of bodies",
+    "text": "The kinematic tree: a robot is a tree of bodies\nHold up your arm: upper arm, forearm, hand. Turn at the shoulder and everything below goes along; bend only the elbow and the upper arm stays still. A simulator sees a robot the same way. Each rigid piece is a body; bodies are linked as parent and child, and a child always moves with its parent. Drawn out, it is an upside-down tree, the kinematic tree.\n\n\n\n\n\n\nflowchart TB\n  W[\"world (floor)\"] --&gt; P[\"pelvis&lt;br/&gt;joint: slide (rail)\"]\n  P --&gt; T[\"thigh&lt;br/&gt;joint: hinge (hip)\"]\n  T --&gt; S[\"shin + foot&lt;br/&gt;joint: hinge (knee)\"]\n\n\n The two-joint leg of Lab 1 as a tree: each body hangs from its parent, and the joint says how it may move \n\n\n\nMicroduck’s root is its trunk, which branches into three: the left leg, the head and the right leg.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#mjcf-the-tree-written-as-nested-tags",
+    "href": "ep04-build-robot-mjcf/index.html#mjcf-the-tree-written-as-nested-tags",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "MJCF: the tree written as nested tags",
+    "text": "MJCF: the tree written as nested tags\nAt the heart of MJCF is the &lt;body&gt; tag. We write the tree by putting one body inside another, like nesting dolls: the one inside is the child, the one outside is the parent. The root has a special name, &lt;worldbody&gt;: the world itself, which never moves, so that is where the floor goes.\n&lt;worldbody&gt;\n  &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\"/&gt;\n  &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n    &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n    &lt;body name=\"thigh\"&gt;\n      &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n        &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/body&gt;\n&lt;/worldbody&gt;\nThe indentation steps down one level at a time, exactly like the levels of the tree. But bodies alone are only a skeleton: no shape, no way to turn, nothing to drive them. Three more things are needed.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#joint-which-way-can-a-body-move",
+    "href": "ep04-build-robot-mjcf/index.html#joint-which-way-can-a-body-move",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Joint: which way can a body move?",
+    "text": "Joint: which way can a body move?\nWith no joint, a child body is stuck fast to its parent. A joint, written inside the child body, unlocks the motion. MuJoCo has four main kinds:\n\n\n\nTable 11.1: MuJoCo’s four main joints\n\n\n\n\n\nJoint\nLike\nMoves\n\n\n\n\nhinge\na door hinge\nturns about one axis (our knee)\n\n\nslide\na drawer\nmoves along one line (Lab 1’s rail)\n\n\nball\nyour shoulder\nturns any way\n\n\nfree\na paper plane\nflies, falls and spins any way\n\n\n\n\n\n\nMicroduck has 14 hinges, matching the 14 servos counted in EP03, plus 1 free joint at the trunk, because the whole duck must be able to fall over and walk around. It isn’t nailed to the floor.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#geom-a-shape-that-does-more-than-get-drawn",
+    "href": "ep04-build-robot-mjcf/index.html#geom-a-shape-that-does-more-than-get-drawn",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Geom: a shape that does more than get drawn",
+    "text": "Geom: a shape that does more than get drawn\nA geom is a shape attached to a body: a box, a sphere, or a capsule (a pill with rounded ends). It has three jobs:\n\nDrawn, so we can see it\nDetects touching: without a geom, the foot sinks straight through the floor, because the simulator has no idea where the edge of the foot is\nWorks out the mass: if we give no mass, MuJoCo multiplies the geom’s volume by a density, by default the density of water\n\nMicroduck has 82 geoms. Some are meshes, like the shell that is there for us to look at; the ones used for collisions tend to be simpler shapes, because touching has to be checked again at every timestep.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#actuator-the-muscle-on-a-joint",
+    "href": "ep04-build-robot-mjcf/index.html#actuator-the-muscle-on-a-joint",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Actuator: the muscle on a joint",
+    "text": "Actuator: the muscle on a joint\nA joint lets something move, but nothing makes it move yet: a knee with no muscles just dangles. The muscle is an actuator, written in its own &lt;actuator&gt; section outside the tree, naming the joint it drives. We use a position actuator: put a target angle in ctrl, and it pushes the joint toward that angle, like the servo in EP03.\n&lt;actuator&gt;\n  &lt;position name=\"knee\" joint=\"knee\" kp=\"20\"/&gt;\n&lt;/actuator&gt;\nMicroduck has 14 actuators, one per hinge. The free joint has none: no motor can carry the trunk around directly; it only gets anywhere when the legs push against the floor. How kp works is EP05’s topic.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#contact-when-two-geoms-touch",
+    "href": "ep04-build-robot-mjcf/index.html#contact-when-two-geoms-touch",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Contact: when two geoms touch",
+    "text": "Contact: when two geoms touch\nAt every timestep MuJoCo checks whether any pair of geoms is touching. If one is, that is a contact: MuJoCo finds the point and pushes the two pieces apart. That push lets a foot stand on the floor, and it is the only force that carries Microduck forward when it walks.\n\nMuJoCo’s contacts are slightly soft, like standing on a mattress: the foot sinks in a little and is pushed back. Sinking a fraction of a millimetre is normal, and very different from falling through the floor.\nA parent and child don’t collide by default, so the thigh and shin, which touch at the knee, don’t knock each other apart.\nWe choose which geoms can touch things and which are only drawn. Microduck comes in two versions: one with 70 colliding geoms, one cut down to 11 that keeps the soles of the feet. The second is much faster, and it’s the one scene.xml loads.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#mass-and-inertia",
+    "href": "ep04-build-robot-mjcf/index.html#mass-and-inertia",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Mass and inertia",
+    "text": "Mass and inertia\nSome values a simulator needs are hard to measure on a real robot. Mass is how heavy something is; inertia is how hard it is to turn. Pull a spinning skater’s arms in and the spin speeds up: the same mass, gathered closer to the axis, has less inertia.\nIn Microduck every body has its mass and inertia written in the file: the trunk is 0.199 kg, the whole duck adds up to 0.737 kg. These numbers come from the CAD design. A real robot has screws, cables and glue the design doesn’t fully include, and how would you measure the inertia of a shin piece already built into a leg?",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#friction-and-the-values-we-guess",
+    "href": "ep04-build-robot-mjcf/index.html#friction-and-the-values-we-guess",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Friction, and the values we guess",
+    "text": "Friction, and the values we guess\nOn a carpet your foot grips: push the floor back and you go forward. On wet tiles the same push makes the foot slide. If a robot’s friction is too low, every joint can move correctly and the body still goes nowhere.\nWhat is the friction between Microduck’s soles and a classroom floor? Nobody knows for sure. Microduck’s file uses 1.0, MuJoCo’s default. So the team that trains its walk picks friction at random between 0.7 and 1.3 and lets the mass be off by up to 5%, so the walk works whatever the true values are. We come back to this in EP12.\nIn short: mass, inertia and friction are values the simulator has to guess. Guess wrong, and the robot in the simulator and the real robot won’t walk the same way.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#what-the-labs-showed",
+    "href": "ep04-build-robot-mjcf/index.html#what-the-labs-showed",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — Write a two-joint leg on the floor in MJCF: the tree we drew comes back exactly from model.body_parentid. MuJoCo works out the thigh’s mass, 0.285 kg, from the capsule’s size × the density of water, though we never wrote it. Dropped from 5 cm, the foot sinks 4.76 mm at the impact and rests at 0.49 mm (soft contact). With every geom’s collisions turned off, the leg falls 16 m through the floor in 2 seconds. Asked hip −30° and knee 60°, the leg ends at −34.1° and 61.4°, because its own weight presses it down.\n\n\nLab 2 — Change mass and friction and watch what happens: asked knee 60° every time, as the pelvis goes 1 → 2 → 4 → 8 kg the knee reaches 61.4°, 62.0°, 65.8°, 74.9°, and the foot sinks 0.49 → 1.59 mm. On a 15° slope, friction 1.0 slides 1.8 cm, 0.3 slides 2.3 cm and stops, and 0.1 slides 254.9 cm in 2 seconds, faster and faster. A contact uses the larger friction of its two geoms.\n\n\nLab 3 — Read Microduck’s model in microduck_rl: 16 bodies, 15 joints (1 free + 14 hinges), 14 actuators (±0.96 N·m), 82 geoms. Each leg has 5 joints (hip_yaw, hip_roll, hip_pitch, knee, ankle), plus 4 in the head. Every body has an &lt;inertial&gt; tag from the CAD design (onshape-to-robot): trunk 0.199 kg, whole robot 0.737 kg. Colliding geoms, floor included: scene.xml 12 of 82, scene_allcollisions.xml 71 of 141; sole friction 1.0.\n\n\nLab 4 — Build the same leg with MjSpec in Python: every tag has a matching call (add_body, add_joint, add_geom, set_to_position, then spec.compile()). The same leg: 4 bodies, 3 joints, 2 actuators, 5 geoms, the same masses, and the foot sinks 4.76 → 0.49 mm, as in Lab 1. A loop builds four legs with 1, 2, 4 and 8 kg pelvises in one world: knees at 61.4°, 62.0°, 65.2°, 74.7°.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#lab",
+    "href": "ep04-build-robot-mjcf/index.html#lab",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 11.2: EP04 notebooks (each lab has its own setup section and pins MuJoCo 3.17.0; Lab 3 pins the Microduck model at commit bae39f5)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Write a two-joint leg on the floor in MJCF\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Change mass and friction and watch what happens\nanswers + outputs\nColab\nColab\n\n\nLab 3 — Read Microduck’s model in microduck_rl\nanswers + outputs\nColab\nColab\n\n\nLab 4 — Build the same leg with MjSpec in Python\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nAll results above come from real runs. The Microduck model is from microduck_rl by Pollen Robotics (MJCF Apache-2.0; 3D meshes CC BY-NC-SA 4.0).\nClass 4 checkpoints: draw the tree of a two-joint leg (theory · Lab 1); what a geom does besides being drawn (theory · Lab 1); one value that’s hard to measure on a real robot (theory · Lab 2); and how many joints each Microduck leg has, and their names (Lab 3).\nAssignment: extend Lab 1’s model to a body with two legs, and make it stand when released from its starting pose. Lab 4’s add_leg loop helps.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#review-questions",
+    "href": "ep04-build-robot-mjcf/index.html#review-questions",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Review questions",
+    "text": "Review questions\n\nIn a kinematic tree, what happens to the shin when the thigh turns at the hip? And to the thigh when only the knee bends?\nIn MJCF, how do we say that one body is the child of another?\nWhich kind of joint would you use for a drawer, a door and a paper plane? Why does Microduck have one free joint?\nGive the three jobs of a geom. What happens to a foot with no colliding geom?\nWhy does Microduck’s free joint have no actuator?\nIn Lab 1 the foot sank 0.49 mm into the floor. Is that a bug? Why or why not?\nWhy does the team training Microduck pick friction at random between 0.7 and 1.3 instead of using one value?",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#further-reading",
+    "href": "ep04-build-robot-mjcf/index.html#further-reading",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "Further reading",
+    "text": "Further reading\n\nMuJoCo documentation: Modeling, XML Reference, MjSpec\nFoundations of Robotics Ch. 10, Kinematics of Serial Manipulators (optional, open access) (Herath and St-Onge 2022)\nMicroduck: microduck_rl by Pollen Robotics",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#references",
+    "href": "ep04-build-robot-mjcf/index.html#references",
+    "title": "EP04 Building a Robot with MJCF",
+    "section": "References",
+    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 Building a Robot with MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html",
+    "title": "Lab 1 — Write a two-joint leg on the floor in MJCF",
+    "section": "",
+    "text": "Setup\nEP04 · Building a Robot with MJCF · Previous video: EP04 theory\nIn the theory video we saw that a simulator knows a robot from its MJCF file: a tree of bodies, joints, geoms, actuators and contacts. In this lab we write a robot ourselves, from the very first line: one leg whose hip slides up and down on a rail, with hinges at the hip and the knee. Then we let it drop onto the floor. Checkpoint: the model loads, and the foot stops at the floor without going through it",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — Write a two-joint leg on the floor in MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#setup",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#setup",
+    "title": "Lab 1 — Write a two-joint leg on the floor in MJCF",
+    "section": "",
+    "text": "Everything runs on Google Colab (or Python 3.10+ on your own computer) · no GPU needed\nInstall MuJoCo 3.17.0, the same as EP03 · pinned for the whole EP, because a newer MuJoCo may compute slightly differently, so the numbers match the video · NumPy, Pillow and matplotlib are already on Colab\nColab has no screen, so we set MUJOCO_GL=egl to let MuJoCo render off-screen\nLabs 2–4 of this EP use the same setup · Lab 3 also fetches Microduck’s model from microduck_rl\n\n%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — Write a two-joint leg on the floor in MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#part-1-write-the-leg-as-a-tree",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#part-1-write-the-leg-as-a-tree",
+    "title": "Lab 1 — Write a two-joint leg on the floor in MJCF",
+    "section": "Part 1: write the leg as a tree",
+    "text": "Part 1: write the leg as a tree\nworld (floor)\n└── pelvis   ← slide \"rail\" (up/down)\n    └── thigh   ← hinge \"hip\"\n        └── shin   ← hinge \"knee\" · foot at the end\nEach segment is 20 cm long (about 5 times Microduck’s leg, so it’s easy to see) · every body written inside another is its child\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    # ✏️ TODO 1 (▶ video 2:17): Let the pelvis move up and down: a slide joint along z\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"___\" axis=\"___\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        # ✏️ TODO 2 (▶ video 2:51): Add the knee joint: a hinge about the y axis\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"___\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  # ✏️ TODO 3 (▶ video 3:15): Add a position actuator that drives the knee joint\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"20\"/&gt;\n    &lt;position name=\"knee\" joint=\"___\" kp=\"20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"20\"/&gt;\n    &lt;position name=\"knee\" joint=\"knee\" kp=\"20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\n\n\nmodel = mujoco.MjModel.from_xml_string(LEG)\ndata = mujoco.MjData(model)\nprint(\"bodies:\", model.nbody, \"| joints:\", model.njnt, \"| nq:\", model.nq,\n      \"| actuators:\", model.nu, \"| geoms:\", model.ngeom)\nbodies: 4 | joints: 3 | nq: 3 | actuators: 2 | geoms: 5\n# ✏️ TODO 4 (▶ video 4:13): Find the parent body's number\nfor b in range(model.nbody):\n    parent = ___\n    print(f\"{model.body(b).name:7s} &lt;- parent: {model.body(parent).name}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfor b in range(model.nbody):\n    parent = model.body_parentid[b]\n    print(f\"{model.body(b).name:7s} &lt;- parent: {model.body(parent).name}\")\n\n\n\nworld   &lt;- parent: world\npelvis  &lt;- parent: world\nthigh   &lt;- parent: pelvis\nshin    &lt;- parent: thigh\nfor b in range(1, model.nbody):\n    print(f\"{model.body(b).name:7s} mass {model.body_mass[b]:.3f} kg\")\npelvis  mass 1.000 kg\nthigh   mass 0.285 kg\nshin    mass 0.398 kg",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — Write a two-joint leg on the floor in MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#part-2-drop-the-leg-onto-the-floor",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#part-2-drop-the-leg-onto-the-floor",
+    "title": "Lab 1 — Write a two-joint leg on the floor in MJCF",
+    "section": "Part 2: drop the leg onto the floor",
+    "text": "Part 2: drop the leg onto the floor\nAt the start the foot hangs 5 cm above the floor · run for 2 seconds, recording the height of the bottom of the foot (the ball’s centre minus its radius) and the number of contacts at every step\nrenderer = mujoco.Renderer(model, height=360, width=320)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return renderer.render()\n\nmujoco.mj_forward(model, data)\nImage.fromarray(snapshot(data))\n[6]:\n\nfoot = model.geom(\"foot\").id\nradius = model.geom_size[foot][0]\ntimes, foot_z, contacts, frames = [], [], [], []\n\n# ✏️ TODO 5 (▶ video 6:08): The height of the bottom of the foot = the foot centre's z minus the radius\n\nwhile data.time &lt; 2.0:\n    mujoco.mj_step(model, data)\n    times.append(data.time)\n    foot_z.append(___)\n    contacts.append(data.ncon)\n    if len(times) in (1, 15, 24, 400):\n        frames.append(snapshot(data))\n\nImage.fromarray(np.hstack(frames))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfoot = model.geom(\"foot\").id\nradius = model.geom_size[foot][0]\ntimes, foot_z, contacts, frames = [], [], [], []\n\nwhile data.time &lt; 2.0:\n    mujoco.mj_step(model, data)\n    times.append(data.time)\n    foot_z.append(data.geom_xpos[foot][2] - radius)\n    contacts.append(data.ncon)\n    if len(times) in (1, 15, 24, 400):\n        frames.append(snapshot(data))\n\nImage.fromarray(np.hstack(frames))\n\n\n\n[7]:\n\nfoot_mm = np.array(foot_z) * 1000\nplt.figure(figsize=(9, 3))\nplt.plot(times, foot_mm)\nplt.axhline(0, color=\"gray\", ls=\"--\", label=\"floor\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"bottom of foot (mm)\")\nplt.legend(); plt.show()\n\nprint(\"lowest:\", foot_mm.min().round(2), \"mm | at the end:\", foot_mm[-1].round(2), \"mm\")\nprint(\"contacts at the end:\", contacts[-1])\nlowest: -4.76 mm | at the end: -0.49 mm\ncontacts at the end: 1",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — Write a two-joint leg on the floor in MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#part-3-what-if-the-geoms-dont-collide-with-anything",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#part-3-what-if-the-geoms-dont-collide-with-anything",
+    "title": "Lab 1 — Write a two-joint leg on the floor in MJCF",
+    "section": "Part 3: what if the geoms don’t collide with anything?",
+    "text": "Part 3: what if the geoms don’t collide with anything?\nA geom’s contype and conaffinity say which geoms it can collide with · set both to 0 = drawn, but collides with nothing\n# ✏️ TODO 6 (▶ video 7:58): Make every leg geom (all but the floor) collide with nothing\nghost = mujoco.MjModel.from_xml_string(LEG)\nghost.geom_contype[1:] = ___\nghost.geom_conaffinity[1:] = ___\nghost_data = mujoco.MjData(ghost)\n\nwhile ghost_data.time &lt; 2.0:\n    mujoco.mj_step(ghost, ghost_data)\nprint(\"foot bottom:\", round((ghost_data.geom_xpos[foot][2] - radius) * 100, 1), \"cm | contacts:\", ghost_data.ncon)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nghost = mujoco.MjModel.from_xml_string(LEG)\nghost.geom_contype[1:] = 0\nghost.geom_conaffinity[1:] = 0\nghost_data = mujoco.MjData(ghost)\n\nwhile ghost_data.time &lt; 2.0:\n    mujoco.mj_step(ghost, ghost_data)\nprint(\"foot bottom:\", round((ghost_data.geom_xpos[foot][2] - radius) * 100, 1), \"cm | contacts:\", ghost_data.ncon)\n\n\n\nfoot bottom: -1622.6 cm | contacts: 0",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — Write a two-joint leg on the floor in MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#part-4-bend-the-knee-with-the-actuators",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#part-4-bend-the-knee-with-the-actuators",
+    "title": "Lab 1 — Write a two-joint leg on the floor in MJCF",
+    "section": "Part 4: bend the knee with the actuators",
+    "text": "Part 4: bend the knee with the actuators\nFor a position actuator, data.ctrl is the target angle (radians) · ctrl[0] = hip, ctrl[1] = knee (in the order written in the actuator section)\ndata.ctrl[:] = np.radians([-30, 60])\nstart = data.time\nwhile data.time &lt; start + 3.0:\n    mujoco.mj_step(model, data)\n\nprint(\"asked   : hip -30.0 | knee 60.0\")\nprint(\"reached : hip\", np.degrees(data.qpos[1]).round(1), \"| knee\", np.degrees(data.qpos[2]).round(1))\nprint(\"pelvis height:\", round(data.xpos[model.body(\"pelvis\").id][2] * 100, 1), \"cm\")\nImage.fromarray(snapshot(data))\nasked   : hip -30.0 | knee 60.0\nreached : hip -34.1 | knee 61.4\npelvis height: 37.3 cm\n\n[11]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — Write a two-joint leg on the floor in MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#summary-assignment",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#summary-assignment",
+    "title": "Lab 1 — Write a two-joint leg on the floor in MJCF",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nMJCF = a tree of nested &lt;body&gt; tags · &lt;joint&gt; unlocks motion · &lt;geom&gt; draws, collides and gives mass · &lt;actuator&gt; sits outside the tree\nThe thigh’s 0.285 kg comes from the capsule × the density of water · at the impact the foot sank 4.76 mm, then settled at 0.49 mm (soft contact) · no colliding geoms = falls 16 m through the floor\nAsked hip −30° / knee 60°, got −34.1° / 61.4°, because the weight presses the leg down (EP05)\n\nTry it: raise the pelvis higher (e.g. pos=\"0 0 0.8\") and see how far the bottom of the foot sinks at its lowest\nClass 4 assignment: extend the model to have a body and two legs, and make it stand when released from its starting pose (Lab 4 shows how to build repeated legs in a loop, which helps)\nNext: Lab 2, change the mass and friction and watch what happens",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — Write a two-joint leg on the floor in MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html",
+    "title": "Lab 2 — Change mass and friction and watch what happens",
+    "section": "",
+    "text": "Setup\nEP04 · Building a Robot with MJCF · Previous video: Lab 1, a two-joint leg in MJCF\nIn the theory video, mass, inertia and friction were the values a simulator has to guess · this lab takes the leg from Lab 1 and changes two of them so we can see the effect\nThe same as Lab 1: MuJoCo 3.17.0 · runs on Colab · why the version is pinned is in Lab 1 · the LEG model and the snapshot camera are copied from Lab 1",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — Change mass and friction and watch what happens</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#setup",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#setup",
+    "title": "Lab 2 — Change mass and friction and watch what happens",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"20\"/&gt;\n    &lt;position name=\"knee\" joint=\"knee\" kp=\"20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\ndef snapshot(model, data, lookat=(0, 0, 0.25), distance=1.1):\n    cam = mujoco.MjvCamera()\n    cam.lookat[:] = lookat\n    cam.distance, cam.azimuth, cam.elevation = distance, 90, -5\n    with mujoco.Renderer(model, height=360, width=320) as renderer:\n        renderer.update_scene(data, camera=cam)\n        return renderer.render()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — Change mass and friction and watch what happens</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#part-1-heavier-how-far-does-the-leg-sag",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#part-1-heavier-how-far-does-the-leg-sag",
+    "title": "Lab 2 — Change mass and friction and watch what happens",
+    "section": "Part 1: heavier, how far does the leg sag?",
+    "text": "Part 1: heavier, how far does the leg sag?\nWe can change a mass in model.body_mass directly after building the model, with no new XML · ask for hip −30°, knee 60° as in Lab 1, and read the knee angle actually reached after crouching for 3 seconds\n# ✏️ TODO 1 (▶ video 1:21): Write the new mass into the pelvis's body_mass\ndef crouch(mass):\n    model = mujoco.MjModel.from_xml_string(LEG)\n    ___ = mass\n    data = mujoco.MjData(model)\n    while data.time &lt; 2.0:                     # land first, as in Lab 1\n        mujoco.mj_step(model, data)\n    data.ctrl[:] = np.radians([-30, 60])\n    while data.time &lt; 5.0:                     # then crouch for 3 s\n        mujoco.mj_step(model, data)\n    foot = model.geom(\"foot\").id\n    sink = (data.geom_xpos[foot][2] - model.geom_size[foot][0]) * 1000\n    return model, data, np.degrees(data.qpos[2]), sink\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef crouch(mass):\n    model = mujoco.MjModel.from_xml_string(LEG)\n    model.body_mass[model.body(\"pelvis\").id] = mass\n    data = mujoco.MjData(model)\n    while data.time &lt; 2.0:                     # land first, as in Lab 1\n        mujoco.mj_step(model, data)\n    data.ctrl[:] = np.radians([-30, 60])\n    while data.time &lt; 5.0:                     # then crouch for 3 s\n        mujoco.mj_step(model, data)\n    foot = model.geom(\"foot\").id\n    sink = (data.geom_xpos[foot][2] - model.geom_size[foot][0]) * 1000\n    return model, data, np.degrees(data.qpos[2]), sink\n\n\n\npictures = []\nfor mass in [1, 2, 4, 8]:\n    model, data, knee, sink = crouch(mass)\n    print(f\"pelvis {mass} kg | knee {knee:5.1f} deg (asked 60) | foot {sink:5.2f} mm\")\n    pictures.append(snapshot(model, data))\nImage.fromarray(np.hstack(pictures))\npelvis 1 kg | knee  61.4 deg (asked 60) | foot -0.49 mm\npelvis 2 kg | knee  62.0 deg (asked 60) | foot -0.64 mm\npelvis 4 kg | knee  65.8 deg (asked 60) | foot -0.88 mm\npelvis 8 kg | knee  74.9 deg (asked 60) | foot -1.59 mm\n\n[4]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — Change mass and friction and watch what happens</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#part-2-friction-on-a-slope",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#part-2-friction-on-a-slope",
+    "title": "Lab 2 — Change mass and friction and watch what happens",
+    "section": "Part 2: friction on a slope",
+    "text": "Part 2: friction on a slope\nMake the floor longer and tilt it by 15° (euler=\"0 15 0\") and let the pelvis also slide forward and back (a slide along x) · the leg stays straight (ctrl = 0)\n# ✏️ TODO 2 (▶ video 3:06): Add a slide joint called rail_x along the x axis\nSLOPE = LEG.replace('size=\"1 1 0.05\"', 'size=\"4 1 0.05\" euler=\"0 15 0\"')\nSLOPE = SLOPE.replace('&lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;',\n                      '&lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;'\n                      '&lt;joint name=\"rail_x\" type=\"___\" axis=\"___\"/&gt;')\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nSLOPE = LEG.replace('size=\"1 1 0.05\"', 'size=\"4 1 0.05\" euler=\"0 15 0\"')\nSLOPE = SLOPE.replace('&lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;',\n                      '&lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;'\n                      '&lt;joint name=\"rail_x\" type=\"slide\" axis=\"1 0 0\"/&gt;')\n\n\n\n# ✏️ TODO 3 (▶ video 3:30): Set the sliding friction (first column) of every geom to mu\ndef slide(mu, seconds=2.0):\n    model = mujoco.MjModel.from_xml_string(SLOPE)\n    ___ = mu\n    data = mujoco.MjData(model)\n    times, xs = [], []\n    while data.time &lt; seconds:\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        xs.append(data.qpos[1])   # rail_x: how far the pelvis has slid\n    return model, data, np.array(times), np.array(xs)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef slide(mu, seconds=2.0):\n    model = mujoco.MjModel.from_xml_string(SLOPE)\n    model.geom_friction[:, 0] = mu\n    data = mujoco.MjData(model)\n    times, xs = [], []\n    while data.time &lt; seconds:\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        xs.append(data.qpos[1])   # rail_x: how far the pelvis has slid\n    return model, data, np.array(times), np.array(xs)\n\n\n\nplt.figure(figsize=(9, 3))\nfor mu in [1.0, 0.3, 0.1]:\n    model, data, times, xs = slide(mu)\n    print(f\"friction {mu} | slid {xs[-1] * 100:6.1f} cm in 2 s\")\n    plt.plot(times, xs * 100, label=f\"friction {mu}\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"slid along x (cm)\")\nplt.legend(); plt.show()\nfriction 1.0 | slid    1.8 cm in 2 s\nfriction 0.3 | slid    2.3 cm in 2 s\nfriction 0.1 | slid  254.9 cm in 2 s\n\npictures = []\nfor t in [0.25, 0.5, 0.75, 1.0]:\n    model, data, times, xs = slide(0.1, seconds=t)\n    pictures.append(snapshot(model, data, lookat=(0.4, 0, 0.1), distance=2.0))\nImage.fromarray(np.hstack(pictures))\n[8]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — Change mass and friction and watch what happens</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#summary-assignment",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#summary-assignment",
+    "title": "Lab 2 — Change mass and friction and watch what happens",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nValues can be changed in the model directly: model.body_mass, model.geom_friction · a contact uses the larger friction of its two geoms\nPelvis 1 → 8 kg: the knee (asked 60°) reaches 61.4° → 74.9° · the foot sinks 0.49 → 1.59 mm\n15° slope: friction 1.0 slides 1.8 cm, 0.3 slides 2.3 cm, then stops · 0.1 slides 254.9 cm in 2 seconds, faster and faster\n\nTry it: find the friction at which the leg starts sliding on the 15° slope (try values between 0.1 and 0.3) · then try a 25° slope\nNext: Lab 3, read Microduck’s model in microduck_rl",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — Change mass and friction and watch what happens</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html",
+    "title": "Lab 3 — Read Microduck’s model in microduck_rl",
+    "section": "",
+    "text": "Setup\nEP04 · Building a Robot with MJCF · Previous video: Lab 2, change mass and friction\nWe’ve written a leg ourselves for two labs · this lab reads the MJCF of the real robot, written by Pollen Robotics, with the same questions: what does the tree look like, which joints are there, what do the actuators drive, where do the masses come from, and which geoms are drawn and which collide Checkpoint: how many joints does each Microduck leg have, and what are they called?\nThe same as Lab 1: MuJoCo 3.17.0 · runs on Colab · why the version is pinned is in Lab 1 Microduck’s model comes from the pollen-robotics/microduck_rl repo at commit bae39f5 (pinned for the whole term) · the MJCF files are Apache-2.0 · the 3D files are © Pollen Robotics, CC BY-NC-SA 4.0",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — Read Microduck's model in `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#setup",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#setup",
+    "title": "Lab 3 — Read Microduck’s model in microduck_rl",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nfrom PIL import Image\nprint(mujoco.__version__)\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nFOLDER = \"microduck_rl/src/mjlab_microduck/robot/microduck/\"\nduck = mujoco.MjModel.from_xml_path(FOLDER + \"scene.xml\")",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — Read Microduck's model in `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#part-1-microducks-tree",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#part-1-microducks-tree",
+    "title": "Lab 3 — Read Microduck’s model in microduck_rl",
+    "section": "Part 1: Microduck’s tree",
+    "text": "Part 1: Microduck’s tree\nWalk the tree from the root: print one body, then call the same function again on each of its children, one level deeper each time · next to each body, show the joints inside it\nprint(\"bodies:\", duck.nbody, \"| joints:\", duck.njnt, \"| actuators:\", duck.nu, \"| geoms:\", duck.ngeom)\nbodies: 16 | joints: 15 | actuators: 14 | geoms: 82\ndef show(b, depth=0):\n    joints = [duck.joint(j).name for j in range(duck.njnt) if duck.jnt_bodyid[j] == b]\n    print(\"    \" * depth + duck.body(b).name, joints if joints else \"\")\n    # ✏️ TODO 1 (▶ video 1:51): Call show on every body whose parent is b (one level deeper)\n    for child in range(1, duck.nbody):\n        if ___:\n            show(child, depth + 1)\n\nshow(0)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef show(b, depth=0):\n    joints = [duck.joint(j).name for j in range(duck.njnt) if duck.jnt_bodyid[j] == b]\n    print(\"    \" * depth + duck.body(b).name, joints if joints else \"\")\n    for child in range(1, duck.nbody):\n        if duck.body_parentid[child] == b:\n            show(child, depth + 1)\n\nshow(0)\n\n\n\nworld \n    trunk_base ['trunk_base_freejoint']\n        yaw2roll ['left_hip_yaw']\n            hip_l ['left_hip_roll']\n                upper_leg_left ['left_hip_pitch']\n                    leg ['left_knee']\n                        ankle_left ['left_ankle']\n        neck ['neck_pitch']\n            neck_pitch ['head_pitch']\n                yaw_roll_motion ['head_yaw']\n                    jaw_soft ['head_roll']\n        bearing_roll ['right_hip_yaw']\n            hip_l_2 ['right_hip_roll']\n                upper_leg_right ['right_hip_pitch']\n                    leg_2 ['right_knee']\n                        ankle_right ['right_ankle']",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — Read Microduck's model in `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#part-2-joints-and-actuators",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#part-2-joints-and-actuators",
+    "title": "Lab 3 — Read Microduck’s model in microduck_rl",
+    "section": "Part 2: joints and actuators",
+    "text": "Part 2: joints and actuators\njnt_type gives each joint’s type · actuator_trnid[a, 0] gives the number of the joint that actuator a drives\nnames = [duck.joint(j).name for j in range(duck.njnt)]\ntypes = [mujoco.mjtJoint(duck.jnt_type[j]).name for j in range(duck.njnt)]\nfor name, kind in zip(names, types):\n    print(f\"{name:22s} {kind}\")\ntrunk_base_freejoint   mjJNT_FREE\nleft_hip_yaw           mjJNT_HINGE\nleft_hip_roll          mjJNT_HINGE\nleft_hip_pitch         mjJNT_HINGE\nleft_knee              mjJNT_HINGE\nleft_ankle             mjJNT_HINGE\nneck_pitch             mjJNT_HINGE\nhead_pitch             mjJNT_HINGE\nhead_yaw               mjJNT_HINGE\nhead_roll              mjJNT_HINGE\nright_hip_yaw          mjJNT_HINGE\nright_hip_roll         mjJNT_HINGE\nright_hip_pitch        mjJNT_HINGE\nright_knee             mjJNT_HINGE\nright_ankle            mjJNT_HINGE\n# ✏️ TODO 2 (▶ video 3:14): Pick the joint names that start with left_\nleft = [n for n in names if ___]\nright = [n for n in names if n.startswith(\"right_\")]\nprint(len(left), left)\nprint(len(right), right)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nleft = [n for n in names if n.startswith(\"left_\")]\nright = [n for n in names if n.startswith(\"right_\")]\nprint(len(left), left)\nprint(len(right), right)\n\n\n\n5 ['left_hip_yaw', 'left_hip_roll', 'left_hip_pitch', 'left_knee', 'left_ankle']\n5 ['right_hip_yaw', 'right_hip_roll', 'right_hip_pitch', 'right_knee', 'right_ankle']\ndriven = [duck.joint(duck.actuator_trnid[a, 0]).name for a in range(duck.nu)]\nhinges = [n for n, kind in zip(names, types) if kind == \"mjJNT_HINGE\"]\nprint(\"every hinge has an actuator:\", driven == hinges)\nprint(\"force range:\", duck.actuator_forcerange[0], \"N·m\")\nevery hinge has an actuator: True\nforce range: [-0.96  0.96] N·m",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — Read Microduck's model in `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#part-3-where-do-the-masses-come-from",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#part-3-where-do-the-masses-come-from",
+    "title": "Lab 3 — Read Microduck’s model in microduck_rl",
+    "section": "Part 3: where do the masses come from?",
+    "text": "Part 3: where do the masses come from?\nIn our leg, MuJoCo worked out the masses from the geoms · in Microduck, every body has an &lt;inertial&gt; tag giving its mass and inertia directly\nwith open(FOLDER + \"robot_groundcontact.xml\") as f:\n    for line in f.readlines()[:3]:\n        print(line.rstrip()[:90])\n&lt;?xml version=\"1.0\" ?&gt;\n&lt;!-- Generated using onshape-to-robot --&gt;\n&lt;!-- Onshape https://cad.onshape.com/documents/804927696f06d877f3f1803e/w/5b75db19292e7197\nheaviest = sorted(range(1, duck.nbody), key=lambda b: duck.body_mass[b], reverse=True)\nfor b in heaviest[:4]:\n    print(f\"{duck.body(b).name:18s} {duck.body_mass[b]:.3f} kg\")\nprint(\"whole duck:\", duck.body_subtreemass[1].round(3), \"kg\")\ntrunk_base         0.199 kg\njaw_soft           0.189 kg\nyaw_roll_motion    0.049 kg\nupper_leg_left     0.048 kg\nwhole duck: 0.737 kg",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — Read Microduck's model in `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#part-4-geoms-that-are-drawn-geoms-that-collide",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#part-4-geoms-that-are-drawn-geoms-that-collide",
+    "title": "Lab 3 — Read Microduck’s model in microduck_rl",
+    "section": "Part 4: geoms that are drawn, geoms that collide",
+    "text": "Part 4: geoms that are drawn, geoms that collide\nA geom whose contype or conaffinity isn’t 0 can collide · geom_group sorts geoms into groups we can choose to draw (in Microduck’s files: group 2 = looks, group 3 = collision pieces)\n# ✏️ TODO 3 (▶ video 6:05): Count the geoms whose contype or conaffinity isn't 0\ndef count(model):\n    collide = sum(1 for g in range(model.ngeom)\n                  if ___)\n    return model.ngeom, collide\n\nfull = mujoco.MjModel.from_xml_path(FOLDER + \"scene_allcollisions.xml\")\nprint(\"scene.xml               (all, colliding):\", count(duck))\nprint(\"scene_allcollisions.xml (all, colliding):\", count(full))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef count(model):\n    collide = sum(1 for g in range(model.ngeom)\n                  if model.geom_contype[g] or model.geom_conaffinity[g])\n    return model.ngeom, collide\n\nfull = mujoco.MjModel.from_xml_path(FOLDER + \"scene_allcollisions.xml\")\nprint(\"scene.xml               (all, colliding):\", count(duck))\nprint(\"scene_allcollisions.xml (all, colliding):\", count(full))\n\n\n\nscene.xml               (all, colliding): (82, 12)\nscene_allcollisions.xml (all, colliding): (141, 71)\ndata = mujoco.MjData(duck)\nmujoco.mj_resetDataKeyframe(duck, data, duck.key(\"STAND\").id)\nmujoco.mj_forward(duck, data)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.1]\ncam.distance, cam.azimuth, cam.elevation = 0.6, 135, -15\n\npictures = []\nfor group in [2, 3]:                  # 2 = what we see, 3 = what collides\n    option = mujoco.MjvOption()\n    option.geomgroup[:] = 0\n    option.geomgroup[[0, group]] = 1  # group 0 = the floor\n    with mujoco.Renderer(duck, height=360, width=360) as renderer:\n        renderer.update_scene(data, camera=cam, scene_option=option)\n        pictures.append(renderer.render())\nImage.fromarray(np.hstack(pictures))\n[11]:\n\nprint(\"left foot friction:\", duck.geom_friction[duck.geom(\"left_foot_collision\").id])\nleft foot friction: [1.e+00 5.e-03 1.e-04]",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — Read Microduck's model in `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#summary-assignment",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#summary-assignment",
+    "title": "Lab 3 — Read Microduck’s model in microduck_rl",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nMicroduck: 16 bodies, 15 joints (1 free + 14 hinges), 14 actuators (one per hinge, ±0.96 N·m), 82 geoms\n5 joints per leg: hip_yaw, hip_roll, hip_pitch, knee, ankle (+ 4 in the head: neck_pitch, head_pitch, head_yaw, head_roll)\nMasses and inertia come from the CAD design (onshape-to-robot) · whole robot 0.737 kg · trunk 0.199 kg\nColliding geoms (floor included): scene.xml 12 of 82 · scene_allcollisions.xml 71 of 141 · sole friction = 1 (the default)\n\nTry it: load scene_backlash.xml and count the joints again · what are the extra joints called, and how do they relate to the backlash in EP03?\nNext: Lab 4, build our leg again with MjSpec in Python",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — Read Microduck's model in `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html",
+    "title": "Lab 4 — Build the same leg with MjSpec in Python",
+    "section": "",
+    "text": "Setup\nEP04 · Building a Robot with MJCF · Previous video: Lab 3, read Microduck’s model\nThis EP’s library lab: MuJoCo has MjSpec for building and editing models in Python (we used it to edit Microduck in EP03 Lab 2) · this lab builds the leg from Lab 1 again without writing any XML, then uses a loop to build several legs with different masses in one world Checkpoint: the leg from MjSpec gives the same model as the leg from XML · build 4 legs in a loop\nThe same as Lab 1: MuJoCo 3.17.0 · runs on Colab · why the version is pinned is in Lab 1 · the LEG model (XML) is copied from Lab 1 for comparison",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — Build the same leg with `MjSpec` in Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#setup",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#setup",
+    "title": "Lab 4 — Build the same leg with MjSpec in Python",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nfrom PIL import Image\nprint(mujoco.__version__)\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"20\"/&gt;\n    &lt;position name=\"knee\" joint=\"knee\" kp=\"20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — Build the same leg with `MjSpec` in Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#part-1-xml-tag-by-tag-python-call-by-call",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#part-1-xml-tag-by-tag-python-call-by-call",
+    "title": "Lab 4 — Build the same leg with MjSpec in Python",
+    "section": "Part 1: XML tag by tag → Python call by call",
+    "text": "Part 1: XML tag by tag → Python call by call\n\n\n\n\n\n\n\nMJCF (Lab 1)\nMjSpec\n\n\n\n\n&lt;option timestep&gt;, &lt;default&gt;, &lt;visual&gt;\nspec.option, spec.default, spec.visual\n\n\n&lt;body&gt; nested in its parent body\nparent.add_body(...)\n\n\n&lt;joint&gt;, &lt;geom&gt; inside a body\nbody.add_joint(...), body.add_geom(...)\n\n\n&lt;actuator&gt;&lt;position .../&gt;\nspec.add_actuator(...).set_to_position(kp=...)\n\n\nclose the tags and load\nspec.compile() → MjModel\n\n\n\nG, J = mujoco.mjtGeom, mujoco.mjtJoint     # short names for geom and joint types\n\ndef new_world():\n    spec = mujoco.MjSpec()\n    spec.modelname = \"leg\"\n    spec.option.timestep = 0.005\n    spec.default.joint.damping[0] = 0.5     # damping is stored as 3 numbers; the first is the usual one\n    spec.visual.headlight.ambient = [0.5, 0.5, 0.5]\n    spec.worldbody.add_geom(name=\"floor\", type=G.mjGEOM_PLANE, size=[2, 2, 0.05],\n                            rgba=[0.85, 0.85, 0.8, 1])\n    return spec\n# ✏️ TODO 1 (▶ video 1:53): Add the pelvis body as a child of the worldbody\ndef add_leg(spec, prefix=\"\", x=0.0, mass=1.0):\n    pelvis = ___(name=prefix + \"pelvis\", pos=[x, 0, 0.48])\n    pelvis.add_joint(name=prefix + \"rail\", type=J.mjJNT_SLIDE, axis=[0, 0, 1])\n    pelvis.add_geom(type=G.mjGEOM_BOX, size=[0.06, 0.06, 0.03], mass=mass, rgba=[0.3, 0.5, 0.8, 1])\n    # ✏️ TODO 2 (▶ video 2:16): Add a hinge called hip to the thigh, turning about y\n    thigh = pelvis.add_body(name=prefix + \"thigh\")\n    thigh.add_joint(name=prefix + \"hip\", type=___, axis=[0, 1, 0])\n    thigh.add_geom(type=G.mjGEOM_CAPSULE, fromto=[0, 0, 0, 0, 0, -0.2], size=[0.02, 0, 0],\n                   rgba=[1, 0.5, 0, 1])\n    shin = thigh.add_body(name=prefix + \"shin\", pos=[0, 0, -0.2])\n    shin.add_joint(name=prefix + \"knee\", type=J.mjJNT_HINGE, axis=[0, 1, 0])\n    shin.add_geom(type=G.mjGEOM_CAPSULE, fromto=[0, 0, 0, 0, 0, -0.2], size=[0.02, 0, 0],\n                  rgba=[1, 0.5, 0, 1])\n    shin.add_geom(name=prefix + \"foot\", type=G.mjGEOM_SPHERE, pos=[0, 0, -0.2], size=[0.03, 0, 0],\n                  rgba=[0.2, 0.2, 0.2, 1])\n    # ✏️ TODO 3 (▶ video 2:48): Make the actuator a position actuator with kp = 20\n    for joint in [\"hip\", \"knee\"]:\n        actuator = spec.add_actuator(name=prefix + joint, target=prefix + joint,\n                                     trntype=mujoco.mjtTrn.mjTRN_JOINT)\n        ___\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef add_leg(spec, prefix=\"\", x=0.0, mass=1.0):\n    pelvis = spec.worldbody.add_body(name=prefix + \"pelvis\", pos=[x, 0, 0.48])\n    pelvis.add_joint(name=prefix + \"rail\", type=J.mjJNT_SLIDE, axis=[0, 0, 1])\n    pelvis.add_geom(type=G.mjGEOM_BOX, size=[0.06, 0.06, 0.03], mass=mass, rgba=[0.3, 0.5, 0.8, 1])\n    thigh = pelvis.add_body(name=prefix + \"thigh\")\n    thigh.add_joint(name=prefix + \"hip\", type=J.mjJNT_HINGE, axis=[0, 1, 0])\n    thigh.add_geom(type=G.mjGEOM_CAPSULE, fromto=[0, 0, 0, 0, 0, -0.2], size=[0.02, 0, 0],\n                   rgba=[1, 0.5, 0, 1])\n    shin = thigh.add_body(name=prefix + \"shin\", pos=[0, 0, -0.2])\n    shin.add_joint(name=prefix + \"knee\", type=J.mjJNT_HINGE, axis=[0, 1, 0])\n    shin.add_geom(type=G.mjGEOM_CAPSULE, fromto=[0, 0, 0, 0, 0, -0.2], size=[0.02, 0, 0],\n                  rgba=[1, 0.5, 0, 1])\n    shin.add_geom(name=prefix + \"foot\", type=G.mjGEOM_SPHERE, pos=[0, 0, -0.2], size=[0.03, 0, 0],\n                  rgba=[0.2, 0.2, 0.2, 1])\n    for joint in [\"hip\", \"knee\"]:\n        actuator = spec.add_actuator(name=prefix + joint, target=prefix + joint,\n                                     trntype=mujoco.mjtTrn.mjTRN_JOINT)\n        actuator.set_to_position(kp=20)\n\n\n\nspec = new_world()\nadd_leg(spec)\nmodel = spec.compile()\nxml_model = mujoco.MjModel.from_xml_string(LEG)\n\nfor name, m in [(\"MjSpec\", model), (\"XML\", xml_model)]:\n    print(f\"{name:6s} bodies {m.nbody} | joints {m.njnt} | actuators {m.nu} | geoms {m.ngeom} | masses {m.body_mass.round(3)}\")\nMjSpec bodies 4 | joints 3 | actuators 2 | geoms 5 | masses [0.    1.    0.285 0.398]\nXML    bodies 4 | joints 3 | actuators 2 | geoms 5 | masses [0.    1.    0.285 0.398]\nprint(spec.to_xml())\n\n\n\n\n\n\nNoteOutput (35 lines)\n\n\n\n\n\n&lt;mujoco model=\"leg\"&gt;\n  &lt;compiler angle=\"radian\"/&gt;\n\n  &lt;option timestep=\"0.005\"/&gt;\n\n  &lt;visual&gt;\n    &lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;\n  &lt;/visual&gt;\n\n  &lt;default&gt;\n    &lt;joint damping=\"0.5\"/&gt;\n  &lt;/default&gt;\n\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" size=\"2 2 0.05\" type=\"plane\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\"/&gt;\n      &lt;geom size=\"0.06 0.06 0.03\" type=\"box\" rgba=\"0.3 0.5 0.8 1\" mass=\"1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" axis=\"0 1 0\"/&gt;\n        &lt;geom size=\"0.02 0.1\" pos=\"0 0 -0.1\" type=\"capsule\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" axis=\"0 1 0\"/&gt;\n          &lt;geom size=\"0.02 0.1\" pos=\"0 0 -0.1\" type=\"capsule\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" size=\"0.03\" pos=\"0 0 -0.2\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n\n  &lt;actuator&gt;\n    &lt;general name=\"hip\" joint=\"hip\" input=\"pos\" biastype=\"affine\" gainprm=\"20\" biasprm=\"0 -20\"/&gt;\n    &lt;general name=\"knee\" joint=\"knee\" input=\"pos\" biastype=\"affine\" gainprm=\"20\" biasprm=\"0 -20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\n\n\ndata = mujoco.MjData(model)\nfoot = model.geom(\"foot\").id\nlowest = 0\nwhile data.time &lt; 2.0:\n    mujoco.mj_step(model, data)\n    lowest = min(lowest, data.geom_xpos[foot][2] - 0.03)\nprint(\"lowest:\", round(lowest * 1000, 2), \"mm | at the end:\", round((data.geom_xpos[foot][2] - 0.03) * 1000, 2), \"mm\")\nlowest: -4.76 mm | at the end: -0.49 mm",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — Build the same leg with `MjSpec` in Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#part-2-build-several-legs-with-a-loop",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#part-2-build-several-legs-with-a-loop",
+    "title": "Lab 4 — Build the same leg with MjSpec in Python",
+    "section": "Part 2: build several legs with a loop",
+    "text": "Part 2: build several legs with a loop\nCall add_leg again and again with a different prefix each time (names in a model must be unique), 30 cm apart, with pelvises of 1, 2, 4 and 8 kg as in Lab 2 · they all live in one world and run together\n# ✏️ TODO 4 (▶ video 5:23): Call add_leg for leg i: a unique prefix, 0.3 m apart, mass mass\nmasses = [1, 2, 4, 8]\nspec4 = new_world()\nfor i, mass in enumerate(masses):\n    ___\nmodel4 = spec4.compile()\nprint(\"bodies:\", model4.nbody, \"| joints:\", model4.njnt, \"| actuators:\", model4.nu)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmasses = [1, 2, 4, 8]\nspec4 = new_world()\nfor i, mass in enumerate(masses):\n    add_leg(spec4, prefix=f\"leg{i}_\", x=0.3 * i, mass=mass)\nmodel4 = spec4.compile()\nprint(\"bodies:\", model4.nbody, \"| joints:\", model4.njnt, \"| actuators:\", model4.nu)\n\n\n\nbodies: 13 | joints: 12 | actuators: 8\ndata4 = mujoco.MjData(model4)\nwhile data4.time &lt; 2.0:                         # land first, as in Lab 2\n    mujoco.mj_step(model4, data4)\ndata4.ctrl[:] = np.radians([-30, 60] * len(masses))\nwhile data4.time &lt; 5.0:                         # then crouch for 3 s\n    mujoco.mj_step(model4, data4)\n\nfor i, mass in enumerate(masses):\n    knee = model4.joint(f\"leg{i}_knee\").qposadr[0]\n    print(f\"pelvis {mass} kg | knee {np.degrees(data4.qpos[knee]):5.1f} deg (asked 60)\")\n\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0.45, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.6, 90, -5\nwith mujoco.Renderer(model4, height=360, width=640) as renderer:\n    renderer.update_scene(data4, camera=cam)\n    picture = renderer.render()\nImage.fromarray(picture)\npelvis 1 kg | knee  61.4 deg (asked 60)\npelvis 2 kg | knee  62.0 deg (asked 60)\npelvis 4 kg | knee  65.2 deg (asked 60)\npelvis 8 kg | knee  74.7 deg (asked 60)\n\n[9]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — Build the same leg with `MjSpec` in Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#summary-assignment",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#summary-assignment",
+    "title": "Lab 4 — Build the same leg with MjSpec in Python",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nXML tag ↔︎ Python call: add_body on the parent body = a &lt;body&gt; nested inside it · spec.compile() → MjModel\nThe leg from MjSpec = the leg from XML: 4 bodies, 3 joints, 2 actuators, 5 geoms, the same masses · the foot sinks 4.76 → 0.49 mm, as in Lab 1\nA loop of 4 = 4 legs in one world: knees at 61.4°, 62.0°, 65.2°, 74.7° (Lab 2, one model each: 61.4°, 62.0°, 65.8°, 74.9°)\n\nTry it: give add_leg a length parameter (thigh and shin length), then build short and long legs in one world\nClass 4 assignment (from Lab 1): a body with two legs that stands · you can use MjSpec: change add_leg to take a parent body, then call it twice on the same body\nNext: the EP04 recap",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — Build the same leg with `MjSpec` in Python</span>"
     ]
   }
 ]

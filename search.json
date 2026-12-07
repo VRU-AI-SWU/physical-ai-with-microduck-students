@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP03 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP04 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF เร็วๆ นี้ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control เร็วๆ นี้ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control เร็วๆ นี้ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -1102,6 +1102,446 @@
     "crumbs": [
       "Season 1 · ร่างกาย (EP01–EP05)",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Lab 3 — ถ้า timestep ใหญ่ขึ้น จะเกิดอะไรขึ้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html",
+    "href": "ep04-build-robot-mjcf/index.html",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#จดประสงคการเรยนร",
+    "href": "ep04-build-robot-mjcf/index.html#จดประสงคการเรยนร",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "",
+    "text": "อธิบายหุ่นยนต์ว่าเป็น kinematic tree ของ body และวาดต้นไม้ของขาสอง joint ได้\nเขียนต้นไม้นั้นด้วย MJCF เป็น tag &lt;body&gt; ซ้อนกันอยู่ใต้ &lt;worldbody&gt;\nเลือก joint ให้ถูกแบบ (hinge, slide, ball, free) และบอกได้ว่า Microduck มี joint อะไรบ้าง\nบอกได้ว่า geom ทำอะไรได้นอกจากถูกวาด: ตรวจการแตะ และคำนวณมวล\nขับ joint ด้วย position actuator และอธิบายได้ว่า contact คืออะไร ทำไมเท้าจมลงไปนิดหนึ่ง\nบอกค่าที่ simulator ต้องเดา (mass, inertia, friction) และแสดงให้เห็นว่าเดาผิดแล้วอะไรเปลี่ยน\nสร้าง model เดิมใน Python ด้วย MjSpec",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#simulator-รจกหนไดอยางไร",
+    "href": "ep04-build-robot-mjcf/index.html#simulator-รจกหนไดอยางไร",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Simulator รู้จักหุ่นได้อย่างไร",
+    "text": "Simulator รู้จักหุ่นได้อย่างไร\nใน EP03 เราเปิด Microduck ใน MuJoCo อ่านมุม joint แล้วสั่งให้มันขยับ แต่ทิ้งคำถามไว้ข้อหนึ่ง: simulator รู้ได้อย่างไรว่าหุ่นหน้าตาแบบไหน ขายาวเท่าไร หนักเท่าไร และ joint แต่ละตัวหมุนไปทางไหน คำตอบคือมีคนเขียนทุกอย่างไว้ในไฟล์ ไฟล์นั้นเรียกว่า MJCF รูปแบบ XML ของ MuJoCo EP นี้ดูว่าในไฟล์มีอะไร แล้วใน lab เราจะเขียนหุ่นของเราเองตั้งแต่บรรทัดแรก",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#kinematic-tree-หนคอตนไมของ-body",
+    "href": "ep04-build-robot-mjcf/index.html#kinematic-tree-หนคอตนไมของ-body",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Kinematic tree: หุ่นคือต้นไม้ของ body",
+    "text": "Kinematic tree: หุ่นคือต้นไม้ของ body\nลองยกแขนขึ้นมา แขนแบ่งเป็นสามชิ้น ต้นแขน ปลายแขน และมือ หมุนที่ไหล่ ทุกชิ้นข้างล่างไปด้วยกันหมด แต่ถ้างอแค่ข้อศอก ต้นแขนอยู่ที่เดิม simulator มองหุ่นแบบเดียวกัน ชิ้นแข็งแต่ละชิ้นคือ body body ต่อกันเป็น parent กับ child และ child ขยับตาม parent เสมอ วาดออกมาได้เป็นต้นไม้กลับหัว เรียกว่า kinematic tree\n\n\n\n\n\n\nflowchart TB\n  W[\"world (พื้น)\"] --&gt; P[\"pelvis&lt;br/&gt;joint: slide (rail)\"]\n  P --&gt; T[\"thigh&lt;br/&gt;joint: hinge (hip)\"]\n  T --&gt; S[\"shin + foot&lt;br/&gt;joint: hinge (knee)\"]\n\n\n ขาสอง joint ของ Lab 1 เขียนเป็นต้นไม้: body แต่ละชิ้นห้อยจาก parent และ joint บอกว่ามันขยับได้แบบไหน \n\n\n\nรากของ Microduck คือ trunk (ลำตัว) แตกเป็นสามกิ่ง: ขาซ้าย หัว และขาขวา",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#mjcf-ตนไมทเขยนเปน-tag-ซอนกน",
+    "href": "ep04-build-robot-mjcf/index.html#mjcf-ตนไมทเขยนเปน-tag-ซอนกน",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "MJCF: ต้นไม้ที่เขียนเป็น tag ซ้อนกัน",
+    "text": "MJCF: ต้นไม้ที่เขียนเป็น tag ซ้อนกัน\nหัวใจของ MJCF คือ tag &lt;body&gt; เราเขียนต้นไม้โดยใส่ body หนึ่งไว้ข้างในอีก body หนึ่ง เหมือนตุ๊กตาแม่ลูกดก ตัวที่อยู่ข้างในคือ child ตัวที่อยู่ข้างนอกคือ parent รากของต้นไม้มีชื่อพิเศษว่า &lt;worldbody&gt; คือโลกเอง ไม่ขยับ พื้นจึงอยู่ตรงนี้\n&lt;worldbody&gt;\n  &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\"/&gt;\n  &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n    &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n    &lt;body name=\"thigh\"&gt;\n      &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n        &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/body&gt;\n&lt;/worldbody&gt;\nการย่อหน้าในไฟล์ลดลงทีละขั้น ตรงกับชั้นของต้นไม้พอดี แต่ body อย่างเดียวเป็นแค่โครงกระดูก ไม่มีรูปร่าง หมุนไม่ได้ และไม่มีอะไรขับ ยังต้องมีอีกสามอย่าง",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#joint-body-ขยบไดทางไหนบาง",
+    "href": "ep04-build-robot-mjcf/index.html#joint-body-ขยบไดทางไหนบาง",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Joint: body ขยับได้ทางไหนบ้าง",
+    "text": "Joint: body ขยับได้ทางไหนบ้าง\nถ้าไม่มี joint body ลูกจะติดแน่นกับพ่อ ขยับไม่ได้ joint ที่เขียนไว้ใน body ลูกคือสิ่งที่ปลดล็อกให้ขยับ MuJoCo มี joint หลักสี่แบบ\n\n\n\nตารางที่ 11.1: joint หลักสี่แบบของ MuJoCo\n\n\n\n\n\nJoint\nเหมือน\nขยับแบบ\n\n\n\n\nhinge\nบานพับประตู\nหมุนรอบแกนเดียว (เข่าของเรา)\n\n\nslide\nลิ้นชัก\nเลื่อนเข้าออกตามแนวเดียว (rail ใน Lab 1)\n\n\nball\nไหล่\nหมุนได้ทุกทาง\n\n\nfree\nเครื่องบินกระดาษ\nบิน ตก และหมุนได้ทุกแบบ\n\n\n\n\n\n\nMicroduck มี hinge 14 ตัว ตรงกับ servo 14 ตัวที่นับใน EP03 บวก free joint 1 ตัว ที่ trunk เพราะเป็ดทั้งตัวต้องล้มได้และเดินไปไหนมาไหนได้ ไม่ได้ถูกตอกตะปูไว้กับพื้น",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#geom-รปรางทไมไดมไววาดอยางเดยว",
+    "href": "ep04-build-robot-mjcf/index.html#geom-รปรางทไมไดมไววาดอยางเดยว",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Geom: รูปร่างที่ไม่ได้มีไว้วาดอย่างเดียว",
+    "text": "Geom: รูปร่างที่ไม่ได้มีไว้วาดอย่างเดียว\ngeom คือรูปทรงที่ติดไว้กับ body เช่น กล่อง ลูกบอล หรือ capsule (เหมือนเม็ดยาหัวมน) มีหน้าที่สามอย่าง\n\nถูกวาด ให้เรามองเห็น\nตรวจการแตะ: ถ้าไม่มี geom เท้าจะจมทะลุพื้นไปเลย เพราะ simulator ไม่รู้ว่าขอบเท้าอยู่ตรงไหน\nคำนวณมวล: ถ้าเราไม่ได้ใส่มวลเอง MuJoCo เอาปริมาตรของ geom คูณความหนาแน่น ค่า default คือความหนาแน่นของน้ำ\n\nMicroduck มี geom 82 ชิ้น บางชิ้นเป็น mesh เช่นเปลือกสวยๆ ที่มีไว้ให้เราดู ส่วนชิ้นที่ใช้ชนมักเป็นรูปทรงง่ายๆ เพราะการตรวจว่าแตะกันไหมต้องคำนวณใหม่ทุก timestep",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#actuator-กลามเนอทตดไวกบ-joint",
+    "href": "ep04-build-robot-mjcf/index.html#actuator-กลามเนอทตดไวกบ-joint",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Actuator: กล้ามเนื้อที่ติดไว้กับ joint",
+    "text": "Actuator: กล้ามเนื้อที่ติดไว้กับ joint\njoint ทำให้ขยับได้ แต่ยังไม่มีอะไรทำให้มันขยับ เหมือนมีข้อเข่าแต่ไม่มีกล้ามเนื้อ ขาก็ห้อยต่องแต่ง กล้ามเนื้อคือ actuator เขียนไว้ในส่วน &lt;actuator&gt; ของมันเองนอกต้นไม้ และบอกว่าขับ joint ตัวไหน แบบที่เราใช้คือ position actuator ใส่มุมเป้าหมายใน ctrl แล้วมันดัน joint ไปหามุมนั้น เหมือน servo ใน EP03\n&lt;actuator&gt;\n  &lt;position name=\"knee\" joint=\"knee\" kp=\"20\"/&gt;\n&lt;/actuator&gt;\nMicroduck มี actuator 14 ตัว hinge ละตัว free joint ไม่มี เพราะไม่มี motor ตัวไหนยก trunk ไปไหนได้โดยตรง ลำตัวจะไปได้ก็ต่อเมื่อขาดันพื้น kp ทำงานอย่างไร เป็นเรื่องของ EP05",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#contact-เมอ-geom-สองชนแตะกน",
+    "href": "ep04-build-robot-mjcf/index.html#contact-เมอ-geom-สองชนแตะกน",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Contact: เมื่อ geom สองชิ้นแตะกัน",
+    "text": "Contact: เมื่อ geom สองชิ้นแตะกัน\nทุก timestep MuJoCo ไล่ดูว่ามี geom คู่ไหนแตะกันอยู่ไหม ถ้ามี เรียกว่า contact MuJoCo หาจุดที่แตะ แล้วออกแรงดันให้สองชิ้นแยกจากกัน แรงนี้ทำให้เท้ายืนบนพื้นได้ และเป็นแรงเดียวที่พา Microduck ไปข้างหน้าตอนเดิน\n\ncontact ของ MuJoCo นุ่มนิดๆ เหมือนยืนบนที่นอน เท้าจมลงไปหน่อยแล้วถูกดันกลับ จมไม่ถึงมิลลิเมตรเป็นเรื่องปกติ และต่างจากการทะลุพื้นมาก\nparent กับ child ไม่ชนกัน โดย default ต้นขากับหน้าแข้งที่แตะกันตรงเข่าจึงไม่กระเด็นออกจากกัน\nเราเลือกได้ว่า geom ไหนชนได้ geom ไหนแค่ถูกวาด Microduck มี model สองแบบ แบบหนึ่งมี geom ที่ชนได้ 70 ชิ้น อีกแบบตัดเหลือ 11 ชิ้น เก็บพื้นเท้าไว้ แบบหลังคำนวณเร็วกว่ามาก และเป็นแบบที่ scene.xml โหลด",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#mass-และ-inertia",
+    "href": "ep04-build-robot-mjcf/index.html#mass-และ-inertia",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Mass และ inertia",
+    "text": "Mass และ inertia\nค่าบางค่าที่ simulator ต้องรู้ วัดจากหุ่นจริงได้ไม่ง่าย mass คือหนักเท่าไร inertia คือหมุนยากแค่ไหน นักสเก็ตที่หมุนตัว กางแขนออกหมุนช้า หุบแขนเข้ามาหมุนเร็วขึ้นทันที น้ำหนักเท่าเดิม แต่มวลมารวมใกล้แกน inertia จึงน้อยลง\nใน Microduck ทุก body มีมวลและ inertia เขียนไว้ในไฟล์ trunk หนัก 0.199 kg ทั้งตัวรวมได้ 0.737 kg ตัวเลขเหล่านี้คำนวณจากแบบ CAD แต่หุ่นจริงมีน็อต สายไฟ และกาวที่แบบไม่ได้รวมไว้ครบ และเราจะวัด inertia ของหน้าแข้งชิ้นเล็กๆ ที่ประกอบอยู่ในขาแล้วได้อย่างไร",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#friction-และคาทตองเดา",
+    "href": "ep04-build-robot-mjcf/index.html#friction-และคาทตองเดา",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Friction และค่าที่ต้องเดา",
+    "text": "Friction และค่าที่ต้องเดา\nเดินบนพรม เท้าเกาะพื้นดี ดันพื้นไปข้างหลัง ตัวก็ไปข้างหน้า แต่บนกระเบื้องเปียก ดันเท่าเดิม เท้ากลับลื่นไถลไปข้างหลัง ถ้า friction ของหุ่นน้อยเกินไป ทุก joint ขยับได้ถูกต้อง แต่ตัวก็ไม่ไปไหน\nfriction ระหว่างพื้นเท้า Microduck กับพื้นห้องเรียนจริงๆ เป็นเท่าไร ไม่มีใครรู้แน่ ไฟล์ของ Microduck ใช้ 1.0 ค่า default ของ MuJoCo ทีมที่ train ท่าเดินจึงสุ่ม friction ระหว่าง 0.7 ถึง 1.3 และให้มวลคลาดได้ถึง 5% เพื่อให้ท่าเดินใช้ได้ไม่ว่าค่าจริงจะเป็นเท่าไร เรื่องนี้กลับมาใน EP12\nสรุปคือ mass, inertia และ friction เป็นค่าที่ simulator ต้องเดา เดาผิด หุ่นใน simulator กับหุ่นจริงก็เดินไม่เหมือนกัน",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#ผลทเหนใน-lab",
+    "href": "ep04-build-robot-mjcf/index.html#ผลทเหนใน-lab",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "ผลที่เห็นใน Lab",
+    "text": "ผลที่เห็นใน Lab\n\nLab 1 — เขียน MJCF ขาสอง joint บนพื้น: ต้นไม้ที่เราวาดกลับมาตรงทุกชั้นจาก model.body_parentid MuJoCo คำนวณมวลต้นขาได้ 0.285 kg จากขนาด capsule × ความหนาแน่นของน้ำ ทั้งที่เราไม่ได้เขียน ปล่อยจากสูง 5 cm เท้าจม 4.76 mm ตอนกระแทก แล้วนิ่งที่ 0.49 mm (contact แบบนุ่ม) ปิดการชนของ geom ทุกชิ้น ขาร่วงทะลุพื้นไป 16 m ใน 2 วินาที ขอสะโพก −30° เข่า 60° ขาไปจบที่ −34.1° กับ 61.4° เพราะน้ำหนักของขาเองกดลงมา\n\n\nLab 2 — ปรับ mass และ friction แล้วดูผล: ขอเข่า 60° ทุกครั้ง เมื่อ pelvis หนัก 1 → 2 → 4 → 8 kg เข่าไปถึง 61.4°, 62.0°, 65.8°, 74.9° และเท้าจม 0.49 → 1.59 mm บนพื้นเอียง 15° friction 1.0 ไถล 1.8 cm, 0.3 ไถล 2.3 cm แล้วหยุด และ 0.1 ไถลไป 254.9 cm ใน 2 วินาที เร็วขึ้นเรื่อยๆ contact ใช้ friction ตัวที่มากกว่าของ geom สองชิ้น\n\n\nLab 3 — เปิดอ่าน model Microduck ใน microduck_rl: body 16 ชิ้น joint 15 ตัว (free 1 + hinge 14) actuator 14 ตัว (±0.96 N·m) geom 82 ชิ้น ขาแต่ละข้างมี 5 joint (hip_yaw, hip_roll, hip_pitch, knee, ankle) บวกอีก 4 ที่หัว ทุก body มี tag &lt;inertial&gt; จากแบบ CAD (onshape-to-robot): trunk 0.199 kg ทั้งตัว 0.737 kg geom ที่ชนได้ (นับพื้นด้วย): scene.xml 12 จาก 82, scene_allcollisions.xml 71 จาก 141 พื้นเท้าใช้ friction 1.0\n\n\nLab 4 — สร้างขาเดิมด้วย MjSpec ใน Python: ทุก tag มีคำสั่งคู่กัน (add_body, add_joint, add_geom, set_to_position แล้ว spec.compile()) ได้ขาเดิม: body 4 joint 3 actuator 2 geom 5 มวลเท่าเดิม และเท้าจม 4.76 → 0.49 mm เหมือน Lab 1 loop เดียวสร้างขาสี่ข้างที่มี pelvis 1, 2, 4 และ 8 kg ในโลกเดียว: เข่าอยู่ที่ 61.4°, 62.0°, 65.2°, 74.7°",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#lab",
+    "href": "ep04-build-robot-mjcf/index.html#lab",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 11.2: notebook ของ EP04 (ทุก lab มีส่วนเตรียมตัวของตัวเองและ pin MuJoCo 3.17.0 ส่วน Lab 3 pin model ของ Microduck ที่ commit bae39f5)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — เขียน MJCF ขาสอง joint บนพื้น\nเฉลย + output\nColab\nColab\n\n\nLab 2 — ปรับ mass และ friction แล้วดูผล\nเฉลย + output\nColab\nColab\n\n\nLab 3 — เปิดอ่าน model Microduck ใน microduck_rl\nเฉลย + output\nColab\nColab\n\n\nLab 4 — สร้างขาเดิมด้วย MjSpec ใน Python\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nผลลัพธ์ข้างบนทั้งหมดมาจากการรันจริง model ของ Microduck มาจาก microduck_rl ของ Pollen Robotics (MJCF ใช้ Apache-2.0 ไฟล์ 3D ใช้ CC BY-NC-SA 4.0)\nCheckpoint ของ Class 4: วาดต้นไม้ของขาสอง joint (ทฤษฎี · Lab 1); geom ทำอะไรได้นอกจากถูกวาด (ทฤษฎี · Lab 1); ค่าหนึ่งค่าที่วัดจากหุ่นจริงได้ยาก (ทฤษฎี · Lab 2); และขาแต่ละข้างของ Microduck มีกี่ joint ชื่ออะไรบ้าง (Lab 3)\nการบ้าน: ต่อ model ของ Lab 1 ให้เป็นลำตัวที่มีสองขา แล้วทำให้มันยืนได้เมื่อปล่อยจากท่าเริ่มต้น add_leg กับ loop ใน Lab 4 ช่วยได้",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#คำถามทบทวน",
+    "href": "ep04-build-robot-mjcf/index.html#คำถามทบทวน",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nใน kinematic tree เมื่อต้นขาหมุนที่สะโพก หน้าแข้งเป็นอย่างไร แล้วถ้างอแค่เข่า ต้นขาเป็นอย่างไร\nใน MJCF เราบอกว่า body หนึ่งเป็น child ของอีก body หนึ่งได้อย่างไร\nลิ้นชัก ประตู และเครื่องบินกระดาษ ควรใช้ joint แบบไหน ทำไม Microduck มี free joint หนึ่งตัว\nบอกหน้าที่สามอย่างของ geom เท้าที่ไม่มี geom ที่ชนได้จะเป็นอย่างไร\nทำไม free joint ของ Microduck ไม่มี actuator\nใน Lab 1 เท้าจมลงพื้นไป 0.49 mm นี่คือ bug หรือไม่ เพราะอะไร\nทำไมทีมที่ train Microduck สุ่ม friction ระหว่าง 0.7 ถึง 1.3 แทนที่จะใช้ค่าเดียว",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#อานเพม",
+    "href": "ep04-build-robot-mjcf/index.html#อานเพม",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nเอกสาร MuJoCo: Modeling, XML Reference, MjSpec\nFoundations of Robotics บทที่ 10 Kinematics of Serial Manipulators (อ่านเพิ่ม เปิดให้อ่านฟรี) (Herath และ St-Onge 2022)\nMicroduck: microduck_rl ของ Pollen Robotics",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/index.html#อางอง",
+    "href": "ep04-build-robot-mjcf/index.html#อางอง",
+    "title": "EP04 สร้างหุ่นยนต์ด้วย MJCF",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nHerath, Damith, และ David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>EP04 สร้างหุ่นยนต์ด้วย MJCF</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html",
+    "title": "Lab 1 — เขียน MJCF ขาสอง joint บนพื้น",
+    "section": "",
+    "text": "เตรียมตัว\nEP04 · สร้างหุ่นยนต์ด้วย MJCF · คลิปก่อนหน้า: ทฤษฎี EP04\nในคลิปทฤษฎี เราเห็นว่า simulator รู้จักหุ่นจากไฟล์ MJCF: ต้นไม้ของ body, joint, geom, actuator และ contact Lab นี้เขียนหุ่นเองตั้งแต่บรรทัดแรก: ขาหนึ่งข้าง สะโพกเลื่อนขึ้นลงบนราง มี hinge ที่สะโพกกับเข่า แล้วปล่อยให้ตกลงบนพื้น Checkpoint: model โหลดได้ และเท้าหยุดที่พื้นโดยไม่ทะลุ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — เขียน MJCF ขาสอง joint บนพื้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#เตรยมตว",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#เตรยมตว",
+    "title": "Lab 1 — เขียน MJCF ขาสอง joint บนพื้น",
+    "section": "",
+    "text": "ทุกอย่างรันบน Google Colab ได้ (หรือ Python 3.10+ บนเครื่องเรา) · ไม่ต้องใช้ GPU\nติดตั้ง MuJoCo 3.17.0 ตัวเดียวกับ EP03 · ตรึงเวอร์ชันไว้ทั้ง EP เพราะ MuJoCo เวอร์ชันใหม่อาจคำนวณต่างไปเล็กน้อย ตัวเลขจะได้ตรงกับวิดีโอ · NumPy, Pillow และ matplotlib มีใน Colab อยู่แล้ว\nบน Colab ไม่มีหน้าจอ จึงตั้ง MUJOCO_GL=egl ให้ MuJoCo วาดภาพแบบ off-screen\nLab 2–4 ของ EP นี้ใช้ชุดเดียวกัน · Lab 3 ดึง model ของ Microduck จาก microduck_rl เพิ่ม\n\n%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — เขียน MJCF ขาสอง joint บนพื้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สวนท-1-เขยนขาเปนตนไม",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สวนท-1-เขยนขาเปนตนไม",
+    "title": "Lab 1 — เขียน MJCF ขาสอง joint บนพื้น",
+    "section": "ส่วนที่ 1: เขียนขาเป็นต้นไม้",
+    "text": "ส่วนที่ 1: เขียนขาเป็นต้นไม้\nworld (floor)\n└── pelvis   ← slide \"rail\" (up/down)\n    └── thigh   ← hinge \"hip\"\n        └── shin   ← hinge \"knee\" · foot at the end\nขายาวท่อนละ 20 cm (ใหญ่กว่าขา Microduck ราว 5 เท่า ให้เห็นชัด) · ทุก body ที่อยู่ข้างในคือลูกของ body ข้างนอก\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    # ✏️ TODO 1 (▶ วิดีโอ 2:17): ให้ pelvis เลื่อนขึ้นลงได้: joint แบบ slide ตามแกน z\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"___\" axis=\"___\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        # ✏️ TODO 2 (▶ วิดีโอ 2:51): ใส่ joint ของเข่า: hinge หมุนรอบแกน y\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"___\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  # ✏️ TODO 3 (▶ วิดีโอ 3:15): เพิ่ม position actuator ที่ขับ joint ของเข่า\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"20\"/&gt;\n    &lt;position name=\"knee\" joint=\"___\" kp=\"20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"20\"/&gt;\n    &lt;position name=\"knee\" joint=\"knee\" kp=\"20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\n\n\nmodel = mujoco.MjModel.from_xml_string(LEG)\ndata = mujoco.MjData(model)\nprint(\"bodies:\", model.nbody, \"| joints:\", model.njnt, \"| nq:\", model.nq,\n      \"| actuators:\", model.nu, \"| geoms:\", model.ngeom)\nbodies: 4 | joints: 3 | nq: 3 | actuators: 2 | geoms: 5\n# ✏️ TODO 4 (▶ วิดีโอ 4:13): หาหมายเลขของ body พ่อ\nfor b in range(model.nbody):\n    parent = ___\n    print(f\"{model.body(b).name:7s} &lt;- parent: {model.body(parent).name}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nfor b in range(model.nbody):\n    parent = model.body_parentid[b]\n    print(f\"{model.body(b).name:7s} &lt;- parent: {model.body(parent).name}\")\n\n\n\nworld   &lt;- parent: world\npelvis  &lt;- parent: world\nthigh   &lt;- parent: pelvis\nshin    &lt;- parent: thigh\nfor b in range(1, model.nbody):\n    print(f\"{model.body(b).name:7s} mass {model.body_mass[b]:.3f} kg\")\npelvis  mass 1.000 kg\nthigh   mass 0.285 kg\nshin    mass 0.398 kg",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — เขียน MJCF ขาสอง joint บนพื้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สวนท-2-ปลอยขาลงพน",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สวนท-2-ปลอยขาลงพน",
+    "title": "Lab 1 — เขียน MJCF ขาสอง joint บนพื้น",
+    "section": "ส่วนที่ 2: ปล่อยขาลงพื้น",
+    "text": "ส่วนที่ 2: ปล่อยขาลงพื้น\nตอนเริ่ม เท้าลอยเหนือพื้น 5 cm · เดินไป 2 วินาที บันทึกความสูงของก้นเท้า (จุดศูนย์กลางของลูกกลม ลบรัศมี) และจำนวน contact ทุก step\nrenderer = mujoco.Renderer(model, height=360, width=320)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return renderer.render()\n\nmujoco.mj_forward(model, data)\nImage.fromarray(snapshot(data))\n[6]:\n\nfoot = model.geom(\"foot\").id\nradius = model.geom_size[foot][0]\ntimes, foot_z, contacts, frames = [], [], [], []\n\n# ✏️ TODO 5 (▶ วิดีโอ 6:08): ความสูงของก้นเท้า = z ของจุดกลาง foot ลบรัศมี\n\nwhile data.time &lt; 2.0:\n    mujoco.mj_step(model, data)\n    times.append(data.time)\n    foot_z.append(___)\n    contacts.append(data.ncon)\n    if len(times) in (1, 15, 24, 400):\n        frames.append(snapshot(data))\n\nImage.fromarray(np.hstack(frames))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nfoot = model.geom(\"foot\").id\nradius = model.geom_size[foot][0]\ntimes, foot_z, contacts, frames = [], [], [], []\n\nwhile data.time &lt; 2.0:\n    mujoco.mj_step(model, data)\n    times.append(data.time)\n    foot_z.append(data.geom_xpos[foot][2] - radius)\n    contacts.append(data.ncon)\n    if len(times) in (1, 15, 24, 400):\n        frames.append(snapshot(data))\n\nImage.fromarray(np.hstack(frames))\n\n\n\n[7]:\n\nfoot_mm = np.array(foot_z) * 1000\nplt.figure(figsize=(9, 3))\nplt.plot(times, foot_mm)\nplt.axhline(0, color=\"gray\", ls=\"--\", label=\"floor\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"bottom of foot (mm)\")\nplt.legend(); plt.show()\n\nprint(\"lowest:\", foot_mm.min().round(2), \"mm | at the end:\", foot_mm[-1].round(2), \"mm\")\nprint(\"contacts at the end:\", contacts[-1])\nlowest: -4.76 mm | at the end: -0.49 mm\ncontacts at the end: 1",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — เขียน MJCF ขาสอง joint บนพื้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สวนท-3-ถา-geom-ไมชนกบอะไรเลย",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สวนท-3-ถา-geom-ไมชนกบอะไรเลย",
+    "title": "Lab 1 — เขียน MJCF ขาสอง joint บนพื้น",
+    "section": "ส่วนที่ 3: ถ้า geom ไม่ชนกับอะไรเลย",
+    "text": "ส่วนที่ 3: ถ้า geom ไม่ชนกับอะไรเลย\ncontype และ conaffinity ของ geom บอกว่ามันชนกับ geom ไหนได้ · ตั้งเป็น 0 ทั้งคู่ = วาดได้ แต่ไม่ชนกับอะไรเลย\n# ✏️ TODO 6 (▶ วิดีโอ 7:58): ทำให้ geom ทุกชิ้นของขา (ยกเว้นพื้น) ไม่ชนกับอะไร\nghost = mujoco.MjModel.from_xml_string(LEG)\nghost.geom_contype[1:] = ___\nghost.geom_conaffinity[1:] = ___\nghost_data = mujoco.MjData(ghost)\n\nwhile ghost_data.time &lt; 2.0:\n    mujoco.mj_step(ghost, ghost_data)\nprint(\"foot bottom:\", round((ghost_data.geom_xpos[foot][2] - radius) * 100, 1), \"cm | contacts:\", ghost_data.ncon)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nghost = mujoco.MjModel.from_xml_string(LEG)\nghost.geom_contype[1:] = 0\nghost.geom_conaffinity[1:] = 0\nghost_data = mujoco.MjData(ghost)\n\nwhile ghost_data.time &lt; 2.0:\n    mujoco.mj_step(ghost, ghost_data)\nprint(\"foot bottom:\", round((ghost_data.geom_xpos[foot][2] - radius) * 100, 1), \"cm | contacts:\", ghost_data.ncon)\n\n\n\nfoot bottom: -1622.6 cm | contacts: 0",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — เขียน MJCF ขาสอง joint บนพื้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สวนท-4-ใช-actuator-ยอเขา",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สวนท-4-ใช-actuator-ยอเขา",
+    "title": "Lab 1 — เขียน MJCF ขาสอง joint บนพื้น",
+    "section": "ส่วนที่ 4: ใช้ actuator ย่อเข่า",
+    "text": "ส่วนที่ 4: ใช้ actuator ย่อเข่า\ndata.ctrl ของ position actuator คือมุมเป้าหมาย (เรเดียน) · ctrl[0] = hip, ctrl[1] = knee (ลำดับตามที่เขียนในหมวด actuator)\ndata.ctrl[:] = np.radians([-30, 60])\nstart = data.time\nwhile data.time &lt; start + 3.0:\n    mujoco.mj_step(model, data)\n\nprint(\"asked   : hip -30.0 | knee 60.0\")\nprint(\"reached : hip\", np.degrees(data.qpos[1]).round(1), \"| knee\", np.degrees(data.qpos[2]).round(1))\nprint(\"pelvis height:\", round(data.xpos[model.body(\"pelvis\").id][2] * 100, 1), \"cm\")\nImage.fromarray(snapshot(data))\nasked   : hip -30.0 | knee 60.0\nreached : hip -34.1 | knee 61.4\npelvis height: 37.3 cm\n\n[11]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — เขียน MJCF ขาสอง joint บนพื้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สรป-งาน",
+    "href": "ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html#สรป-งาน",
+    "title": "Lab 1 — เขียน MJCF ขาสอง joint บนพื้น",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\nMJCF = ต้นไม้ของ &lt;body&gt; ซ้อนกัน · &lt;joint&gt; ปลดล็อกการเคลื่อนที่ · &lt;geom&gt; วาด ชน และให้มวล · &lt;actuator&gt; อยู่นอกต้นไม้\nต้นขา 0.285 kg มาจาก capsule × ความหนาแน่นของน้ำ · ตอนกระแทกเท้าจม 4.76 mm แล้วนิ่งที่ 0.49 mm (contact แบบนุ่ม) · ไม่มี geom ไว้ชน = ร่วงทะลุพื้น 16 m\nขอ hip −30° / knee 60° ได้ −34.1° / 61.4° เพราะน้ำหนักกดขาลง (EP05)\n\nลองเอง: ยกสะโพกให้สูงขึ้น (เช่น pos=\"0 0 0.8\") แล้วดูว่าก้นเท้าจมต่ำสุดเท่าไร\nงานของ Class 4: ปรับ model ให้มีลำตัวและขาสองข้าง แล้วทำให้ยืนได้เมื่อปล่อยจากท่าเริ่มต้น (Lab 4 มีวิธีสร้างขาซ้ำด้วย loop ที่ช่วยได้)\nถัดไป: Lab 2 ปรับ mass และ friction แล้วดูผล",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Lab 1 — เขียน MJCF ขาสอง joint บนพื้น</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html",
+    "title": "Lab 2 — ปรับ mass และ friction แล้วดูผล",
+    "section": "",
+    "text": "เตรียมตัว\nEP04 · สร้างหุ่นยนต์ด้วย MJCF · คลิปก่อนหน้า: Lab 1 เขียน MJCF ขาสอง joint\nในคลิปทฤษฎี mass, inertia และ friction คือค่าที่ simulator ต้องเดา · Lab นี้ใช้ขาจาก Lab 1 แล้วเปลี่ยนสองค่าให้เห็นผลกับตา\nชุดเดียวกับ Lab 1: MuJoCo 3.17.0 · รันบน Colab ได้ · เหตุผลที่ตรึงเวอร์ชันอยู่ใน Lab 1 · ขา LEG กับกล้อง snapshot คัดมาจาก Lab 1",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — ปรับ mass และ friction แล้วดูผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#เตรยมตว",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#เตรยมตว",
+    "title": "Lab 2 — ปรับ mass และ friction แล้วดูผล",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"20\"/&gt;\n    &lt;position name=\"knee\" joint=\"knee\" kp=\"20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\ndef snapshot(model, data, lookat=(0, 0, 0.25), distance=1.1):\n    cam = mujoco.MjvCamera()\n    cam.lookat[:] = lookat\n    cam.distance, cam.azimuth, cam.elevation = distance, 90, -5\n    with mujoco.Renderer(model, height=360, width=320) as renderer:\n        renderer.update_scene(data, camera=cam)\n        return renderer.render()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — ปรับ mass และ friction แล้วดูผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#สวนท-1-หนกขน-ขายบลงแคไหน",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#สวนท-1-หนกขน-ขายบลงแคไหน",
+    "title": "Lab 2 — ปรับ mass และ friction แล้วดูผล",
+    "section": "ส่วนที่ 1: หนักขึ้น ขายุบลงแค่ไหน",
+    "text": "ส่วนที่ 1: หนักขึ้น ขายุบลงแค่ไหน\nแก้มวลใน model.body_mass ได้ตรงๆ หลังสร้าง model ไม่ต้องเขียน XML ใหม่ · สั่ง hip −30°, knee 60° เหมือน Lab 1 แล้วดูมุมเข่าที่ได้จริงหลังย่อ 3 วินาที\n# ✏️ TODO 1 (▶ วิดีโอ 1:21): เขียนมวลใหม่ลงใน body_mass ของ pelvis\ndef crouch(mass):\n    model = mujoco.MjModel.from_xml_string(LEG)\n    ___ = mass\n    data = mujoco.MjData(model)\n    while data.time &lt; 2.0:                     # land first, as in Lab 1\n        mujoco.mj_step(model, data)\n    data.ctrl[:] = np.radians([-30, 60])\n    while data.time &lt; 5.0:                     # then crouch for 3 s\n        mujoco.mj_step(model, data)\n    foot = model.geom(\"foot\").id\n    sink = (data.geom_xpos[foot][2] - model.geom_size[foot][0]) * 1000\n    return model, data, np.degrees(data.qpos[2]), sink\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef crouch(mass):\n    model = mujoco.MjModel.from_xml_string(LEG)\n    model.body_mass[model.body(\"pelvis\").id] = mass\n    data = mujoco.MjData(model)\n    while data.time &lt; 2.0:                     # land first, as in Lab 1\n        mujoco.mj_step(model, data)\n    data.ctrl[:] = np.radians([-30, 60])\n    while data.time &lt; 5.0:                     # then crouch for 3 s\n        mujoco.mj_step(model, data)\n    foot = model.geom(\"foot\").id\n    sink = (data.geom_xpos[foot][2] - model.geom_size[foot][0]) * 1000\n    return model, data, np.degrees(data.qpos[2]), sink\n\n\n\npictures = []\nfor mass in [1, 2, 4, 8]:\n    model, data, knee, sink = crouch(mass)\n    print(f\"pelvis {mass} kg | knee {knee:5.1f} deg (asked 60) | foot {sink:5.2f} mm\")\n    pictures.append(snapshot(model, data))\nImage.fromarray(np.hstack(pictures))\npelvis 1 kg | knee  61.4 deg (asked 60) | foot -0.49 mm\npelvis 2 kg | knee  62.0 deg (asked 60) | foot -0.64 mm\npelvis 4 kg | knee  65.8 deg (asked 60) | foot -0.88 mm\npelvis 8 kg | knee  74.9 deg (asked 60) | foot -1.59 mm\n\n[4]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — ปรับ mass และ friction แล้วดูผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#สวนท-2-friction-บนเนน",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#สวนท-2-friction-บนเนน",
+    "title": "Lab 2 — ปรับ mass และ friction แล้วดูผล",
+    "section": "ส่วนที่ 2: friction บนเนิน",
+    "text": "ส่วนที่ 2: friction บนเนิน\nขยายพื้นแล้วเอียง 15° (euler=\"0 15 0\") และให้สะโพกเลื่อนไปข้างหน้า-หลังได้อีกแกน (slide ตามแกน x) · ขาไม่ย่อ (ctrl = 0)\n# ✏️ TODO 2 (▶ วิดีโอ 3:06): เพิ่ม slide joint ชื่อ rail_x ตามแกน x\nSLOPE = LEG.replace('size=\"1 1 0.05\"', 'size=\"4 1 0.05\" euler=\"0 15 0\"')\nSLOPE = SLOPE.replace('&lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;',\n                      '&lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;'\n                      '&lt;joint name=\"rail_x\" type=\"___\" axis=\"___\"/&gt;')\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nSLOPE = LEG.replace('size=\"1 1 0.05\"', 'size=\"4 1 0.05\" euler=\"0 15 0\"')\nSLOPE = SLOPE.replace('&lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;',\n                      '&lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;'\n                      '&lt;joint name=\"rail_x\" type=\"slide\" axis=\"1 0 0\"/&gt;')\n\n\n\n# ✏️ TODO 3 (▶ วิดีโอ 3:30): ตั้ง friction แบบไถล (คอลัมน์แรก) ของทุก geom เป็น mu\ndef slide(mu, seconds=2.0):\n    model = mujoco.MjModel.from_xml_string(SLOPE)\n    ___ = mu\n    data = mujoco.MjData(model)\n    times, xs = [], []\n    while data.time &lt; seconds:\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        xs.append(data.qpos[1])   # rail_x: how far the pelvis has slid\n    return model, data, np.array(times), np.array(xs)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef slide(mu, seconds=2.0):\n    model = mujoco.MjModel.from_xml_string(SLOPE)\n    model.geom_friction[:, 0] = mu\n    data = mujoco.MjData(model)\n    times, xs = [], []\n    while data.time &lt; seconds:\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        xs.append(data.qpos[1])   # rail_x: how far the pelvis has slid\n    return model, data, np.array(times), np.array(xs)\n\n\n\nplt.figure(figsize=(9, 3))\nfor mu in [1.0, 0.3, 0.1]:\n    model, data, times, xs = slide(mu)\n    print(f\"friction {mu} | slid {xs[-1] * 100:6.1f} cm in 2 s\")\n    plt.plot(times, xs * 100, label=f\"friction {mu}\")\nplt.xlabel(\"time (s)\"); plt.ylabel(\"slid along x (cm)\")\nplt.legend(); plt.show()\nfriction 1.0 | slid    1.8 cm in 2 s\nfriction 0.3 | slid    2.3 cm in 2 s\nfriction 0.1 | slid  254.9 cm in 2 s\n\npictures = []\nfor t in [0.25, 0.5, 0.75, 1.0]:\n    model, data, times, xs = slide(0.1, seconds=t)\n    pictures.append(snapshot(model, data, lookat=(0.4, 0, 0.1), distance=2.0))\nImage.fromarray(np.hstack(pictures))\n[8]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — ปรับ mass และ friction แล้วดูผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#สรป-งาน",
+    "href": "ep04-build-robot-mjcf/ep04-lab2-mass-friction.html#สรป-งาน",
+    "title": "Lab 2 — ปรับ mass และ friction แล้วดูผล",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\nแก้ค่าใน model ได้ตรงๆ: model.body_mass, model.geom_friction · contact ใช้ friction ที่มากกว่าของสอง geom\nสะโพก 1 → 8 kg: เข่า (ขอ 60°) ได้ 61.4° → 74.9° · เท้าจม 0.49 → 1.59 mm\nเนิน 15°: friction 1.0 ไถล 1.8 cm, 0.3 ไถล 2.3 cm แล้วหยุด · 0.1 ไถล 254.9 cm ใน 2 วินาที และเร็วขึ้นเรื่อยๆ\n\nลองเอง: หาค่า friction ที่ขาเริ่มไถลบนเนิน 15° (ลองค่าระหว่าง 0.1 กับ 0.3) · แล้วลองเนิน 25°\nถัดไป: Lab 3 เปิดอ่าน model Microduck ใน microduck_rl",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Lab 2 — ปรับ mass และ friction แล้วดูผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html",
+    "title": "Lab 3 — เปิดอ่าน model Microduck ใน microduck_rl",
+    "section": "",
+    "text": "เตรียมตัว\nEP04 · สร้างหุ่นยนต์ด้วย MJCF · คลิปก่อนหน้า: Lab 2 ปรับ mass และ friction\nเราเขียนขาเองมาแล้วสอง Lab · Lab นี้อ่าน MJCF ของหุ่นจริงที่ Pollen Robotics เขียนไว้ ด้วยคำถามเดียวกัน: ต้นไม้เป็นอย่างไร มี joint อะไร actuator ขับอะไร มวลมาจากไหน geom ไหนวาด geom ไหนชน Checkpoint: Microduck มีขาข้างละกี่ joint และชื่ออะไร\nชุดเดียวกับ Lab 1: MuJoCo 3.17.0 · รันบน Colab ได้ · เหตุผลที่ตรึงเวอร์ชันอยู่ใน Lab 1 model ของ Microduck มาจาก repo pollen-robotics/microduck_rl ที่ commit bae39f5 (ตรึงไว้ทั้งเทอม) · ไฟล์ MJCF เป็น Apache-2.0 · ไฟล์ 3 มิติ © Pollen Robotics, CC BY-NC-SA 4.0",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — เปิดอ่าน model Microduck ใน `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#เตรยมตว",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#เตรยมตว",
+    "title": "Lab 3 — เปิดอ่าน model Microduck ใน microduck_rl",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nfrom PIL import Image\nprint(mujoco.__version__)\n!git clone -q https://github.com/pollen-robotics/microduck_rl.git\n!git -C microduck_rl checkout -q bae39f5900b318f7e87fc485c30a31213cfa14eb\nFOLDER = \"microduck_rl/src/mjlab_microduck/robot/microduck/\"\nduck = mujoco.MjModel.from_xml_path(FOLDER + \"scene.xml\")",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — เปิดอ่าน model Microduck ใน `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สวนท-1-ตนไมของ-microduck",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สวนท-1-ตนไมของ-microduck",
+    "title": "Lab 3 — เปิดอ่าน model Microduck ใน microduck_rl",
+    "section": "ส่วนที่ 1: ต้นไม้ของ Microduck",
+    "text": "ส่วนที่ 1: ต้นไม้ของ Microduck\nเดินต้นไม้จากราก: พิมพ์ body หนึ่งตัว แล้วเรียกตัวเองซ้ำกับลูกทุกตัว ย่อหน้าลึกขึ้นทีละชั้น · ข้างชื่อ body ใส่ชื่อ joint ที่อยู่ใน body นั้น\nprint(\"bodies:\", duck.nbody, \"| joints:\", duck.njnt, \"| actuators:\", duck.nu, \"| geoms:\", duck.ngeom)\nbodies: 16 | joints: 15 | actuators: 14 | geoms: 82\ndef show(b, depth=0):\n    joints = [duck.joint(j).name for j in range(duck.njnt) if duck.jnt_bodyid[j] == b]\n    print(\"    \" * depth + duck.body(b).name, joints if joints else \"\")\n    # ✏️ TODO 1 (▶ วิดีโอ 1:51): เรียก show กับ body ที่มีพ่อเป็น b (ลึกลงหนึ่งชั้น)\n    for child in range(1, duck.nbody):\n        if ___:\n            show(child, depth + 1)\n\nshow(0)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef show(b, depth=0):\n    joints = [duck.joint(j).name for j in range(duck.njnt) if duck.jnt_bodyid[j] == b]\n    print(\"    \" * depth + duck.body(b).name, joints if joints else \"\")\n    for child in range(1, duck.nbody):\n        if duck.body_parentid[child] == b:\n            show(child, depth + 1)\n\nshow(0)\n\n\n\nworld \n    trunk_base ['trunk_base_freejoint']\n        yaw2roll ['left_hip_yaw']\n            hip_l ['left_hip_roll']\n                upper_leg_left ['left_hip_pitch']\n                    leg ['left_knee']\n                        ankle_left ['left_ankle']\n        neck ['neck_pitch']\n            neck_pitch ['head_pitch']\n                yaw_roll_motion ['head_yaw']\n                    jaw_soft ['head_roll']\n        bearing_roll ['right_hip_yaw']\n            hip_l_2 ['right_hip_roll']\n                upper_leg_right ['right_hip_pitch']\n                    leg_2 ['right_knee']\n                        ankle_right ['right_ankle']",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — เปิดอ่าน model Microduck ใน `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สวนท-2-joint-และ-actuator",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สวนท-2-joint-และ-actuator",
+    "title": "Lab 3 — เปิดอ่าน model Microduck ใน microduck_rl",
+    "section": "ส่วนที่ 2: joint และ actuator",
+    "text": "ส่วนที่ 2: joint และ actuator\njnt_type บอกชนิดของ joint · actuator_trnid[a, 0] บอกว่า actuator a ขับ joint หมายเลขอะไร\nnames = [duck.joint(j).name for j in range(duck.njnt)]\ntypes = [mujoco.mjtJoint(duck.jnt_type[j]).name for j in range(duck.njnt)]\nfor name, kind in zip(names, types):\n    print(f\"{name:22s} {kind}\")\ntrunk_base_freejoint   mjJNT_FREE\nleft_hip_yaw           mjJNT_HINGE\nleft_hip_roll          mjJNT_HINGE\nleft_hip_pitch         mjJNT_HINGE\nleft_knee              mjJNT_HINGE\nleft_ankle             mjJNT_HINGE\nneck_pitch             mjJNT_HINGE\nhead_pitch             mjJNT_HINGE\nhead_yaw               mjJNT_HINGE\nhead_roll              mjJNT_HINGE\nright_hip_yaw          mjJNT_HINGE\nright_hip_roll         mjJNT_HINGE\nright_hip_pitch        mjJNT_HINGE\nright_knee             mjJNT_HINGE\nright_ankle            mjJNT_HINGE\n# ✏️ TODO 2 (▶ วิดีโอ 3:14): เลือกชื่อ joint ที่ขึ้นต้นด้วย left_\nleft = [n for n in names if ___]\nright = [n for n in names if n.startswith(\"right_\")]\nprint(len(left), left)\nprint(len(right), right)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nleft = [n for n in names if n.startswith(\"left_\")]\nright = [n for n in names if n.startswith(\"right_\")]\nprint(len(left), left)\nprint(len(right), right)\n\n\n\n5 ['left_hip_yaw', 'left_hip_roll', 'left_hip_pitch', 'left_knee', 'left_ankle']\n5 ['right_hip_yaw', 'right_hip_roll', 'right_hip_pitch', 'right_knee', 'right_ankle']\ndriven = [duck.joint(duck.actuator_trnid[a, 0]).name for a in range(duck.nu)]\nhinges = [n for n, kind in zip(names, types) if kind == \"mjJNT_HINGE\"]\nprint(\"every hinge has an actuator:\", driven == hinges)\nprint(\"force range:\", duck.actuator_forcerange[0], \"N·m\")\nevery hinge has an actuator: True\nforce range: [-0.96  0.96] N·m",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — เปิดอ่าน model Microduck ใน `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สวนท-3-มวลมาจากไหน",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สวนท-3-มวลมาจากไหน",
+    "title": "Lab 3 — เปิดอ่าน model Microduck ใน microduck_rl",
+    "section": "ส่วนที่ 3: มวลมาจากไหน",
+    "text": "ส่วนที่ 3: มวลมาจากไหน\nในขาของเรา MuJoCo คำนวณมวลจาก geom · ใน Microduck ทุก body มี &lt;inertial&gt; ที่บอกมวลและ inertia ไว้ตรงๆ\nwith open(FOLDER + \"robot_groundcontact.xml\") as f:\n    for line in f.readlines()[:3]:\n        print(line.rstrip()[:90])\n&lt;?xml version=\"1.0\" ?&gt;\n&lt;!-- Generated using onshape-to-robot --&gt;\n&lt;!-- Onshape https://cad.onshape.com/documents/804927696f06d877f3f1803e/w/5b75db19292e7197\nheaviest = sorted(range(1, duck.nbody), key=lambda b: duck.body_mass[b], reverse=True)\nfor b in heaviest[:4]:\n    print(f\"{duck.body(b).name:18s} {duck.body_mass[b]:.3f} kg\")\nprint(\"whole duck:\", duck.body_subtreemass[1].round(3), \"kg\")\ntrunk_base         0.199 kg\njaw_soft           0.189 kg\nyaw_roll_motion    0.049 kg\nupper_leg_left     0.048 kg\nwhole duck: 0.737 kg",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — เปิดอ่าน model Microduck ใน `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สวนท-4-geom-ทวาด-กบ-geom-ทชน",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สวนท-4-geom-ทวาด-กบ-geom-ทชน",
+    "title": "Lab 3 — เปิดอ่าน model Microduck ใน microduck_rl",
+    "section": "ส่วนที่ 4: geom ที่วาด กับ geom ที่ชน",
+    "text": "ส่วนที่ 4: geom ที่วาด กับ geom ที่ชน\ngeom ที่ contype หรือ conaffinity ไม่เป็น 0 คือชิ้นที่ชนได้ · geom_group แบ่ง geom เป็นกลุ่มให้เลือกวาดได้ (ไฟล์ของ Microduck: กลุ่ม 2 = ภาพ, กลุ่ม 3 = ชิ้นที่ชน)\n# ✏️ TODO 3 (▶ วิดีโอ 6:05): นับ geom ที่ contype หรือ conaffinity ไม่เป็น 0\ndef count(model):\n    collide = sum(1 for g in range(model.ngeom)\n                  if ___)\n    return model.ngeom, collide\n\nfull = mujoco.MjModel.from_xml_path(FOLDER + \"scene_allcollisions.xml\")\nprint(\"scene.xml               (all, colliding):\", count(duck))\nprint(\"scene_allcollisions.xml (all, colliding):\", count(full))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef count(model):\n    collide = sum(1 for g in range(model.ngeom)\n                  if model.geom_contype[g] or model.geom_conaffinity[g])\n    return model.ngeom, collide\n\nfull = mujoco.MjModel.from_xml_path(FOLDER + \"scene_allcollisions.xml\")\nprint(\"scene.xml               (all, colliding):\", count(duck))\nprint(\"scene_allcollisions.xml (all, colliding):\", count(full))\n\n\n\nscene.xml               (all, colliding): (82, 12)\nscene_allcollisions.xml (all, colliding): (141, 71)\ndata = mujoco.MjData(duck)\nmujoco.mj_resetDataKeyframe(duck, data, duck.key(\"STAND\").id)\nmujoco.mj_forward(duck, data)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.1]\ncam.distance, cam.azimuth, cam.elevation = 0.6, 135, -15\n\npictures = []\nfor group in [2, 3]:                  # 2 = what we see, 3 = what collides\n    option = mujoco.MjvOption()\n    option.geomgroup[:] = 0\n    option.geomgroup[[0, group]] = 1  # group 0 = the floor\n    with mujoco.Renderer(duck, height=360, width=360) as renderer:\n        renderer.update_scene(data, camera=cam, scene_option=option)\n        pictures.append(renderer.render())\nImage.fromarray(np.hstack(pictures))\n[11]:\n\nprint(\"left foot friction:\", duck.geom_friction[duck.geom(\"left_foot_collision\").id])\nleft foot friction: [1.e+00 5.e-03 1.e-04]",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — เปิดอ่าน model Microduck ใน `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สรป-งาน",
+    "href": "ep04-build-robot-mjcf/ep04-lab3-read-microduck.html#สรป-งาน",
+    "title": "Lab 3 — เปิดอ่าน model Microduck ใน microduck_rl",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\nMicroduck: body 16, joint 15 (free 1 + hinge 14), actuator 14 (หนึ่งตัวต่อ hinge, ±0.96 N·m), geom 82\nขาข้างละ 5 joint: hip_yaw, hip_roll, hip_pitch, knee, ankle (+ หัว 4: neck_pitch, head_pitch, head_yaw, head_roll)\nมวลและ inertia มาจากแบบ CAD (onshape-to-robot) · ทั้งตัว 0.737 kg · ลำตัว 0.199 kg\ngeom ที่ชนได้ (รวมพื้น): scene.xml 12 จาก 82 · scene_allcollisions.xml 71 จาก 141 · friction ของพื้นเท้า = 1 (ค่าตั้งต้น)\n\nลองเอง: โหลด scene_backlash.xml แล้วนับ joint ใหม่ · joint ที่เพิ่มขึ้นมาชื่ออะไร และเกี่ยวกับ backlash ใน EP03 อย่างไร\nถัดไป: Lab 4 สร้างขาของเราใหม่ด้วย MjSpec ใน Python",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Lab 3 — เปิดอ่าน model Microduck ใน `microduck_rl`</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html",
+    "title": "Lab 4 — สร้างขาเดิมด้วย MjSpec ใน Python",
+    "section": "",
+    "text": "เตรียมตัว\nEP04 · สร้างหุ่นยนต์ด้วย MJCF · คลิปก่อนหน้า: Lab 3 เปิดอ่าน model Microduck\nLibrary lab ของ EP นี้: MuJoCo มี MjSpec สำหรับสร้างและแก้ model ด้วย Python (เราเคยใช้แก้ Microduck ใน EP03 Lab 2) · Lab นี้สร้างขาจาก Lab 1 ใหม่ทั้งตัวโดยไม่เขียน XML แล้วใช้ loop สร้างขาหลายตัวที่มวลต่างกันในโลกเดียว Checkpoint: ขาจาก MjSpec ได้ model เดียวกับขาจาก XML · สร้างขา 4 ตัวด้วย loop\nชุดเดียวกับ Lab 1: MuJoCo 3.17.0 · รันบน Colab ได้ · เหตุผลที่ตรึงเวอร์ชันอยู่ใน Lab 1 · ขา LEG (XML) คัดมาจาก Lab 1 ไว้เทียบ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — สร้างขาเดิมด้วย `MjSpec` ใน Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#เตรยมตว",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#เตรยมตว",
+    "title": "Lab 4 — สร้างขาเดิมด้วย MjSpec ใน Python",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nfrom PIL import Image\nprint(mujoco.__version__)\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"20\"/&gt;\n    &lt;position name=\"knee\" joint=\"knee\" kp=\"20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — สร้างขาเดิมด้วย `MjSpec` ใน Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#สวนท-1-xml-ทละ-tag-python-ทละคำสง",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#สวนท-1-xml-ทละ-tag-python-ทละคำสง",
+    "title": "Lab 4 — สร้างขาเดิมด้วย MjSpec ใน Python",
+    "section": "ส่วนที่ 1: XML ทีละ tag → Python ทีละคำสั่ง",
+    "text": "ส่วนที่ 1: XML ทีละ tag → Python ทีละคำสั่ง\n\n\n\n\n\n\n\nMJCF (Lab 1)\nMjSpec\n\n\n\n\n&lt;option timestep&gt;, &lt;default&gt;, &lt;visual&gt;\nspec.option, spec.default, spec.visual\n\n\n&lt;body&gt; ซ้อนใน body พ่อ\nparent.add_body(...)\n\n\n&lt;joint&gt;, &lt;geom&gt; ใน body\nbody.add_joint(...), body.add_geom(...)\n\n\n&lt;actuator&gt;&lt;position .../&gt;\nspec.add_actuator(...).set_to_position(kp=...)\n\n\nปิด tag แล้วโหลด\nspec.compile() → MjModel\n\n\n\nG, J = mujoco.mjtGeom, mujoco.mjtJoint     # short names for geom and joint types\n\ndef new_world():\n    spec = mujoco.MjSpec()\n    spec.modelname = \"leg\"\n    spec.option.timestep = 0.005\n    spec.default.joint.damping[0] = 0.5     # damping is stored as 3 numbers; the first is the usual one\n    spec.visual.headlight.ambient = [0.5, 0.5, 0.5]\n    spec.worldbody.add_geom(name=\"floor\", type=G.mjGEOM_PLANE, size=[2, 2, 0.05],\n                            rgba=[0.85, 0.85, 0.8, 1])\n    return spec\n# ✏️ TODO 1 (▶ วิดีโอ 1:53): เพิ่ม body ของ pelvis เป็นลูกของ worldbody\ndef add_leg(spec, prefix=\"\", x=0.0, mass=1.0):\n    pelvis = ___(name=prefix + \"pelvis\", pos=[x, 0, 0.48])\n    pelvis.add_joint(name=prefix + \"rail\", type=J.mjJNT_SLIDE, axis=[0, 0, 1])\n    pelvis.add_geom(type=G.mjGEOM_BOX, size=[0.06, 0.06, 0.03], mass=mass, rgba=[0.3, 0.5, 0.8, 1])\n    # ✏️ TODO 2 (▶ วิดีโอ 2:16): เพิ่ม hinge ชื่อ hip ให้ต้นขา หมุนรอบแกน y\n    thigh = pelvis.add_body(name=prefix + \"thigh\")\n    thigh.add_joint(name=prefix + \"hip\", type=___, axis=[0, 1, 0])\n    thigh.add_geom(type=G.mjGEOM_CAPSULE, fromto=[0, 0, 0, 0, 0, -0.2], size=[0.02, 0, 0],\n                   rgba=[1, 0.5, 0, 1])\n    shin = thigh.add_body(name=prefix + \"shin\", pos=[0, 0, -0.2])\n    shin.add_joint(name=prefix + \"knee\", type=J.mjJNT_HINGE, axis=[0, 1, 0])\n    shin.add_geom(type=G.mjGEOM_CAPSULE, fromto=[0, 0, 0, 0, 0, -0.2], size=[0.02, 0, 0],\n                  rgba=[1, 0.5, 0, 1])\n    shin.add_geom(name=prefix + \"foot\", type=G.mjGEOM_SPHERE, pos=[0, 0, -0.2], size=[0.03, 0, 0],\n                  rgba=[0.2, 0.2, 0.2, 1])\n    # ✏️ TODO 3 (▶ วิดีโอ 2:48): ทำให้ actuator เป็น position actuator ที่ kp = 20\n    for joint in [\"hip\", \"knee\"]:\n        actuator = spec.add_actuator(name=prefix + joint, target=prefix + joint,\n                                     trntype=mujoco.mjtTrn.mjTRN_JOINT)\n        ___\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef add_leg(spec, prefix=\"\", x=0.0, mass=1.0):\n    pelvis = spec.worldbody.add_body(name=prefix + \"pelvis\", pos=[x, 0, 0.48])\n    pelvis.add_joint(name=prefix + \"rail\", type=J.mjJNT_SLIDE, axis=[0, 0, 1])\n    pelvis.add_geom(type=G.mjGEOM_BOX, size=[0.06, 0.06, 0.03], mass=mass, rgba=[0.3, 0.5, 0.8, 1])\n    thigh = pelvis.add_body(name=prefix + \"thigh\")\n    thigh.add_joint(name=prefix + \"hip\", type=J.mjJNT_HINGE, axis=[0, 1, 0])\n    thigh.add_geom(type=G.mjGEOM_CAPSULE, fromto=[0, 0, 0, 0, 0, -0.2], size=[0.02, 0, 0],\n                   rgba=[1, 0.5, 0, 1])\n    shin = thigh.add_body(name=prefix + \"shin\", pos=[0, 0, -0.2])\n    shin.add_joint(name=prefix + \"knee\", type=J.mjJNT_HINGE, axis=[0, 1, 0])\n    shin.add_geom(type=G.mjGEOM_CAPSULE, fromto=[0, 0, 0, 0, 0, -0.2], size=[0.02, 0, 0],\n                  rgba=[1, 0.5, 0, 1])\n    shin.add_geom(name=prefix + \"foot\", type=G.mjGEOM_SPHERE, pos=[0, 0, -0.2], size=[0.03, 0, 0],\n                  rgba=[0.2, 0.2, 0.2, 1])\n    for joint in [\"hip\", \"knee\"]:\n        actuator = spec.add_actuator(name=prefix + joint, target=prefix + joint,\n                                     trntype=mujoco.mjtTrn.mjTRN_JOINT)\n        actuator.set_to_position(kp=20)\n\n\n\nspec = new_world()\nadd_leg(spec)\nmodel = spec.compile()\nxml_model = mujoco.MjModel.from_xml_string(LEG)\n\nfor name, m in [(\"MjSpec\", model), (\"XML\", xml_model)]:\n    print(f\"{name:6s} bodies {m.nbody} | joints {m.njnt} | actuators {m.nu} | geoms {m.ngeom} | masses {m.body_mass.round(3)}\")\nMjSpec bodies 4 | joints 3 | actuators 2 | geoms 5 | masses [0.    1.    0.285 0.398]\nXML    bodies 4 | joints 3 | actuators 2 | geoms 5 | masses [0.    1.    0.285 0.398]\nprint(spec.to_xml())\n\n\n\n\n\n\nหมายเหตุOutput (35 บรรทัด)\n\n\n\n\n\n&lt;mujoco model=\"leg\"&gt;\n  &lt;compiler angle=\"radian\"/&gt;\n\n  &lt;option timestep=\"0.005\"/&gt;\n\n  &lt;visual&gt;\n    &lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;\n  &lt;/visual&gt;\n\n  &lt;default&gt;\n    &lt;joint damping=\"0.5\"/&gt;\n  &lt;/default&gt;\n\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" size=\"2 2 0.05\" type=\"plane\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\"/&gt;\n      &lt;geom size=\"0.06 0.06 0.03\" type=\"box\" rgba=\"0.3 0.5 0.8 1\" mass=\"1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" axis=\"0 1 0\"/&gt;\n        &lt;geom size=\"0.02 0.1\" pos=\"0 0 -0.1\" type=\"capsule\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" axis=\"0 1 0\"/&gt;\n          &lt;geom size=\"0.02 0.1\" pos=\"0 0 -0.1\" type=\"capsule\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" size=\"0.03\" pos=\"0 0 -0.2\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n\n  &lt;actuator&gt;\n    &lt;general name=\"hip\" joint=\"hip\" input=\"pos\" biastype=\"affine\" gainprm=\"20\" biasprm=\"0 -20\"/&gt;\n    &lt;general name=\"knee\" joint=\"knee\" input=\"pos\" biastype=\"affine\" gainprm=\"20\" biasprm=\"0 -20\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\n\n\ndata = mujoco.MjData(model)\nfoot = model.geom(\"foot\").id\nlowest = 0\nwhile data.time &lt; 2.0:\n    mujoco.mj_step(model, data)\n    lowest = min(lowest, data.geom_xpos[foot][2] - 0.03)\nprint(\"lowest:\", round(lowest * 1000, 2), \"mm | at the end:\", round((data.geom_xpos[foot][2] - 0.03) * 1000, 2), \"mm\")\nlowest: -4.76 mm | at the end: -0.49 mm",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — สร้างขาเดิมด้วย `MjSpec` ใน Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#สวนท-2-สรางขาหลายตวดวย-loop",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#สวนท-2-สรางขาหลายตวดวย-loop",
+    "title": "Lab 4 — สร้างขาเดิมด้วย MjSpec ใน Python",
+    "section": "ส่วนที่ 2: สร้างขาหลายตัวด้วย loop",
+    "text": "ส่วนที่ 2: สร้างขาหลายตัวด้วย loop\nเรียก add_leg ซ้ำ โดยให้ prefix ต่างกัน (ชื่อใน model ห้ามซ้ำ) วางห่างกัน 30 cm และให้สะโพกหนัก 1, 2, 4, 8 kg เหมือน Lab 2 · ทุกตัวอยู่ในโลกเดียวกัน รันพร้อมกัน\n# ✏️ TODO 4 (▶ วิดีโอ 5:23): เรียก add_leg ให้ขาตัวที่ i: prefix ไม่ซ้ำ, ห่างกัน 0.3 m, มวล mass\nmasses = [1, 2, 4, 8]\nspec4 = new_world()\nfor i, mass in enumerate(masses):\n    ___\nmodel4 = spec4.compile()\nprint(\"bodies:\", model4.nbody, \"| joints:\", model4.njnt, \"| actuators:\", model4.nu)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmasses = [1, 2, 4, 8]\nspec4 = new_world()\nfor i, mass in enumerate(masses):\n    add_leg(spec4, prefix=f\"leg{i}_\", x=0.3 * i, mass=mass)\nmodel4 = spec4.compile()\nprint(\"bodies:\", model4.nbody, \"| joints:\", model4.njnt, \"| actuators:\", model4.nu)\n\n\n\nbodies: 13 | joints: 12 | actuators: 8\ndata4 = mujoco.MjData(model4)\nwhile data4.time &lt; 2.0:                         # land first, as in Lab 2\n    mujoco.mj_step(model4, data4)\ndata4.ctrl[:] = np.radians([-30, 60] * len(masses))\nwhile data4.time &lt; 5.0:                         # then crouch for 3 s\n    mujoco.mj_step(model4, data4)\n\nfor i, mass in enumerate(masses):\n    knee = model4.joint(f\"leg{i}_knee\").qposadr[0]\n    print(f\"pelvis {mass} kg | knee {np.degrees(data4.qpos[knee]):5.1f} deg (asked 60)\")\n\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0.45, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.6, 90, -5\nwith mujoco.Renderer(model4, height=360, width=640) as renderer:\n    renderer.update_scene(data4, camera=cam)\n    picture = renderer.render()\nImage.fromarray(picture)\npelvis 1 kg | knee  61.4 deg (asked 60)\npelvis 2 kg | knee  62.0 deg (asked 60)\npelvis 4 kg | knee  65.2 deg (asked 60)\npelvis 8 kg | knee  74.7 deg (asked 60)\n\n[9]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — สร้างขาเดิมด้วย `MjSpec` ใน Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#สรป-งาน",
+    "href": "ep04-build-robot-mjcf/ep04-lab4-mjspec.html#สรป-งาน",
+    "title": "Lab 4 — สร้างขาเดิมด้วย MjSpec ใน Python",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\nXML tag ↔︎ คำสั่ง Python: add_body จาก body พ่อ = &lt;body&gt; ซ้อนข้างใน · spec.compile() → MjModel\nขาจาก MjSpec = ขาจาก XML: body 4, joint 3, actuator 2, geom 5, มวลเท่ากัน · เท้าจม 4.76 → 0.49 mm เท่ากับ Lab 1\nloop 4 รอบ = ขา 4 ตัวในโลกเดียว: เข่า 61.4°, 62.0°, 65.2°, 74.7° (Lab 2 แยกทีละ model: 61.4°, 62.0°, 65.8°, 74.9°)\n\nลองเอง: เพิ่มพารามิเตอร์ length ให้ add_leg (ความยาวต้นขาและหน้าแข้ง) แล้วสร้างขาสั้น-ยาวหลายขนาดในโลกเดียว\nงานของ Class 4 (ต่อจาก Lab 1): ลำตัว + ขาสองข้างที่ยืนได้ · ใช้ MjSpec ได้: แก้ add_leg ให้รับ body พ่อ แล้วเรียกสองครั้งกับลำตัวเดียวกัน\nถัดไป: สรุป EP04",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — สร้างขาเดิมด้วย `MjSpec` ใน Python</span>"
     ]
   }
 ]
