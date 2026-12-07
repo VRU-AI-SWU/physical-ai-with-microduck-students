@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP04 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP05 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control เร็วๆ นี้ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -1542,6 +1542,512 @@
     "crumbs": [
       "Season 1 · ร่างกาย (EP01–EP05)",
       "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — สร้างขาเดิมด้วย `MjSpec` ใน Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html",
+    "href": "ep05-pd-control/index.html",
+    "title": "EP05 PD control",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#จดประสงคการเรยนร",
+    "href": "ep05-pd-control/index.html#จดประสงคการเรยนร",
+    "title": "EP05 PD control",
+    "section": "",
+    "text": "อธิบายความต่างของ open loop กับ closed loop และบอกได้ว่าทำไมแรงบิดตายตัวจึงไปไม่ถึงมุมเป้าหมาย\nวาดวงจร feedback: set point, sensor, error, controller, motor\nเขียน P และ PD control ให้ข้อต่อ และบอกได้ว่าเพิ่ม kp กับ kd แล้วเกิดอะไรขึ้น\nอธิบาย steady-state error และทำไม P อย่างเดียวจึงเหลือ error เมื่อมีน้ำหนักกดลง\nอ่านกราฟ step response: rise time, overshoot, settling time, steady-state error\nเลือก gain ให้ขาสองข้อต่อ พร้อมเหตุผล (overshoot, settling time, แรงบิด)\nอธิบายว่าแรงบิดที่จำกัดของ motor ทำอะไรกับ PD และแรงผลักขนาดไหนที่ PD ดึงกลับไม่ไหว\nแสดงว่า position actuator ของ MuJoCo คือ PD และหา D ใน servo ของ Microduck ได้",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#ใครพาขอตอแตละขอไปถงมมทตองการ",
+    "href": "ep05-pd-control/index.html#ใครพาขอตอแตละขอไปถงมมทตองการ",
+    "title": "EP05 PD control",
+    "section": "ใครพาข้อต่อแต่ละข้อไปถึงมุมที่ต้องการ",
+    "text": "ใครพาข้อต่อแต่ละข้อไปถึงมุมที่ต้องการ\nท้าย EP04 เราขอเข่าของขาที่สร้างเองไปที่ 60° แต่หยุดที่ 61.4° ส่วนสะโพกที่ขอ −30° ไปอยู่ที่ −34.1° ดูเหมือนพลาดนิดเดียว แต่ลองนึกถึง Microduck ใน Season 2 และ 3 สมองของมันจะส่งมุมเป้าหมาย 14 ค่าไปให้ข้อต่อทุกข้อ วินาทีละ 50 ครั้ง แล้วใครเป็นคนพาข้อต่อแต่ละข้อไปถึงมุมที่ถูกขอ และทำไมบางทีจึงไปไม่ถึงพอดี เครื่องมือที่ตอบคำถามนี้คือ PD control",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#open-loop-กบ-closed-loop",
+    "href": "ep05-pd-control/index.html#open-loop-กบ-closed-loop",
+    "title": "EP05 PD control",
+    "section": "Open loop กับ closed loop",
+    "text": "Open loop กับ closed loop\nลองรินน้ำใส่แก้วแบบหลับตา นับสามวินาที ถ้าแก้วกับเหยือกเหมือนเดิมก็อาจพอดี แต่เปลี่ยนแก้ว หรือน้ำในเหยือกเหลือน้อย น้ำก็ล้นหรือไม่ถึงครึ่ง นี่คือ open loop: คิดคำสั่งไว้ล่วงหน้าทั้งหมด แล้วทำตามโดยไม่ดูผลเลย\nถ้าลืมตามองระดับน้ำ ใกล้ถึงขีดก็รินช้าลงแล้วหยุด นี่คือ closed loop หรือ feedback: วัดผลไปเรื่อยๆ แล้วป้อนกลับมาปรับคำสั่ง แรงบิดที่คำนวณไว้ล่วงหน้าเพื่อยกแขนไป 30° จะพลาดทันทีที่มีคนแขวนของเพิ่ม หรือ model ที่ใช้คำนวณผิดไปนิดเดียว และแขนก็ไม่มีทางรู้ closed loop ไม่สนว่าผิดเพราะอะไร มันดูแค่ว่าตอนนี้อยู่ตรงไหน แล้วแก้จากตรงนั้น",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#วงจร-feedback-เปาหมาย-error-และ-sensor",
+    "href": "ep05-pd-control/index.html#วงจร-feedback-เปาหมาย-error-และ-sensor",
+    "title": "EP05 PD control",
+    "section": "วงจร feedback: เป้าหมาย error และ sensor",
+    "text": "วงจร feedback: เป้าหมาย error และ sensor\n\n\n\n\n\n\nflowchart LR\n  SP[\"set point&lt;br/&gt;(เข่า 60°)\"] --&gt; E((\"error&lt;br/&gt;= เป้าหมาย − มุม\"))\n  E --&gt; C[\"controller&lt;br/&gt;(P, D)\"]\n  C --&gt;|แรงบิด| M[\"motor + ข้อต่อ\"]\n  M --&gt; S[\"sensor&lt;br/&gt;(encoder)\"]\n  S --&gt;|\"มุมตอนนี้ (45°)\"| E\n\n\n วงจร feedback: error ระหว่าง set point กับมุมที่วัดได้ขับ motor วนไปเรื่อยๆ \n\n\n\nset point คือค่าที่เราต้องการ เช่นเข่า 60° sensor ที่ข้อต่อ คือ encoder ที่รู้จักใน EP03 บอกว่าตอนนี้เข่าอยู่ที่ 45° เอาเป้าหมายลบค่าปัจจุบันได้ 15° นี่คือ error บอกว่ายังห่างเป้าเท่าไรและไปทางไหน controller แปลง error เป็นแรงบิด ข้อต่อขยับ sensor วัดใหม่ แล้ววนไปเรื่อยๆ ทั้งวงจรเหลือคำถามเดียว: รู้ error แล้ว ควรดันแรงแค่ไหน",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#p-ยงหาง-ยงดงแรง",
+    "href": "ep05-pd-control/index.html#p-ยงหาง-ยงดงแรง",
+    "title": "EP05 PD control",
+    "section": "P: ยิ่งห่าง ยิ่งดึงแรง",
+    "text": "P: ยิ่งห่าง ยิ่งดึงแรง\nห่างเป้ามากก็ดันแรง ใกล้แล้วก็ดันเบา ถึงพอดีก็ไม่ต้องดัน เหมือนยางยืดที่ผูกแขนไว้กับเส้นเป้าหมาย:\n\\[\n\\tau = k_p \\, e\n\\]\nนี่คือ P (proportional) และ \\(k_p\\) คือ gain ใน EP04 ขาของเราใช้ kp=\"20\" \\(k_p\\) เล็ก แขนค่อยๆ คลานเข้าหาเป้า \\(k_p\\) ใหญ่ขึ้น ไปถึงเร็วขึ้นแต่ยังมีความเร็วเหลือ จึงเลยเป้าไป (overshoot) ถูกดึงกลับ แล้วแกว่ง ยิ่ง \\(k_p\\) ใหญ่ ยิ่งถึงเร็ว แต่ overshoot ยิ่งมาก และอาจแกว่งไม่หยุด",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#steady-state-error-ทำไมไปไมถงพอด",
+    "href": "ep05-pd-control/index.html#steady-state-error-ทำไมไปไมถงพอด",
+    "title": "EP05 PD control",
+    "section": "Steady-state error: ทำไมไปไม่ถึงพอดี",
+    "text": "Steady-state error: ทำไมไปไม่ถึงพอดี\nทำไม 60° จึงกลายเป็น 61.4° ถ้าใช้ P และเข่าอยู่ที่ 60° พอดี error เป็นศูนย์ แรงดันก็เป็นศูนย์ แต่น้ำหนักของขากดลงตลอด เข่าจึงทรุดลงไปจน error ใหญ่พอให้แรงของ P เท่ากับน้ำหนักที่กดลงมา แล้วค้างอยู่ตรงนั้น เหมือนตาชั่งสปริงที่ต้องยืดก่อนจึงถือถุงไว้ได้ ช่องว่างที่เหลือหลังทุกอย่างนิ่งเรียกว่า steady-state error เพิ่ม \\(k_p\\) ช่องว่างก็แคบลง แต่ P อย่างเดียวไม่มีวันทำให้เป็นศูนย์ ในหนังสือมีเทอมที่สามคือ I ที่สะสม error ในอดีตเพื่อลบช่องว่างนี้ แต่ก็ทำให้แกว่งง่ายขึ้น หลายระบบใช้แค่ P หรือ PD ก็พอ และ servo ใน model ของ Microduck ก็ไม่มี I",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#d-เบรกเมอเขาใกลเรวเกนไป",
+    "href": "ep05-pd-control/index.html#d-เบรกเมอเขาใกลเรวเกนไป",
+    "title": "EP05 PD control",
+    "section": "D: เบรกเมื่อเข้าใกล้เร็วเกินไป",
+    "text": "D: เบรกเมื่อเข้าใกล้เร็วเกินไป\nคนขี่จักรยานที่หลุดออกจากเส้น ถ้าดูแค่ว่าเส้นอยู่ไหนแล้วเลี้ยวเข้าหา จะส่ายไปมา คนที่ขี่เป็นจะดูด้วยว่ากำลังเข้าหาเส้นเร็วแค่ไหน แล้วผ่อนแฮนด์ก่อนถึง นี่คือ D (derivative) สำหรับข้อต่อ:\n\\[\n\\tau = k_p \\, e - k_d \\, \\dot q\n\\]\nเทอม \\(k_d\\) ทำหน้าที่เหมือนเบรก ข้อต่อยิ่งหมุนเร็ว ยิ่งถูกรั้งแรง ตอนอยู่นิ่งไม่ทำอะไรเลย \\(k_d\\) มากขึ้น overshoot น้อยลงและหยุดแกว่งเร็วขึ้น แต่มากเกินไป ข้อต่อจะเหมือนเคลื่อนในน้ำผึ้ง P กับ D รวมกันคือ PD control และปรับ gain สองตัวแยกกันไม่ได้ ต้องปรับตัวหนึ่ง แล้วอีกตัว วนไปมา",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#อานกราฟ-step-response",
+    "href": "ep05-pd-control/index.html#อานกราฟ-step-response",
+    "title": "EP05 PD control",
+    "section": "อ่านกราฟ step response",
+    "text": "อ่านกราฟ step response\nวิธีตัดสิน gain คือให้เป้าหมายกระโดดไปค่าใหม่ทันที แล้วพล็อตมุมตามเวลา เรียกว่า step response มีสี่อย่างที่ต้องอ่าน:\n\n\n\nตารางที่ 16.1: สี่อย่างที่อ่านจาก step response\n\n\n\n\n\nบนกราฟ\nหมายถึง\n\n\n\n\nrise time\nใช้เวลาเท่าไรกว่าจะขึ้นถึงเป้า\n\n\novershoot\nเลยเป้าไปเท่าไร\n\n\nsettling time\nใช้เวลาเท่าไรกว่าจะนิ่งอยู่ใกล้เป้า\n\n\nsteady-state error\nนิ่งแล้วยังห่างเป้าเท่าไร\n\n\n\n\n\n\n\\(k_d\\) น้อยไป ขึ้นเร็วแต่แกว่ง มากไป ไม่เลยเป้าแต่คลานช้า ตรงกลางที่ดีขึ้นเร็วพอแล้วนิ่ง ไม่มี gain ชุดไหนดีที่สุดสำหรับทุกงาน",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#position-control-pd-ทซอนอยใน-actuator",
+    "href": "ep05-pd-control/index.html#position-control-pd-ทซอนอยใน-actuator",
+    "title": "EP05 PD control",
+    "section": "Position control: PD ที่ซ่อนอยู่ใน actuator",
+    "text": "Position control: PD ที่ซ่อนอยู่ใน actuator\nตั้งแต่ EP03 เราใช้ actuator แบบ position ของ MuJoCo: ใส่มุมเป้าหมายใน ctrl แล้วมันพาข้อต่อไปเอง ข้างในก็คือ PD: แรง = kp × (ctrl − มุม) − kv × ความเร็ว ctrl คือ set point และ kp ที่เราตั้งเป็น 20 ใน EP04 ก็คือ gain ของ P\nservo จริงของ Microduck คือ XL330 ก็ทำงานแบบเดียวกัน ข้างในมีชิปเล็กๆ วิ่งวงจร feedback ของตัวเอง เราแค่บอกมุมปลายทาง ในไฟล์ของ Microduck kp เป็น 0.55 และ kv เป็น 0 ส่วน D คือ damping 0.053 ของ joint แรงต้านที่โตตามความเร็ว และ servo มีแรงจำกัด สูงสุด 0.96 N·m ไม่ว่า error จะใหญ่แค่ไหน เมื่อสมองของหุ่นส่งมุมเป้าหมายมา PD ใน servo แต่ละตัวคือผู้ที่พาข้อต่อไปถึงมุมนั้น",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#ทำไมการยนสองขาจงยากเกนกวา-pd",
+    "href": "ep05-pd-control/index.html#ทำไมการยนสองขาจงยากเกนกวา-pd",
+    "title": "EP05 PD control",
+    "section": "ทำไมการยืนสองขาจึงยากเกินกว่า PD",
+    "text": "ทำไมการยืนสองขาจึงยากเกินกว่า PD\nลองตั้งไม้กวาดบนฝ่ามือ มันเริ่มล้มทันที มือต้องขยับตามรับตลอด หุ่นสองขาก็เหมือนกัน คือ inverted pendulum: ลำตัวหนักบนสองขา มี free joint ที่ไม่มี motor ตัวไหนจับได้โดยตรง ต่อให้ PD พาทุกข้อต่อไปถึงมุมพอดี ถ้ามุมไม่เปลี่ยนเลย หุ่นก็ยังล้ม PD รู้ว่าจะไปถึงอย่างไร แต่ไม่รู้ว่าควรไปที่ไหน การทรงตัวและเดินต้องเปลี่ยนมุมเป้าหมายตลอดเวลา จากที่ IMU บอกและจากว่าเท้าข้างไหนแตะพื้น บนข้อต่อ 14 ตัวที่ส่งผลต่อกัน การเขียนกฎเหล่านั้นเองยากมาก และนั่นคือจุดเริ่มของ Season 2",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#สงท-lab-แสดงใหเหน",
+    "href": "ep05-pd-control/index.html#สงท-lab-แสดงใหเหน",
+    "title": "EP05 PD control",
+    "section": "สิ่งที่ lab แสดงให้เห็น",
+    "text": "สิ่งที่ lab แสดงให้เห็น\n\nLab 1 — PD บน pendulum: ยกแขนไปที่ 30° open loop กับ model ที่ถูกต้องพุ่งไปถึง 48.7° พอน้ำหนักลูกตุ้มเพิ่มครึ่งหนึ่ง แขนแกว่งอยู่แถว 17–21° ห่างเป้าราว 10° โดยไม่รู้ตัว P: kp 5 ค้างแถว 18° kp 80 เข้าใกล้ที่สุดแต่พุ่งไปถึง 55.3° เติม kd 4: แขนขึ้นไป 29.7° ไม่เลยเป้า นิ่งที่ 28.9° และกับลูกตุ้มที่หนักขึ้น PD ก็ยังนิ่งที่ 28.4°\n\n\nLab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด: จากท่ายืนไปท่าย่อ (สะโพก −30° เข่า 60°) ชุด A (kp 20): สะโพกเลยไป 9.5° นิ่งใน 1.61 s ชุด B (kp 60): ยังแกว่ง 1.32 s ชุด C (kp 60, kd 2): เลย 1.0° นิ่งใน 0.17 s ชุด D (kp 200, kd 3): 0.08 s แต่ใช้แรงบิดมากกว่าสามเท่า kd 6 ระเบิดหลัง 0.222 s เพราะ PD ของเราดูความเร็วแค่ครั้งเดียวต่อ step เราเลือกชุด C\n\n\nLab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน: motor จำกัดแรงที่ 3 N·m กระแทกด้านข้าง 20 หรือ 30 N ใช้แรงไม่ถึง 3 N·m สะโพกกลับมาที่ −30.1° และ −30.5° ที่ 40 N motor ดันเต็มแรงที่ 3.00 สองวินาทีผ่านไปสะโพกยังอยู่แถว −46° ถ้าไม่จำกัดแรง กระแทกเท่าเดิมต้องใช้ 5.98 N·m แล้วกลับมาที่ −31.6° กดสะโพกลงค้างไว้: แรงบิดที่เข่าแตะ 3 ที่ 17 N และที่ 30 N เข่าพับไปถึง 162.5°\n\n\nLab 4 — ให้ MuJoCo ทำ PD: PD ของเรากับ &lt;position kp=\"60\" kv=\"2\"&gt; จบที่มุมเดียวกัน ต่างกัน 0.000° kv ระเบิดได้เหมือน kd (kv 6 หลัง 0.222 s; kv 2 กับ timestep 0.005 s หลัง 0.940 s) แต่ damping ของ joint คำนวณแบบ implicit: kv 0 กับ damping 6.5 ที่ 0.005 s นิ่งใน 0.48 s servo ของ Microduck (kp 0.55, kv 0, damping 0.053) ยกแขน 100 g ไปที่ 30°: ขึ้นสูงสุด 27.4° นิ่งที่ 25.9° ใน 0.35 s ถ้าไม่มี damping พุ่งไป 50.8° แล้วแกว่งไม่หยุด",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#lab",
+    "href": "ep05-pd-control/index.html#lab",
+    "title": "EP05 PD control",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 16.2: notebook ของ EP05 (ทุก lab มีส่วนเตรียมตัวของตัวเองและ pin MuJoCo 3.17.0)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — PD บน pendulum\nเฉลย + output\nColab\nColab\n\n\nLab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด\nเฉลย + output\nColab\nColab\n\n\nLab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน\nเฉลย + output\nColab\nColab\n\n\nLab 4 — ให้ MuJoCo ทำ PD\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nผลลัพธ์ข้างบนทั้งหมดมาจากการรันจริง ค่า servo ของ Microduck มาจาก microduck_rl ของ Pollen Robotics ที่ commit bae39f5 (MJCF ใช้ Apache-2.0)\nCheckpoint ของ Class 5: ทำไมแรงบิดตายตัวจึงไปไม่ถึงมุมเป้าหมาย (ทฤษฎี · Lab 1); ชี้ overshoot กับ steady-state error บนกราฟ (ทฤษฎี · Lab 2); ถ้า RL ส่งมุมเป้าหมายมา ใครทำให้ข้อต่อไปถึงมุมนั้น (ทฤษฎี · Lab 4); และแรงขนาดไหนที่ PD เริ่มดึงกลับไม่ไหว เพราะอะไร (Lab 3)\nการบ้าน: เลือก gain ของตัวเองอย่างน้อย 3 ชุดให้ขาใน Lab 2 วาดกราฟเปรียบเทียบในรูปเดียว แล้วเขียนเหตุผลที่เลือกชุดสุดท้าย (overshoot, settling time, steady-state error, แรงบิดสูงสุด)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#คำถามทบทวน",
+    "href": "ep05-pd-control/index.html#คำถามทบทวน",
+    "title": "EP05 PD control",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nยกตัวอย่าง open loop และ closed loop ในชีวิตประจำวันอย่างละหนึ่ง ทำไม open loop จึงไม่รู้ว่าของหนักขึ้น\nเข่าอยู่ที่ 45° set point คือ 60° error เท่าไร และ P ดันไปทางไหน\nถ้าเพิ่ม kp โดยไม่มี kd step response จะเปลี่ยนอย่างไร\nทำไม P อย่างเดียวจึงเหลือ steady-state error เมื่อน้ำหนักขากดลง อะไรลบมันได้\nเทอม kd ทำอะไรตอนข้อต่ออยู่นิ่ง และตอนเคลื่อนเร็ว\nใน Lab 2 ชุด D แม่นกว่าชุด C นิดหน่อย ทำไมเราเลือกชุด C\nใน Lab 3 ทำไม 40 N ทำให้สะโพกค้าง แต่ 30 N ไม่ค้าง\nservo ของ Microduck มี kv เป็น 0 แล้ว D ของมันอยู่ที่ไหน\nถ้า PD พาทุกข้อต่อไปถึงมุมได้ ทำไม Microduck ยังล้มได้",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#อานเพม",
+    "href": "ep05-pd-control/index.html#อานเพม",
+    "title": "EP05 PD control",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nเอกสาร MuJoCo: Modeling: actuators, XML Reference: position, Computation: numerical integration\nFoundations of Robotics §8.4 Controlling Robots: PID controllers (อ่านเพิ่ม เปิดให้อ่านฟรี) (Herath และ St-Onge 2022)\nMicroduck: microduck_rl ของ Pollen Robotics",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#อางอง",
+    "href": "ep05-pd-control/index.html#อางอง",
+    "title": "EP05 PD control",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nHerath, Damith, และ David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html",
+    "title": "Lab 1 — PD บน pendulum",
+    "section": "",
+    "text": "เตรียมตัว\nEP05 · PD control · คลิปก่อนหน้า: ทฤษฎี EP05\nแขน pendulum หนึ่งท่อน หมุนรอบบานพับ ขับด้วยมอเตอร์ที่เราสั่งแรงบิดเองทุก step · เป้าหมายคือยกแขนไปที่ 30°\nเราจะลอง 3 แบบตามคลิปทฤษฎี: open loop (แรงบิดที่คิดไว้ล่วงหน้า) → P → PD แล้ววาด step response ของแต่ละแบบ Checkpoint: ปรับ gain จนแขนไปถึงเป้าโดยไม่มี overshoot",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD บน pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#เตรยมตว",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#เตรยมตว",
+    "title": "Lab 1 — PD บน pendulum",
+    "section": "",
+    "text": "ทุกอย่างรันบน Google Colab ได้ (หรือ Python 3.10+ บนเครื่องเรา) · ไม่ต้องใช้ GPU\nติดตั้ง MuJoCo 3.17.0 ตัวเดียวกับ EP03–EP04 · ตรึงเวอร์ชันไว้ทั้ง EP ตัวเลขจะได้ตรงกับวิดีโอ · NumPy, matplotlib และ Pillow มีใน Colab อยู่แล้ว\nบน Colab ไม่มีหน้าจอ จึงตั้ง MUJOCO_GL=egl ให้ MuJoCo วาดภาพแบบ off-screen\nLab 2–4 ของ EP นี้ใช้ชุดเดียวกัน · Lab 4 ดึง model ของ Microduck จาก microduck_rl เพิ่ม\nไม่มีการสุ่มใน Lab นี้: รันกี่ครั้งก็ได้ตัวเลขเดิม\n\n%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD บน pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-1-แขน-pendulum",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-1-แขน-pendulum",
+    "title": "Lab 1 — PD บน pendulum",
+    "section": "ส่วนที่ 1: แขน pendulum",
+    "text": "ส่วนที่ 1: แขน pendulum\nแขนยาว 30 cm ห้อยจากบานพับ ปลายแขนมีลูกตุ้ม 1 kg · มุม 0° = ห้อยตรงลงมา\nactuator เป็น &lt;motor&gt;: เราใส่แรงบิดลงใน ctrl ตรงๆ ไม่ใช่มุมเป้าหมายแบบ &lt;position&gt; ใน EP04 · controller จึงเป็นของเราเองทั้งหมด\nARM = \"\"\"\n&lt;mujoco model=\"pendulum\"&gt;\n  &lt;option timestep=\"0.002\"/&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;geom type=\"box\" size=\"0.05 0.05 0.02\" pos=\"0 0 0.52\" rgba=\"0.4 0.4 0.4 1\"/&gt;\n    &lt;body name=\"arm\" pos=\"0 0 0.5\"&gt;\n      &lt;joint name=\"hinge\" type=\"hinge\" axis=\"0 1 0\" damping=\"0.05\"/&gt;\n      &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.3\" size=\"0.012\" mass=\"0.1\" rgba=\"1 0.5 0 1\"/&gt;\n      &lt;geom type=\"sphere\" pos=\"0 0 -0.3\" size=\"0.04\" mass=\"1\" rgba=\"0.2 0.4 0.9 1\"/&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;motor name=\"torque\" joint=\"hinge\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\nmodel = mujoco.MjModel.from_xml_string(ARM)\ndata = mujoco.MjData(model)\nrenderer = mujoco.Renderer(model, height=360, width=320)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.3]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(deg):\n    data.qpos[0] = np.radians(deg)\n    mujoco.mj_forward(model, data)\n    renderer.update_scene(data, camera=cam)\n    return Image.fromarray(renderer.render())\n\nsnapshot(30)\n[3]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD บน pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-2-เครองมอทดลอง",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-2-เครองมอทดลอง",
+    "title": "Lab 1 — PD บน pendulum",
+    "section": "ส่วนที่ 2: เครื่องมือทดลอง",
+    "text": "ส่วนที่ 2: เครื่องมือทดลอง\nsimulate(controller) วน 4 วินาที · ทุก step: อ่านมุมกับความเร็ว → ให้ controller คิดแรงบิด → ใส่ใน ctrl → mj_step · คืนเวลาและมุม (องศา)\nmeasure บอกจุดสูงสุด, overshoot และช่วงมุมใน 0.5 วินาทีสุดท้าย · plot วาดหลาย run บนกราฟเดียวกับเส้นเป้าหมาย\nTARGET = np.radians(30)\n\ndef simulate(controller, seconds=4.0):\n    mujoco.mj_resetData(model, data)\n    times, angles = [], []\n    # ✏️ TODO 1 (▶ วิดีโอ 3:40): ให้ controller คิดแรงบิดจากมุมและความเร็ว แล้วใส่ลงใน ctrl\n    while data.time &lt; seconds:\n        angle, speed = data.qpos[0], data.qvel[0]\n        data.ctrl[0] = ___\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        angles.append(np.degrees(data.qpos[0]))\n    return np.array(times), np.array(angles)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nTARGET = np.radians(30)\n\ndef simulate(controller, seconds=4.0):\n    mujoco.mj_resetData(model, data)\n    times, angles = [], []\n    while data.time &lt; seconds:\n        angle, speed = data.qpos[0], data.qvel[0]\n        data.ctrl[0] = controller(angle, speed)\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        angles.append(np.degrees(data.qpos[0]))\n    return np.array(times), np.array(angles)\n\n\n\n# ✏️ TODO 2 (▶ วิดีโอ 4:04): overshoot = ส่วนที่มุมสูงสุดเลย 30° ไป (ถ้าไม่เลย = 0)\ndef measure(name, t, a):\n    last = a[t &gt; t[-1] - 0.5]\n    overshoot = ___\n    print(f\"{name:22} peak {a.max():5.1f}° | overshoot {overshoot:4.1f}° | last 0.5 s: {last.min():5.1f}° to {last.max():5.1f}°\")\n\ndef plot(runs, title):\n    plt.figure(figsize=(8, 3.5))\n    for name, (t, a) in runs.items():\n        plt.plot(t, a, label=name)\n    plt.axhline(30, ls=\"--\", c=\"gray\", label=\"target 30°\")\n    plt.xlabel(\"time (s)\"); plt.ylabel(\"angle (°)\"); plt.title(title)\n    plt.legend(); plt.grid(alpha=0.3); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef measure(name, t, a):\n    last = a[t &gt; t[-1] - 0.5]\n    overshoot = max(0, a.max() - 30)\n    print(f\"{name:22} peak {a.max():5.1f}° | overshoot {overshoot:4.1f}° | last 0.5 s: {last.min():5.1f}° to {last.max():5.1f}°\")\n\ndef plot(runs, title):\n    plt.figure(figsize=(8, 3.5))\n    for name, (t, a) in runs.items():\n        plt.plot(t, a, label=name)\n    plt.axhline(30, ls=\"--\", c=\"gray\", label=\"target 30°\")\n    plt.xlabel(\"time (s)\"); plt.ylabel(\"angle (°)\"); plt.title(title)\n    plt.legend(); plt.grid(alpha=0.3); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD บน pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-3-open-loop",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-3-open-loop",
+    "title": "Lab 1 — PD บน pendulum",
+    "section": "ส่วนที่ 3: open loop",
+    "text": "ส่วนที่ 3: open loop\nคิดแรงบิดที่ต้องใช้ไว้ล่วงหน้าจาก model: แรงที่พอดีกับน้ำหนักเมื่อแขนอยู่ที่ 30° = มวล × g × ระยะถึงจุดศูนย์กลางมวล × sin 30° · แล้วสั่งค่านี้ตลอด ไม่ดูมุมเลย\nจากนั้นแขวนน้ำหนักเพิ่ม 50% แต่ยังสั่งแรงเท่าเดิม\n# ✏️ TODO 3 (▶ วิดีโอ 4:56): แรงบิดที่พอดีกับน้ำหนักที่ 30° = มวล × g × ระยะ × sin(มุม)\nmass = model.body(\"arm\").mass[0]\ncom = -model.body(\"arm\").ipos[2]\nhold = ___\nprint(f\"mass {mass:.1f} kg | centre of mass {com:.4f} m below the hinge | torque to hold 30°: {hold:.3f} N·m\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmass = model.body(\"arm\").mass[0]\ncom = -model.body(\"arm\").ipos[2]\nhold = mass * 9.81 * com * np.sin(TARGET)\nprint(f\"mass {mass:.1f} kg | centre of mass {com:.4f} m below the hinge | torque to hold 30°: {hold:.3f} N·m\")\n\n\n\nmass 1.1 kg | centre of mass 0.2864 m below the hinge | torque to hold 30°: 1.545 N·m\nruns = {}\nruns[\"open loop\"] = simulate(lambda angle, speed: hold)\nmeasure(\"open loop\", *runs[\"open loop\"])\n\nmodel.body(\"arm\").mass[0] = mass * 1.5\nruns[\"open loop, +50% mass\"] = simulate(lambda angle, speed: hold)\nmeasure(\"open loop, +50% mass\", *runs[\"open loop, +50% mass\"])\nmodel.body(\"arm\").mass[0] = mass\nplot(runs, \"Open loop\")\nopen loop              peak  48.7° | overshoot 18.7° | last 0.5 s:  28.9° to  30.2°\nopen loop, +50% mass   peak  33.6° | overshoot  3.6° | last 0.5 s:  17.4° to  21.2°",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD บน pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-4-p-control",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-4-p-control",
+    "title": "Lab 1 — PD บน pendulum",
+    "section": "ส่วนที่ 4: P control",
+    "text": "ส่วนที่ 4: P control\ntorque = kp × error · error = เป้าหมาย − มุมตอนนี้ (เรเดียน) · ลอง kp = 5, 20, 80\n# ✏️ TODO 4 (▶ วิดีโอ 6:35): P control: แรงบิด = kp × (เป้าหมาย − มุมตอนนี้)\ndef p_control(kp):\n    return lambda angle, speed: ___\n\nruns = {}\nfor kp in [5, 20, 80]:\n    runs[f\"kp = {kp}\"] = simulate(p_control(kp))\n    measure(f\"P, kp = {kp}\", *runs[f\"kp = {kp}\"])\nplot(runs, \"P only\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef p_control(kp):\n    return lambda angle, speed: kp * (TARGET - angle)\n\nruns = {}\nfor kp in [5, 20, 80]:\n    runs[f\"kp = {kp}\"] = simulate(p_control(kp))\n    measure(f\"P, kp = {kp}\", *runs[f\"kp = {kp}\"])\nplot(runs, \"P only\")\n\n\n\nP, kp = 5              peak  32.4° | overshoot  2.4° | last 0.5 s:  17.9° to  19.2°\nP, kp = 20             peak  48.0° | overshoot 18.0° | last 0.5 s:  25.2° to  26.9°\nP, kp = 80             peak  55.3° | overshoot 25.3° | last 0.5 s:  27.9° to  30.1°",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD บน pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-5-pd-control",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สวนท-5-pd-control",
+    "title": "Lab 1 — PD บน pendulum",
+    "section": "ส่วนที่ 5: PD control",
+    "text": "ส่วนที่ 5: PD control\ntorque = kp × error − kd × speed · ใช้ kp = 80 (เร็วและ steady-state error น้อย) แล้วเติม D: ลอง kd = 0.5, 2, 4\n# ✏️ TODO 5 (▶ วิดีโอ 7:58): เติม D: ลบ kd × ความเร็ว (เบรกที่โตตามความเร็ว)\ndef pd_control(kp, kd):\n    return lambda angle, speed: kp * (TARGET - angle) - ___\n\nruns = {}\nfor kd in [0.5, 2, 4]:\n    runs[f\"kd = {kd}\"] = simulate(pd_control(80, kd))\n    measure(f\"PD, kd = {kd}\", *runs[f\"kd = {kd}\"])\nplot(runs, \"PD, kp = 80\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef pd_control(kp, kd):\n    return lambda angle, speed: kp * (TARGET - angle) - kd * speed\n\nruns = {}\nfor kd in [0.5, 2, 4]:\n    runs[f\"kd = {kd}\"] = simulate(pd_control(80, kd))\n    measure(f\"PD, kd = {kd}\", *runs[f\"kd = {kd}\"])\nplot(runs, \"PD, kp = 80\")\n\n\n\nPD, kd = 0.5           peak  48.7° | overshoot 18.7° | last 0.5 s:  28.9° to  28.9°\nPD, kd = 2             peak  36.5° | overshoot  6.5° | last 0.5 s:  28.9° to  28.9°\nPD, kd = 4             peak  29.7° | overshoot  0.0° | last 0.5 s:  28.9° to  28.9°\nmodel.body(\"arm\").mass[0] = mass * 1.5\nheavy = simulate(pd_control(80, 4))\nmeasure(\"PD, +50% mass\", *heavy)\nmodel.body(\"arm\").mass[0] = mass\nsnapshot(heavy[1][-1])\nPD, +50% mass          peak  30.9° | overshoot  0.9° | last 0.5 s:  28.4° to  28.4°\n\n[10]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD บน pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สรป-ลองเอง",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#สรป-ลองเอง",
+    "title": "Lab 1 — PD บน pendulum",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\nopen loop: model ถูกต้องก็ไปถึง 30° (หลังแกว่งขึ้นไปถึง 48.7°) · น้ำหนักเพิ่ม 50% → แกว่งอยู่แถว 17–21° และไม่รู้ตัว\nP: kp 5 / 20 / 80 → นิ่งไม่ถึงเป้า (steady-state error) · kp ยิ่งมากยิ่งเร็วและใกล้ แต่ overshoot ถึง 55.3° และยังแกว่ง\nPD (kp 80): kd 0.5 → overshoot 18.7° · kd 2 → 6.5° · kd 4 → 0°, นิ่งที่ 28.9° · D ไม่ลด steady-state error\nน้ำหนักเพิ่ม 50% กับ PD: นิ่งที่ 28.4°\n\nลองเอง: ลอง kd = 20 แล้วดูว่าขึ้นช้าลงแค่ไหน (น้ำผึ้ง) · ลอง kp = 300, kd = 8 แล้วดู steady-state error\nถัดไป: Lab 2 PD บนขาจาก EP04 เทียบ gain หลายชุด",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD บน pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html",
+    "title": "Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด",
+    "section": "",
+    "text": "เตรียมตัว\nEP05 · PD control · คลิปก่อนหน้า: Lab 1 PD บน pendulum\nเอาขาสอง joint จาก EP04 มาเปลี่ยน actuator เป็น &lt;motor&gt; แล้วเขียน PD ของเราเองให้ทั้งสะโพกและเข่า · ยืนตรง 1 วินาที แล้วสั่งให้ย่อไปที่ hip −30° / knee 60° (ท่าเดียวกับ EP04)\nเทียบ gain 4 ชุดจากกราฟและตัวเลข แล้วเลือกชุดสุดท้ายพร้อมเหตุผล Checkpoint: กราฟเปรียบเทียบอย่างน้อย 3 ชุด พร้อมเหตุผลที่เลือกชุดสุดท้าย\nเหมือน Lab 1: MuJoCo 3.17.0 บน Colab หรือ Python 3.10+ · ไม่ต้องใช้ GPU · ไม่มีการสุ่ม (เหตุผลของการตรึงเวอร์ชันอยู่ใน Lab 1)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#เตรยมตว",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#เตรยมตว",
+    "title": "Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-1-ขาจาก-ep04-กบ-motor",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-1-ขาจาก-ep04-กบ-motor",
+    "title": "Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด",
+    "section": "ส่วนที่ 1: ขาจาก EP04 กับ motor",
+    "text": "ส่วนที่ 1: ขาจาก EP04 กับ motor\nไฟล์เดียวกับ EP04 Lab 1 เปลี่ยน 2 จุด:\n\n&lt;position kp=\"20\"&gt; → &lt;motor&gt;: เราใส่แรงบิดเอง PD จึงอยู่ใน Python\ntimestep 0.005 → 0.001: PD ของเราคิดแรงใหม่ทุก step ให้มันคิดถี่ขึ้น 1000 ครั้งต่อวินาที (ส่วนที่ 4 จะเห็นว่าทำไมสำคัญ)\n\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.001\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;motor name=\"hip\" joint=\"hip\"/&gt;\n    &lt;motor name=\"knee\" joint=\"knee\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\nmodel = mujoco.MjModel.from_xml_string(LEG)\ndata = mujoco.MjData(model)\n\nrenderer = mujoco.Renderer(model, height=360, width=320)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return Image.fromarray(renderer.render())",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-2-pd-สองขอตอพรอมกน",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-2-pd-สองขอตอพรอมกน",
+    "title": "Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด",
+    "section": "ส่วนที่ 2: PD สองข้อต่อพร้อมกัน",
+    "text": "ส่วนที่ 2: PD สองข้อต่อพร้อมกัน\nqpos[1:3] = มุม hip, knee (ช่อง 0 คือราง) · qvel[1:3] = ความเร็วของสองข้อต่อนั้น · NumPy คิด PD ของทั้งสองข้อต่อในบรรทัดเดียว\nsimulate(kp, kd): ยืนตรง (เป้าหมาย 0°, 0°) 1 วินาทีให้เท้าลงถึงพื้น → เปลี่ยนเป้าหมายเป็นท่าย่อ → เก็บมุมและแรงบิด 3 วินาที · ถ้ามุมเกิน 180° ถือว่าระเบิด หยุดทันที\nCROUCH = np.radians([-30, 60])\n\ndef simulate(kp, kd, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    target = np.zeros(2)\n    times, angles, torques = [], [], []\n    # ✏️ TODO 1 (▶ วิดีโอ 2:07): PD ของสองข้อต่อในบรรทัดเดียว: kp × error − kd × ความเร็ว\n    while data.time &lt; 1.0 + seconds:\n        if data.time &gt;= 1.0:\n            target = CROUCH\n        data.ctrl[:] = ___\n        mujoco.mj_step(model, data)\n        angle = np.degrees(data.qpos[1:3])\n        if np.abs(angle).max() &gt; 180:\n            print(f\"unstable after {data.time:.3f} s\")\n            return None\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(angle)\n            torques.append(data.ctrl.copy())\n    return np.array(times), np.array(angles), np.array(torques)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nCROUCH = np.radians([-30, 60])\n\ndef simulate(kp, kd, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    target = np.zeros(2)\n    times, angles, torques = [], [], []\n    while data.time &lt; 1.0 + seconds:\n        if data.time &gt;= 1.0:\n            target = CROUCH\n        data.ctrl[:] = kp * (target - data.qpos[1:3]) - kd * data.qvel[1:3]\n        mujoco.mj_step(model, data)\n        angle = np.degrees(data.qpos[1:3])\n        if np.abs(angle).max() &gt; 180:\n            print(f\"unstable after {data.time:.3f} s\")\n            return None\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(angle)\n            torques.append(data.ctrl.copy())\n    return np.array(times), np.array(angles), np.array(torques)\n\n\n\n# ✏️ TODO 2 (▶ วิดีโอ 2:52): settling time: เวลาหลังจุดสุดท้ายที่ยังห่างมุมสุดท้ายเกิน 1°\ndef report(name, t, q, u):\n    hip, knee = q[:, 0], q[:, 1]\n    far = np.abs(q - q[-1]).max(axis=1) &gt; 1\n    settle = ___\n    print(f\"{name}: hip past −30° by {max(0, -30 - hip.min()):4.1f}°, ends {hip[-1]:5.1f}° | \"\n          f\"knee past 60° by {max(0, knee.max() - 60):4.1f}°, ends {knee[-1]:4.1f}° | \"\n          f\"settles in {settle:.2f} s | biggest torque {np.abs(u).max():5.1f} N·m\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef report(name, t, q, u):\n    hip, knee = q[:, 0], q[:, 1]\n    far = np.abs(q - q[-1]).max(axis=1) &gt; 1\n    settle = t[np.where(far)[0][-1] + 1] if far.any() else 0\n    print(f\"{name}: hip past −30° by {max(0, -30 - hip.min()):4.1f}°, ends {hip[-1]:5.1f}° | \"\n          f\"knee past 60° by {max(0, knee.max() - 60):4.1f}°, ends {knee[-1]:4.1f}° | \"\n          f\"settles in {settle:.2f} s | biggest torque {np.abs(u).max():5.1f} N·m\")",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-3-gain-สชด",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-3-gain-สชด",
+    "title": "Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด",
+    "section": "ส่วนที่ 3: gain สี่ชุด",
+    "text": "ส่วนที่ 3: gain สี่ชุด\n\n\n\nชุด\nkp\nkd\nทำไมลอง\n\n\n\n\nA\n20\n0\nค่าเดียวกับ EP04\n\n\nB\n60\n0\nP แรงขึ้น\n\n\nC\n60\n2\nเติม D\n\n\nD\n200\n3\nแข็งมาก\n\n\n\n(ทุกชุดมี damping 0.5 ของ joint ช่วยอยู่แล้ว)\nGAINS = {\"A: kp 20, kd 0\": (20, 0), \"B: kp 60, kd 0\": (60, 0),\n         \"C: kp 60, kd 2\": (60, 2), \"D: kp 200, kd 3\": (200, 3)}\nruns = {}\nfor name, (kp, kd) in GAINS.items():\n    runs[name] = simulate(kp, kd)\n    report(name, *runs[name])\nA: kp 20, kd 0: hip past −30° by  9.5°, ends -34.3° | knee past 60° by  4.8°, ends 61.2° | settles in 1.61 s | biggest torque  20.9 N·m\nB: kp 60, kd 0: hip past −30° by  8.2°, ends -30.6° | knee past 60° by  8.5°, ends 60.9° | settles in 1.32 s | biggest torque  62.8 N·m\nC: kp 60, kd 2: hip past −30° by  1.0°, ends -30.1° | knee past 60° by  1.2°, ends 61.2° | settles in 0.17 s | biggest torque  62.8 N·m\nD: kp 200, kd 3: hip past −30° by  0.7°, ends -29.9° | knee past 60° by  1.4°, ends 60.4° | settles in 0.08 s | biggest torque 209.4 N·m\nfig, ax = plt.subplots(1, 2, figsize=(11, 3.8))\nfor name, (t, q, u) in runs.items():\n    ax[0].plot(t, q[:, 0], label=name)\n    ax[1].plot(t, q[:, 1], label=name)\nfor a, joint, goal in [(ax[0], \"hip\", -30), (ax[1], \"knee\", 60)]:\n    a.axhline(goal, ls=\"--\", c=\"gray\")\n    a.set_title(joint); a.set_xlabel(\"time after the step (s)\"); a.set_ylabel(\"angle (°)\")\n    a.set_xlim(0, 1.5); a.grid(alpha=0.3)\nax[1].legend(); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-4-เบรกแรงเกนไป",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-4-เบรกแรงเกนไป",
+    "title": "Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด",
+    "section": "ส่วนที่ 4: เบรกแรงเกินไป",
+    "text": "ส่วนที่ 4: เบรกแรงเกินไป\nลอง kp 60 กับ kd 6 · PD ของเราดูความเร็วครั้งเดียวต่อ step แล้วใช้แรงนั้นไปตลอด step · ถ้า kd ใหญ่เกิน เบรกจะแรงจนความเร็วกลับทิศและใหญ่กว่าเดิม แล้วโตขึ้นทุก step\nsimulate(60, 6)\nunstable after 0.222 s",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-5-เลอกชดสดทาย",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สวนท-5-เลอกชดสดทาย",
+    "title": "Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด",
+    "section": "ส่วนที่ 5: เลือกชุดสุดท้าย",
+    "text": "ส่วนที่ 5: เลือกชุดสุดท้าย\nเลือก ชุด C (kp 60, kd 2): overshoot แค่ ~1°, นิ่งใน 0.17 วินาที, สะโพกจบที่ −30.1° · ชุด D แม่นกว่าเล็กน้อย แต่ใช้แรงบิดมากกว่า 3 เท่า และมอเตอร์จริงมีแรงจำกัด (Lab 3)\nsimulate(60, 2)\nsnapshot(data)\n[8]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สรป-งาน",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#สรป-งาน",
+    "title": "Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\nA (EP04): สะโพกเลย 9.5° จบ −34.3° · B: kp 60 สะโพกจบ −30.6° แต่ยังเลย 8.2° · C: kd 2 เลยแค่ ~1° นิ่งใน 0.17 s · D: แม่นสุด แต่แรงบิด 209 N·m (3 เท่าของ C)\nเข่าจบเหนือ 60° ทุกชุด: เข่าแบกน้ำหนักของสะโพก (steady-state error) · kp มากขึ้น ช่องว่างแคบลง\nkd 6 → ระเบิดใน 0.222 s: PD ที่คิดทีละ step เบรกแรงเกินไม่ได้\n\nงาน (Class 5): เลือก gain ของตัวเองอย่างน้อย 3 ชุด วาดกราฟเปรียบเทียบ แล้วเขียนเหตุผลที่เลือกชุดสุดท้าย (overshoot, settling time, steady-state error, แรงบิดสูงสุด)\nถัดไป: Lab 3 ผลักขาด้วยแรงภายนอก",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD บนขาจาก EP04: เทียบ gain หลายชุด</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html",
+    "title": "Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน",
+    "section": "",
+    "text": "เตรียมตัว\nEP05 · PD control · คลิปก่อนหน้า: Lab 2 PD บนขาจาก EP04\nขาเดิมจาก Lab 2 กับ gain ชุด C (kp 60, kd 2) แต่ครั้งนี้มอเตอร์มีแรงจำกัด ±3 N·m เหมือน servo จริง\nผลักขาด้วยแรงจากข้างนอก (xfrc_applied) สองแบบ: กระแทกด้านข้างสั้นๆ และกดสะโพกลงค้างไว้ · เพิ่มแรงจนหาจุดที่ PD ดึงกลับไม่ไหว\nเหมือน Lab 1: MuJoCo 3.17.0 บน Colab หรือ Python 3.10+ · ไม่ต้องใช้ GPU · ไม่มีการสุ่ม",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#เตรยมตว",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#เตรยมตว",
+    "title": "Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-1-ขาทมอเตอรมแรงจำกด",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-1-ขาทมอเตอรมแรงจำกด",
+    "title": "Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน",
+    "section": "ส่วนที่ 1: ขาที่มอเตอร์มีแรงจำกัด",
+    "text": "ส่วนที่ 1: ขาที่มอเตอร์มีแรงจำกัด\nไฟล์เดียวกับ Lab 2 เพิ่ม forcerange=\"-3 3\" ให้ motor ทั้งสองตัว: MuJoCo จะตัดแรงบิดที่เกิน ±3 N·m ทิ้ง (Microduck ใช้ attribute เดียวกันนี้ ที่ ±0.96 N·m)\nทำไม 3: ขาเราตอนย่อนิ่งๆ เข่าใช้แรงราว 1.4 N·m · 3 คือราวสองเท่าของที่ต้องใช้\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.001\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;motor name=\"hip\" joint=\"hip\" forcerange=\"-3 3\"/&gt;\n    &lt;motor name=\"knee\" joint=\"knee\" forcerange=\"-3 3\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\nmodel = mujoco.MjModel.from_xml_string(LEG)\ndata = mujoco.MjData(model)\n\nrenderer = mujoco.Renderer(model, height=360, width=320)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return Image.fromarray(renderer.render())",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-2-แรงจากขางนอก",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-2-แรงจากขางนอก",
+    "title": "Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน",
+    "section": "ส่วนที่ 2: แรงจากข้างนอก",
+    "text": "ส่วนที่ 2: แรงจากข้างนอก\ndata.xfrc_applied = แรงที่เราใส่ให้ body ตรงๆ แต่ละ body มี 6 ช่อง: แรง x, y, z (N) แล้วตามด้วยแรงบิด 3 ช่อง · กระทำที่จุดศูนย์กลางมวลของ body ในทิศของโลก · ค่าค้างอยู่จนกว่าเราจะเปลี่ยน\nsimulate(body, force, push_time): เริ่มในท่าย่อ ปล่อยให้ลงถึงพื้นและนิ่ง 1 วินาที → ผลัก body ด้วย force นาน push_time วินาที → ปล่อย · PD (ชุด C) ทำงานตลอด\nCROUCH = np.radians([-30, 60])\nKP, KD = 60, 2\n\ndef simulate(body, force, push_time, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    data.qpos[1:3] = CROUCH\n    pid = model.body(body).id\n    times, angles, torques = [], [], []\n    # ✏️ TODO 1 (▶ วิดีโอ 2:00): ใส่แรงลง 3 ช่องแรกของ body ช่วงที่ผลัก นอกนั้นใส่ 0\n    while data.time &lt; seconds:\n        pushing = 1.0 &lt;= data.time &lt; 1.0 + push_time\n        data.xfrc_applied[pid, :3] = ___\n        data.ctrl[:] = KP * (CROUCH - data.qpos[1:3]) - KD * data.qvel[1:3]\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        angles.append(np.degrees(data.qpos[1:3]))\n        torques.append(data.actuator_force.copy())\n    return np.array(times), np.array(angles), np.array(torques)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nCROUCH = np.radians([-30, 60])\nKP, KD = 60, 2\n\ndef simulate(body, force, push_time, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    data.qpos[1:3] = CROUCH\n    pid = model.body(body).id\n    times, angles, torques = [], [], []\n    while data.time &lt; seconds:\n        pushing = 1.0 &lt;= data.time &lt; 1.0 + push_time\n        data.xfrc_applied[pid, :3] = force if pushing else 0\n        data.ctrl[:] = KP * (CROUCH - data.qpos[1:3]) - KD * data.qvel[1:3]\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        angles.append(np.degrees(data.qpos[1:3]))\n        torques.append(data.actuator_force.copy())\n    return np.array(times), np.array(angles), np.array(torques)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-3-กระแทกดานขาง",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-3-กระแทกดานขาง",
+    "title": "Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน",
+    "section": "ส่วนที่ 3: กระแทกด้านข้าง",
+    "text": "ส่วนที่ 3: กระแทกด้านข้าง\nผลัก shin ในแกน x นาน 0.1 วินาที ด้วยแรง 20, 30, 40 N · ดูมุมสะโพก: ไปไกลสุดแค่ไหน จบที่ไหน และแรงบิดของสะโพก\nshoves = {}\nfor F in [20, 30, 40]:\n    t, q, u = simulate(\"shin\", [F, 0, 0], 0.1)\n    shoves[f\"{F} N\"] = (t, q)\n    after = t &gt;= 1.0\n    print(f\"{F} N: hip furthest {q[after, 0].min():.1f}°, ends {q[-1, 0]:.1f}° | \"\n          f\"biggest hip torque {np.abs(u[after, 0]).max():.2f}, at the end {u[-1, 0]:.2f} N·m\")\n20 N: hip furthest -30.9°, ends -30.1° | biggest hip torque 1.06, at the end 0.06 N·m\n30 N: hip furthest -32.0°, ends -30.5° | biggest hip torque 2.54, at the end 0.54 N·m\n40 N: hip furthest -48.6°, ends -46.0° | biggest hip torque 3.00, at the end 3.00 N·m\nsnapshot(data)\n[5]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-4-ถาไมมแรงจำกด",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-4-ถาไมมแรงจำกด",
+    "title": "Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน",
+    "section": "ส่วนที่ 4: ถ้าไม่มีแรงจำกัด",
+    "text": "ส่วนที่ 4: ถ้าไม่มีแรงจำกัด\nmodel.actuator_forcerange เปลี่ยนได้จาก Python โดยไม่ต้องโหลด XML ใหม่ · ยกขีดจำกัดเป็น ±100 N·m แล้วกระแทก 40 N ซ้ำ\n# ✏️ TODO 2 (▶ วิดีโอ 3:59): ยกขีดจำกัดแรงบิดของมอเตอร์ทั้งสองเป็น ±100\nmodel.actuator_forcerange[:] = ___\nt, q, u = simulate(\"shin\", [40, 0, 0], 0.1)\nshoves[\"40 N, no limit\"] = (t, q)\nafter = t &gt;= 1.0\nprint(f\"40 N, no limit: hip furthest {q[after, 0].min():.1f}°, ends {q[-1, 0]:.1f}° | \"\n      f\"biggest hip torque {np.abs(u[after, 0]).max():.2f} N·m\")\nmodel.actuator_forcerange[:] = [-3, 3]\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmodel.actuator_forcerange[:] = [-100, 100]\nt, q, u = simulate(\"shin\", [40, 0, 0], 0.1)\nshoves[\"40 N, no limit\"] = (t, q)\nafter = t &gt;= 1.0\nprint(f\"40 N, no limit: hip furthest {q[after, 0].min():.1f}°, ends {q[-1, 0]:.1f}° | \"\n      f\"biggest hip torque {np.abs(u[after, 0]).max():.2f} N·m\")\nmodel.actuator_forcerange[:] = [-3, 3]\n\n\n\n40 N, no limit: hip furthest -34.9°, ends -31.6° | biggest hip torque 5.98 N·m\nfor name, (t, q) in shoves.items():\n    plt.plot(t - 1.0, q[:, 0], label=name)\nplt.axhline(-30, ls=\"--\", c=\"gray\"); plt.xlim(-0.2, 2)\nplt.xlabel(\"time after the shove (s)\"); plt.ylabel(\"hip angle (°)\")\nplt.title(\"shove on the shin, torque limit ±3 N·m\"); plt.legend(); plt.grid(alpha=0.3); plt.show()",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-5-กดสะโพกลงคางไว",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#สวนท-5-กดสะโพกลงคางไว",
+    "title": "Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน",
+    "section": "ส่วนที่ 5: กดสะโพกลงค้างไว้",
+    "text": "ส่วนที่ 5: กดสะโพกลงค้างไว้\nกด pelvis ลงในแกน −z นาน 3 วินาที ด้วยแรง 0–30 N (เหมือนแบกของหนัก) · ดูเข่า: จบที่มุมไหน และใช้แรงบิดเท่าไร\npresses = {}\nfor F in [0, 10, 15, 17, 20, 25, 30]:\n    t, q, u = simulate(\"pelvis\", [0, 0, -F], 3.0, seconds=4.0)\n    presses[F] = (t, q)\n    print(f\"{F:2} N: knee ends {q[-1, 1]:5.1f}° | knee torque {u[-1, 1]:5.2f} N·m\")\n 0 N: knee ends  61.3° | knee torque -1.39 N·m\n10 N: knee ends  62.3° | knee torque -2.37 N·m\n15 N: knee ends  62.7° | knee torque -2.87 N·m\n17 N: knee ends  63.2° | knee torque -3.00 N·m\n20 N: knee ends  65.7° | knee torque -3.00 N·m\n25 N: knee ends  72.3° | knee torque -3.00 N·m\n30 N: knee ends 162.5° | knee torque -3.00 N·m\nfor F, (t, q) in presses.items():\n    plt.plot(t - 1.0, q[:, 1], label=f\"{F} N\")\nplt.xlim(-0.2, 3); plt.ylim(60, 75); plt.xlabel(\"time after the press starts (s)\"); plt.ylabel(\"knee angle (°)\")\nplt.title(\"press on the hip, torque limit ±3 N·m\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\nsnapshot(data)\n[10]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#สรป-งาน",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#สรป-งาน",
+    "title": "Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\nกระแทก 20–30 N: PD ใช้แรงไม่ถึง 3 N·m (1.06, 2.54) ดึงกลับได้ · 40 N: สะโพกตกไป −48.6° อีก 2 วินาทียังอยู่ที่ −46° แรงบิดสะโพกเต็ม 3 N·m ตลอด · ไม่มีขีดจำกัด: 40 N กลับมาได้ โดยใช้ ~6 N·m\nกดสะโพก: ก่อนถึงขีดจำกัด PD เพิ่มแรงตาม error เล็กๆ (steady-state error) · 17 N แรงบิดแตะ 3 → ย่อลงเรื่อยๆ · 30 N ขาทรุด\nPD บอกว่าควรดันแค่ไหน แต่ดันได้จริงแค่ไหน ขึ้นกับมอเตอร์ · forcerange ของ Microduck คือ ±0.96 N·m\n\nงาน: ลองกระแทกด้านข้างด้วยแรงระหว่าง 30–40 N แล้วหาแรงน้อยที่สุดที่แรงบิดสะโพกยังเต็ม 3 N·m ตอนจบ · หรือลอง kp อื่นแล้วดูว่าจุดที่ขาทรุดเปลี่ยนไหม\nถัดไป: Lab 4 ให้ MuJoCo ทำ PD เอง ด้วย &lt;position kp kv&gt; และดู servo ของ Microduck",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — ผลักขา: PD ดึงกลับได้แค่ไหน</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html",
+    "title": "Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck",
+    "section": "",
+    "text": "เตรียมตัว\nEP05 · PD control · คลิปก่อนหน้า: Lab 3 ผลักขา\nสาม Lab ที่ผ่านมาเราเขียน PD เองใน Python · Lab นี้ดูว่า &lt;position kp kv&gt; ของ MuJoCo คือ PD ตัวเดียวกัน, ทำไม Microduck ใช้ kv=\"0\" แล้วให้ damping ของ joint เป็น D แทน และ step response ของ servo ที่ใช้ค่าจริงของ Microduck\nเหมือน Lab 1: MuJoCo 3.17.0 บน Colab หรือ Python 3.10+ · ไม่ต้องใช้ GPU · ไม่มีการสุ่ม",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#เตรยมตว",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#เตรยมตว",
+    "title": "Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#สวนท-1-ขาเดยวกน-actuator-สองแบบ",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#สวนท-1-ขาเดยวกน-actuator-สองแบบ",
+    "title": "Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck",
+    "section": "ส่วนที่ 1: ขาเดียวกัน actuator สองแบบ",
+    "text": "ส่วนที่ 1: ขาเดียวกัน actuator สองแบบ\nLEG คือขาจาก Lab 2 แต่เว้นช่องไว้ 3 ช่อง: {act} ชนิดของ actuator, {gains} attribute ของมัน, {ts} timestep · make_leg เติมช่องด้วย str.format แล้วสร้าง model\n\nmotor: ctrl = แรงบิด → PD อยู่ใน Python (Lab 2)\nposition: ctrl = มุมเป้าหมาย → MuJoCo คิด kp × (ctrl − มุม) − kv × ความเร็ว ให้เอง\n\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"{ts}\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;{act} name=\"hip\" joint=\"hip\" {gains}/&gt;\n    &lt;{act} name=\"knee\" joint=\"knee\" {gains}/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\ndef make_leg(act, gains=\"\", ts=0.001):\n    model = mujoco.MjModel.from_xml_string(LEG.format(act=act, gains=gains, ts=ts))\n    return model, mujoco.MjData(model)\nCROUCH = np.radians([-30, 60])\n\ndef simulate(model, data, pd=None, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    times, angles = [], []\n    while data.time &lt; 1.0 + seconds:\n        target = CROUCH if data.time &gt;= 1.0 else np.zeros(2)\n        # ✏️ TODO 1 (▶ วิดีโอ 1:31): position actuator: ใส่มุมเป้าหมายลง ctrl\n        if pd:\n            kp, kd = pd\n            data.ctrl[:] = kp * (target - data.qpos[1:3]) - kd * data.qvel[1:3]\n        else:\n            data.ctrl[:] = ___\n        mujoco.mj_step(model, data)\n        angle = np.degrees(data.qpos[1:3])\n        if np.abs(angle).max() &gt; 180:\n            print(f\"unstable after {data.time:.3f} s\")\n            return None\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(angle)\n    return np.array(times), np.array(angles)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nCROUCH = np.radians([-30, 60])\n\ndef simulate(model, data, pd=None, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    times, angles = [], []\n    while data.time &lt; 1.0 + seconds:\n        target = CROUCH if data.time &gt;= 1.0 else np.zeros(2)\n        if pd:\n            kp, kd = pd\n            data.ctrl[:] = kp * (target - data.qpos[1:3]) - kd * data.qvel[1:3]\n        else:\n            data.ctrl[:] = target\n        mujoco.mj_step(model, data)\n        angle = np.degrees(data.qpos[1:3])\n        if np.abs(angle).max() &gt; 180:\n            print(f\"unstable after {data.time:.3f} s\")\n            return None\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(angle)\n    return np.array(times), np.array(angles)\n\n\n\ndef report(name, t, q):\n    far = np.abs(q - q[-1]).max(axis=1) &gt; 1\n    settle = t[np.where(far)[0][-1] + 1] if far.any() else 0\n    print(f\"{name}: hip past −30° by {max(0, -30 - q[:, 0].min()):.1f}°, ends {q[-1, 0]:.2f}° | \"\n          f\"knee past 60° by {max(0, q[:, 1].max() - 60):.1f}°, ends {q[-1, 1]:.2f}° | settles in {settle:.2f} s\")\nmodel, data = make_leg(\"motor\")\nt1, q1 = simulate(model, data, pd=(60, 2))\nreport(\"our PD, kp 60 kd 2   \", t1, q1)\n\nmodel, data = make_leg(\"position\", 'kp=\"60\" kv=\"2\"')\nt2, q2 = simulate(model, data)\nreport(\"&lt;position kp=60 kv=2&gt;\", t2, q2)\nprint(f\"biggest difference: {np.abs(q1 - q2).max():.3f}°\")\nour PD, kp 60 kd 2   : hip past −30° by 1.0°, ends -30.07° | knee past 60° by 1.2°, ends 61.18° | settles in 0.17 s\n&lt;position kp=60 kv=2&gt;: hip past −30° by 1.0°, ends -30.07° | knee past 60° by 1.2°, ends 61.18° | settles in 0.17 s\nbiggest difference: 0.000°",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#สวนท-2-kv-กบ-damping-ของ-joint",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#สวนท-2-kv-กบ-damping-ของ-joint",
+    "title": "Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck",
+    "section": "ส่วนที่ 2: kv กับ damping ของ joint",
+    "text": "ส่วนที่ 2: kv กับ damping ของ joint\nkv ของ position actuator ดูความเร็วครั้งเดียวต่อ step เหมือน kd ของเรา จึงระเบิดได้เหมือนกัน\ndamping ของ joint ก็เป็นแรงต้านที่โตตามความเร็วเหมือน D · แต่ integrator แบบ Euler (ค่าเริ่มต้นของ MuJoCo) คิด damping ของ joint แบบ implicit: ใช้ความเร็วปลาย step ไม่ใช่ต้น step เบรกจึงไม่มีทางแรงจนความเร็วกลับทิศ\nmodel.dof_damping = damping ของแต่ละ DOF เปลี่ยนจาก Python ได้ (ช่อง 0 คือราง)\nmodel, data = make_leg(\"position\", 'kp=\"60\" kv=\"6\"')\nsimulate(model, data)\nmodel, data = make_leg(\"position\", 'kp=\"60\" kv=\"2\"', ts=0.005)\nsimulate(model, data)\nunstable after 0.222 s\nunstable after 0.940 s\n# ✏️ TODO 2 (▶ วิดีโอ 3:35): ตั้ง damping ของ hip กับ knee (ช่อง 1 และ 2) เป็น 6.5\nmodel, data = make_leg(\"position\", 'kp=\"60\"', ts=0.005)\nmodel.dof_damping[1:3] = ___\nt3, q3 = simulate(model, data)\nreport(\"kv 0, joint damping 6.5, timestep 0.005\", t3, q3)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmodel, data = make_leg(\"position\", 'kp=\"60\"', ts=0.005)\nmodel.dof_damping[1:3] = 6.5\nt3, q3 = simulate(model, data)\nreport(\"kv 0, joint damping 6.5, timestep 0.005\", t3, q3)\n\n\n\nkv 0, joint damping 6.5, timestep 0.005: hip past −30° by 0.8°, ends -30.05° | knee past 60° by 1.2°, ends 61.19° | settles in 0.48 s",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#สวนท-3-servo-ของ-microduck",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#สวนท-3-servo-ของ-microduck",
+    "title": "Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck",
+    "section": "ส่วนที่ 3: servo ของ Microduck",
+    "text": "ส่วนที่ 3: servo ของ Microduck\nค่าจริงจาก microduck_rl @ bae39f5 (class chosen_actuator ที่ทุก joint ของ Microduck ใช้):\n&lt;position kp=\"0.55\" kv=\"0\" forcerange=\"-0.96 0.96\"&gt; + &lt;joint damping=\"0.053\" frictionloss=\"0.0048\" armature=\"0.0018\"&gt; · timestep 0.005\nแขน: น้ำหนัก 100 g ห่างแกน 9.66 cm (แบบ test bench ของ XL330 ใน repo เดียวกัน) · สั่ง step จาก 0° ไป 30° · เทียบกับ damping 0 (ไม่มี D เลย)\nSERVO = \"\"\"\n&lt;mujoco model=\"xl330 arm\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;default&gt;\n    &lt;joint damping=\"{damping}\" frictionloss=\"0.0048\" armature=\"0.0018\"/&gt;\n    &lt;position kp=\"0.55\" kv=\"0\" forcerange=\"-0.96 0.96\" ctrlrange=\"-10 10\"/&gt;\n  &lt;/default&gt;\n  &lt;worldbody&gt;\n    &lt;geom type=\"box\" pos=\"0 0 0.3\" size=\"0.017 0.0115 0.0205\" rgba=\"0.15 0.15 0.15 1\"/&gt;\n    &lt;body name=\"arm\" pos=\"0 0 0.3\"&gt;\n      &lt;joint name=\"servo\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.0966\" size=\"0.004\" mass=\"0\" rgba=\"0.8 0.8 0.8 1\"/&gt;\n      &lt;geom type=\"cylinder\" pos=\"0 0 -0.0966\" size=\"0.015 0.01\" euler=\"90 0 0\" mass=\"0.1\" rgba=\"1 0.5 0 1\"/&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;&lt;position name=\"servo\" joint=\"servo\"/&gt;&lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\ndef servo_step(damping, seconds=2.0):\n    model = mujoco.MjModel.from_xml_string(SERVO.format(damping=damping))\n    data = mujoco.MjData(model)\n    times, angles, torques = [], [], []\n    while data.time &lt; 1.0 + seconds:\n        data.ctrl[0] = np.radians(30) if data.time &gt;= 1.0 else 0.0\n        mujoco.mj_step(model, data)\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(np.degrees(data.qpos[0]))\n            torques.append(data.actuator_force[0])\n    return model, data, np.array(times), np.array(angles), np.array(torques)\nsteps = {}\nfor damping in [0.053, 0.0]:\n    model, data, t, q, u = servo_step(damping)\n    steps[f\"damping {damping}\"] = (t, q)\n    far = np.abs(q - q[-1]) &gt; 1\n    settle = f\"{t[np.where(far)[0][-1] + 1]:.2f} s\" if far[-50:].sum() == 0 else \"not yet\"\n    print(f\"damping {damping}: peak {q.max():.1f}°, ends {q[-1]:.1f}° | settles {settle} | \"\n          f\"biggest torque {np.abs(u).max():.3f} N·m\")\ndamping 0.053: peak 27.4°, ends 25.9° | settles 0.35 s | biggest torque 0.288 N·m\ndamping 0.0: peak 50.8°, ends 15.8° | settles not yet | biggest torque 0.288 N·m\nfor name, (t, q) in steps.items():\n    plt.plot(t, q, label=name)\nplt.axhline(30, ls=\"--\", c=\"gray\")\nplt.xlabel(\"time after the step (s)\"); plt.ylabel(\"servo angle (°)\")\nplt.title(\"Microduck servo values: kp 0.55, kv 0\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\nmodel, data, t, q, u = servo_step(0.053)\nrenderer = mujoco.Renderer(model, height=300, width=300)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.26]\ncam.distance, cam.azimuth, cam.elevation = 0.35, 90, -5\nrenderer.update_scene(data, camera=cam)\nImage.fromarray(renderer.render())\n[11]:",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#สรป-งาน",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#สรป-งาน",
+    "title": "Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck",
+    "section": "สรุป + งาน",
+    "text": "สรุป + งาน\n\n&lt;position kp=\"60\" kv=\"2\"&gt; = PD ของเราเอง: ต่างกัน 0.000° · ctrl คือมุมเป้าหมาย\nkv ดูความเร็วครั้งเดียวต่อ step → ระเบิดได้เหมือน kd (0.222 s, 0.94 s) · damping ของ joint คิดแบบ implicit → kv 0 + damping 6.5 ที่ timestep 0.005 ยังนิ่ง (0.48 s)\nMicroduck: kp 0.55, kv 0, damping 0.053 เป็น D, แรงจำกัด ±0.96 N·m · แขน 100 g: นิ่งที่ 25.9° ใน 0.35 s (ต่ำกว่าเป้า ~4°) · ไม่มี damping: พุ่งถึง 50.8° และยังแกว่ง\n\nงาน: ลองเปลี่ยน kp ใน SERVO เป็นค่าอื่น (เช่น 0.35 ซึ่ง repo เคยลองไว้) แล้วดูว่ามุมสุดท้ายกับเวลานิ่งเปลี่ยนอย่างไร\nถัดไป: Recap ของ EP05",
+    "crumbs": [
+      "Season 1 · ร่างกาย (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck</span>"
     ]
   }
 ]

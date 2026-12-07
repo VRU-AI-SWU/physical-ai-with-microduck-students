@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP04: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP05: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control coming soon feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -1542,6 +1542,512 @@
     "crumbs": [
       "Season 1 · The Body (EP01–EP05)",
       "<span class='chapter-number'>15</span>  <span class='chapter-title'>Lab 4 — Build the same leg with `MjSpec` in Python</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html",
+    "href": "ep05-pd-control/index.html",
+    "title": "EP05 PD Control",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP you will be able to",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#learning-objectives",
+    "href": "ep05-pd-control/index.html#learning-objectives",
+    "title": "EP05 PD Control",
+    "section": "",
+    "text": "explain the difference between open loop and closed loop, and why a fixed torque can’t reach a target angle\ndraw the feedback loop: set point, sensor, error, controller, motor\nwrite P and PD control for a joint, and say what raising kp and kd does\nexplain steady-state error, and why P alone leaves one when a weight presses down\nread a step response: rise time, overshoot, settling time, steady-state error\nchoose a set of gains for a two-joint leg, and give reasons (overshoot, settling time, torque)\nexplain what a motor’s torque limit does to PD, and how big a push PD can no longer pull back from\nshow that MuJoCo’s position actuator is PD, and find the D in Microduck’s servo",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#who-gets-each-joint-to-its-angle",
+    "href": "ep05-pd-control/index.html#who-gets-each-joint-to-its-angle",
+    "title": "EP05 PD Control",
+    "section": "Who gets each joint to its angle?",
+    "text": "Who gets each joint to its angle?\nAt the end of EP04 we asked our leg’s knee for 60° and it stopped at 61.4°; the hip, asked for −30°, went to −34.1°. A small miss, but think ahead to Microduck: in Seasons 2 and 3 its brain will send 14 target angles to its joints, 50 times a second. Who actually takes each joint to the angle it was asked for, and why doesn’t it always get there exactly? The tool that answers this is PD control.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#open-loop-and-closed-loop",
+    "href": "ep05-pd-control/index.html#open-loop-and-closed-loop",
+    "title": "EP05 PD Control",
+    "section": "Open loop and closed loop",
+    "text": "Open loop and closed loop\nPour water into a glass with your eyes shut, counting three seconds. With the same glass and jug it might come out right; change the glass, or let the jug run low, and it overflows or falls short. That is open loop: the commands are worked out in advance and carried out without ever looking at the result.\nNow pour with your eyes open, slowing down as the water nears the line. That is closed loop, or feedback: keep measuring the result and feed it back to adjust the command. A torque worked out in advance to lift an arm to 30° misses as soon as someone hangs something on the arm or the model is a little wrong, and the arm never knows. Closed loop doesn’t care what went wrong: it looks at where it is now and corrects from there.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#the-feedback-loop-target-error-and-sensor",
+    "href": "ep05-pd-control/index.html#the-feedback-loop-target-error-and-sensor",
+    "title": "EP05 PD Control",
+    "section": "The feedback loop: target, error and sensor",
+    "text": "The feedback loop: target, error and sensor\n\n\n\n\n\n\nflowchart LR\n  SP[\"set point&lt;br/&gt;(knee 60°)\"] --&gt; E((\"error&lt;br/&gt;= target − angle\"))\n  E --&gt; C[\"controller&lt;br/&gt;(P, D)\"]\n  C --&gt;|torque| M[\"motor + joint\"]\n  M --&gt; S[\"sensor&lt;br/&gt;(encoder)\"]\n  S --&gt;|\"angle now (45°)\"| E\n\n\n The feedback loop: the error between the set point and the measured angle drives the motor, round and round \n\n\n\nThe set point is the value we want, say 60° for the knee. The joint’s sensor, the encoder from EP03, says the knee is at 45° now. Target minus current value gives 15°: the error, how far we still are and in which direction. The controller turns the error into a torque, the joint moves, the sensor measures again, and the loop goes round. The whole question is: once we know the error, how hard should we push?",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#p-the-further-away-the-harder-it-pulls",
+    "href": "ep05-pd-control/index.html#p-the-further-away-the-harder-it-pulls",
+    "title": "EP05 PD Control",
+    "section": "P: the further away, the harder it pulls",
+    "text": "P: the further away, the harder it pulls\nFar from the target, push hard; close to it, push gently; right on it, don’t push at all. Picture a rubber band tying the arm to the target line:\n\\[\n\\tau = k_p \\, e\n\\]\nThis is P, proportional control, and \\(k_p\\) is the gain. In EP04 our leg had kp=\"20\". A small \\(k_p\\) creeps toward the target; a larger one gets there faster but arrives with speed left over, goes past (overshoot), gets pulled back, and swings. The bigger \\(k_p\\), the faster it arrives and the bigger the overshoot, and it may keep swinging.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#steady-state-error-why-it-never-quite-gets-there",
+    "href": "ep05-pd-control/index.html#steady-state-error-why-it-never-quite-gets-there",
+    "title": "EP05 PD Control",
+    "section": "Steady-state error: why it never quite gets there",
+    "text": "Steady-state error: why it never quite gets there\nWhy did 60° become 61.4°? With P, if the knee is exactly at 60° the error is zero, so the push is zero, but the leg’s weight keeps pressing down. The knee sinks until the error is just big enough for P’s push to match the weight, and stays there, like a spring scale that has to stretch before it can hold a bag. The gap left once everything settles is the steady-state error. A bigger \\(k_p\\) narrows it, but P alone never makes it zero. The textbook’s third term, I, adds up past errors to remove the gap, but makes swinging more likely; many systems do fine with P or PD, and the servos in Microduck’s model have no I either.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#d-braking-when-it-comes-in-too-fast",
+    "href": "ep05-pd-control/index.html#d-braking-when-it-comes-in-too-fast",
+    "title": "EP05 PD Control",
+    "section": "D: braking when it comes in too fast",
+    "text": "D: braking when it comes in too fast\nA rider who has drifted off a line and only steers toward it weaves from side to side. An experienced rider also watches how fast they are closing in, and eases off before reaching the line. That is D, derivative control. For a joint:\n\\[\n\\tau = k_p \\, e - k_d \\, \\dot q\n\\]\nThe \\(k_d\\) term is a brake: the faster the joint turns, the harder it is held back; when it is still, it does nothing. More \\(k_d\\) means less overshoot and the swinging dies out sooner; too much and the joint moves as if through honey. P and D together are PD control, and the two gains can’t be tuned separately: adjust one, then the other, back and forth.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#reading-a-step-response",
+    "href": "ep05-pd-control/index.html#reading-a-step-response",
+    "title": "EP05 PD Control",
+    "section": "Reading a step response",
+    "text": "Reading a step response\nTo judge a set of gains, make the target jump at once and plot the angle over time: a step response. Four things to read off it:\n\n\n\nTable 16.1: The four things to read on a step response\n\n\n\n\n\nOn the graph\nMeans\n\n\n\n\nrise time\nhow long it takes to reach the target\n\n\novershoot\nhow far it goes past the target\n\n\nsettling time\nhow long until it stays near the target\n\n\nsteady-state error\nhow far it still is once settled\n\n\n\n\n\n\nToo little \\(k_d\\) rises fast and swings; too much never goes past but creeps; a good middle rises fast enough and settles. No set of gains is best for every job.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#position-control-the-pd-inside-the-actuator",
+    "href": "ep05-pd-control/index.html#position-control-the-pd-inside-the-actuator",
+    "title": "EP05 PD Control",
+    "section": "Position control: the PD inside the actuator",
+    "text": "Position control: the PD inside the actuator\nSince EP03 we have used MuJoCo’s position actuator: put a target angle in ctrl and it takes the joint there by itself. Inside it is simply PD: force = kp × (ctrl − angle) − kv × speed. ctrl is the set point, and the kp we set to 20 in EP04 is the P gain.\nMicroduck’s real servos, the XL330, work the same way: a small chip runs its own feedback loop, and we only give it the destination angle. In Microduck’s file, kp is 0.55 and kv is 0. The D is the joint’s damping of 0.053, a resisting force that grows with speed. And a servo’s strength is limited: at most 0.96 N·m, however big the error. So when a robot’s brain sends target angles, the PD in each servo is what gets each joint there.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#why-standing-on-two-legs-is-more-than-pd",
+    "href": "ep05-pd-control/index.html#why-standing-on-two-legs-is-more-than-pd",
+    "title": "EP05 PD Control",
+    "section": "Why standing on two legs is more than PD",
+    "text": "Why standing on two legs is more than PD\nBalance a broom upright on your palm: it starts to fall at once, and your hand has to keep moving to catch it. A two-legged robot is the same, an inverted pendulum: a heavy trunk on two legs, with a free joint no motor can hold directly. Even if PD takes every joint exactly to its angle, if those angles never change the robot still falls. PD knows how to get there, not where to go. To balance and walk, the target angles have to change all the time, from what the IMU says and which foot is on the floor, across 14 joints that affect one another. Writing those rules by hand is very hard, and that is where Season 2 begins.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#what-the-labs-showed",
+    "href": "ep05-pd-control/index.html#what-the-labs-showed",
+    "title": "EP05 PD Control",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — PD control on a pendulum: lifting an arm to 30°, open loop with the right model shoots up to 48.7°; with half as much weight again on the ball it swings around 17–21°, about 10° short, without knowing it. P: kp 5 stays near 18°, kp 80 gets closest but peaks at 55.3°. Add kd 4: the arm rises to 29.7° without going past and settles at 28.9°; with the heavier ball, PD still settles at 28.4°.\n\n\nLab 2 — PD on the EP04 leg: comparing sets of gains: from standing to a crouch (hip −30°, knee 60°). Set A (kp 20): hip 9.5° past, settles in 1.61 s. Set B (kp 60): still swings, 1.32 s. Set C (kp 60, kd 2): 1.0° past, settles in 0.17 s. Set D (kp 200, kd 3): 0.08 s, but more than three times the torque. kd 6 blows up after 0.222 s, because our PD looks at the speed once per step. We choose set C.\n\n\nLab 3 — Pushing the leg: how far can PD pull it back? Motors limited to 3 N·m. A sideways shove of 20 or 30 N needs less than 3 N·m, and the hip comes back to −30.1° and −30.5°. At 40 N the motor pushes flat out at 3.00 and the hip is still at about −46° two seconds later; with no limit the same shove needs 5.98 N·m and comes back to −31.6°. Pressing the pelvis down and holding: the knee torque reaches 3 at 17 N, and at 30 N the knee folds to 162.5°.\n\n\nLab 4 — Letting MuJoCo do the PD: our PD and &lt;position kp=\"60\" kv=\"2\"&gt; end at the same angles, 0.000° apart. kv blows up just like kd (kv 6 after 0.222 s; kv 2 with a 0.005 s timestep after 0.940 s), but joint damping is handled implicitly: kv 0 with damping 6.5 at 0.005 s settles in 0.48 s. Microduck’s servo (kp 0.55, kv 0, damping 0.053) lifting a 100 g arm to 30°: peaks at 27.4°, settles at 25.9° in 0.35 s; with no damping it shoots to 50.8° and keeps swinging.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#lab",
+    "href": "ep05-pd-control/index.html#lab",
+    "title": "EP05 PD Control",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 16.2: EP05 notebooks (each lab has its own setup section and pins MuJoCo 3.17.0)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — PD control on a pendulum\nanswers + outputs\nColab\nColab\n\n\nLab 2 — PD on the EP04 leg: comparing sets of gains\nanswers + outputs\nColab\nColab\n\n\nLab 3 — Pushing the leg: how far can PD pull it back?\nanswers + outputs\nColab\nColab\n\n\nLab 4 — Letting MuJoCo do the PD\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nAll results above come from real runs. Microduck’s servo values are from microduck_rl by Pollen Robotics at commit bae39f5 (MJCF Apache-2.0).\nClass 5 checkpoints: why a fixed torque can’t reach the target angle (theory · Lab 1); point to the overshoot and the steady-state error on a graph (theory · Lab 2); if RL sends a target angle, who gets the joint there (theory · Lab 4); and how big a force PD can no longer pull back from, and why (Lab 3).\nAssignment: choose at least 3 sets of gains of your own for Lab 2’s leg, plot them on one graph, and write your reasons for the final choice (overshoot, settling time, steady-state error, biggest torque).",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#review-questions",
+    "href": "ep05-pd-control/index.html#review-questions",
+    "title": "EP05 PD Control",
+    "section": "Review questions",
+    "text": "Review questions\n\nGive one everyday example of open loop and one of closed loop. Why can’t open loop notice a heavier load?\nThe knee is at 45° and the set point is 60°. What is the error, and which way does P push?\nWhat happens to the step response as you raise kp with no kd?\nWhy does P alone leave a steady-state error when the leg’s weight presses down? What would remove it?\nWhat does the kd term do when the joint is standing still? And when it moves fast?\nIn Lab 2, set D was slightly more accurate than set C. Why did we choose C?\nIn Lab 3, why did 40 N leave the hip stuck while 30 N didn’t?\nMicroduck’s servo has kv 0. Where is its D?\nIf PD gets every joint to its angle, why can Microduck still fall over?",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#further-reading",
+    "href": "ep05-pd-control/index.html#further-reading",
+    "title": "EP05 PD Control",
+    "section": "Further reading",
+    "text": "Further reading\n\nMuJoCo documentation: Modeling: actuators, XML Reference: position, Computation: numerical integration\nFoundations of Robotics §8.4, Controlling Robots: PID controllers (optional, open access) (Herath and St-Onge 2022)\nMicroduck: microduck_rl by Pollen Robotics",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/index.html#references",
+    "href": "ep05-pd-control/index.html#references",
+    "title": "EP05 PD Control",
+    "section": "References",
+    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>EP05 PD Control</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html",
+    "title": "Lab 1 — PD control on a pendulum",
+    "section": "",
+    "text": "Setup\nEP05 · PD control · Previous video: EP05 theory\nOne pendulum arm turning on a hinge, driven by a motor whose torque we set ourselves at every step · the goal is to lift the arm to 30°\nWe try the three ideas from the theory video: open loop (a torque worked out in advance) → P → PD, and plot the step response of each Checkpoint: tune the gains until the arm reaches the target with no overshoot",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD control on a pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#setup",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#setup",
+    "title": "Lab 1 — PD control on a pendulum",
+    "section": "",
+    "text": "Everything runs on Google Colab (or Python 3.10+ on your own computer) · no GPU needed\nInstall MuJoCo 3.17.0, the same as EP03–EP04 · pinned for the whole EP so the numbers match the video · NumPy, matplotlib and Pillow are already on Colab\nColab has no screen, so we set MUJOCO_GL=egl to let MuJoCo render off-screen\nLabs 2–4 of this EP use the same setup · Lab 4 also fetches Microduck’s model from microduck_rl\nNothing in this lab is random: every run gives the same numbers\n\n%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD control on a pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-1-the-pendulum-arm",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-1-the-pendulum-arm",
+    "title": "Lab 1 — PD control on a pendulum",
+    "section": "Part 1: the pendulum arm",
+    "text": "Part 1: the pendulum arm\nA 30 cm arm hanging from a hinge, with a 1 kg ball at its end · 0° = hanging straight down\nThe actuator is a &lt;motor&gt;: we put a torque straight into ctrl, not a target angle like EP04’s &lt;position&gt; · so the controller is entirely ours\nARM = \"\"\"\n&lt;mujoco model=\"pendulum\"&gt;\n  &lt;option timestep=\"0.002\"/&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;geom type=\"box\" size=\"0.05 0.05 0.02\" pos=\"0 0 0.52\" rgba=\"0.4 0.4 0.4 1\"/&gt;\n    &lt;body name=\"arm\" pos=\"0 0 0.5\"&gt;\n      &lt;joint name=\"hinge\" type=\"hinge\" axis=\"0 1 0\" damping=\"0.05\"/&gt;\n      &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.3\" size=\"0.012\" mass=\"0.1\" rgba=\"1 0.5 0 1\"/&gt;\n      &lt;geom type=\"sphere\" pos=\"0 0 -0.3\" size=\"0.04\" mass=\"1\" rgba=\"0.2 0.4 0.9 1\"/&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;motor name=\"torque\" joint=\"hinge\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\nmodel = mujoco.MjModel.from_xml_string(ARM)\ndata = mujoco.MjData(model)\nrenderer = mujoco.Renderer(model, height=360, width=320)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.3]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(deg):\n    data.qpos[0] = np.radians(deg)\n    mujoco.mj_forward(model, data)\n    renderer.update_scene(data, camera=cam)\n    return Image.fromarray(renderer.render())\n\nsnapshot(30)\n[3]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD control on a pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-2-our-test-bench",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-2-our-test-bench",
+    "title": "Lab 1 — PD control on a pendulum",
+    "section": "Part 2: our test bench",
+    "text": "Part 2: our test bench\nsimulate(controller) runs for 4 seconds · every step: read the angle and speed → let the controller work out a torque → put it in ctrl → mj_step · returns the times and angles (degrees)\nmeasure reports the peak, the overshoot and the range of angles in the last 0.5 s · plot draws several runs on one graph with the target line\nTARGET = np.radians(30)\n\ndef simulate(controller, seconds=4.0):\n    mujoco.mj_resetData(model, data)\n    times, angles = [], []\n    # ✏️ TODO 1 (▶ video 3:40): Let the controller work out a torque from the angle and speed, and put it into ctrl\n    while data.time &lt; seconds:\n        angle, speed = data.qpos[0], data.qvel[0]\n        data.ctrl[0] = ___\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        angles.append(np.degrees(data.qpos[0]))\n    return np.array(times), np.array(angles)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nTARGET = np.radians(30)\n\ndef simulate(controller, seconds=4.0):\n    mujoco.mj_resetData(model, data)\n    times, angles = [], []\n    while data.time &lt; seconds:\n        angle, speed = data.qpos[0], data.qvel[0]\n        data.ctrl[0] = controller(angle, speed)\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        angles.append(np.degrees(data.qpos[0]))\n    return np.array(times), np.array(angles)\n\n\n\n# ✏️ TODO 2 (▶ video 4:04): overshoot = how far the peak went past 30° (0 if it never did)\ndef measure(name, t, a):\n    last = a[t &gt; t[-1] - 0.5]\n    overshoot = ___\n    print(f\"{name:22} peak {a.max():5.1f}° | overshoot {overshoot:4.1f}° | last 0.5 s: {last.min():5.1f}° to {last.max():5.1f}°\")\n\ndef plot(runs, title):\n    plt.figure(figsize=(8, 3.5))\n    for name, (t, a) in runs.items():\n        plt.plot(t, a, label=name)\n    plt.axhline(30, ls=\"--\", c=\"gray\", label=\"target 30°\")\n    plt.xlabel(\"time (s)\"); plt.ylabel(\"angle (°)\"); plt.title(title)\n    plt.legend(); plt.grid(alpha=0.3); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef measure(name, t, a):\n    last = a[t &gt; t[-1] - 0.5]\n    overshoot = max(0, a.max() - 30)\n    print(f\"{name:22} peak {a.max():5.1f}° | overshoot {overshoot:4.1f}° | last 0.5 s: {last.min():5.1f}° to {last.max():5.1f}°\")\n\ndef plot(runs, title):\n    plt.figure(figsize=(8, 3.5))\n    for name, (t, a) in runs.items():\n        plt.plot(t, a, label=name)\n    plt.axhline(30, ls=\"--\", c=\"gray\", label=\"target 30°\")\n    plt.xlabel(\"time (s)\"); plt.ylabel(\"angle (°)\"); plt.title(title)\n    plt.legend(); plt.grid(alpha=0.3); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD control on a pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-3-open-loop",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-3-open-loop",
+    "title": "Lab 1 — PD control on a pendulum",
+    "section": "Part 3: open loop",
+    "text": "Part 3: open loop\nWork out the torque in advance from the model: the torque that balances the weight with the arm at 30° = mass × g × distance to the centre of mass × sin 30° · then apply it all the time, never looking at the angle\nThen hang 50% more weight on it, but keep applying the same torque\n# ✏️ TODO 3 (▶ video 4:56): The torque that balances the weight at 30° = mass × g × distance × sin(angle)\nmass = model.body(\"arm\").mass[0]\ncom = -model.body(\"arm\").ipos[2]\nhold = ___\nprint(f\"mass {mass:.1f} kg | centre of mass {com:.4f} m below the hinge | torque to hold 30°: {hold:.3f} N·m\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmass = model.body(\"arm\").mass[0]\ncom = -model.body(\"arm\").ipos[2]\nhold = mass * 9.81 * com * np.sin(TARGET)\nprint(f\"mass {mass:.1f} kg | centre of mass {com:.4f} m below the hinge | torque to hold 30°: {hold:.3f} N·m\")\n\n\n\nmass 1.1 kg | centre of mass 0.2864 m below the hinge | torque to hold 30°: 1.545 N·m\nruns = {}\nruns[\"open loop\"] = simulate(lambda angle, speed: hold)\nmeasure(\"open loop\", *runs[\"open loop\"])\n\nmodel.body(\"arm\").mass[0] = mass * 1.5\nruns[\"open loop, +50% mass\"] = simulate(lambda angle, speed: hold)\nmeasure(\"open loop, +50% mass\", *runs[\"open loop, +50% mass\"])\nmodel.body(\"arm\").mass[0] = mass\nplot(runs, \"Open loop\")\nopen loop              peak  48.7° | overshoot 18.7° | last 0.5 s:  28.9° to  30.2°\nopen loop, +50% mass   peak  33.6° | overshoot  3.6° | last 0.5 s:  17.4° to  21.2°",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD control on a pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-4-p-control",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-4-p-control",
+    "title": "Lab 1 — PD control on a pendulum",
+    "section": "Part 4: P control",
+    "text": "Part 4: P control\ntorque = kp × error · error = target − the current angle (radians) · try kp = 5, 20, 80\n# ✏️ TODO 4 (▶ video 6:35): P control: torque = kp × (target − current angle)\ndef p_control(kp):\n    return lambda angle, speed: ___\n\nruns = {}\nfor kp in [5, 20, 80]:\n    runs[f\"kp = {kp}\"] = simulate(p_control(kp))\n    measure(f\"P, kp = {kp}\", *runs[f\"kp = {kp}\"])\nplot(runs, \"P only\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef p_control(kp):\n    return lambda angle, speed: kp * (TARGET - angle)\n\nruns = {}\nfor kp in [5, 20, 80]:\n    runs[f\"kp = {kp}\"] = simulate(p_control(kp))\n    measure(f\"P, kp = {kp}\", *runs[f\"kp = {kp}\"])\nplot(runs, \"P only\")\n\n\n\nP, kp = 5              peak  32.4° | overshoot  2.4° | last 0.5 s:  17.9° to  19.2°\nP, kp = 20             peak  48.0° | overshoot 18.0° | last 0.5 s:  25.2° to  26.9°\nP, kp = 80             peak  55.3° | overshoot 25.3° | last 0.5 s:  27.9° to  30.1°",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD control on a pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-5-pd-control",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#part-5-pd-control",
+    "title": "Lab 1 — PD control on a pendulum",
+    "section": "Part 5: PD control",
+    "text": "Part 5: PD control\ntorque = kp × error − kd × speed · keep kp = 80 (fast, small steady-state error) and add D: try kd = 0.5, 2, 4\n# ✏️ TODO 5 (▶ video 7:58): Add D: subtract kd × speed (a brake that grows with speed)\ndef pd_control(kp, kd):\n    return lambda angle, speed: kp * (TARGET - angle) - ___\n\nruns = {}\nfor kd in [0.5, 2, 4]:\n    runs[f\"kd = {kd}\"] = simulate(pd_control(80, kd))\n    measure(f\"PD, kd = {kd}\", *runs[f\"kd = {kd}\"])\nplot(runs, \"PD, kp = 80\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef pd_control(kp, kd):\n    return lambda angle, speed: kp * (TARGET - angle) - kd * speed\n\nruns = {}\nfor kd in [0.5, 2, 4]:\n    runs[f\"kd = {kd}\"] = simulate(pd_control(80, kd))\n    measure(f\"PD, kd = {kd}\", *runs[f\"kd = {kd}\"])\nplot(runs, \"PD, kp = 80\")\n\n\n\nPD, kd = 0.5           peak  48.7° | overshoot 18.7° | last 0.5 s:  28.9° to  28.9°\nPD, kd = 2             peak  36.5° | overshoot  6.5° | last 0.5 s:  28.9° to  28.9°\nPD, kd = 4             peak  29.7° | overshoot  0.0° | last 0.5 s:  28.9° to  28.9°\nmodel.body(\"arm\").mass[0] = mass * 1.5\nheavy = simulate(pd_control(80, 4))\nmeasure(\"PD, +50% mass\", *heavy)\nmodel.body(\"arm\").mass[0] = mass\nsnapshot(heavy[1][-1])\nPD, +50% mass          peak  30.9° | overshoot  0.9° | last 0.5 s:  28.4° to  28.4°\n\n[10]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD control on a pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab1-pd-pendulum.html#summary-try-it",
+    "href": "ep05-pd-control/ep05-lab1-pd-pendulum.html#summary-try-it",
+    "title": "Lab 1 — PD control on a pendulum",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\nOpen loop: with a correct model it reaches 30° (after swinging up to 48.7°) · 50% more weight → swings around 17–21° without knowing\nP: kp 5 / 20 / 80 → settles short of the target (steady-state error) · bigger kp is faster and closer, but overshoots up to 55.3° and keeps swinging\nPD (kp 80): kd 0.5 → 18.7° overshoot · kd 2 → 6.5° · kd 4 → 0°, settles at 28.9° · D does not reduce the steady-state error\n50% more weight with PD: settles at 28.4°\n\nTry it: try kd = 20 and see how much slower it rises (honey) · try kp = 300, kd = 8 and look at the steady-state error\nNext: Lab 2, PD on the EP04 leg, comparing several sets of gains",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Lab 1 — PD control on a pendulum</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html",
+    "title": "Lab 2 — PD on the EP04 leg: comparing sets of gains",
+    "section": "",
+    "text": "Setup\nEP05 · PD control · Previous video: Lab 1, PD on a pendulum\nTake the two-joint leg from EP04, switch its actuators to &lt;motor&gt;, and write our own PD for both the hip and the knee · stand straight for 1 second, then ask for the crouch: hip −30° / knee 60° (the same pose as EP04)\nCompare 4 sets of gains by their graphs and numbers, then pick a final set and give the reasons Checkpoint: a graph comparing at least 3 sets, with the reasons for the final choice\nSame as Lab 1: MuJoCo 3.17.0 on Colab or Python 3.10+ · no GPU · nothing random (why we pin the version is in Lab 1)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD on the EP04 leg: comparing sets of gains</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#setup",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#setup",
+    "title": "Lab 2 — PD on the EP04 leg: comparing sets of gains",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD on the EP04 leg: comparing sets of gains</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-1-the-ep04-leg-with-motors",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-1-the-ep04-leg-with-motors",
+    "title": "Lab 2 — PD on the EP04 leg: comparing sets of gains",
+    "section": "Part 1: the EP04 leg with motors",
+    "text": "Part 1: the EP04 leg with motors\nThe same file as EP04 Lab 1, with 2 changes:\n\n&lt;position kp=\"20\"&gt; → &lt;motor&gt;: we set the torque ourselves, so the PD lives in Python\ntimestep 0.005 → 0.001: our PD works out a new torque every step, so it now does that 1000 times a second (Part 4 shows why that matters)\n\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.001\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;motor name=\"hip\" joint=\"hip\"/&gt;\n    &lt;motor name=\"knee\" joint=\"knee\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\nmodel = mujoco.MjModel.from_xml_string(LEG)\ndata = mujoco.MjData(model)\n\nrenderer = mujoco.Renderer(model, height=360, width=320)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return Image.fromarray(renderer.render())",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD on the EP04 leg: comparing sets of gains</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-2-pd-on-two-joints-at-once",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-2-pd-on-two-joints-at-once",
+    "title": "Lab 2 — PD on the EP04 leg: comparing sets of gains",
+    "section": "Part 2: PD on two joints at once",
+    "text": "Part 2: PD on two joints at once\nqpos[1:3] = the hip and knee angles (slot 0 is the rail) · qvel[1:3] = the speeds of those two joints · NumPy works out the PD for both joints in one line\nsimulate(kp, kd): stand straight (target 0°, 0°) for 1 second so the foot lands → switch the target to the crouch → record the angles and torques for 3 seconds · if an angle goes past 180°, it has blown up: stop at once\nCROUCH = np.radians([-30, 60])\n\ndef simulate(kp, kd, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    target = np.zeros(2)\n    times, angles, torques = [], [], []\n    # ✏️ TODO 1 (▶ video 2:07): PD for both joints in one line: kp × error − kd × speed\n    while data.time &lt; 1.0 + seconds:\n        if data.time &gt;= 1.0:\n            target = CROUCH\n        data.ctrl[:] = ___\n        mujoco.mj_step(model, data)\n        angle = np.degrees(data.qpos[1:3])\n        if np.abs(angle).max() &gt; 180:\n            print(f\"unstable after {data.time:.3f} s\")\n            return None\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(angle)\n            torques.append(data.ctrl.copy())\n    return np.array(times), np.array(angles), np.array(torques)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nCROUCH = np.radians([-30, 60])\n\ndef simulate(kp, kd, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    target = np.zeros(2)\n    times, angles, torques = [], [], []\n    while data.time &lt; 1.0 + seconds:\n        if data.time &gt;= 1.0:\n            target = CROUCH\n        data.ctrl[:] = kp * (target - data.qpos[1:3]) - kd * data.qvel[1:3]\n        mujoco.mj_step(model, data)\n        angle = np.degrees(data.qpos[1:3])\n        if np.abs(angle).max() &gt; 180:\n            print(f\"unstable after {data.time:.3f} s\")\n            return None\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(angle)\n            torques.append(data.ctrl.copy())\n    return np.array(times), np.array(angles), np.array(torques)\n\n\n\n# ✏️ TODO 2 (▶ video 2:52): settling time: the time just after the last moment that is more than 1° from the final angle\ndef report(name, t, q, u):\n    hip, knee = q[:, 0], q[:, 1]\n    far = np.abs(q - q[-1]).max(axis=1) &gt; 1\n    settle = ___\n    print(f\"{name}: hip past −30° by {max(0, -30 - hip.min()):4.1f}°, ends {hip[-1]:5.1f}° | \"\n          f\"knee past 60° by {max(0, knee.max() - 60):4.1f}°, ends {knee[-1]:4.1f}° | \"\n          f\"settles in {settle:.2f} s | biggest torque {np.abs(u).max():5.1f} N·m\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef report(name, t, q, u):\n    hip, knee = q[:, 0], q[:, 1]\n    far = np.abs(q - q[-1]).max(axis=1) &gt; 1\n    settle = t[np.where(far)[0][-1] + 1] if far.any() else 0\n    print(f\"{name}: hip past −30° by {max(0, -30 - hip.min()):4.1f}°, ends {hip[-1]:5.1f}° | \"\n          f\"knee past 60° by {max(0, knee.max() - 60):4.1f}°, ends {knee[-1]:4.1f}° | \"\n          f\"settles in {settle:.2f} s | biggest torque {np.abs(u).max():5.1f} N·m\")",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD on the EP04 leg: comparing sets of gains</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-3-four-sets-of-gains",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-3-four-sets-of-gains",
+    "title": "Lab 2 — PD on the EP04 leg: comparing sets of gains",
+    "section": "Part 3: four sets of gains",
+    "text": "Part 3: four sets of gains\n\n\n\nSet\nkp\nkd\nWhy try it\n\n\n\n\nA\n20\n0\nthe same as EP04\n\n\nB\n60\n0\nstronger P\n\n\nC\n60\n2\nadd D\n\n\nD\n200\n3\nvery stiff\n\n\n\n(every set also has the joints’ damping of 0.5 helping)\nGAINS = {\"A: kp 20, kd 0\": (20, 0), \"B: kp 60, kd 0\": (60, 0),\n         \"C: kp 60, kd 2\": (60, 2), \"D: kp 200, kd 3\": (200, 3)}\nruns = {}\nfor name, (kp, kd) in GAINS.items():\n    runs[name] = simulate(kp, kd)\n    report(name, *runs[name])\nA: kp 20, kd 0: hip past −30° by  9.5°, ends -34.3° | knee past 60° by  4.8°, ends 61.2° | settles in 1.61 s | biggest torque  20.9 N·m\nB: kp 60, kd 0: hip past −30° by  8.2°, ends -30.6° | knee past 60° by  8.5°, ends 60.9° | settles in 1.32 s | biggest torque  62.8 N·m\nC: kp 60, kd 2: hip past −30° by  1.0°, ends -30.1° | knee past 60° by  1.2°, ends 61.2° | settles in 0.17 s | biggest torque  62.8 N·m\nD: kp 200, kd 3: hip past −30° by  0.7°, ends -29.9° | knee past 60° by  1.4°, ends 60.4° | settles in 0.08 s | biggest torque 209.4 N·m\nfig, ax = plt.subplots(1, 2, figsize=(11, 3.8))\nfor name, (t, q, u) in runs.items():\n    ax[0].plot(t, q[:, 0], label=name)\n    ax[1].plot(t, q[:, 1], label=name)\nfor a, joint, goal in [(ax[0], \"hip\", -30), (ax[1], \"knee\", 60)]:\n    a.axhline(goal, ls=\"--\", c=\"gray\")\n    a.set_title(joint); a.set_xlabel(\"time after the step (s)\"); a.set_ylabel(\"angle (°)\")\n    a.set_xlim(0, 1.5); a.grid(alpha=0.3)\nax[1].legend(); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD on the EP04 leg: comparing sets of gains</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-4-too-much-brake",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-4-too-much-brake",
+    "title": "Lab 2 — PD on the EP04 leg: comparing sets of gains",
+    "section": "Part 4: too much brake",
+    "text": "Part 4: too much brake\nTry kp 60 with kd 6 · our PD looks at the speed once per step and applies that push for the whole step · if kd is too big, the brake is so strong that the speed flips direction and gets bigger than before, growing every step\nsimulate(60, 6)\nunstable after 0.222 s",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD on the EP04 leg: comparing sets of gains</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-5-choose-the-final-set",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#part-5-choose-the-final-set",
+    "title": "Lab 2 — PD on the EP04 leg: comparing sets of gains",
+    "section": "Part 5: choose the final set",
+    "text": "Part 5: choose the final set\nChoose set C (kp 60, kd 2): only ~1° of overshoot, settles in 0.17 s, the hip ends at −30.1° · set D is slightly more accurate but needs 3 times the torque, and a real motor’s torque is limited (Lab 3)\nsimulate(60, 2)\nsnapshot(data)\n[8]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD on the EP04 leg: comparing sets of gains</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#summary-assignment",
+    "href": "ep05-pd-control/ep05-lab2-pd-leg-gains.html#summary-assignment",
+    "title": "Lab 2 — PD on the EP04 leg: comparing sets of gains",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nA (EP04): hip goes 9.5° past, ends at −34.3° · B: kp 60, hip ends at −30.6° but still goes 8.2° past · C: kd 2, only ~1° past, settles in 0.17 s · D: the most accurate, but 209 N·m of torque (3 times C’s)\nThe knee ends above 60° in every set: it carries the pelvis’s weight (steady-state error) · bigger kp, narrower gap\nkd 6 → blows up within 0.222 s: a PD worked out step by step can’t brake too hard\n\nAssignment (Class 5): choose at least 3 sets of gains of your own, plot them on one graph, and write your reasons for the final choice (overshoot, settling time, steady-state error, biggest torque)\nNext: Lab 3, pushing the leg with an outside force",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Lab 2 — PD on the EP04 leg: comparing sets of gains</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html",
+    "title": "Lab 3 — Pushing the leg: how far can PD pull it back?",
+    "section": "",
+    "text": "Setup\nEP05 · PD control · Previous video: Lab 2, PD on the EP04 leg\nThe same leg as Lab 2 with gain set C (kp 60, kd 2), but this time the motors have a torque limit of ±3 N·m, like a real servo\nPush the leg with a force from outside (xfrc_applied) in two ways: a short shove from the side, and a steady press down on the hip · raise the force until we find where PD can no longer pull it back\nSame as Lab 1: MuJoCo 3.17.0 on Colab or Python 3.10+ · no GPU · nothing random",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — Pushing the leg: how far can PD pull it back?</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#setup",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#setup",
+    "title": "Lab 3 — Pushing the leg: how far can PD pull it back?",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — Pushing the leg: how far can PD pull it back?</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#part-1-a-leg-whose-motors-have-a-limit",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#part-1-a-leg-whose-motors-have-a-limit",
+    "title": "Lab 3 — Pushing the leg: how far can PD pull it back?",
+    "section": "Part 1: a leg whose motors have a limit",
+    "text": "Part 1: a leg whose motors have a limit\nThe same file as Lab 2, plus forcerange=\"-3 3\" on both motors: MuJoCo cuts off any torque beyond ±3 N·m (Microduck uses this same attribute, at ±0.96 N·m)\nWhy 3: holding our crouch, the knee needs about 1.4 N·m · 3 is about twice what it needs\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.001\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;motor name=\"hip\" joint=\"hip\" forcerange=\"-3 3\"/&gt;\n    &lt;motor name=\"knee\" joint=\"knee\" forcerange=\"-3 3\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\nmodel = mujoco.MjModel.from_xml_string(LEG)\ndata = mujoco.MjData(model)\n\nrenderer = mujoco.Renderer(model, height=360, width=320)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(data):\n    renderer.update_scene(data, camera=cam)\n    return Image.fromarray(renderer.render())",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — Pushing the leg: how far can PD pull it back?</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#part-2-a-force-from-outside",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#part-2-a-force-from-outside",
+    "title": "Lab 3 — Pushing the leg: how far can PD pull it back?",
+    "section": "Part 2: a force from outside",
+    "text": "Part 2: a force from outside\ndata.xfrc_applied = a force we put on a body directly · each body has 6 slots: force x, y, z (N), then 3 slots of torque · it acts at the body’s centre of mass, in the world’s directions · it stays until we change it\nsimulate(body, force, push_time): start in the crouch, let it land and settle for 1 second → push body with force for push_time seconds → let go · PD (set C) runs the whole time\nCROUCH = np.radians([-30, 60])\nKP, KD = 60, 2\n\ndef simulate(body, force, push_time, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    data.qpos[1:3] = CROUCH\n    pid = model.body(body).id\n    times, angles, torques = [], [], []\n    # ✏️ TODO 1 (▶ video 2:00): put the force in the body's first 3 slots while pushing, 0 otherwise\n    while data.time &lt; seconds:\n        pushing = 1.0 &lt;= data.time &lt; 1.0 + push_time\n        data.xfrc_applied[pid, :3] = ___\n        data.ctrl[:] = KP * (CROUCH - data.qpos[1:3]) - KD * data.qvel[1:3]\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        angles.append(np.degrees(data.qpos[1:3]))\n        torques.append(data.actuator_force.copy())\n    return np.array(times), np.array(angles), np.array(torques)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nCROUCH = np.radians([-30, 60])\nKP, KD = 60, 2\n\ndef simulate(body, force, push_time, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    data.qpos[1:3] = CROUCH\n    pid = model.body(body).id\n    times, angles, torques = [], [], []\n    while data.time &lt; seconds:\n        pushing = 1.0 &lt;= data.time &lt; 1.0 + push_time\n        data.xfrc_applied[pid, :3] = force if pushing else 0\n        data.ctrl[:] = KP * (CROUCH - data.qpos[1:3]) - KD * data.qvel[1:3]\n        mujoco.mj_step(model, data)\n        times.append(data.time)\n        angles.append(np.degrees(data.qpos[1:3]))\n        torques.append(data.actuator_force.copy())\n    return np.array(times), np.array(angles), np.array(torques)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — Pushing the leg: how far can PD pull it back?</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#part-3-a-shove-from-the-side",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#part-3-a-shove-from-the-side",
+    "title": "Lab 3 — Pushing the leg: how far can PD pull it back?",
+    "section": "Part 3: a shove from the side",
+    "text": "Part 3: a shove from the side\nPush the shin along x for 0.1 seconds, with 20, 30 and 40 N · watch the hip angle: how far it goes, where it ends, and the hip’s torque\nshoves = {}\nfor F in [20, 30, 40]:\n    t, q, u = simulate(\"shin\", [F, 0, 0], 0.1)\n    shoves[f\"{F} N\"] = (t, q)\n    after = t &gt;= 1.0\n    print(f\"{F} N: hip furthest {q[after, 0].min():.1f}°, ends {q[-1, 0]:.1f}° | \"\n          f\"biggest hip torque {np.abs(u[after, 0]).max():.2f}, at the end {u[-1, 0]:.2f} N·m\")\n20 N: hip furthest -30.9°, ends -30.1° | biggest hip torque 1.06, at the end 0.06 N·m\n30 N: hip furthest -32.0°, ends -30.5° | biggest hip torque 2.54, at the end 0.54 N·m\n40 N: hip furthest -48.6°, ends -46.0° | biggest hip torque 3.00, at the end 3.00 N·m\nsnapshot(data)\n[5]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — Pushing the leg: how far can PD pull it back?</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#part-4-with-no-limit",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#part-4-with-no-limit",
+    "title": "Lab 3 — Pushing the leg: how far can PD pull it back?",
+    "section": "Part 4: with no limit",
+    "text": "Part 4: with no limit\nmodel.actuator_forcerange can be changed from Python without reloading the XML · raise the limit to ±100 N·m and repeat the 40 N shove\n# ✏️ TODO 2 (▶ video 3:59): raise both motors' torque limit to ±100\nmodel.actuator_forcerange[:] = ___\nt, q, u = simulate(\"shin\", [40, 0, 0], 0.1)\nshoves[\"40 N, no limit\"] = (t, q)\nafter = t &gt;= 1.0\nprint(f\"40 N, no limit: hip furthest {q[after, 0].min():.1f}°, ends {q[-1, 0]:.1f}° | \"\n      f\"biggest hip torque {np.abs(u[after, 0]).max():.2f} N·m\")\nmodel.actuator_forcerange[:] = [-3, 3]\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmodel.actuator_forcerange[:] = [-100, 100]\nt, q, u = simulate(\"shin\", [40, 0, 0], 0.1)\nshoves[\"40 N, no limit\"] = (t, q)\nafter = t &gt;= 1.0\nprint(f\"40 N, no limit: hip furthest {q[after, 0].min():.1f}°, ends {q[-1, 0]:.1f}° | \"\n      f\"biggest hip torque {np.abs(u[after, 0]).max():.2f} N·m\")\nmodel.actuator_forcerange[:] = [-3, 3]\n\n\n\n40 N, no limit: hip furthest -34.9°, ends -31.6° | biggest hip torque 5.98 N·m\nfor name, (t, q) in shoves.items():\n    plt.plot(t - 1.0, q[:, 0], label=name)\nplt.axhline(-30, ls=\"--\", c=\"gray\"); plt.xlim(-0.2, 2)\nplt.xlabel(\"time after the shove (s)\"); plt.ylabel(\"hip angle (°)\")\nplt.title(\"shove on the shin, torque limit ±3 N·m\"); plt.legend(); plt.grid(alpha=0.3); plt.show()",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — Pushing the leg: how far can PD pull it back?</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#part-5-pressing-the-hip-down-and-holding",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#part-5-pressing-the-hip-down-and-holding",
+    "title": "Lab 3 — Pushing the leg: how far can PD pull it back?",
+    "section": "Part 5: pressing the hip down and holding",
+    "text": "Part 5: pressing the hip down and holding\nPress the pelvis down along −z for 3 seconds, with 0–30 N (like carrying something heavy) · watch the knee: where it ends, and how much torque it uses\npresses = {}\nfor F in [0, 10, 15, 17, 20, 25, 30]:\n    t, q, u = simulate(\"pelvis\", [0, 0, -F], 3.0, seconds=4.0)\n    presses[F] = (t, q)\n    print(f\"{F:2} N: knee ends {q[-1, 1]:5.1f}° | knee torque {u[-1, 1]:5.2f} N·m\")\n 0 N: knee ends  61.3° | knee torque -1.39 N·m\n10 N: knee ends  62.3° | knee torque -2.37 N·m\n15 N: knee ends  62.7° | knee torque -2.87 N·m\n17 N: knee ends  63.2° | knee torque -3.00 N·m\n20 N: knee ends  65.7° | knee torque -3.00 N·m\n25 N: knee ends  72.3° | knee torque -3.00 N·m\n30 N: knee ends 162.5° | knee torque -3.00 N·m\nfor F, (t, q) in presses.items():\n    plt.plot(t - 1.0, q[:, 1], label=f\"{F} N\")\nplt.xlim(-0.2, 3); plt.ylim(60, 75); plt.xlabel(\"time after the press starts (s)\"); plt.ylabel(\"knee angle (°)\")\nplt.title(\"press on the hip, torque limit ±3 N·m\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\nsnapshot(data)\n[10]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — Pushing the leg: how far can PD pull it back?</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab3-push-leg.html#summary-assignment",
+    "href": "ep05-pd-control/ep05-lab3-push-leg.html#summary-assignment",
+    "title": "Lab 3 — Pushing the leg: how far can PD pull it back?",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\nShove 20–30 N: PD needs under 3 N·m (1.06, 2.54) and pulls it back · 40 N: the hip drops to −48.6° and is still at −46° 2 seconds later, its torque at the full 3 N·m · no limit: back from 40 N, using ~6 N·m\nPressing the hip: before the limit, PD adds torque for a small error (steady-state error) · at 17 N the torque reaches 3 → it keeps sinking · 30 N: the leg collapses\nPD says how hard to push, but how hard it really can push is up to the motor · Microduck’s forcerange is ±0.96 N·m\n\nAssignment: shove from the side with forces between 30 and 40 N and find the smallest one that leaves the hip torque at the full 3 N·m at the end · or try another kp and see whether the force that collapses the leg changes\nNext: Lab 4, letting MuJoCo do the PD with &lt;position kp kv&gt;, and Microduck’s servos",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Lab 3 — Pushing the leg: how far can PD pull it back?</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html",
+    "title": "Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck’s servo",
+    "section": "",
+    "text": "Setup\nEP05 · PD control · Previous video: Lab 3, pushing the leg\nFor three labs we wrote PD ourselves in Python · this lab shows that MuJoCo’s &lt;position kp kv&gt; is the same PD, why Microduck uses kv=\"0\" and lets the joint’s damping be its D, and the step response of a servo with Microduck’s real values\nSame as Lab 1: MuJoCo 3.17.0 on Colab or Python 3.10+ · no GPU · nothing random",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck's servo</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#setup",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#setup",
+    "title": "Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck’s servo",
+    "section": "",
+    "text": "%pip install -q mujoco==3.17.0\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(mujoco.__version__)",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck's servo</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#part-1-the-same-leg-two-kinds-of-actuator",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#part-1-the-same-leg-two-kinds-of-actuator",
+    "title": "Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck’s servo",
+    "section": "Part 1: the same leg, two kinds of actuator",
+    "text": "Part 1: the same leg, two kinds of actuator\nLEG is the leg from Lab 2, with 3 blanks: {act} the actuator type, {gains} its attributes, {ts} the timestep · make_leg fills them in with str.format and builds the model\n\nmotor: ctrl = torque → the PD lives in Python (Lab 2)\nposition: ctrl = the target angle → MuJoCo works out kp × (ctrl − angle) − kv × speed itself\n\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"{ts}\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;{act} name=\"hip\" joint=\"hip\" {gains}/&gt;\n    &lt;{act} name=\"knee\" joint=\"knee\" {gains}/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\n\ndef make_leg(act, gains=\"\", ts=0.001):\n    model = mujoco.MjModel.from_xml_string(LEG.format(act=act, gains=gains, ts=ts))\n    return model, mujoco.MjData(model)\nCROUCH = np.radians([-30, 60])\n\ndef simulate(model, data, pd=None, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    times, angles = [], []\n    while data.time &lt; 1.0 + seconds:\n        target = CROUCH if data.time &gt;= 1.0 else np.zeros(2)\n        # ✏️ TODO 1 (▶ video 1:31): position actuator: put the target angle into ctrl\n        if pd:\n            kp, kd = pd\n            data.ctrl[:] = kp * (target - data.qpos[1:3]) - kd * data.qvel[1:3]\n        else:\n            data.ctrl[:] = ___\n        mujoco.mj_step(model, data)\n        angle = np.degrees(data.qpos[1:3])\n        if np.abs(angle).max() &gt; 180:\n            print(f\"unstable after {data.time:.3f} s\")\n            return None\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(angle)\n    return np.array(times), np.array(angles)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nCROUCH = np.radians([-30, 60])\n\ndef simulate(model, data, pd=None, seconds=3.0):\n    mujoco.mj_resetData(model, data)\n    times, angles = [], []\n    while data.time &lt; 1.0 + seconds:\n        target = CROUCH if data.time &gt;= 1.0 else np.zeros(2)\n        if pd:\n            kp, kd = pd\n            data.ctrl[:] = kp * (target - data.qpos[1:3]) - kd * data.qvel[1:3]\n        else:\n            data.ctrl[:] = target\n        mujoco.mj_step(model, data)\n        angle = np.degrees(data.qpos[1:3])\n        if np.abs(angle).max() &gt; 180:\n            print(f\"unstable after {data.time:.3f} s\")\n            return None\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(angle)\n    return np.array(times), np.array(angles)\n\n\n\ndef report(name, t, q):\n    far = np.abs(q - q[-1]).max(axis=1) &gt; 1\n    settle = t[np.where(far)[0][-1] + 1] if far.any() else 0\n    print(f\"{name}: hip past −30° by {max(0, -30 - q[:, 0].min()):.1f}°, ends {q[-1, 0]:.2f}° | \"\n          f\"knee past 60° by {max(0, q[:, 1].max() - 60):.1f}°, ends {q[-1, 1]:.2f}° | settles in {settle:.2f} s\")\nmodel, data = make_leg(\"motor\")\nt1, q1 = simulate(model, data, pd=(60, 2))\nreport(\"our PD, kp 60 kd 2   \", t1, q1)\n\nmodel, data = make_leg(\"position\", 'kp=\"60\" kv=\"2\"')\nt2, q2 = simulate(model, data)\nreport(\"&lt;position kp=60 kv=2&gt;\", t2, q2)\nprint(f\"biggest difference: {np.abs(q1 - q2).max():.3f}°\")\nour PD, kp 60 kd 2   : hip past −30° by 1.0°, ends -30.07° | knee past 60° by 1.2°, ends 61.18° | settles in 0.17 s\n&lt;position kp=60 kv=2&gt;: hip past −30° by 1.0°, ends -30.07° | knee past 60° by 1.2°, ends 61.18° | settles in 0.17 s\nbiggest difference: 0.000°",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck's servo</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#part-2-kv-versus-the-joints-damping",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#part-2-kv-versus-the-joints-damping",
+    "title": "Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck’s servo",
+    "section": "Part 2: kv versus the joint’s damping",
+    "text": "Part 2: kv versus the joint’s damping\nThe position actuator’s kv looks at the speed once per step, like our kd, so it can blow up the same way\nA joint’s damping is also a force against speed, like D · but the Euler integrator (MuJoCo’s default) handles joint damping implicitly: it uses the speed at the end of the step, not the start, so the brake can never be so strong that the speed flips direction\nmodel.dof_damping = each DOF’s damping, changeable from Python (slot 0 is the rail)\nmodel, data = make_leg(\"position\", 'kp=\"60\" kv=\"6\"')\nsimulate(model, data)\nmodel, data = make_leg(\"position\", 'kp=\"60\" kv=\"2\"', ts=0.005)\nsimulate(model, data)\nunstable after 0.222 s\nunstable after 0.940 s\n# ✏️ TODO 2 (▶ video 3:35): set the hip and knee damping (slots 1 and 2) to 6.5\nmodel, data = make_leg(\"position\", 'kp=\"60\"', ts=0.005)\nmodel.dof_damping[1:3] = ___\nt3, q3 = simulate(model, data)\nreport(\"kv 0, joint damping 6.5, timestep 0.005\", t3, q3)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmodel, data = make_leg(\"position\", 'kp=\"60\"', ts=0.005)\nmodel.dof_damping[1:3] = 6.5\nt3, q3 = simulate(model, data)\nreport(\"kv 0, joint damping 6.5, timestep 0.005\", t3, q3)\n\n\n\nkv 0, joint damping 6.5, timestep 0.005: hip past −30° by 0.8°, ends -30.05° | knee past 60° by 1.2°, ends 61.19° | settles in 0.48 s",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck's servo</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#part-3-microducks-servo",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#part-3-microducks-servo",
+    "title": "Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck’s servo",
+    "section": "Part 3: Microduck’s servo",
+    "text": "Part 3: Microduck’s servo\nReal values from microduck_rl @ bae39f5 (class chosen_actuator, used by every Microduck joint):\n&lt;position kp=\"0.55\" kv=\"0\" forcerange=\"-0.96 0.96\"&gt; + &lt;joint damping=\"0.053\" frictionloss=\"0.0048\" armature=\"0.0018\"&gt; · timestep 0.005\nThe arm: 100 g, 9.66 cm from the axis (like the XL330 test bench in the same repo) · step from 0° to 30° · compare with damping 0 (no D at all)\nSERVO = \"\"\"\n&lt;mujoco model=\"xl330 arm\"&gt;\n  &lt;option timestep=\"0.005\"/&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;default&gt;\n    &lt;joint damping=\"{damping}\" frictionloss=\"0.0048\" armature=\"0.0018\"/&gt;\n    &lt;position kp=\"0.55\" kv=\"0\" forcerange=\"-0.96 0.96\" ctrlrange=\"-10 10\"/&gt;\n  &lt;/default&gt;\n  &lt;worldbody&gt;\n    &lt;geom type=\"box\" pos=\"0 0 0.3\" size=\"0.017 0.0115 0.0205\" rgba=\"0.15 0.15 0.15 1\"/&gt;\n    &lt;body name=\"arm\" pos=\"0 0 0.3\"&gt;\n      &lt;joint name=\"servo\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n      &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.0966\" size=\"0.004\" mass=\"0\" rgba=\"0.8 0.8 0.8 1\"/&gt;\n      &lt;geom type=\"cylinder\" pos=\"0 0 -0.0966\" size=\"0.015 0.01\" euler=\"90 0 0\" mass=\"0.1\" rgba=\"1 0.5 0 1\"/&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;&lt;position name=\"servo\" joint=\"servo\"/&gt;&lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\ndef servo_step(damping, seconds=2.0):\n    model = mujoco.MjModel.from_xml_string(SERVO.format(damping=damping))\n    data = mujoco.MjData(model)\n    times, angles, torques = [], [], []\n    while data.time &lt; 1.0 + seconds:\n        data.ctrl[0] = np.radians(30) if data.time &gt;= 1.0 else 0.0\n        mujoco.mj_step(model, data)\n        if data.time &gt; 1.0:\n            times.append(data.time - 1.0)\n            angles.append(np.degrees(data.qpos[0]))\n            torques.append(data.actuator_force[0])\n    return model, data, np.array(times), np.array(angles), np.array(torques)\nsteps = {}\nfor damping in [0.053, 0.0]:\n    model, data, t, q, u = servo_step(damping)\n    steps[f\"damping {damping}\"] = (t, q)\n    far = np.abs(q - q[-1]) &gt; 1\n    settle = f\"{t[np.where(far)[0][-1] + 1]:.2f} s\" if far[-50:].sum() == 0 else \"not yet\"\n    print(f\"damping {damping}: peak {q.max():.1f}°, ends {q[-1]:.1f}° | settles {settle} | \"\n          f\"biggest torque {np.abs(u).max():.3f} N·m\")\ndamping 0.053: peak 27.4°, ends 25.9° | settles 0.35 s | biggest torque 0.288 N·m\ndamping 0.0: peak 50.8°, ends 15.8° | settles not yet | biggest torque 0.288 N·m\nfor name, (t, q) in steps.items():\n    plt.plot(t, q, label=name)\nplt.axhline(30, ls=\"--\", c=\"gray\")\nplt.xlabel(\"time after the step (s)\"); plt.ylabel(\"servo angle (°)\")\nplt.title(\"Microduck servo values: kp 0.55, kv 0\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\nmodel, data, t, q, u = servo_step(0.053)\nrenderer = mujoco.Renderer(model, height=300, width=300)\ncam = mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.26]\ncam.distance, cam.azimuth, cam.elevation = 0.35, 90, -5\nrenderer.update_scene(data, camera=cam)\nImage.fromarray(renderer.render())\n[11]:",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck's servo</span>"
+    ]
+  },
+  {
+    "objectID": "ep05-pd-control/ep05-lab4-mujoco-position.html#summary-assignment",
+    "href": "ep05-pd-control/ep05-lab4-mujoco-position.html#summary-assignment",
+    "title": "Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck’s servo",
+    "section": "Summary + assignment",
+    "text": "Summary + assignment\n\n&lt;position kp=\"60\" kv=\"2\"&gt; = our own PD: 0.000° apart · ctrl is the target angle\nkv reads the speed once per step → it can blow up like kd (0.222 s, 0.94 s) · joint damping is handled implicitly → kv 0 + damping 6.5 at timestep 0.005 still settles (0.48 s)\nMicroduck: kp 0.55, kv 0, damping 0.053 as its D, a torque limit of ±0.96 N·m · a 100 g arm: settles at 25.9° in 0.35 s (~4° under the target) · no damping: shoots to 50.8° and keeps swinging\n\nAssignment: change kp in SERVO to other values (for example 0.35, which the repo also tried) and see how the final angle and settling time change\nNext: the EP05 recap",
+    "crumbs": [
+      "Season 1 · The Body (EP01–EP05)",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck's servo</span>"
     ]
   }
 ]
