@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP05 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP06 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP เร็วๆ นี้ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning เร็วๆ นี้ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -2048,6 +2048,556 @@
     "crumbs": [
       "Season 1 · ร่างกาย (EP01–EP05)",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — ให้ MuJoCo ทำ PD: position actuator และ servo ของ Microduck</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html",
+    "href": "ep06-rl-mdp/index.html",
+    "title": "EP06 RL และ MDP",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#จดประสงคการเรยนร",
+    "href": "ep06-rl-mdp/index.html#จดประสงคการเรยนร",
+    "title": "EP06 RL และ MDP",
+    "section": "",
+    "text": "อธิบายว่า reinforcement learning ต่างจาก supervised learning อย่างไร\nอธิบาย agent, environment, state, action, reward และ policy พร้อมยกตัวอย่างจาก cart-pole\nคำนวณ return ของ episode ทั้งแบบไม่มีและมี discount\nอธิบายว่าทำไม reward ต้องบอกว่าต้องการอะไร ไม่ใช่บอกวิธี และ reward hacking คืออะไร\nอธิบาย exploration กับ exploitation\nบอกว่า observation และ action ของ Microduck คืออะไร และใครพามุมเป้าหมายไปถึง\nใช้ reset และ step ของ Gymnasium รัน episode และเขียน policy ด้วยมือ\nเปลี่ยน reward ด้วย Wrapper และเขียน environment ของ Gymnasium เอง สำหรับงาน “ให้ขายืนตรง”",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#ใครเปนคนเลอกมมเปาหมาย",
+    "href": "ep06-rl-mdp/index.html#ใครเปนคนเลอกมมเปาหมาย",
+    "title": "EP06 RL และ MDP",
+    "section": "ใครเป็นคนเลือกมุมเป้าหมาย",
+    "text": "ใครเป็นคนเลือกมุมเป้าหมาย\nEP05 จบด้วยคำถามค้าง PD พาข้อต่อไปถึงมุมที่สั่งได้ แต่ใครเป็นคนเลือกมุมที่จะสั่ง Microduck มีข้อต่อ 14 ตัว แต่ละตัวต้องได้มุมเป้าหมายใหม่ 50 ครั้งต่อวินาที รวม 700 ตัวเลขทุกวินาที การเขียนกฎเลือกตัวเลขพวกนี้เองทั้งหมดคงไม่ไหว Season 2 จึงเปลี่ยนคำถาม จาก “ควรสั่งอะไร” เป็น “ควรให้รางวัลอะไร” แล้วปล่อยให้หุ่นเรียนรู้เอง วิธีนี้คือ reinforcement learning (RL)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#เรยนจากการลองผดลองถก",
+    "href": "ep06-rl-mdp/index.html#เรยนจากการลองผดลองถก",
+    "title": "EP06 RL และ MDP",
+    "section": "เรียนจากการลองผิดลองถูก",
+    "text": "เรียนจากการลองผิดลองถูก\nลูกกวางแรกเกิดล้มลุกคลุกคลานไม่กี่นาทีก็ยืนได้ อีกครึ่งชั่วโมงก็วิ่งได้ ไม่มีใครสอนว่าขาแต่ละข้างต้องงอกี่องศา เราเองตอนหัดขี่จักรยานก็ไม่มีใครบอกได้ว่ากล้ามเนื้อแต่ละมัดต้องออกแรงเท่าไร เราลอง ล้ม แล้วลองใหม่ จนร่างกายจำได้เอง\nRL คือการเรียนว่าในสถานการณ์ไหนควรทำอะไร เพื่อให้ได้ reward ที่เป็นตัวเลขมากที่สุด โดยไม่มีใครบอกคำตอบที่ถูก (Sutton และ Barto 2018) มีลักษณะเด่นสองข้อ คือ การลองผิดลองถูก และ รางวัลที่มาช้า (delayed reward): เอียงตัวผิดบนจักรยานนิดเดียว ยังไม่ล้มทันที แต่ล้มในอีกวินาทีถัดมา",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#rl-ตางจาก-supervised-learning-ตรงไหน",
+    "href": "ep06-rl-mdp/index.html#rl-ตางจาก-supervised-learning-ตรงไหน",
+    "title": "EP06 RL และ MDP",
+    "section": "RL ต่างจาก supervised learning ตรงไหน",
+    "text": "RL ต่างจาก supervised learning ตรงไหน\nsupervised learning เรียนจากตัวอย่างที่มีคำตอบติดมา เช่นภาพที่ติดป้าย “แมว” หรือ “สุนัข” ส่วน unsupervised learning หาโครงสร้างในข้อมูลที่ไม่มีป้ายเลย ถ้าจะสอน Microduck เดินแบบ supervised เราต้องมีตารางมุมที่ถูกต้องของข้อต่อทั้ง 14 ตัว ในทุกจังหวะของการเดิน ทุกแบบของพื้น ทุกครั้งที่โดนผลัก ไม่มีใครมีตารางแบบนั้น\nRL เป็นแบบที่สาม: ไม่มีป้ายคำตอบ มีแค่ตัวเลขรางวัลที่บอกว่าผลดีหรือไม่ดี และการกระทำตอนนี้ยังเปลี่ยนสถานการณ์ที่จะเจอต่อไปด้วย",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#วงจรของ-agent-กบ-environment",
+    "href": "ep06-rl-mdp/index.html#วงจรของ-agent-กบ-environment",
+    "title": "EP06 RL และ MDP",
+    "section": "วงจรของ agent กับ environment",
+    "text": "วงจรของ agent กับ environment\n\n\n\n\n\n\nflowchart TB\n  A[\"agent&lt;br/&gt;(policy)\"] --&gt; X[\"action\"]\n  X --&gt; E[\"environment\"]\n  E --&gt; S[\"new state + reward\"]\n  S --&gt; A\n\n\n วงจรของ RL: ทุก time step agent ส่ง action แล้ว environment ตอบกลับด้วย state ใหม่และ reward \n\n\n\nฝั่งหนึ่งคือ agent ผู้เรียนรู้และตัดสินใจ อีกฝั่งคือ environment ทุกอย่างที่ตอบสนองการกระทำของ agent ทุก time step agent เลือก action ส่งไป environment ตอบกลับด้วย state ใหม่และ reward แล้ววนต่อ เหมือนเล่นเกม: จอคือ state ปุ่มคือ action คะแนนคือ reward\nเส้นแบ่ง agent กับ environment ไม่ใช่ผิวของหุ่น มอเตอร์ กลไก และ sensor นับเป็น environment เพราะ agent เปลี่ยนมันตามใจไม่ได้ สำหรับ Microduck agent คือ policy ที่ตัดสินใจทุก 0.02 วินาที ส่วน servo ที่มี PD จาก EP05 อยู่ข้างใน ขา ลำตัว และพื้น อยู่ฝั่ง environment ทั้งหมด",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#mdp-state-action-reward-และ-policy",
+    "href": "ep06-rl-mdp/index.html#mdp-state-action-reward-และ-policy",
+    "title": "EP06 RL และ MDP",
+    "section": "MDP: state, action, reward และ policy",
+    "text": "MDP: state, action, reward และ policy\nเมื่อเขียนงานให้อยู่ในรูปที่ RL เรียนได้ เราเรียกว่า MDP (Markov decision process) ใช้ตัวอย่าง cart-pole จากตำรา: รถเข็นที่มีไม้ตั้งอยู่ ต้องเลื่อนรถซ้ายขวาไม่ให้ไม้ล้ม\n\n\n\nตารางที่ 21.1: ส่วนประกอบของ MDP\n\n\n\n\n\n\n\n\n\n\nส่วนของ MDP\nคืออะไร\nใน cart-pole\n\n\n\n\nstate\nสิ่งที่ agent รู้เกี่ยวกับสถานการณ์ตอนนี้\n4 ตัวเลข: ตำแหน่งรถ ความเร็วรถ มุมไม้ ความเร็วที่ไม้หมุน\n\n\naction\nทางเลือกที่ทำได้\nดันซ้าย หรือดันขวา\n\n\nreward\nตัวเลขหนึ่งตัวต่อ step บอกว่าดีแค่ไหน\n+1 ทุก step ที่ไม้ยังไม่ล้ม\n\n\npolicy\nกฎของ agent จาก state ไปเป็น action\n“ไม้เอียงขวา → ดันขวา”\n\n\n\n\n\n\nคำว่า Markov หมายความว่า state ตอนนี้มีข้อมูลพอให้ตัดสินใจได้ ไม่ต้องย้อนดูอดีต เหมือนกระดานหมากรุกที่ตำแหน่งหมากตอนนี้บอกทุกอย่าง ถ้ามีแค่มุมของไม้แต่ไม่รู้ว่ามันกำลังหมุนไปทางไหน การตัดสินใจก็พลาดได้ state ของ cart-pole จึงต้องมีความเร็วด้วย",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#return-episode-และ-discount",
+    "href": "ep06-rl-mdp/index.html#return-episode-และ-discount",
+    "title": "EP06 RL และ MDP",
+    "section": "Return, episode และ discount",
+    "text": "Return, episode และ discount\nagent ไม่ได้อยากได้ reward ก้อนเดียวตอนนี้ แต่อยากได้ผลรวมของ reward ทั้งหมดที่ตามมา เรียกว่า return งานหลายงานแบ่งเป็นรอบ เช่นไม้ตั้งตรงจนล้มแล้วเริ่มใหม่ หนึ่งรอบคือ episode และจุดที่จบคือ terminal state ถ้าได้ +1 ทุก step return ของ cart-pole ก็คือจำนวน step ก่อนไม้ล้ม\nบางครั้งเราอยากให้ reward ที่ใกล้มีค่ามากกว่าที่ไกล เหมือนเงินร้อยบาทวันนี้กับร้อยบาทปีหน้า discount \\(\\gamma\\) (ระหว่าง 0 ถึง 1) คูณ reward ที่ห่างออกไปทีละ step:\n\\[\nG = R_1 + \\gamma R_2 + \\gamma^2 R_3 + \\dots\n\\]\nreward 1, 1, 1 กับ \\(\\gamma = 0.9\\) ได้ \\(1 + 0.9 + 0.81 = 2.71\\) ไม่ใช่ 3 ถ้า \\(\\gamma = 0\\) agent สนใจแค่ reward ถัดไป ถ้า \\(\\gamma\\) เข้าใกล้ 1 agent มองการณ์ไกล",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#reward-บอกวาตองการอะไร-ไมใชบอกวธ",
+    "href": "ep06-rl-mdp/index.html#reward-บอกวาตองการอะไร-ไมใชบอกวธ",
+    "title": "EP06 RL และ MDP",
+    "section": "Reward บอกว่าต้องการอะไร ไม่ใช่บอกวิธี",
+    "text": "Reward บอกว่าต้องการอะไร ไม่ใช่บอกวิธี\nถ้า policy คือสิ่งที่หุ่นเรียนเอง งานของเราคือ ออกแบบ reward ตำรายกตัวอย่าง: อยากให้หุ่นเดิน ให้ reward ตามระยะที่เดินไปข้างหน้า อยากให้ออกจากเขาวงกตเร็วๆ ให้ −1 ทุก step จนกว่าจะออก เล่นหมากรุก ให้ +1 เมื่อชนะ −1 เมื่อแพ้ reward ต้องบอกว่า ต้องการอะไร ไม่ใช่ ทำอย่างไร ถ้าให้ reward ทุกครั้งที่กินหมาก agent อาจกินหมากไปเรื่อยๆ แล้วแพ้เกม\nเหมือนครูที่ให้คะแนนรายงานตามจำนวนหน้า นักเรียนก็เขียนยาวขึ้นแต่ไม่ได้ดีขึ้น เราได้สิ่งที่ให้รางวัล ไม่ใช่สิ่งที่ตั้งใจ เรียกว่า reward hacking ทีมที่ train Microduck ก็เตือนไว้ใน repo ว่า RL ทำตามตัวอักษรของ reward ช่องโหว่ไหนที่ไม่ได้ระบุ หุ่นจะหาเจอ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#exploration-กบ-exploitation",
+    "href": "ep06-rl-mdp/index.html#exploration-กบ-exploitation",
+    "title": "EP06 RL และ MDP",
+    "section": "Exploration กับ exploitation",
+    "text": "Exploration กับ exploitation\nร้านข้าวประจำอร่อยแน่ ให้สักแปดเต็มสิบ แต่ซอยข้างๆ มีร้านใหม่ที่ยังไม่เคยลอง กินร้านประจำทุกวันคือ exploitation ใช้สิ่งที่รู้แล้วว่าดี ลองร้านใหม่คือ exploration ลองสิ่งที่ยังไม่แน่ใจเพื่อรู้มากขึ้น ทำอย่างใดอย่างหนึ่งอย่างเดียวล้มเหลวทั้งคู่ ถ้า Microduck เจอท่าเดินลากเท้าที่ไม่ล้มแล้วไม่ลองยกเท้าแบบใหม่เลย ก็จะไม่มีวันพบท่าที่ดีกว่า EP07 จะมีวิธีง่ายๆ ที่ชั่งสองอย่างนี้",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#observation-และ-action-ของ-microduck",
+    "href": "ep06-rl-mdp/index.html#observation-และ-action-ของ-microduck",
+    "title": "EP06 RL และ MDP",
+    "section": "Observation และ action ของ Microduck",
+    "text": "Observation และ action ของ Microduck\nMDP จริงของ Microduck จาก code ที่ทีมใช้ train (microduck_rl @ bae39f5):\n\n\n\nตารางที่ 21.2: observation และ action ของ Microduck ทุก 0.02 วินาที\n\n\n\n\n\n\n\n\n\n\nฝั่ง\nตัวเลข\nมีอะไรบ้าง\n\n\n\n\nobservation\n61\ngyro (ลำตัวหมุน) 3 · ทิศแรงโน้มถ่วงเมื่อมองจากลำตัว 3 · มุมข้อต่อเทียบท่ายืน 14 · ความเร็วข้อต่อ 14 · action ครั้งก่อน 14 · คำสั่งจากผู้ใช้ (ความเร็วเดิน หัว ลำตัว) 13\n\n\naction\n14\nข้อต่อแต่ละตัวควรห่างจากท่ายืนเท่าไร → บวกท่ายืนได้มุมเป้าหมาย → PD ใน servo พาไปถึง\n\n\n\n\n\n\nชุดนี้เรียกว่า observation ไม่ใช่ state เพราะเป็นสิ่งที่หุ่นวัดได้จริง ไม่ใช่ทุกอย่างในโลก เช่นความเร็วที่ลำตัวเคลื่อนไปข้างหน้า หุ่นจริงวัดตรงๆ ไม่ได้ จึงไม่อยู่ในชุดนี้ ส่วน reward ของงานเดินมีถึง 14 เทอม (เดินตามความเร็วที่สั่ง ลำตัวตั้งตรง เท้าไม่ลื่น ไม่ชนตัวเอง …) ซึ่งจะกลับมาดูใน EP11",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#สงท-lab-แสดงใหเหน",
+    "href": "ep06-rl-mdp/index.html#สงท-lab-แสดงใหเหน",
+    "title": "EP06 RL และ MDP",
+    "section": "สิ่งที่ lab แสดงให้เห็น",
+    "text": "สิ่งที่ lab แสดงให้เห็น\n\nLab 1 — Gymnasium: reset และ step: observation ของ CartPole-v1 เป็น Box 4 ตัวเลข action เป็น Discrete(2) action แบบสุ่มตั้งไม้ได้แค่ 18 step ไม้ล้มไปที่ −13.2° เกินขีด 12° terminated จึงเป็นจริง reward 1, 1, 1 กับ γ 0.9 ได้ 2.71 ตรงกับที่คำนวณมือ episode 18 step ได้ return 18 (γ 0.99: 16.55, γ 0.9: 8.5) และ 20 episode เฉลี่ย 22.15 (ต่ำสุด 11 สูงสุด 39) จากเต็ม 500\n\n\nLab 2 — เขียน policy ด้วยมือ: ดันขวาตลอดได้ 9.30 แย่กว่าสุ่ม ดันไปทางที่ไม้เอียงได้ 40.90 แต่ไม่มี episode ไหนเกิน 52 เพราะผลักเลยทุกครั้ง เหมือน P ที่ไม่มี D เพิ่มความเร็วที่ไม้หมุนเข้าไปครึ่งหนึ่ง (angle + 0.5 × spin &gt; 0) ได้ 500 ทุก seed เป็น 22.6 เท่าของการสุ่ม แต่รถไหลไปถึง −2.06 ห่างขอบราง 2.4 แค่ 0.34 เพราะ policy ไม่เคยดูตำแหน่งรถ\n\n\nLab 3 — เปลี่ยน reward แล้วดูว่าอะไรนับว่าดี: เพิ่ม policy centered ที่ดูตำแหน่งและความเร็วของรถด้วย แล้วเปลี่ยน reward ด้วย Wrapper สี่แบบ +1 ต่อ step: เสมอกันที่ 500 ให้คะแนนตามระยะที่รถอยู่ใกล้กลาง: centered ชนะ 497.75 รถห่างกลางไม่เกิน 0.54 หักคะแนนตามมุมเอียง: ดันขวาตลอดชนะที่ −48.45 เพราะล้มเร็ว เลยโดนหักน้อยที่สุด นี่คือ reward hacking แก้ด้วยการหัก 100 ตอนล้ม policy ที่ตั้งไม้ได้ (lean + spin) ก็กลับมาชนะที่ −103.80 ปิดด้วยการออกแบบ MDP ของงาน “ให้ขายืนตรง”\n\n\nLab 4 — environment ของ Gymnasium ของเราเอง: เขียนขาสองข้อต่อจาก EP05 เป็น class StandLeg(gym.Env): observation 6 ตัวเลข action 2 ตัวเลขจาก −1 ถึง 1 reward ตามความใกล้ของสะโพกกับความสูงยืน 0.43 หักเล็กน้อยเมื่อสั่งกระตุก และ −100 ตอนล้ม ผ่าน check_env แล้วลอง policy ด้วยมือ: ย่อลึกล้มทั้ง 20 ครั้ง (−101.76) สุ่ม 41.71 อยู่ท่าย่อ 86.87 ยืดทันที 192.21 แต่ดีดขึ้นไปถึง 0.496 ค่อยๆ ยืดใน 10 step ดีที่สุด 195.31 หยุดที่ 0.429 ไม่ดีดเลย",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#lab",
+    "href": "ep06-rl-mdp/index.html#lab",
+    "title": "EP06 RL และ MDP",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 21.3: notebook ของ EP06 (ทุก lab มีส่วนเตรียมตัวของตัวเองและ pin Gymnasium 1.4.0)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — Gymnasium: reset และ step\nเฉลย + output\nColab\nColab\n\n\nLab 2 — เขียน policy ด้วยมือ\nเฉลย + output\nColab\nColab\n\n\nLab 3 — เปลี่ยน reward แล้วดูว่าอะไรนับว่าดี\nเฉลย + output\nColab\nColab\n\n\nLab 4 — environment ของ Gymnasium ของเราเอง\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nผลลัพธ์ข้างบนทั้งหมดมาจากการรันจริง observation และ action ของ Microduck มาจาก microduck_rl ของ Pollen Robotics ที่ commit bae39f5 (Apache-2.0)\nCheckpoint ของ Class 6: RL ต่างจาก supervised learning ตรงไหน (ทฤษฎี); return ของ reward 1, 1, 1 เมื่อ discount 0.9 คือเท่าไร (ทฤษฎี · Lab 1); action ของ Microduck คืออะไร และใครพาไปถึง (ทฤษฎี); และทำไมดันขวาตลอดจึงชนะเมื่อหักคะแนนตามมุมเอียง เราแก้อย่างไร (Lab 3)\nการบ้าน: ออกแบบ MDP ของงาน “ให้หุ่นยืนตรง” (state, action, reward, เงื่อนไขจบ episode) พร้อมอธิบายเหตุผลของ reward แต่ละเทอม และบอกช่องโหว่ที่หุ่นอาจใช้โกง reward ของเราได้",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#คำถามทบทวน",
+    "href": "ep06-rl-mdp/index.html#คำถามทบทวน",
+    "title": "EP06 RL และ MDP",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nทำไมการสอน Microduck เดินแบบ supervised learning จึงทำไม่ได้จริง\nทำไม servo และ PD ของ Microduck จึงอยู่ฝั่ง environment ไม่ใช่ agent\nเขียน state, action, reward และ policy ของ cart-pole\nทำไม state ของ cart-pole ต้องมีความเร็ว ไม่ใช่แค่มุมของไม้\nคำนวณ return ของ reward 1, 1, 1 เมื่อ discount 0.9 และเมื่อ discount 0\nยกตัวอย่าง reward hacking หนึ่งตัวอย่าง ทั้งจากชีวิตประจำวันและจาก Lab 3\nexploration กับ exploitation ต่างกันอย่างไร ทำอย่างเดียวเสียอย่างไร\nobservation ของ Microduck ต่างจาก state เต็มของโลกตรงไหน\nใน Lab 4 ทำไม reward จึงให้คะแนนตามระยะห่างจากความสูงยืน ไม่ใช่ตามความสูงอย่างเดียว",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#อานเพม",
+    "href": "ep06-rl-mdp/index.html#อานเพม",
+    "title": "EP06 RL และ MDP",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nReinforcement Learning: An Introduction บทที่ 1 (§1.1–1.3) และบทที่ 3 (§3.1–3.4) เปิดให้อ่านฟรี (Sutton และ Barto 2018)\nGymnasium: Basic usage, CartPole-v1, Wrappers, Create a custom environment\nHugging Face Deep RL Course: Unit 1\nMicroduck: microduck_rl ของ Pollen Robotics",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#อางอง",
+    "href": "ep06-rl-mdp/index.html#อางอง",
+    "title": "EP06 RL และ MDP",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nSutton, Richard S., และ Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd พิมพ์ครั้งที่. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL และ MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html",
+    "title": "Lab 1 — Gymnasium: reset และ step",
+    "section": "",
+    "text": "เตรียมตัว\nEP06 · RL และ MDP · คลิปก่อนหน้า: ทฤษฎี EP06\nรถเข็นตั้งไม้ (CartPole) ใน Gymnasium: environment ที่เขียนเป็น MDP ไว้แล้ว · เราจะคุยกับมันด้วยสองคำสั่ง reset กับ step\nเล่นหนึ่ง episode ด้วย action แบบสุ่ม แล้วคำนวณ return ทั้งแบบธรรมดาและแบบมี discount ด้วยตัวเอง Checkpoint: รัน environment หนึ่ง episode ด้วย random action",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset และ step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#เตรยมตว",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#เตรยมตว",
+    "title": "Lab 1 — Gymnasium: reset และ step",
+    "section": "",
+    "text": "ทุกอย่างรันบน Google Colab ได้ (หรือ Python 3.10+ บนเครื่องเรา) · ไม่ต้องใช้ GPU\nติดตั้ง Gymnasium 1.4.0 พร้อมชุด classic-control (มี CartPole และ pygame-ce 2.5.8 ไว้วาดภาพ) · ตรึงเวอร์ชันไว้ทั้ง EP ตัวเลขจะได้ตรงกับวิดีโอ · NumPy, matplotlib และ Pillow มีใน Colab อยู่แล้ว\nGymnasium คือ library มาตรฐานของ RL: ทุก environment ใช้คำสั่งชุดเดียวกัน ตั้งแต่ CartPole จนถึงหุ่นใน MuJoCo · EP07–EP09 ใช้ต่อ\nLab 2–4 ของ EP นี้ใช้ชุดเดียวกัน · Lab 4 ใช้ MuJoCo 3.17.0 (ตัวเดียวกับ EP03–EP05) เพิ่ม\naction แบบสุ่มเปลี่ยนทุกครั้งที่รัน · เราจึงกำหนด seed ให้ทั้ง environment และตัวสุ่ม action: รันกี่ครั้งก็ได้ตัวเลขเดิม\n\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(gym.__version__)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset และ step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-1-สราง-environment",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-1-สราง-environment",
+    "title": "Lab 1 — Gymnasium: reset และ step",
+    "section": "ส่วนที่ 1: สร้าง environment",
+    "text": "ส่วนที่ 1: สร้าง environment\ngym.make(\"CartPole-v1\") สร้างรถเข็นตั้งไม้ · render_mode=\"rgb_array\" ให้มันวาดภาพออกมาเป็น array ของ pixel (Colab ไม่มีหน้าจอ)\nสองอย่างที่ต้องรู้ก่อนเล่น: observation space (state หน้าตาแบบไหน) และ action space (ทำอะไรได้บ้าง)\nenv = gym.make(\"CartPole-v1\", render_mode=\"rgb_array\")\n\nprint(env.observation_space)\nprint(env.action_space)\nBox([-4.8               -inf -0.41887903        -inf], [4.8               inf 0.41887903        inf], (4,), float32)\nDiscrete(2)\n# ✏️ TODO 1 (▶ วิดีโอ 2:38): เริ่ม episode ใหม่ด้วย seed 0 แล้วรับ observation แรกกับ info\nobs, info = ___\nenv.action_space.seed(0)\n\nNAMES = [\"cart position\", \"cart speed\", \"pole angle\", \"pole spin\"]\nfor name, value in zip(NAMES, obs):\n    print(f\"{name:&gt;13}: {value: .4f}\")\nprint(\"pole angle in degrees:\", round(float(np.degrees(obs[2])), 1))\n\nImage.fromarray(env.render())\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nobs, info = env.reset(seed=0)\nenv.action_space.seed(0)\n\nNAMES = [\"cart position\", \"cart speed\", \"pole angle\", \"pole spin\"]\nfor name, value in zip(NAMES, obs):\n    print(f\"{name:&gt;13}: {value: .4f}\")\nprint(\"pole angle in degrees:\", round(float(np.degrees(obs[2])), 1))\n\nImage.fromarray(env.render())\n\n\n\ncart position:  0.0137\n   cart speed: -0.0230\n   pole angle: -0.0459\n    pole spin: -0.0483\npole angle in degrees: -2.6\n\n[3]:",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset และ step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-2-หนง-step",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-2-หนง-step",
+    "title": "Lab 1 — Gymnasium: reset และ step",
+    "section": "ส่วนที่ 2: หนึ่ง step",
+    "text": "ส่วนที่ 2: หนึ่ง step\nenv.step(action) คือหนึ่งรอบของวงจร agent–environment · มันคืน 5 อย่าง:\n\n\n\n\n\n\n\nชื่อ\nคืออะไร\n\n\n\n\nobs\nstate ใหม่ (ตัวเลข 4 ตัว)\n\n\nreward\nรางวัลของ step นี้ (CartPole: +1 ทุก step)\n\n\nterminated\nจบเพราะ MDP จบเอง: ไม้เอียงเกิน 12° หรือรถออกนอกราง ±2.4\n\n\ntruncated\nจบเพราะ หมดเวลา: ครบ 500 step\n\n\ninfo\nข้อมูลเสริม\n\n\n\n# ✏️ TODO 2 (▶ วิดีโอ 3:56): ส่ง action 1 (ผลักไปขวา) แล้วรับของ 5 อย่างที่ step คืนมา\nobs, reward, terminated, truncated, info = ___\n\nprint(\"obs:\", np.round(obs, 4))\nprint(\"reward:\", reward, \"| terminated:\", terminated, \"| truncated:\", truncated)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nobs, reward, terminated, truncated, info = env.step(1)\n\nprint(\"obs:\", np.round(obs, 4))\nprint(\"reward:\", reward, \"| terminated:\", terminated, \"| truncated:\", truncated)\n\n\n\nobs: [ 0.0132  0.1727 -0.0469 -0.3552]\nreward: 1.0 | terminated: False | truncated: False",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset และ step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-3-หนง-episode-ดวย-action-แบบสม",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-3-หนง-episode-ดวย-action-แบบสม",
+    "title": "Lab 1 — Gymnasium: reset และ step",
+    "section": "ส่วนที่ 3: หนึ่ง episode ด้วย action แบบสุ่ม",
+    "text": "ส่วนที่ 3: หนึ่ง episode ด้วย action แบบสุ่ม\npolicy แบบที่ง่ายที่สุด: ไม่ดู state เลย สุ่ม action ทุก step ด้วย env.action_space.sample()\nวน step ไปจนกว่า terminated หรือ truncated · เก็บ reward, มุมของไม้ และภาพของทุก step\nobs, info = env.reset(seed=0)\nenv.action_space.seed(0)\nrewards, angles, frames = [], [np.degrees(obs[2])], [env.render()]\ndone = False\n# ✏️ TODO 3 (▶ วิดีโอ 4:51): policy แบบสุ่ม: ให้ action space สุ่ม action มาหนึ่งตัว\nwhile not done:\n    action = ___\n    obs, reward, terminated, truncated, info = env.step(action)\n    rewards.append(reward)\n    angles.append(np.degrees(obs[2]))\n    frames.append(env.render())\n    # ✏️ TODO 4 (▶ วิดีโอ 5:05): episode จบเมื่อ terminated หรือ truncated\n    done = ___\n\nprint(\"steps:\", len(rewards))\nprint(\"terminated:\", terminated, \"| truncated:\", truncated)\nprint(\"last pole angle:\", round(angles[-1], 1), \"degrees\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nobs, info = env.reset(seed=0)\nenv.action_space.seed(0)\nrewards, angles, frames = [], [np.degrees(obs[2])], [env.render()]\ndone = False\nwhile not done:\n    action = env.action_space.sample()\n    obs, reward, terminated, truncated, info = env.step(action)\n    rewards.append(reward)\n    angles.append(np.degrees(obs[2]))\n    frames.append(env.render())\n    done = terminated or truncated\n\nprint(\"steps:\", len(rewards))\nprint(\"terminated:\", terminated, \"| truncated:\", truncated)\nprint(\"last pole angle:\", round(angles[-1], 1), \"degrees\")\n\n\n\nsteps: 18\nterminated: True | truncated: False\nlast pole angle: -13.2 degrees\npicks = [0, 6, 12, len(frames) - 1]\nfig, axes = plt.subplots(1, 4, figsize=(14, 3))\nfor ax, k in zip(axes, picks):\n    ax.imshow(frames[k][160:330, 150:450])\n    ax.set_title(f\"step {k}: {angles[k]:.1f}°\")\n    ax.axis(\"off\")\nplt.show()\n\nplt.figure(figsize=(8, 3))\nplt.plot(angles, marker=\"o\")\nplt.axhline(12, color=\"red\", ls=\"--\"); plt.axhline(-12, color=\"red\", ls=\"--\")\nplt.xlabel(\"step\"); plt.ylabel(\"pole angle (degrees)\")\nplt.title(\"Random policy: pole angle\"); plt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset และ step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-4-return-และ-discount",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-4-return-และ-discount",
+    "title": "Lab 1 — Gymnasium: reset และ step",
+    "section": "ส่วนที่ 4: return และ discount",
+    "text": "ส่วนที่ 4: return และ discount\nreturn = ผลรวม reward ทั้ง episode · discounted return = แต่ละ reward คูณ γ ยกกำลังระยะห่าง: R₁ + γR₂ + γ²R₃ + …\nเช็กกับตัวอย่างในคลิปทฤษฎีก่อน: reward 1, 1, 1 ที่ γ = 0.9 ต้องได้ 2.71\n# ✏️ TODO 5 (▶ วิดีโอ 6:53): บวก reward ตัวที่ k เข้า total โดยคูณ γ ยกกำลัง k ก่อน\ndef discounted_return(rewards, gamma):\n    total = 0.0\n    for k, r in enumerate(rewards):\n        total += ___\n    return total\n\nprint(\"checkpoint [1, 1, 1], gamma 0.9:\", round(discounted_return([1, 1, 1], 0.9), 4))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef discounted_return(rewards, gamma):\n    total = 0.0\n    for k, r in enumerate(rewards):\n        total += gamma ** k * r\n    return total\n\nprint(\"checkpoint [1, 1, 1], gamma 0.9:\", round(discounted_return([1, 1, 1], 0.9), 4))\n\n\n\ncheckpoint [1, 1, 1], gamma 0.9: 2.71\nprint(\"return:\", sum(rewards))\nfor gamma in [0.99, 0.9]:\n    print(f\"discounted return, gamma {gamma}:\", round(discounted_return(rewards, gamma), 2))\nreturn: 18.0\ndiscounted return, gamma 0.99: 16.55\ndiscounted return, gamma 0.9: 8.5",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset และ step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-5-policy-แบบสมเกงแคไหน",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สวนท-5-policy-แบบสมเกงแคไหน",
+    "title": "Lab 1 — Gymnasium: reset และ step",
+    "section": "ส่วนที่ 5: policy แบบสุ่มเก่งแค่ไหน",
+    "text": "ส่วนที่ 5: policy แบบสุ่มเก่งแค่ไหน\nepisode เดียวบอกอะไรไม่ได้มาก: โชคอาจดีหรือร้าย · เราจึงเล่น 20 episode ด้วย seed 0–19 แล้วดูค่าเฉลี่ย ต่ำสุด สูงสุด\nตัวเลขนี้คือ เส้นฐาน ที่ policy ของเราใน Lab 2 ต้องเอาชนะให้ได้\ndef run_random(seed):\n    obs, info = env.reset(seed=seed)\n    env.action_space.seed(seed)\n    total, done = 0.0, False\n    while not done:\n        obs, reward, terminated, truncated, info = env.step(env.action_space.sample())\n        total += reward\n        done = terminated or truncated\n    return total\n\nreturns = [run_random(s) for s in range(20)]\nprint(\"returns:\", returns)\nprint(\"mean:\", np.mean(returns), \"| min:\", min(returns), \"| max:\", max(returns))\nreturns: [18.0, 29.0, 14.0, 15.0, 11.0, 39.0, 30.0, 11.0, 27.0, 16.0, 22.0, 36.0, 31.0, 14.0, 36.0, 18.0, 13.0, 23.0, 18.0, 22.0]\nmean: 22.15 | min: 11.0 | max: 39.0\nenv.close()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset และ step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สรป-ลองเอง",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#สรป-ลองเอง",
+    "title": "Lab 1 — Gymnasium: reset และ step",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\ngym.make สร้าง environment · observation = ตัวเลข 4 ตัว (Box), action = 0 ซ้าย / 1 ขวา (Discrete 2)\nreset(seed=0) เริ่ม episode: ไม้เอียง −2.6° · step(action) คืน obs, reward, terminated, truncated, info\nterminated = ไม้ล้มหรือรถออกนอกราง · truncated = ครบ 500 step · episode จบเมื่ออย่างใดอย่างหนึ่งเป็นจริง\nrandom policy (seed 0): 18 step แล้วไม้ล้มที่ −13.2° · return 18 · discounted: γ 0.99 → 16.55, γ 0.9 → 8.50 · เช็ก [1, 1, 1], γ 0.9 → 2.71 ✓\n20 episode แบบสุ่ม: เฉลี่ย 22.15 (ต่ำสุด 11, สูงสุด 39) · คะแนนเต็ม 500\n\nลองเอง: ใช้ policy ที่ผลักไปขวาตลอด (action = 1) กับ seed 0–19 แล้วเทียบค่าเฉลี่ยกับแบบสุ่ม · ลอง γ = 0 แล้วดูว่า discounted return เหลือเท่าไร เพราะอะไร\nถัดไป: Lab 2 เขียน policy ด้วยมือ ที่ดู state ก่อนตัดสินใจ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset และ step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html",
+    "title": "Lab 2 — เขียน policy ด้วยมือ",
+    "section": "",
+    "text": "เตรียมตัว\nEP06 · RL และ MDP · คลิปก่อนหน้า: Lab 1 Gymnasium reset และ step\npolicy คือกฎจาก state ไป action · ใน Lab 1 policy แบบสุ่มไม่ดู state เลย ได้ return เฉลี่ย 22.15\nLab นี้เราเขียน policy เองสามแบบ ที่ดู state มากขึ้นทีละขั้น แล้ววัดด้วย 20 episode ชุดเดียวกัน Checkpoint: policy ของเราได้ return ดีกว่า random เท่าไร",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — เขียน policy ด้วยมือ</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#เตรยมตว",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#เตรยมตว",
+    "title": "Lab 2 — เขียน policy ด้วยมือ",
+    "section": "",
+    "text": "ชุดเดียวกับ Lab 1: Gymnasium 1.4.0 + classic-control (pygame-ce 2.5.8) บน Colab หรือ Python 3.10+ · ไม่ต้องใช้ GPU · เหตุผลที่เลือกอยู่ใน Lab 1\npolicy ในแล็บนี้ไม่มีการสุ่ม · seed กำหนดแค่จุดเริ่มของแต่ละ episode: รันกี่ครั้งก็ได้ตัวเลขเดิม\n\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\nenv = gym.make(\"CartPole-v1\", render_mode=\"rgb_array\")",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — เขียน policy ด้วยมือ</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-1-เครองวด-policy",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-1-เครองวด-policy",
+    "title": "Lab 2 — เขียน policy ด้วยมือ",
+    "section": "ส่วนที่ 1: เครื่องวัด policy",
+    "text": "ส่วนที่ 1: เครื่องวัด policy\nevaluate(policy) เล่น 20 episode ด้วย seed 0–19 แล้วคืน return ของทุก episode · policy คือฟังก์ชันที่รับ obs แล้วคืน action 0 หรือ 1\nทุก policy เจอจุดเริ่มชุดเดียวกัน การเทียบจึงยุติธรรม\ndef evaluate(policy, seeds=range(20)):\n    returns = []\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        # ✏️ TODO 1 (▶ วิดีโอ 1:21): ให้ policy ดู obs แล้วเลือก action\n        while not done:\n            action = ___\n            obs, reward, terminated, truncated, info = env.step(action)\n            total += reward\n            done = terminated or truncated\n        returns.append(total)\n    return returns\n\ndef report(name, returns):\n    print(f\"{name:&gt;12}: mean {np.mean(returns):6.2f} | min {min(returns):5.0f} | max {max(returns):5.0f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef evaluate(policy, seeds=range(20)):\n    returns = []\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        while not done:\n            action = policy(obs)\n            obs, reward, terminated, truncated, info = env.step(action)\n            total += reward\n            done = terminated or truncated\n        returns.append(total)\n    return returns\n\ndef report(name, returns):\n    print(f\"{name:&gt;12}: mean {np.mean(returns):6.2f} | min {min(returns):5.0f} | max {max(returns):5.0f}\")",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — เขียน policy ด้วยมือ</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-2-policy-แรก-ผลกไปขวาตลอด",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-2-policy-แรก-ผลกไปขวาตลอด",
+    "title": "Lab 2 — เขียน policy ด้วยมือ",
+    "section": "ส่วนที่ 2: policy แรก — ผลักไปขวาตลอด",
+    "text": "ส่วนที่ 2: policy แรก — ผลักไปขวาตลอด\nคำตอบของแบบฝึกหัดใน Lab 1 · ไม่ดู state เลยเหมือนแบบสุ่ม แต่ไม่สุ่มด้วย\ndef always_right(obs):\n    return 1\n\nreport(\"always right\", evaluate(always_right))\nalways right: mean   9.30 | min     8 | max    10",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — เขียน policy ด้วยมือ</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-3-policy-ทสอง-ผลกไปทางทไมเอยง",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-3-policy-ทสอง-ผลกไปทางทไมเอยง",
+    "title": "Lab 2 — เขียน policy ด้วยมือ",
+    "section": "ส่วนที่ 3: policy ที่สอง — ผลักไปทางที่ไม้เอียง",
+    "text": "ส่วนที่ 3: policy ที่สอง — ผลักไปทางที่ไม้เอียง\nดู state แค่ตัวเดียว: มุมของไม้ · ไม้เอียงขวา (มุม &gt; 0) → ผลักขวา ให้รถไปรองใต้ไม้ · เอียงซ้าย → ผลักซ้าย\nเหมือนตั้งไม้กวาดบนฝ่ามือ: มือต้องวิ่งไปทางที่ไม้ล้ม\n# ✏️ TODO 2 (▶ วิดีโอ 2:45): ไม้เอียงขวา (angle &gt; 0) → ผลักขวา (1) · ไม่อย่างนั้น → ผลักซ้าย (0)\ndef lean(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return ___\n\nreport(\"lean\", evaluate(lean))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef lean(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle &gt; 0 else 0\n\nreport(\"lean\", evaluate(lean))\n\n\n\n        lean: mean  40.90 | min    25 | max    52\ndef trace(policy, seed=0):\n    obs, info = env.reset(seed=seed)\n    xs, angles, frames, done = [obs[0]], [np.degrees(obs[2])], [env.render()], False\n    while not done:\n        obs, reward, terminated, truncated, info = env.step(policy(obs))\n        xs.append(obs[0]); angles.append(np.degrees(obs[2])); frames.append(env.render())\n        done = terminated or truncated\n    return np.array(xs), np.array(angles), frames\n\nxs, angles, frames = trace(lean)\nprint(\"steps:\", len(angles) - 1, \"| angle from\", angles.min().round(1), \"to\", angles.max().round(1))\nplt.figure(figsize=(8, 3))\nplt.plot(angles, marker=\"o\"); plt.axhline(12, color=\"red\", ls=\"--\"); plt.axhline(-12, color=\"red\", ls=\"--\")\nplt.xlabel(\"step\"); plt.ylabel(\"pole angle (degrees)\"); plt.title(\"lean: pole angle, seed 0\"); plt.show()\nsteps: 41 | angle from -11.4 to 13.3",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — เขียน policy ด้วยมือ</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-4-policy-ทสาม-ดมมและความเรวทไมหมน",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-4-policy-ทสาม-ดมมและความเรวทไมหมน",
+    "title": "Lab 2 — เขียน policy ด้วยมือ",
+    "section": "ส่วนที่ 4: policy ที่สาม — ดูมุมและความเร็วที่ไม้หมุน",
+    "text": "ส่วนที่ 4: policy ที่สาม — ดูมุมและความเร็วที่ไม้หมุน\nเติมข้อมูลอีกตัวจาก state: ความเร็วที่ไม้หมุน (spin) · ตัดสินใจจาก angle + 0.5 × spin\nไม้เอียงขวาแต่กำลังหมุนกลับมาทางซ้ายเร็วๆ → ผลรวมอาจติดลบ → ผลักซ้ายไว้ก่อน เหมือนเบรก · นี่คือแนวคิดเดียวกับ D ใน PD\n# ✏️ TODO 3 (▶ วิดีโอ 4:21): ตัดสินจาก angle + k × spin: มากกว่า 0 → ผลักขวา (1) · ไม่อย่างนั้น → 0\ndef lean_and_spin(obs, k=0.5):\n    cart_pos, cart_speed, angle, spin = obs\n    return ___\n\nreport(\"lean + spin\", evaluate(lean_and_spin))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef lean_and_spin(obs, k=0.5):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle + k * spin &gt; 0 else 0\n\nreport(\"lean + spin\", evaluate(lean_and_spin))\n\n\n\n lean + spin: mean 500.00 | min   500 | max   500\nnames = [\"random\\n(Lab 1)\", \"always right\", \"lean\", \"lean + spin\"]\nmeans = [22.15, np.mean(evaluate(always_right)), np.mean(evaluate(lean)), np.mean(evaluate(lean_and_spin))]\nplt.figure(figsize=(7, 3))\nplt.bar(names, means, color=[\"gray\", \"gray\", \"orange\", \"green\"])\nplt.ylabel(\"mean return (20 episodes)\"); plt.show()\nprint(\"lean + spin vs random:\", round(means[3] / 22.15, 1), \"times\")\nlean + spin vs random: 22.6 times",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — เขียน policy ด้วยมือ</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-5-ได-500-แลว-แตดจรงไหม",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สวนท-5-ได-500-แลว-แตดจรงไหม",
+    "title": "Lab 2 — เขียน policy ด้วยมือ",
+    "section": "ส่วนที่ 5: ได้ 500 แล้ว แต่ดีจริงไหม",
+    "text": "ส่วนที่ 5: ได้ 500 แล้ว แต่ดีจริงไหม\nreward ของ CartPole คือ +1 ทุก step ที่ไม้ยังไม่ล้ม · มันไม่ได้สนใจว่ารถอยู่ตรงไหน ตราบที่ยังไม่ออกนอกราง ±2.4\nxs, angles, frames = trace(lean_and_spin)\nprint(\"steps:\", len(angles) - 1, \"| angle from\", angles.min().round(1), \"to\", angles.max().round(1))\nprint(\"cart from\", xs.min().round(2), \"to\", xs.max().round(2), \"| track edge: ±2.4\")\n\nfig, ax = plt.subplots(1, 2, figsize=(12, 3))\nax[0].plot(angles); ax[0].set_title(\"pole angle (degrees)\"); ax[0].set_xlabel(\"step\")\nax[1].plot(xs, color=\"purple\"); ax[1].axhline(-2.4, color=\"red\", ls=\"--\"); ax[1].axhline(2.4, color=\"red\", ls=\"--\")\nax[1].set_title(\"cart position\"); ax[1].set_xlabel(\"step\"); plt.show()\n\nfig, axes = plt.subplots(1, 3, figsize=(14, 2.5))\nfor a, k in zip(axes, [0, 250, 500]):\n    a.imshow(frames[k][160:330]); a.set_title(f\"step {k}: cart at {xs[k]:.2f}\"); a.axis(\"off\")\nplt.show()\nsteps: 500 | angle from -2.7 to 0.8\ncart from -2.06 to 0.01 | track edge: ±2.4\nenv.close()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — เขียน policy ด้วยมือ</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สรป-ลองเอง",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#สรป-ลองเอง",
+    "title": "Lab 2 — เขียน policy ด้วยมือ",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\n\n\n\n\n\npolicy\nดู state\nreturn เฉลี่ย (20 episode)\n\n\n\n\nสุ่ม (Lab 1)\nไม่ดู\n22.15\n\n\nผลักขวาตลอด\nไม่ดู\n9.3\n\n\nผลักตามมุม\nมุม\n40.9 — แกว่ง −11.4° ถึง +13.3° แบบ P ไม่มี D\n\n\nมุม + 0.5 × spin\nมุม + ความเร็วที่หมุน\n500 ทุก episode · ดีกว่าสุ่ม 22.6 เท่า\n\n\n\n\nได้ 500 แต่ seed 0 รถไหลไปถึง −2.06 (ขอบ ±2.4) · reward นับแค่ว่าไม้ไม่ล้ม\npolicy พวกนี้ เราเป็นคนเขียน จากความรู้เรื่อง PD · agent ยังไม่ได้เรียนอะไรเลย\n\nลองเอง: เปลี่ยน k เป็น 1.0 และ 0.2 แล้วดูค่าเฉลี่ย · ลอง policy ที่ดูแค่ spin อย่างเดียว · ลองเติม cart_pos เข้าไปในผลรวมเพื่อดึงรถกลับมากลางราง\nถัดไป: Lab 3 เปลี่ยน reward แล้วดูว่า policy แบบไหนกลายเป็นผู้ชนะ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — เขียน policy ด้วยมือ</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "",
+    "text": "เตรียมตัว\nEP06 · RL และ MDP · คลิปก่อนหน้า: Lab 2 เขียน policy ด้วยมือ\nใน Lab 2 policy ที่ดูมุมกับ spin ได้ 500 เต็ม แต่รถไหลไปถึง −2.06 · reward เดิมนับแค่ว่าไม้ไม่ล้ม\nLab นี้เราไม่เปลี่ยน policy แต่เปลี่ยน reward 4 แบบ แล้วดูว่า policy ตัวไหนกลายเป็นผู้ชนะ · ปิดท้ายด้วยการออกแบบ MDP ของงาน “ให้ขายืนตรง” Checkpoint: เริ่มออกแบบ MDP ของงาน “ให้หุ่นยืนตรง”",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#เตรยมตว",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#เตรยมตว",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "",
+    "text": "ชุดเดียวกับ Lab 1–2: Gymnasium 1.4.0 + classic-control (pygame-ce 2.5.8) บน Colab หรือ Python 3.10+ · เหตุผลที่เลือกอยู่ใน Lab 1\nevaluate และ policy always_right, lean, lean_and_spin มาจาก Lab 2 (เขียนไว้ให้แล้ว) · seed 0–19 ชุดเดิม · ไม่มีการสุ่ม\n\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\n# from Lab 2\ndef evaluate(policy, env, seeds=range(20)):\n    returns = []\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        while not done:\n            obs, reward, terminated, truncated, info = env.step(policy(obs))\n            total += reward\n            done = terminated or truncated\n        returns.append(total)\n    return returns\n\ndef always_right(obs):\n    return 1\n\ndef lean(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle &gt; 0 else 0\n\ndef lean_and_spin(obs, k=0.5):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle + k * spin &gt; 0 else 0",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-1-policy-ใหมทดงรถกลบมากลางราง",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-1-policy-ใหมทดงรถกลบมากลางราง",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "ส่วนที่ 1: policy ใหม่ที่ดึงรถกลับมากลางราง",
+    "text": "ส่วนที่ 1: policy ใหม่ที่ดึงรถกลับมากลางราง\nคำตอบของแบบฝึกหัดใน Lab 2: เติม ตำแหน่งรถ และ ความเร็วรถ เข้าไปในผลรวม\nangle + 0.5 × spin + 0.1 × cart_pos + 0.1 × cart_speed · รถอยู่ทางซ้าย (ติดลบ) → ผลรวมลดลง → ผลักซ้ายบ่อยขึ้นนิดหนึ่ง ให้ไม้เอียงไปทางขวา แล้วรถก็ต้องวิ่งกลับมาทางขวาเพื่อรองไม้\n# ✏️ TODO 1 (▶ วิดีโอ 1:40): เติมตำแหน่งรถและความเร็วรถ (คูณ 0.1 ทั้งคู่) เข้าไปในผลรวมของ lean_and_spin\ndef centered(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle + 0.5 * spin + ___ &gt; 0 else 0\n\nPOLICIES = {\"always right\": always_right, \"lean\": lean, \"lean + spin\": lean_and_spin, \"centered\": centered}\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef centered(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle + 0.5 * spin + 0.1 * cart_pos + 0.1 * cart_speed &gt; 0 else 0\n\nPOLICIES = {\"always right\": always_right, \"lean\": lean, \"lean + spin\": lean_and_spin, \"centered\": centered}",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-2-เปลยน-reward-ดวย-wrapper",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-2-เปลยน-reward-ดวย-wrapper",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "ส่วนที่ 2: เปลี่ยน reward ด้วย Wrapper",
+    "text": "ส่วนที่ 2: เปลี่ยน reward ด้วย Wrapper\nGymnasium มี gym.Wrapper: ห่อ environment เดิมไว้ แล้วแก้แค่ส่วนที่อยากแก้ · ที่นี่เราแก้ step ให้คืน reward ใหม่ ที่คำนวณจาก state\nphysics ไม่เปลี่ยน · terminated/truncated ไม่เปลี่ยน · เปลี่ยนแค่ว่าอะไรถูกนับว่าดี\nclass NewReward(gym.Wrapper):\n    def __init__(self, env, reward_fn):\n        super().__init__(env)\n        self.reward_fn = reward_fn\n    # ✏️ TODO 2 (▶ วิดีโอ 2:30): คืนทุกอย่างเหมือนเดิม แต่ใช้ reward ใหม่จาก reward_fn(obs, terminated)\n    def step(self, action):\n        obs, reward, terminated, truncated, info = self.env.step(action)\n        return obs, ___, terminated, truncated, info\n\ndef league(reward_fn, title):\n    env = NewReward(gym.make(\"CartPole-v1\"), reward_fn)\n    means = {name: np.mean(evaluate(p, env)) for name, p in POLICIES.items()}\n    print(title)\n    for name, m in sorted(means.items(), key=lambda kv: -kv[1]):\n        print(f\"  {name:&gt;12}: {m:8.2f}\")\n    return means\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nclass NewReward(gym.Wrapper):\n    def __init__(self, env, reward_fn):\n        super().__init__(env)\n        self.reward_fn = reward_fn\n    def step(self, action):\n        obs, reward, terminated, truncated, info = self.env.step(action)\n        return obs, self.reward_fn(obs, terminated), terminated, truncated, info\n\ndef league(reward_fn, title):\n    env = NewReward(gym.make(\"CartPole-v1\"), reward_fn)\n    means = {name: np.mean(evaluate(p, env)) for name, p in POLICIES.items()}\n    print(title)\n    for name, m in sorted(means.items(), key=lambda kv: -kv[1]):\n        print(f\"  {name:&gt;12}: {m:8.2f}\")\n    return means",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-3-reward-แบบท-1-บวกหนงทก-step-แบบเดม",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-3-reward-แบบท-1-บวกหนงทก-step-แบบเดม",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "ส่วนที่ 3: reward แบบที่ 1 — บวกหนึ่งทุก step (แบบเดิม)",
+    "text": "ส่วนที่ 3: reward แบบที่ 1 — บวกหนึ่งทุก step (แบบเดิม)\ndef plus_one(obs, terminated):\n    return 1.0\n\nresults = {\"+1 per step\": league(plus_one, \"reward 1: +1 per step\")}\nreward 1: +1 per step\n   lean + spin:   500.00\n      centered:   500.00\n          lean:    40.90\n  always right:     9.30",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-4-reward-แบบท-2-ใหคะแนนตามวารถอยกลางรางแคไหน",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-4-reward-แบบท-2-ใหคะแนนตามวารถอยกลางรางแคไหน",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "ส่วนที่ 4: reward แบบที่ 2 — ให้คะแนนตามว่ารถอยู่กลางรางแค่ไหน",
+    "text": "ส่วนที่ 4: reward แบบที่ 2 — ให้คะแนนตามว่ารถอยู่กลางรางแค่ไหน\n1 − (cart_pos / 2.4)² · รถอยู่กลางพอดี = 1 · ยิ่งเข้าใกล้ขอบ ±2.4 ยิ่งได้น้อย จนถึง 0 ที่ขอบ\n# ✏️ TODO 3 (▶ วิดีโอ 3:39): reward = 1 − (cart_pos / 2.4)²\ndef stay_centered(obs, terminated):\n    cart_pos = obs[0]\n    return ___\n\nresults[\"centre\"] = league(stay_centered, \"reward 2: stay in the middle\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef stay_centered(obs, terminated):\n    cart_pos = obs[0]\n    return 1.0 - (cart_pos / 2.4) ** 2\n\nresults[\"centre\"] = league(stay_centered, \"reward 2: stay in the middle\")\n\n\n\nreward 2: stay in the middle\n      centered:   497.75\n   lean + spin:   479.67\n          lean:    40.84\n  always right:     9.29\nenv = gym.make(\"CartPole-v1\")\nfig, ax = plt.subplots(figsize=(8, 3))\nfor name, color in [(\"lean + spin\", \"orange\"), (\"centered\", \"green\")]:\n    obs, info = env.reset(seed=0); xs, done = [obs[0]], False\n    while not done:\n        obs, r, terminated, truncated, info = env.step(POLICIES[name](obs)); xs.append(obs[0]); done = terminated or truncated\n    ax.plot(xs, label=name, color=color)\nax.axhline(-2.4, color=\"red\", ls=\"--\"); ax.axhline(2.4, color=\"red\", ls=\"--\")\nax.set_xlabel(\"step\"); ax.set_ylabel(\"cart position\"); ax.legend(); plt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-5-reward-แบบท-3-ลงโทษเมอไมเอยง",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-5-reward-แบบท-3-ลงโทษเมอไมเอยง",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "ส่วนที่ 5: reward แบบที่ 3 — ลงโทษเมื่อไม้เอียง",
+    "text": "ส่วนที่ 5: reward แบบที่ 3 — ลงโทษเมื่อไม้เอียง\nลองคิดแบบนี้: “ไม้ควรตั้งตรง” → ลงโทษทุก step ตามมุมที่เอียง −|มุม| (องศา) · ไม่มีบวกหนึ่งแล้ว\nฟังดูสมเหตุสมผล ลองดูว่าใครชนะ\ndef tilt_penalty(obs, terminated):\n    angle = obs[2]\n    return -abs(np.degrees(angle))\n\nresults[\"tilt\"] = league(tilt_penalty, \"reward 3: -|angle| every step\")\nreward 3: -|angle| every step\n  always right:   -48.45\n   lean + spin:  -103.80\n      centered:  -154.42\n          lean:  -200.27",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-6-reward-แบบท-4-อดชองโหว",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-6-reward-แบบท-4-อดชองโหว",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "ส่วนที่ 6: reward แบบที่ 4 — อุดช่องโหว่",
+    "text": "ส่วนที่ 6: reward แบบที่ 4 — อุดช่องโหว่\nบอกให้ชัดว่าการล้มแย่ที่สุด: ลงโทษเพิ่ม −100 ใน step ที่ไม้ล้ม (terminated)\n# ✏️ TODO 4 (▶ วิดีโอ 5:42): ใช้ tilt_penalty แล้วลบอีก 100 ถ้า terminated\ndef tilt_and_fall(obs, terminated):\n    return tilt_penalty(obs, terminated) - ___\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef tilt_and_fall(obs, terminated):\n    return tilt_penalty(obs, terminated) - (100.0 if terminated else 0.0)\n\nresults[\"tilt + fall\"] = league(tilt_and_fall, \"reward 4: -|angle|, and -100 for a fall\")\n\n\n\nreward 4: -|angle|, and -100 for a fall\n   lean + spin:  -103.80\n  always right:  -148.45\n      centered:  -154.42\n          lean:  -300.27\nfig, axes = plt.subplots(1, 4, figsize=(16, 3.2))\nfor ax, (title, means) in zip(axes, results.items()):\n    names, vals = list(means), list(means.values())\n    ax.bar(names, vals, color=[\"green\" if v == max(vals) else \"gray\" for v in vals])\n    ax.set_title(f\"reward: {title}\"); ax.tick_params(axis=\"x\", rotation=30)\nplt.tight_layout(); plt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-7-checkpoint-ออกแบบ-mdp-ของงาน-ใหขายนตรง",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#สวนท-7-checkpoint-ออกแบบ-mdp-ของงาน-ใหขายนตรง",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "ส่วนที่ 7: Checkpoint — ออกแบบ MDP ของงาน “ให้ขายืนตรง”",
+    "text": "ส่วนที่ 7: Checkpoint — ออกแบบ MDP ของงาน “ให้ขายืนตรง”\nขาสอง joint จาก EP05: pelvis เลื่อนขึ้นลงบนราง · hip กับ knee มี servo · เริ่มจากท่าย่อ · เป้าหมายคือยืดขาให้ pelvis ขึ้นไปสูง แล้วยืนนิ่ง\nลองเติมตารางนี้ก่อนดู Lab 4 (ตัวอย่างคำตอบของเราอยู่ใต้ตาราง):\n\n\n\n\n\n\n\n\nส่วนของ MDP\nคำถาม\nคำตอบของเรา\n\n\n\n\nstate / observation\nหุ่นต้องรู้อะไรบ้าง\nความสูง pelvis, ความเร็วขึ้นลงของ pelvis, มุม hip/knee, ความเร็ว hip/knee (6 ตัว)\n\n\naction\nสั่งอะไร ส่งไปให้ใคร\nมุมเป้าหมายของ hip กับ knee (2 ตัว) → PD ใน position actuator แบบ Microduck\n\n\nreward\nอะไรนับว่าดี\nใกล้ความสูงยืน = ดี · ลงโทษ action ที่กระชาก · ลงโทษหนักถ้าล้ม\n\n\nterminated\nจบเพราะอะไร\npelvis ต่ำเกินไป (ทรุด)\n\n\ntruncated\nหมดเวลาเมื่อไร\nครบ 200 step (4 วินาที ที่ 50 Hz)\n\n\n\nระวังช่องโหว่: ถ้าให้ reward แค่ “ความสูงของ pelvis” หุ่นอาจกระโดดขึ้นสูงชั่วครู่ ได้คะแนนแล้วตกลงมา · เราจึงให้คะแนนตามระยะห่างจากความสูงยืน ไม่ใช่ความสูงอย่างเดียว",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#สรป-ลองเอง",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#สรป-ลองเอง",
+    "title": "Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\n\n\n\n\n\n\n\n\nreward\nผู้ชนะ\nalways right\nlean\nlean + spin\ncentered\n\n\n\n\n+1 ทุก step\nเสมอ\n9.30\n40.90\n500.00\n500.00\n\n\n1 − (x/2.4)²\ncentered\n9.29\n40.84\n479.67\n497.75\n\n\n−|มุม|\nalways right (รีบล้ม)\n−48.45\n−200.27\n−103.80\n−154.42\n\n\n−|มุม| − 100 ถ้าล้ม\nlean + spin\n−148.45\n−300.27\n−103.80\n−154.42\n\n\n\n\npolicy ไม่เปลี่ยน แต่ reward เปลี่ยน → ผู้ชนะเปลี่ยน · reward นิยามว่าอะไรถูกนับว่าดี\nreward ที่มีแต่การลงโทษ ทำให้การรีบจบ episode คุ้ม: reward hacking\ngym.Wrapper เปลี่ยน reward ได้โดยไม่แตะ physics\n\nลองเอง: ลอง reward แบบที่ 3 แต่เพิ่ม +1 ทุก step (1 − |มุม|/12) แล้วดูว่าใครชนะ · ลองลดโทษการล้มจาก 100 เหลือ 10\nถัดไป: Lab 4 เขียน MDP ของขายืนตรงเป็น Gymnasium environment ของเราเอง ด้วย MuJoCo",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน reward แล้วดูว่าอะไรถูกนับว่าดี</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html",
+    "title": "Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง",
+    "section": "",
+    "text": "เตรียมตัว\nEP06 · RL และ MDP · คลิปก่อนหน้า: Lab 3 เปลี่ยน reward\nใน Lab 3 เราออกแบบ MDP ของงาน “ให้ขายืนตรง” บนกระดาษ · Lab นี้เขียนมันเป็น gym.Env จริง ด้วยขาสอง joint จาก EP05 ใน MuJoCo\nแล้วใช้ reset / step แบบเดียวกับรถเข็นตั้งไม้ใน Lab 1 ได้ทันที Checkpoint: environment ของเราผ่าน check_env และ policy ที่เขียนด้วยมือได้ return ตามที่ reward ตั้งใจ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#เตรยมตว",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#เตรยมตว",
+    "title": "Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง",
+    "section": "",
+    "text": "Gymnasium 1.4.0 (เหตุผลอยู่ใน Lab 1) + MuJoCo 3.17.0 (ตัวเดียวกับ EP05) บน Colab หรือ Python 3.10+ · ไม่ต้องใช้ GPU\nจุดเริ่มของแต่ละ episode สุ่มนิดหน่อยด้วย seed · รันกี่ครั้งก็ได้ตัวเลขเดิม\n\n%pip install -q \"gymnasium==1.4.0\" \"mujoco==3.17.0\"\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport gymnasium as gym\nfrom gymnasium import spaces\nfrom gymnasium.utils.env_checker import check_env\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-1-ขาจาก-ep05",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-1-ขาจาก-ep05",
+    "title": "Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง",
+    "section": "ส่วนที่ 1: ขาจาก EP05",
+    "text": "ส่วนที่ 1: ขาจาก EP05\nไฟล์เดียวกับ EP05 · actuator เป็น &lt;position kp=\"60\" kv=\"2\"&gt;: ctrl คือมุมเป้าหมาย แล้ว MuJoCo ทำ PD ให้ (EP05 Lab 4) · แบบเดียวกับ servo ของ Microduck\nท่าย่อ hip −30° / knee 60° · ยืนตรง pelvis สูง 0.43 m\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.001\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"60\" kv=\"2\"/&gt;\n    &lt;position name=\"knee\" joint=\"knee\" kp=\"60\" kv=\"2\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\nCROUCH = np.radians([-30, 60])   # hip, knee\nSTAND = 0.43                     # pelvis height when the leg is straight (m)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-2-เขยน-gym.env",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-2-เขยน-gym.env",
+    "title": "Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง",
+    "section": "ส่วนที่ 2: เขียน gym.Env",
+    "text": "ส่วนที่ 2: เขียน gym.Env\nenvironment ของ Gymnasium คือ class ที่มี 4 อย่าง ตรงกับตาราง MDP ใน Lab 3:\n\n\n\n\n\n\n\nส่วน\nใน MDP\n\n\n\n\nobservation_space\nstate: 6 ตัว (ความสูงและความเร็ว pelvis, มุมและความเร็ว hip/knee)\n\n\naction_space\naction: 2 ตัว · offset จากท่าย่อ ช่วง −1 ถึง 1 rad (แบบ Microduck ที่ส่ง offset จากท่ายืน)\n\n\nreset\nจุดเริ่ม: ท่าย่อ + สุ่มเล็กน้อย\n\n\nstep\nส่ง action → physics 0.02 s (50 Hz) → reward, terminated, truncated\n\n\n\nclass StandLeg(gym.Env):\n    def __init__(self):\n        self.model = mujoco.MjModel.from_xml_string(LEG)\n        self.data = mujoco.MjData(self.model)\n        # ✏️ TODO 1 (▶ วิดีโอ 2:11): action: ตัวเลข 2 ตัว ช่วง −1 ถึง 1\n        self.observation_space = spaces.Box(-np.inf, np.inf, shape=(6,), dtype=np.float64)\n        self.action_space = ___\n\n    def _obs(self):\n        d = self.data\n        height = 0.48 + d.qpos[0]\n        return np.array([height, d.qvel[0], d.qpos[1], d.qpos[2], d.qvel[1], d.qvel[2]])\n\n    def reset(self, seed=None, options=None):\n        super().reset(seed=seed)\n        mujoco.mj_resetData(self.model, self.data)\n        self.data.qpos[1:3] = CROUCH + self.np_random.uniform(-0.05, 0.05, size=2)\n        self.data.ctrl[:] = self.data.qpos[1:3]\n        for _ in range(500):\n            mujoco.mj_step(self.model, self.data)   # 0.5 s to settle onto the floor\n        self.last_action, self.steps = np.zeros(2), 0\n        return self._obs(), {}\n\n    # ✏️ TODO 2 (▶ วิดีโอ 3:04): มุมเป้าหมายของ servo = ท่าย่อ + action\n    def step(self, action):\n        action = np.clip(action, -1.0, 1.0)\n        self.data.ctrl[:] = ___\n        for _ in range(20):\n            mujoco.mj_step(self.model, self.data)   # 20 x 0.001 s = one step at 50 Hz\n        # ✏️ TODO 3 (▶ วิดีโอ 3:23): reward = 1 − |height − STAND| / 0.1 − 0.1 × ผลรวมของ (action − last_action)²\n        obs = self._obs()\n        height = obs[0]\n        reward = ___\n        # ✏️ TODO 4 (▶ วิดีโอ 3:39): จบด้วย terminated เมื่อ pelvis ต่ำกว่า 0.25 m\n        terminated = ___\n        if terminated:\n            reward -= 100.0\n        self.last_action, self.steps = action.copy(), self.steps + 1\n        truncated = self.steps &gt;= 200\n        return obs, reward, terminated, truncated, {}\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nclass StandLeg(gym.Env):\n    def __init__(self):\n        self.model = mujoco.MjModel.from_xml_string(LEG)\n        self.data = mujoco.MjData(self.model)\n        self.observation_space = spaces.Box(-np.inf, np.inf, shape=(6,), dtype=np.float64)\n        self.action_space = spaces.Box(-1.0, 1.0, shape=(2,), dtype=np.float64)\n\n    def _obs(self):\n        d = self.data\n        height = 0.48 + d.qpos[0]\n        return np.array([height, d.qvel[0], d.qpos[1], d.qpos[2], d.qvel[1], d.qvel[2]])\n\n    def reset(self, seed=None, options=None):\n        super().reset(seed=seed)\n        mujoco.mj_resetData(self.model, self.data)\n        self.data.qpos[1:3] = CROUCH + self.np_random.uniform(-0.05, 0.05, size=2)\n        self.data.ctrl[:] = self.data.qpos[1:3]\n        for _ in range(500):\n            mujoco.mj_step(self.model, self.data)   # 0.5 s to settle onto the floor\n        self.last_action, self.steps = np.zeros(2), 0\n        return self._obs(), {}\n\n    def step(self, action):\n        action = np.clip(action, -1.0, 1.0)\n        self.data.ctrl[:] = CROUCH + action\n        for _ in range(20):\n            mujoco.mj_step(self.model, self.data)   # 20 x 0.001 s = one step at 50 Hz\n        obs = self._obs()\n        height = obs[0]\n        reward = 1.0 - abs(height - STAND) / 0.1 - 0.1 * np.sum((action - self.last_action) ** 2)\n        terminated = bool(height &lt; 0.25)\n        if terminated:\n            reward -= 100.0\n        self.last_action, self.steps = action.copy(), self.steps + 1\n        truncated = self.steps &gt;= 200\n        return obs, reward, terminated, truncated, {}\n\n\n\nrenderer, cam = None, mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(env):\n    global renderer\n    if renderer is None:\n        renderer = mujoco.Renderer(env.model, height=360, width=320)\n    renderer.update_scene(env.data, camera=cam)\n    return renderer.render()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-3-ตรวจดวย-check_env",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-3-ตรวจดวย-check_env",
+    "title": "Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง",
+    "section": "ส่วนที่ 3: ตรวจด้วย check_env",
+    "text": "ส่วนที่ 3: ตรวจด้วย check_env\nGymnasium มีตัวตรวจว่า environment ทำตามกติกา: reset คืนค่าที่อยู่ใน observation_space, step คืนห้าค่าถูกชนิด, seed เดิมได้ผลเดิม\nenv = StandLeg()\ncheck_env(env, skip_render_check=True)\nprint(\"check_env: passed\")\ncheck_env: passed\n\n.../site-packages/gymnasium/utils/env_checker.py:372: UserWarning: WARN: A Box observation space minimum value is -infinity. This is probably too low.\n  logger.warn(\n.../site-packages/gymnasium/utils/env_checker.py:376: UserWarning: WARN: A Box observation space maximum value is infinity. This is probably too high.\n  logger.warn(\nobs, info = env.reset(seed=0)\nprint(\"obs:\", obs.round(3))\nprint(\"pelvis height:\", obs[0].round(3), \"| standing height:\", STAND)\nplt.imshow(snapshot(env)); plt.axis(\"off\"); plt.show()\nobs: [ 0.376 -0.    -0.516  1.041  0.005  0.003]\npelvis height: 0.376 | standing height: 0.43",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-4-ลอง-policy-ดวยมอ",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-4-ลอง-policy-ดวยมอ",
+    "title": "Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง",
+    "section": "ส่วนที่ 4: ลอง policy ด้วยมือ",
+    "text": "ส่วนที่ 4: ลอง policy ด้วยมือ\nevaluate เหมือน Lab 2 แต่ส่งเลข step ให้ policy ด้วย · return สูงสุดที่เป็นไปได้คือ 200 (1 ต่อ step × 200 step)\n\nstay crouched: action 0 = อยู่ท่าย่อ\nstraighten: action = −CROUCH → มุมเป้าหมาย 0, 0 = ยืดขาทันที\nrandom: สุ่ม · deep squat: ย่อลึก\n\ndef evaluate(policy, seeds=range(20)):\n    returns, falls = [], 0\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        env.action_space.seed(seed)\n        total, t, done = 0.0, 0, False\n        while not done:\n            obs, reward, terminated, truncated, info = env.step(policy(obs, t))\n            total, t, done = total + reward, t + 1, terminated or truncated\n        returns.append(total); falls += terminated\n    print(f\"mean {np.mean(returns):8.2f} | falls {falls} of {len(returns)}\")\n\nPOLICIES = {\n    \"stay crouched\": lambda obs, t: np.zeros(2),\n    \"straighten\":    lambda obs, t: -CROUCH,\n    \"random\":        lambda obs, t: env.action_space.sample(),\n    \"deep squat\":    lambda obs, t: np.array([-0.5, 1.0]),\n}\nfor name, policy in POLICIES.items():\n    print(f\"{name:&gt;13}:\", end=\" \"); evaluate(policy)\nstay crouched: mean    86.87 | falls 0 of 20\n   straighten: mean   192.21 | falls 0 of 20\n       random: mean    41.71 | falls 2 of 20\n   deep squat: mean  -101.76 | falls 20 of 20",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-5-ยดทนท-vs-คอยๆ-ยด",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#สวนท-5-ยดทนท-vs-คอยๆ-ยด",
+    "title": "Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง",
+    "section": "ส่วนที่ 5: ยืดทันที vs ค่อยๆ ยืด",
+    "text": "ส่วนที่ 5: ยืดทันที vs ค่อยๆ ยืด\nยืดทันทียังไม่ถึง 200 · ลองดูความสูงของ pelvis ทีละ step เทียบกับ policy ที่ค่อยๆ ยืดใน 10 step (0.2 วินาที)\n# ✏️ TODO 5 (▶ วิดีโอ 6:52): เป้าหมายไปได้ t/n ของทางจากท่าย่อ (0) ไปท่ายืน (−CROUCH) · ไม่เกินทั้งทาง\ndef ramp(obs, t, n=10):\n    return ___\n\nprint(\"ramp 10 steps:\", end=\" \"); evaluate(ramp)\nfig, ax = plt.subplots(figsize=(8, 3))\nframes = {}\nfor name, policy in [(\"straighten\", POLICIES[\"straighten\"]), (\"ramp 10 steps\", ramp)]:\n    obs, info = env.reset(seed=0); heights = [obs[0]]; frames[name] = [snapshot(env)]\n    for t in range(200):\n        obs, reward, terminated, truncated, info = env.step(policy(obs, t))\n        heights.append(obs[0]); frames[name].append(snapshot(env))\n    ax.plot(heights[:40], marker=\".\", label=name)\n    print(f\"{name}: highest {max(heights):.3f} at step {int(np.argmax(heights))}\")\nax.axhline(STAND, color=\"green\", ls=\"--\", label=\"standing height\")\nax.set_xlabel(\"step\"); ax.set_ylabel(\"pelvis height (m)\"); ax.legend(); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef ramp(obs, t, n=10):\n    return -CROUCH * min(1.0, t / n)\n\nprint(\"ramp 10 steps:\", end=\" \"); evaluate(ramp)\nfig, ax = plt.subplots(figsize=(8, 3))\nframes = {}\nfor name, policy in [(\"straighten\", POLICIES[\"straighten\"]), (\"ramp 10 steps\", ramp)]:\n    obs, info = env.reset(seed=0); heights = [obs[0]]; frames[name] = [snapshot(env)]\n    for t in range(200):\n        obs, reward, terminated, truncated, info = env.step(policy(obs, t))\n        heights.append(obs[0]); frames[name].append(snapshot(env))\n    ax.plot(heights[:40], marker=\".\", label=name)\n    print(f\"{name}: highest {max(heights):.3f} at step {int(np.argmax(heights))}\")\nax.axhline(STAND, color=\"green\", ls=\"--\", label=\"standing height\")\nax.set_xlabel(\"step\"); ax.set_ylabel(\"pelvis height (m)\"); ax.legend(); plt.show()\n\n\n\nramp 10 steps: mean   195.31 | falls 0 of 20\nstraighten: highest 0.496 at step 7\nramp 10 steps: highest 0.429 at step 200\nfig, axes = plt.subplots(1, 3, figsize=(10, 3.5))\nfor a, (name, k) in zip(axes, [(\"straighten\", 0), (\"straighten\", 7), (\"ramp 10 steps\", 7)]):\n    a.imshow(frames[name][k]); a.set_title(f\"{name}, step {k}\"); a.axis(\"off\")\nplt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#สรป-ลองเอง",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#สรป-ลองเอง",
+    "title": "Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\npolicy\nreturn เฉลี่ย (20 episode, สูงสุด 200)\n\n\n\n\nย่อลึก\n−101.76 · ทรุดทั้ง 20 ครั้ง\n\n\nสุ่ม\n41.71 · ทรุด 2 ครั้ง\n\n\nอยู่ท่าย่อ\n86.87\n\n\nยืดทันที\n192.21 · ดีดขึ้นถึง 0.496 m\n\n\nค่อยๆ ยืดใน 10 step\n195.31 · หยุดที่ 0.429 m ไม่ดีด\n\n\n\n\ngym.Env = observation_space + action_space + reset + step · ตรงกับ state, action, จุดเริ่ม และวงจร agent–environment\ncheck_env ตรวจว่าทำตามกติกาของ Gymnasium\nทุก policy ที่นี่ เราเขียนเอง · ถ้าจะหาว่า ramp ยาวเท่าไรดีที่สุด เราต้องลองไปทีละค่า: agent ที่เรียนรู้จะลองแทนเรา\n\nลองเอง: เปลี่ยน n ของ ramp เป็น 25 และ 50 · ลองเปลี่ยน reward ให้นับแค่ความสูงของ pelvis แล้วดูว่า policy ไหนชนะ\nถัดไป: Recap ของ EP06",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
     ]
   }
 ]

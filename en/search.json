@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP05: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP06: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs coming soon state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning coming soon Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -2048,6 +2048,556 @@
     "crumbs": [
       "Season 1 · The Body (EP01–EP05)",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck's servo</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html",
+    "href": "ep06-rl-mdp/index.html",
+    "title": "EP06 RL and MDP",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP you will be able to",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#learning-objectives",
+    "href": "ep06-rl-mdp/index.html#learning-objectives",
+    "title": "EP06 RL and MDP",
+    "section": "",
+    "text": "explain how reinforcement learning differs from supervised learning\nexplain agent, environment, state, action, reward and policy, with cart-pole as the example\ncalculate the return of an episode, with and without a discount\nexplain why a reward should say what we want rather than how, and what reward hacking is\nexplain exploration and exploitation\nsay what Microduck’s observation and action are, and who gets its target angles there\nrun episodes with Gymnasium’s reset and step, and write a policy by hand\nchange a reward with a Wrapper, and write your own Gymnasium environment for “make the leg stand straight”",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#who-picks-the-target-angles",
+    "href": "ep06-rl-mdp/index.html#who-picks-the-target-angles",
+    "title": "EP06 RL and MDP",
+    "section": "Who picks the target angles?",
+    "text": "Who picks the target angles?\nEP05 ended on an open question: PD gets a joint to the angle we ask for, but who picks the angles to ask for? Microduck has 14 joints, and each needs a new target angle 50 times a second: 700 numbers every second. Writing rules to pick all of them by hand is too much. So Season 2 changes the question, from “what should we command?” to “what should we reward?”, and lets the robot learn by itself. That is reinforcement learning (RL).",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#learning-by-trial-and-error",
+    "href": "ep06-rl-mdp/index.html#learning-by-trial-and-error",
+    "title": "EP06 RL and MDP",
+    "section": "Learning by trial and error",
+    "text": "Learning by trial and error\nA newborn gazelle stumbles for a few minutes, then stands, and half an hour later it runs. No one tells it how many degrees to bend each leg. No one could tell us either, when we learned to ride a bicycle, how hard each muscle should push: we tried, fell and tried again until our body remembered.\nRL is learning what to do in each situation to get as much reward as possible, where the reward is a number and no one gives the right answer (Sutton and Barto 2018). It has two key features: trial and error, and delayed reward. Lean a little wrong on a bicycle and you don’t fall at once; you fall a second later.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#how-rl-differs-from-supervised-learning",
+    "href": "ep06-rl-mdp/index.html#how-rl-differs-from-supervised-learning",
+    "title": "EP06 RL and MDP",
+    "section": "How RL differs from supervised learning",
+    "text": "How RL differs from supervised learning\nSupervised learning learns from examples that come with the right answer, such as photos tagged “cat” or “dog”; unsupervised learning finds structure in data with no tags at all. To teach Microduck to walk the supervised way, we would need a table of the right angles for all 14 joints at every moment of walking, on every kind of floor, after every push. No one has such a table.\nRL is a third kind: no answer tags, just a reward number saying whether the result was good or bad, and today’s action also changes the situations the agent meets next.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#the-agentenvironment-loop",
+    "href": "ep06-rl-mdp/index.html#the-agentenvironment-loop",
+    "title": "EP06 RL and MDP",
+    "section": "The agent–environment loop",
+    "text": "The agent–environment loop\n\n\n\n\n\n\nflowchart TB\n  A[\"agent&lt;br/&gt;(policy)\"] --&gt; X[\"action\"]\n  X --&gt; E[\"environment\"]\n  E --&gt; S[\"new state + reward\"]\n  S --&gt; A\n\n\n The RL loop: every time step the agent sends an action, and the environment answers with a new state and a reward \n\n\n\nOn one side is the agent, the one that learns and decides. On the other is the environment: everything that responds to what the agent does. Every time step the agent picks an action, and the environment answers with a new state and a reward, and the loop goes on. Think of a video game: the screen is the state, the buttons are actions, the score is the reward.\nThe border between agent and environment is not the robot’s skin. Motors, mechanisms and sensors count as environment, because the agent can’t change them at will. For Microduck, the agent is the policy deciding every 0.02 s; the servos with EP05’s PD inside them, the legs, the body and the floor are all environment.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#mdp-state-action-reward-and-policy",
+    "href": "ep06-rl-mdp/index.html#mdp-state-action-reward-and-policy",
+    "title": "EP06 RL and MDP",
+    "section": "MDP: state, action, reward and policy",
+    "text": "MDP: state, action, reward and policy\nWhen we write a task in a form RL can learn, we call it an MDP (Markov decision process). The textbook’s cart-pole is the example: a cart with a pole standing on it, moved left and right so the pole doesn’t fall.\n\n\n\nTable 21.1: The parts of an MDP\n\n\n\n\n\n\n\n\n\n\nPart of the MDP\nWhat it is\nIn cart-pole\n\n\n\n\nstate\nwhat the agent knows about the situation now\n4 numbers: cart position, cart speed, pole angle, pole spin\n\n\naction\na choice the agent can make\npush left or push right\n\n\nreward\none number per step saying how good that was\n+1 for every step the pole stays up\n\n\npolicy\nthe agent’s rule from state to action\n“pole leans right → push right”\n\n\n\n\n\n\nMarkov means the current state holds enough to decide, without looking back, like a chess position that tells you everything no matter how the game got there. With only the pole’s angle and not which way it’s turning, decisions go wrong, which is why the cart-pole state includes speeds.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#return-episode-and-discount",
+    "href": "ep06-rl-mdp/index.html#return-episode-and-discount",
+    "title": "EP06 RL and MDP",
+    "section": "Return, episode and discount",
+    "text": "Return, episode and discount\nAn agent doesn’t want just one reward now; it wants the sum of all the rewards that follow, the return. Many tasks come in rounds, such as a pole standing until it falls and then starting again: one round is an episode, and where it ends is a terminal state. With +1 every step, the cart-pole’s return is the number of steps before the pole falls.\nSometimes near rewards should count more than far ones, like a hundred baht today versus a hundred baht next year. The discount \\(\\gamma\\) (between 0 and 1) multiplies each reward once more for every step further away:\n\\[\nG = R_1 + \\gamma R_2 + \\gamma^2 R_3 + \\dots\n\\]\nRewards 1, 1, 1 with \\(\\gamma = 0.9\\) give \\(1 + 0.9 + 0.81 = 2.71\\), not 3. With \\(\\gamma = 0\\) the agent cares only about the next reward; as \\(\\gamma\\) nears 1 it becomes far-sighted.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#the-reward-says-what-we-want-not-how",
+    "href": "ep06-rl-mdp/index.html#the-reward-says-what-we-want-not-how",
+    "title": "EP06 RL and MDP",
+    "section": "The reward says what we want, not how",
+    "text": "The reward says what we want, not how\nIf the robot learns the policy itself, our job is designing the reward. The textbook’s examples: to make a robot walk, reward the distance it moves forward; to escape a maze quickly, give −1 every step until it’s out; in chess, +1 for a win and −1 for a loss. A reward should say what we want, not how to do it: reward taking the opponent’s pieces, and the agent may learn to take pieces and lose the game.\nIt’s like a teacher who scores reports by their number of pages: the students write longer, not better. We get what we reward, not what we meant. That is reward hacking. The team that trains Microduck warns about it in their repo too: RL follows the letter of the reward, and any loophole we leave, the robot will find.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#exploration-and-exploitation",
+    "href": "ep06-rl-mdp/index.html#exploration-and-exploitation",
+    "title": "EP06 RL and MDP",
+    "section": "Exploration and exploitation",
+    "text": "Exploration and exploitation\nYour usual lunch stall is reliably good, say eight out of ten, but down the street there’s a new one you’ve never tried. Eating at your usual stall every day is exploitation, using what you know is good; trying the new one is exploration, trying something you’re unsure of to learn more. Doing only one of them fails either way. If Microduck finds a shuffling gait that doesn’t fall and never tries lifting its feet a new way, it will never find a better one. EP07 shows a simple way to balance the two.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#microducks-observation-and-action",
+    "href": "ep06-rl-mdp/index.html#microducks-observation-and-action",
+    "title": "EP06 RL and MDP",
+    "section": "Microduck’s observation and action",
+    "text": "Microduck’s observation and action\nMicroduck’s real MDP, from the code its team uses for training (microduck_rl @ bae39f5):\n\n\n\nTable 21.2: Microduck’s observation and action, every 0.02 s\n\n\n\n\n\n\n\n\n\n\nSide\nNumbers\nWhat’s in it\n\n\n\n\nobservation\n61\ngyro (body spin) 3 · direction of gravity seen from the body 3 · joint angles from the standing pose 14 · joint speeds 14 · last action 14 · user commands (walk speed, head, body) 13\n\n\naction\n14\nhow far each joint should be from the standing pose → plus the standing pose gives the target angle → the PD in each servo gets it there\n\n\n\n\n\n\nWe call this an observation, not the state, because it’s what the robot can actually measure, not everything in the world: the body’s forward speed, for example, can’t be measured directly on the real robot, so it isn’t there. The walking reward has 14 terms (follow the commanded speed, stay upright, feet don’t slip, don’t hit yourself, …); we come back to them in EP11.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#what-the-labs-showed",
+    "href": "ep06-rl-mdp/index.html#what-the-labs-showed",
+    "title": "EP06 RL and MDP",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — Gymnasium: reset and step: CartPole-v1’s observation is a Box of 4 numbers and its action is Discrete(2). Random actions keep the pole up for only 18 steps; it falls to −13.2°, past the 12° limit, and terminated becomes true. Rewards 1, 1, 1 with γ 0.9 give 2.71, as worked out by hand; the 18-step episode returns 18 (γ 0.99: 16.55, γ 0.9: 8.5), and 20 episodes average 22.15 (lowest 11, highest 39) out of 500.\n\n\nLab 2 — Writing a policy by hand: always pushing right gets 9.30, worse than random. Pushing the way the pole leans gets 40.90, but no episode gets above 52: it pushes past every time, like P without D. Adding half the pole’s spin (angle + 0.5 × spin &gt; 0) gets 500 on every seed, 22.6 times random, but the cart drifts to −2.06, only 0.34 from the track’s edge at 2.4, because the policy never looks at the cart’s position.\n\n\nLab 3 — Change the reward, see what counts as good: a fourth policy, centered, also looks at the cart’s position and speed, and a Wrapper swaps the reward four ways. +1 per step: a tie at 500. Score by how close the cart is to the middle: centered wins with 497.75, never more than 0.54 from the middle. Take points away for the pole’s tilt: always pushing right wins with −48.45, because it falls fast and loses the fewest points. That’s reward hacking. Taking away 100 for a fall fixes it, and the policy that keeps the pole up (lean + spin) wins again with −103.80. The lab ends by designing the MDP for “make the leg stand straight”.\n\n\nLab 4 — Our own Gymnasium environment: the two-joint leg from EP05 written as class StandLeg(gym.Env): an observation of 6 numbers, an action of 2 numbers from −1 to 1, a reward for keeping the pelvis close to standing height 0.43, minus a little for jerky commands and 100 for a fall. It passes check_env. Policies by hand: the deep squat falls all 20 times (−101.76), random 41.71, staying crouched 86.87, straightening at once 192.21 but springing up to 0.496, and straightening over 10 steps does best, 195.31, stopping at 0.429 with no spring.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#lab",
+    "href": "ep06-rl-mdp/index.html#lab",
+    "title": "EP06 RL and MDP",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 21.3: EP06 notebooks (each lab has its own setup and pins Gymnasium 1.4.0)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Gymnasium: reset and step\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Writing a policy by hand\nanswers + outputs\nColab\nColab\n\n\nLab 3 — Change the reward, see what counts as good\nanswers + outputs\nColab\nColab\n\n\nLab 4 — Our own Gymnasium environment\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nAll results above come from real runs. Microduck’s observation and action come from Pollen Robotics’ microduck_rl at commit bae39f5 (Apache-2.0).\nClass 6 checkpoints: how RL differs from supervised learning (theory); the return of rewards 1, 1, 1 with a discount of 0.9 (theory · Lab 1); what Microduck’s action is, and who gets it there (theory); and why always pushing right won when tilt cost points, and how we fixed it (Lab 3).\nAssignment: design the MDP for “make the robot stand upright” (state, action, reward, when an episode ends), explain the reason for each reward term, and name a loophole the robot could use to game your reward.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#review-questions",
+    "href": "ep06-rl-mdp/index.html#review-questions",
+    "title": "EP06 RL and MDP",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhy can’t we really teach Microduck to walk with supervised learning?\nWhy are Microduck’s servos and their PD on the environment side, not the agent’s?\nWrite down the state, action, reward and policy of cart-pole.\nWhy does the cart-pole state need speeds, not just the pole’s angle?\nCalculate the return of rewards 1, 1, 1 with a discount of 0.9, and with a discount of 0.\nGive one example of reward hacking from everyday life and one from Lab 3.\nHow do exploration and exploitation differ, and what goes wrong if you only do one?\nHow does Microduck’s observation differ from the full state of the world?\nIn Lab 4, why does the reward score the distance from standing height rather than the height alone?",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#further-reading",
+    "href": "ep06-rl-mdp/index.html#further-reading",
+    "title": "EP06 RL and MDP",
+    "section": "Further reading",
+    "text": "Further reading\n\nReinforcement Learning: An Introduction, Chapter 1 (§1.1–1.3) and Chapter 3 (§3.1–3.4), free to read (Sutton and Barto 2018)\nGymnasium: Basic usage, CartPole-v1, Wrappers, Create a custom environment\nHugging Face Deep RL Course: Unit 1\nMicroduck: Pollen Robotics’ microduck_rl",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/index.html#references",
+    "href": "ep06-rl-mdp/index.html#references",
+    "title": "EP06 RL and MDP",
+    "section": "References",
+    "text": "References\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>EP06 RL and MDP</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html",
+    "title": "Lab 1 — Gymnasium: reset and step",
+    "section": "",
+    "text": "Setup\nEP06 · RL and MDP · Previous video: EP06 theory\nThe cart-pole (CartPole) in Gymnasium: an environment already written as an MDP · we talk to it with two commands, reset and step\nWe play one episode with random actions, then compute the return ourselves, both plain and discounted Checkpoint: run the environment for one episode with random actions",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset and step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#setup",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#setup",
+    "title": "Lab 1 — Gymnasium: reset and step",
+    "section": "",
+    "text": "Everything runs on Google Colab (or Python 3.10+ on your own computer) · no GPU needed\nInstall Gymnasium 1.4.0 with its classic-control extra (it brings CartPole and pygame-ce 2.5.8 for drawing) · pinned for the whole EP so the numbers match the video · NumPy, matplotlib and Pillow are already on Colab\nGymnasium is RL’s standard library: every environment uses the same commands, from CartPole to robots in MuJoCo · EP07–EP09 keep using it\nLabs 2–4 of this EP use the same setup · Lab 4 also uses MuJoCo 3.17.0 (the same as EP03–EP05)\nRandom actions change on every run · so we set a seed for both the environment and the action sampler: every run gives the same numbers\n\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom PIL import Image\nprint(gym.__version__)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset and step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-1-make-the-environment",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-1-make-the-environment",
+    "title": "Lab 1 — Gymnasium: reset and step",
+    "section": "Part 1: make the environment",
+    "text": "Part 1: make the environment\ngym.make(\"CartPole-v1\") builds the cart-pole · render_mode=\"rgb_array\" makes it draw pictures as arrays of pixels (Colab has no screen)\nTwo things to know before playing: the observation space (what a state looks like) and the action space (what we can do)\nenv = gym.make(\"CartPole-v1\", render_mode=\"rgb_array\")\n\nprint(env.observation_space)\nprint(env.action_space)\nBox([-4.8               -inf -0.41887903        -inf], [4.8               inf 0.41887903        inf], (4,), float32)\nDiscrete(2)\n# ✏️ TODO 1 (▶ video 2:38): Start a new episode with seed 0 and get the first observation and info\nobs, info = ___\nenv.action_space.seed(0)\n\nNAMES = [\"cart position\", \"cart speed\", \"pole angle\", \"pole spin\"]\nfor name, value in zip(NAMES, obs):\n    print(f\"{name:&gt;13}: {value: .4f}\")\nprint(\"pole angle in degrees:\", round(float(np.degrees(obs[2])), 1))\n\nImage.fromarray(env.render())\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nobs, info = env.reset(seed=0)\nenv.action_space.seed(0)\n\nNAMES = [\"cart position\", \"cart speed\", \"pole angle\", \"pole spin\"]\nfor name, value in zip(NAMES, obs):\n    print(f\"{name:&gt;13}: {value: .4f}\")\nprint(\"pole angle in degrees:\", round(float(np.degrees(obs[2])), 1))\n\nImage.fromarray(env.render())\n\n\n\ncart position:  0.0137\n   cart speed: -0.0230\n   pole angle: -0.0459\n    pole spin: -0.0483\npole angle in degrees: -2.6\n\n[3]:",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset and step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-2-one-step",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-2-one-step",
+    "title": "Lab 1 — Gymnasium: reset and step",
+    "section": "Part 2: one step",
+    "text": "Part 2: one step\nenv.step(action) is one turn of the agent–environment loop · it returns 5 things:\n\n\n\n\n\n\n\nname\nwhat it is\n\n\n\n\nobs\nthe new state (4 numbers)\n\n\nreward\nthis step’s reward (CartPole: +1 every step)\n\n\nterminated\nended because the MDP ended: the pole leaned past 12° or the cart left the track (±2.4)\n\n\ntruncated\nended because time ran out: 500 steps\n\n\ninfo\nextras\n\n\n\n# ✏️ TODO 2 (▶ video 3:56): Send action 1 (push right) and take the 5 things step returns\nobs, reward, terminated, truncated, info = ___\n\nprint(\"obs:\", np.round(obs, 4))\nprint(\"reward:\", reward, \"| terminated:\", terminated, \"| truncated:\", truncated)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nobs, reward, terminated, truncated, info = env.step(1)\n\nprint(\"obs:\", np.round(obs, 4))\nprint(\"reward:\", reward, \"| terminated:\", terminated, \"| truncated:\", truncated)\n\n\n\nobs: [ 0.0132  0.1727 -0.0469 -0.3552]\nreward: 1.0 | terminated: False | truncated: False",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset and step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-3-one-episode-with-random-actions",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-3-one-episode-with-random-actions",
+    "title": "Lab 1 — Gymnasium: reset and step",
+    "section": "Part 3: one episode with random actions",
+    "text": "Part 3: one episode with random actions\nThe simplest policy of all: ignore the state and pick a random action every step with env.action_space.sample()\nLoop step until terminated or truncated · keep the reward, the pole angle and a picture of every step\nobs, info = env.reset(seed=0)\nenv.action_space.seed(0)\nrewards, angles, frames = [], [np.degrees(obs[2])], [env.render()]\ndone = False\n# ✏️ TODO 3 (▶ video 4:51): The random policy: ask the action space for one random action\nwhile not done:\n    action = ___\n    obs, reward, terminated, truncated, info = env.step(action)\n    rewards.append(reward)\n    angles.append(np.degrees(obs[2]))\n    frames.append(env.render())\n    # ✏️ TODO 4 (▶ video 5:05): The episode is over when terminated or truncated\n    done = ___\n\nprint(\"steps:\", len(rewards))\nprint(\"terminated:\", terminated, \"| truncated:\", truncated)\nprint(\"last pole angle:\", round(angles[-1], 1), \"degrees\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nobs, info = env.reset(seed=0)\nenv.action_space.seed(0)\nrewards, angles, frames = [], [np.degrees(obs[2])], [env.render()]\ndone = False\nwhile not done:\n    action = env.action_space.sample()\n    obs, reward, terminated, truncated, info = env.step(action)\n    rewards.append(reward)\n    angles.append(np.degrees(obs[2]))\n    frames.append(env.render())\n    done = terminated or truncated\n\nprint(\"steps:\", len(rewards))\nprint(\"terminated:\", terminated, \"| truncated:\", truncated)\nprint(\"last pole angle:\", round(angles[-1], 1), \"degrees\")\n\n\n\nsteps: 18\nterminated: True | truncated: False\nlast pole angle: -13.2 degrees\npicks = [0, 6, 12, len(frames) - 1]\nfig, axes = plt.subplots(1, 4, figsize=(14, 3))\nfor ax, k in zip(axes, picks):\n    ax.imshow(frames[k][160:330, 150:450])\n    ax.set_title(f\"step {k}: {angles[k]:.1f}°\")\n    ax.axis(\"off\")\nplt.show()\n\nplt.figure(figsize=(8, 3))\nplt.plot(angles, marker=\"o\")\nplt.axhline(12, color=\"red\", ls=\"--\"); plt.axhline(-12, color=\"red\", ls=\"--\")\nplt.xlabel(\"step\"); plt.ylabel(\"pole angle (degrees)\")\nplt.title(\"Random policy: pole angle\"); plt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset and step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-4-return-and-discount",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-4-return-and-discount",
+    "title": "Lab 1 — Gymnasium: reset and step",
+    "section": "Part 4: return and discount",
+    "text": "Part 4: return and discount\nreturn = the sum of the episode’s rewards · discounted return = each reward times γ to the power of how far away it is: R₁ + γR₂ + γ²R₃ + …\nFirst check against the theory video’s example: rewards 1, 1, 1 with γ = 0.9 must give 2.71\n# ✏️ TODO 5 (▶ video 6:53): Add reward number k into total, multiplied by γ to the power k\ndef discounted_return(rewards, gamma):\n    total = 0.0\n    for k, r in enumerate(rewards):\n        total += ___\n    return total\n\nprint(\"checkpoint [1, 1, 1], gamma 0.9:\", round(discounted_return([1, 1, 1], 0.9), 4))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef discounted_return(rewards, gamma):\n    total = 0.0\n    for k, r in enumerate(rewards):\n        total += gamma ** k * r\n    return total\n\nprint(\"checkpoint [1, 1, 1], gamma 0.9:\", round(discounted_return([1, 1, 1], 0.9), 4))\n\n\n\ncheckpoint [1, 1, 1], gamma 0.9: 2.71\nprint(\"return:\", sum(rewards))\nfor gamma in [0.99, 0.9]:\n    print(f\"discounted return, gamma {gamma}:\", round(discounted_return(rewards, gamma), 2))\nreturn: 18.0\ndiscounted return, gamma 0.99: 16.55\ndiscounted return, gamma 0.9: 8.5",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset and step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-5-how-good-is-the-random-policy",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#part-5-how-good-is-the-random-policy",
+    "title": "Lab 1 — Gymnasium: reset and step",
+    "section": "Part 5: how good is the random policy?",
+    "text": "Part 5: how good is the random policy?\nOne episode doesn’t say much: luck can be good or bad · so we play 20 episodes with seeds 0–19 and look at the mean, the lowest and the highest\nThis number is the baseline our policy in Lab 2 has to beat\ndef run_random(seed):\n    obs, info = env.reset(seed=seed)\n    env.action_space.seed(seed)\n    total, done = 0.0, False\n    while not done:\n        obs, reward, terminated, truncated, info = env.step(env.action_space.sample())\n        total += reward\n        done = terminated or truncated\n    return total\n\nreturns = [run_random(s) for s in range(20)]\nprint(\"returns:\", returns)\nprint(\"mean:\", np.mean(returns), \"| min:\", min(returns), \"| max:\", max(returns))\nreturns: [18.0, 29.0, 14.0, 15.0, 11.0, 39.0, 30.0, 11.0, 27.0, 16.0, 22.0, 36.0, 31.0, 14.0, 36.0, 18.0, 13.0, 23.0, 18.0, 22.0]\nmean: 22.15 | min: 11.0 | max: 39.0\nenv.close()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset and step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#summary-try-it",
+    "href": "ep06-rl-mdp/ep06-lab1-gym-reset-step.html#summary-try-it",
+    "title": "Lab 1 — Gymnasium: reset and step",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\ngym.make builds the environment · observation = 4 numbers (Box), action = 0 left / 1 right (Discrete 2)\nreset(seed=0) starts an episode: the pole leans −2.6° · step(action) returns obs, reward, terminated, truncated, info\nterminated = the pole fell or the cart left the track · truncated = 500 steps reached · the episode ends when either is true\nRandom policy (seed 0): 18 steps, then the pole fell at −13.2° · return 18 · discounted: γ 0.99 → 16.55, γ 0.9 → 8.50 · check [1, 1, 1], γ 0.9 → 2.71 ✓\n20 random episodes: mean 22.15 (lowest 11, highest 39) · full score 500\n\nTry it: use a policy that always pushes right (action = 1) with seeds 0–19 and compare its mean with the random one · try γ = 0 and see what the discounted return becomes, and why\nNext: Lab 2, writing a policy by hand that looks at the state before it decides",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Lab 1 — Gymnasium: reset and step</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html",
+    "title": "Lab 2 — Writing a policy by hand",
+    "section": "",
+    "text": "Setup\nEP06 · RL and MDP · Previous video: Lab 1, Gymnasium reset and step\nA policy is a rule from state to action · in Lab 1 the random policy ignored the state completely and averaged a return of 22.15\nIn this lab we write three policies ourselves, each looking at more of the state, and measure them on the same 20 episodes Checkpoint: how much better than random is our policy’s return?",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — Writing a policy by hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#setup",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#setup",
+    "title": "Lab 2 — Writing a policy by hand",
+    "section": "",
+    "text": "Same as Lab 1: Gymnasium 1.4.0 + classic-control (pygame-ce 2.5.8) on Colab or Python 3.10+ · no GPU needed · Lab 1 explains why\nThe policies in this lab have no randomness · the seed only sets each episode’s start: every run gives the same numbers\n\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\nenv = gym.make(\"CartPole-v1\", render_mode=\"rgb_array\")",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — Writing a policy by hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-1-a-policy-tester",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-1-a-policy-tester",
+    "title": "Lab 2 — Writing a policy by hand",
+    "section": "Part 1: a policy tester",
+    "text": "Part 1: a policy tester\nevaluate(policy) plays 20 episodes with seeds 0–19 and returns every episode’s return · a policy is a function that takes obs and returns action 0 or 1\nEvery policy meets the same starts, so the comparison is fair\ndef evaluate(policy, seeds=range(20)):\n    returns = []\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        # ✏️ TODO 1 (▶ video 1:21): Let the policy look at obs and choose the action\n        while not done:\n            action = ___\n            obs, reward, terminated, truncated, info = env.step(action)\n            total += reward\n            done = terminated or truncated\n        returns.append(total)\n    return returns\n\ndef report(name, returns):\n    print(f\"{name:&gt;12}: mean {np.mean(returns):6.2f} | min {min(returns):5.0f} | max {max(returns):5.0f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef evaluate(policy, seeds=range(20)):\n    returns = []\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        while not done:\n            action = policy(obs)\n            obs, reward, terminated, truncated, info = env.step(action)\n            total += reward\n            done = terminated or truncated\n        returns.append(total)\n    return returns\n\ndef report(name, returns):\n    print(f\"{name:&gt;12}: mean {np.mean(returns):6.2f} | min {min(returns):5.0f} | max {max(returns):5.0f}\")",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — Writing a policy by hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-2-the-first-policy-always-push-right",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-2-the-first-policy-always-push-right",
+    "title": "Lab 2 — Writing a policy by hand",
+    "section": "Part 2: the first policy — always push right",
+    "text": "Part 2: the first policy — always push right\nThe answer to Lab 1’s exercise · it ignores the state like the random one, but isn’t random either\ndef always_right(obs):\n    return 1\n\nreport(\"always right\", evaluate(always_right))\nalways right: mean   9.30 | min     8 | max    10",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — Writing a policy by hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-3-the-second-policy-push-toward-the-lean",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-3-the-second-policy-push-toward-the-lean",
+    "title": "Lab 2 — Writing a policy by hand",
+    "section": "Part 3: the second policy — push toward the lean",
+    "text": "Part 3: the second policy — push toward the lean\nIt looks at just one number of the state: the pole’s angle · the pole leans right (angle &gt; 0) → push right, so the cart gets back under it · leans left → push left\nLike balancing a broom on your palm: your hand has to run toward the side it’s falling\n# ✏️ TODO 2 (▶ video 2:45): Pole leans right (angle &gt; 0) → push right (1) · otherwise → push left (0)\ndef lean(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return ___\n\nreport(\"lean\", evaluate(lean))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef lean(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle &gt; 0 else 0\n\nreport(\"lean\", evaluate(lean))\n\n\n\n        lean: mean  40.90 | min    25 | max    52\ndef trace(policy, seed=0):\n    obs, info = env.reset(seed=seed)\n    xs, angles, frames, done = [obs[0]], [np.degrees(obs[2])], [env.render()], False\n    while not done:\n        obs, reward, terminated, truncated, info = env.step(policy(obs))\n        xs.append(obs[0]); angles.append(np.degrees(obs[2])); frames.append(env.render())\n        done = terminated or truncated\n    return np.array(xs), np.array(angles), frames\n\nxs, angles, frames = trace(lean)\nprint(\"steps:\", len(angles) - 1, \"| angle from\", angles.min().round(1), \"to\", angles.max().round(1))\nplt.figure(figsize=(8, 3))\nplt.plot(angles, marker=\"o\"); plt.axhline(12, color=\"red\", ls=\"--\"); plt.axhline(-12, color=\"red\", ls=\"--\")\nplt.xlabel(\"step\"); plt.ylabel(\"pole angle (degrees)\"); plt.title(\"lean: pole angle, seed 0\"); plt.show()\nsteps: 41 | angle from -11.4 to 13.3",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — Writing a policy by hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-4-the-third-policy-look-at-the-angle-and-the-spin",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-4-the-third-policy-look-at-the-angle-and-the-spin",
+    "title": "Lab 2 — Writing a policy by hand",
+    "section": "Part 4: the third policy — look at the angle and the spin",
+    "text": "Part 4: the third policy — look at the angle and the spin\nAdd one more number from the state: how fast the pole is turning (spin) · decide from angle + 0.5 × spin\nThe pole leans right but is swinging back left fast → the sum may be negative → push left already, like a brake · the same idea as D in PD\n# ✏️ TODO 3 (▶ video 4:21): Decide from angle + k × spin: greater than 0 → push right (1) · otherwise → 0\ndef lean_and_spin(obs, k=0.5):\n    cart_pos, cart_speed, angle, spin = obs\n    return ___\n\nreport(\"lean + spin\", evaluate(lean_and_spin))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef lean_and_spin(obs, k=0.5):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle + k * spin &gt; 0 else 0\n\nreport(\"lean + spin\", evaluate(lean_and_spin))\n\n\n\n lean + spin: mean 500.00 | min   500 | max   500\nnames = [\"random\\n(Lab 1)\", \"always right\", \"lean\", \"lean + spin\"]\nmeans = [22.15, np.mean(evaluate(always_right)), np.mean(evaluate(lean)), np.mean(evaluate(lean_and_spin))]\nplt.figure(figsize=(7, 3))\nplt.bar(names, means, color=[\"gray\", \"gray\", \"orange\", \"green\"])\nplt.ylabel(\"mean return (20 episodes)\"); plt.show()\nprint(\"lean + spin vs random:\", round(means[3] / 22.15, 1), \"times\")\nlean + spin vs random: 22.6 times",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — Writing a policy by hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-5-it-scores-500-but-is-it-really-good",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#part-5-it-scores-500-but-is-it-really-good",
+    "title": "Lab 2 — Writing a policy by hand",
+    "section": "Part 5: it scores 500, but is it really good?",
+    "text": "Part 5: it scores 500, but is it really good?\nCartPole’s reward is +1 for every step the pole hasn’t fallen · it doesn’t care where the cart is, as long as it stays inside ±2.4\nxs, angles, frames = trace(lean_and_spin)\nprint(\"steps:\", len(angles) - 1, \"| angle from\", angles.min().round(1), \"to\", angles.max().round(1))\nprint(\"cart from\", xs.min().round(2), \"to\", xs.max().round(2), \"| track edge: ±2.4\")\n\nfig, ax = plt.subplots(1, 2, figsize=(12, 3))\nax[0].plot(angles); ax[0].set_title(\"pole angle (degrees)\"); ax[0].set_xlabel(\"step\")\nax[1].plot(xs, color=\"purple\"); ax[1].axhline(-2.4, color=\"red\", ls=\"--\"); ax[1].axhline(2.4, color=\"red\", ls=\"--\")\nax[1].set_title(\"cart position\"); ax[1].set_xlabel(\"step\"); plt.show()\n\nfig, axes = plt.subplots(1, 3, figsize=(14, 2.5))\nfor a, k in zip(axes, [0, 250, 500]):\n    a.imshow(frames[k][160:330]); a.set_title(f\"step {k}: cart at {xs[k]:.2f}\"); a.axis(\"off\")\nplt.show()\nsteps: 500 | angle from -2.7 to 0.8\ncart from -2.06 to 0.01 | track edge: ±2.4\nenv.close()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — Writing a policy by hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab2-hand-policy.html#summary-try-it",
+    "href": "ep06-rl-mdp/ep06-lab2-hand-policy.html#summary-try-it",
+    "title": "Lab 2 — Writing a policy by hand",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n\n\n\n\n\npolicy\nlooks at\nmean return (20 episodes)\n\n\n\n\nrandom (Lab 1)\nnothing\n22.15\n\n\nalways right\nnothing\n9.3\n\n\npush toward the lean\nangle\n40.9 — swings −11.4° to +13.3°, like P with no D\n\n\nangle + 0.5 × spin\nangle + spin\n500 in every episode · 22.6 times random\n\n\n\n\nIt scores 500, but at seed 0 the cart drifts to −2.06 (edge ±2.4) · the reward only counts that the pole hasn’t fallen\nWe wrote these policies from what we know about PD · the agent hasn’t learned anything yet\n\nTry it: change k to 1.0 and 0.2 and look at the mean · try a policy that looks at the spin only · try adding cart_pos to the sum to pull the cart back to the middle\nNext: Lab 3, changing the reward and seeing which policy becomes the winner",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Lab 2 — Writing a policy by hand</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "",
+    "text": "Setup\nEP06 · RL and MDP · Previous video: Lab 2, writing a policy by hand\nIn Lab 2 the angle-and-spin policy scored a full 500, but the cart drifted to −2.06 · the original reward only counts that the pole hasn’t fallen\nIn this lab we keep the policies and change the reward, four ways, and see which policy becomes the winner · we finish by designing the MDP for “make the leg stand straight” Checkpoint: start designing the MDP for “make the robot stand straight”",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#setup",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#setup",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "",
+    "text": "Same as Labs 1–2: Gymnasium 1.4.0 + classic-control (pygame-ce 2.5.8) on Colab or Python 3.10+ · Lab 1 explains why\nevaluate and the policies always_right, lean, lean_and_spin come from Lab 2 (already written for you) · the same seeds 0–19 · no randomness\n\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\n# from Lab 2\ndef evaluate(policy, env, seeds=range(20)):\n    returns = []\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        while not done:\n            obs, reward, terminated, truncated, info = env.step(policy(obs))\n            total += reward\n            done = terminated or truncated\n        returns.append(total)\n    return returns\n\ndef always_right(obs):\n    return 1\n\ndef lean(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle &gt; 0 else 0\n\ndef lean_and_spin(obs, k=0.5):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle + k * spin &gt; 0 else 0",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-1-a-new-policy-that-pulls-the-cart-back-to-the-middle",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-1-a-new-policy-that-pulls-the-cart-back-to-the-middle",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "Part 1: a new policy that pulls the cart back to the middle",
+    "text": "Part 1: a new policy that pulls the cart back to the middle\nThe answer to Lab 2’s exercise: add the cart’s position and the cart’s speed to the sum\nangle + 0.5 × spin + 0.1 × cart_pos + 0.1 × cart_speed · the cart is on the left (negative) → the sum drops → it pushes left a little more often, which tips the pole to the right, and then the cart has to run back right to catch it\n# ✏️ TODO 1 (▶ video 1:40): Add the cart's position and speed (both times 0.1) to lean_and_spin's sum\ndef centered(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle + 0.5 * spin + ___ &gt; 0 else 0\n\nPOLICIES = {\"always right\": always_right, \"lean\": lean, \"lean + spin\": lean_and_spin, \"centered\": centered}\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef centered(obs):\n    cart_pos, cart_speed, angle, spin = obs\n    return 1 if angle + 0.5 * spin + 0.1 * cart_pos + 0.1 * cart_speed &gt; 0 else 0\n\nPOLICIES = {\"always right\": always_right, \"lean\": lean, \"lean + spin\": lean_and_spin, \"centered\": centered}",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-2-change-the-reward-with-a-wrapper",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-2-change-the-reward-with-a-wrapper",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "Part 2: change the reward with a Wrapper",
+    "text": "Part 2: change the reward with a Wrapper\nGymnasium has gym.Wrapper: it wraps an existing environment and changes only what we want to change · here we change step to return a new reward computed from the state\nThe physics doesn’t change · terminated/truncated don’t change · only what counts as good changes\nclass NewReward(gym.Wrapper):\n    def __init__(self, env, reward_fn):\n        super().__init__(env)\n        self.reward_fn = reward_fn\n    # ✏️ TODO 2 (▶ video 2:30): Return everything unchanged, but with the new reward from reward_fn(obs, terminated)\n    def step(self, action):\n        obs, reward, terminated, truncated, info = self.env.step(action)\n        return obs, ___, terminated, truncated, info\n\ndef league(reward_fn, title):\n    env = NewReward(gym.make(\"CartPole-v1\"), reward_fn)\n    means = {name: np.mean(evaluate(p, env)) for name, p in POLICIES.items()}\n    print(title)\n    for name, m in sorted(means.items(), key=lambda kv: -kv[1]):\n        print(f\"  {name:&gt;12}: {m:8.2f}\")\n    return means\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nclass NewReward(gym.Wrapper):\n    def __init__(self, env, reward_fn):\n        super().__init__(env)\n        self.reward_fn = reward_fn\n    def step(self, action):\n        obs, reward, terminated, truncated, info = self.env.step(action)\n        return obs, self.reward_fn(obs, terminated), terminated, truncated, info\n\ndef league(reward_fn, title):\n    env = NewReward(gym.make(\"CartPole-v1\"), reward_fn)\n    means = {name: np.mean(evaluate(p, env)) for name, p in POLICIES.items()}\n    print(title)\n    for name, m in sorted(means.items(), key=lambda kv: -kv[1]):\n        print(f\"  {name:&gt;12}: {m:8.2f}\")\n    return means",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-3-reward-1-plus-one-every-step-the-original",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-3-reward-1-plus-one-every-step-the-original",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "Part 3: reward 1 — plus one every step (the original)",
+    "text": "Part 3: reward 1 — plus one every step (the original)\ndef plus_one(obs, terminated):\n    return 1.0\n\nresults = {\"+1 per step\": league(plus_one, \"reward 1: +1 per step\")}\nreward 1: +1 per step\n   lean + spin:   500.00\n      centered:   500.00\n          lean:    40.90\n  always right:     9.30",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-4-reward-2-score-by-how-close-the-cart-is-to-the-middle",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-4-reward-2-score-by-how-close-the-cart-is-to-the-middle",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "Part 4: reward 2 — score by how close the cart is to the middle",
+    "text": "Part 4: reward 2 — score by how close the cart is to the middle\n1 − (cart_pos / 2.4)² · the cart exactly in the middle = 1 · the closer to the ±2.4 edge, the less, down to 0 at the edge\n# ✏️ TODO 3 (▶ video 3:39): reward = 1 − (cart_pos / 2.4)²\ndef stay_centered(obs, terminated):\n    cart_pos = obs[0]\n    return ___\n\nresults[\"centre\"] = league(stay_centered, \"reward 2: stay in the middle\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef stay_centered(obs, terminated):\n    cart_pos = obs[0]\n    return 1.0 - (cart_pos / 2.4) ** 2\n\nresults[\"centre\"] = league(stay_centered, \"reward 2: stay in the middle\")\n\n\n\nreward 2: stay in the middle\n      centered:   497.75\n   lean + spin:   479.67\n          lean:    40.84\n  always right:     9.29\nenv = gym.make(\"CartPole-v1\")\nfig, ax = plt.subplots(figsize=(8, 3))\nfor name, color in [(\"lean + spin\", \"orange\"), (\"centered\", \"green\")]:\n    obs, info = env.reset(seed=0); xs, done = [obs[0]], False\n    while not done:\n        obs, r, terminated, truncated, info = env.step(POLICIES[name](obs)); xs.append(obs[0]); done = terminated or truncated\n    ax.plot(xs, label=name, color=color)\nax.axhline(-2.4, color=\"red\", ls=\"--\"); ax.axhline(2.4, color=\"red\", ls=\"--\")\nax.set_xlabel(\"step\"); ax.set_ylabel(\"cart position\"); ax.legend(); plt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-5-reward-3-a-penalty-for-tilting",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-5-reward-3-a-penalty-for-tilting",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "Part 5: reward 3 — a penalty for tilting",
+    "text": "Part 5: reward 3 — a penalty for tilting\nThink like this: “the pole should stand straight” → a penalty every step for how far it tilts, −|angle| (degrees) · no more plus one\nSounds reasonable. Let’s see who wins\ndef tilt_penalty(obs, terminated):\n    angle = obs[2]\n    return -abs(np.degrees(angle))\n\nresults[\"tilt\"] = league(tilt_penalty, \"reward 3: -|angle| every step\")\nreward 3: -|angle| every step\n  always right:   -48.45\n   lean + spin:  -103.80\n      centered:  -154.42\n          lean:  -200.27",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-6-reward-4-close-the-loophole",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-6-reward-4-close-the-loophole",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "Part 6: reward 4 — close the loophole",
+    "text": "Part 6: reward 4 — close the loophole\nSay clearly that falling is the worst thing: an extra −100 on the step the pole falls (terminated)\n# ✏️ TODO 4 (▶ video 5:42): Use tilt_penalty, then subtract 100 more if terminated\ndef tilt_and_fall(obs, terminated):\n    return tilt_penalty(obs, terminated) - ___\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef tilt_and_fall(obs, terminated):\n    return tilt_penalty(obs, terminated) - (100.0 if terminated else 0.0)\n\nresults[\"tilt + fall\"] = league(tilt_and_fall, \"reward 4: -|angle|, and -100 for a fall\")\n\n\n\nreward 4: -|angle|, and -100 for a fall\n   lean + spin:  -103.80\n  always right:  -148.45\n      centered:  -154.42\n          lean:  -300.27\nfig, axes = plt.subplots(1, 4, figsize=(16, 3.2))\nfor ax, (title, means) in zip(axes, results.items()):\n    names, vals = list(means), list(means.values())\n    ax.bar(names, vals, color=[\"green\" if v == max(vals) else \"gray\" for v in vals])\n    ax.set_title(f\"reward: {title}\"); ax.tick_params(axis=\"x\", rotation=30)\nplt.tight_layout(); plt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-7-checkpoint-design-the-mdp-for-make-the-leg-stand-straight",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#part-7-checkpoint-design-the-mdp-for-make-the-leg-stand-straight",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "Part 7: Checkpoint — design the MDP for “make the leg stand straight”",
+    "text": "Part 7: Checkpoint — design the MDP for “make the leg stand straight”\nThe two-joint leg from EP05: the pelvis slides up and down a rail · hip and knee have servos · it starts crouched · the goal is to straighten the leg so the pelvis rises, then stand still\nFill in this table before you watch Lab 4 (our sample answer is in the table):\n\n\n\n\n\n\n\n\npart of the MDP\nquestion\nour answer\n\n\n\n\nstate / observation\nwhat does the robot need to know?\npelvis height, pelvis up/down speed, hip/knee angles, hip/knee speeds (6 numbers)\n\n\naction\nwhat do we command, and to whom?\ntarget angles for hip and knee (2 numbers) → the PD in a position actuator, like Microduck\n\n\nreward\nwhat counts as good?\nclose to standing height = good · a penalty for jerky actions · a big penalty for falling\n\n\nterminated\nwhy does it end?\nthe pelvis gets too low (collapsed)\n\n\ntruncated\nwhen does time run out?\nafter 200 steps (4 seconds at 50 Hz)\n\n\n\nWatch for loopholes: if the reward were just “pelvis height”, the robot might jump up for a moment, score, and drop back down · so we score by the distance from standing height, not height alone",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab3-change-reward.html#summary-try-it",
+    "href": "ep06-rl-mdp/ep06-lab3-change-reward.html#summary-try-it",
+    "title": "Lab 3 — Change the reward, see what counts as good",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n\n\n\n\n\n\n\n\nreward\nwinner\nalways right\nlean\nlean + spin\ncentered\n\n\n\n\n+1 every step\ntie\n9.30\n40.90\n500.00\n500.00\n\n\n1 − (x/2.4)²\ncentered\n9.29\n40.84\n479.67\n497.75\n\n\n−|angle|\nalways right (falls fast)\n−48.45\n−200.27\n−103.80\n−154.42\n\n\n−|angle| − 100 for a fall\nlean + spin\n−148.45\n−300.27\n−103.80\n−154.42\n\n\n\n\nThe policies don’t change, the reward does → the winner changes · the reward defines what counts as good\nA reward made only of penalties makes ending the episode early pay off: reward hacking\ngym.Wrapper changes the reward without touching the physics\n\nTry it: take reward 3 but add +1 every step (1 − |angle|/12) and see who wins · try lowering the fall penalty from 100 to 10\nNext: Lab 4, writing the stand-straight leg MDP as our own Gymnasium environment, with MuJoCo",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Lab 3 — Change the reward, see what counts as good</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html",
+    "title": "Lab 4 — Our own Gymnasium environment: a leg that has to stand up",
+    "section": "",
+    "text": "Setup\nEP06 · RL and MDP · Previous video: Lab 3, changing the reward\nIn Lab 3 we designed the MDP for “make the leg stand straight” on paper · in this lab we write it as a real gym.Env, with EP05’s two-joint leg in MuJoCo\nThen we can use reset / step on it exactly like the cart-pole in Lab 1 Checkpoint: our environment passes check_env, and hand-written policies get the returns the reward intends",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#setup",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#setup",
+    "title": "Lab 4 — Our own Gymnasium environment: a leg that has to stand up",
+    "section": "",
+    "text": "Gymnasium 1.4.0 (Lab 1 explains why) + MuJoCo 3.17.0 (the same as EP05) on Colab or Python 3.10+ · no GPU needed\nEach episode’s start is randomised a little with a seed · every run gives the same numbers\n\n%pip install -q \"gymnasium==1.4.0\" \"mujoco==3.17.0\"\n\nimport os, sys\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport gymnasium as gym\nfrom gymnasium import spaces\nfrom gymnasium.utils.env_checker import check_env\nimport mujoco\nimport numpy as np\nimport matplotlib.pyplot as plt",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#part-1-the-leg-from-ep05",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#part-1-the-leg-from-ep05",
+    "title": "Lab 4 — Our own Gymnasium environment: a leg that has to stand up",
+    "section": "Part 1: the leg from EP05",
+    "text": "Part 1: the leg from EP05\nThe same file as EP05 · the actuators are &lt;position kp=\"60\" kv=\"2\"&gt;: ctrl is the target angle and MuJoCo does the PD (EP05 Lab 4) · just like Microduck’s servos\nCrouch: hip −30° / knee 60° · standing straight, the pelvis is 0.43 m high\nLEG = \"\"\"\n&lt;mujoco model=\"leg\"&gt;\n  &lt;option timestep=\"0.001\"/&gt;\n  &lt;default&gt;&lt;joint damping=\"0.5\"/&gt;&lt;/default&gt;\n  &lt;visual&gt;&lt;headlight ambient=\"0.5 0.5 0.5\"/&gt;&lt;/visual&gt;\n  &lt;worldbody&gt;\n    &lt;geom name=\"floor\" type=\"plane\" size=\"1 1 0.05\" rgba=\"0.85 0.85 0.8 1\"/&gt;\n    &lt;body name=\"pelvis\" pos=\"0 0 0.48\"&gt;\n      &lt;joint name=\"rail\" type=\"slide\" axis=\"0 0 1\"/&gt;\n      &lt;geom type=\"box\" size=\"0.06 0.06 0.03\" mass=\"1\" rgba=\"0.3 0.5 0.8 1\"/&gt;\n      &lt;body name=\"thigh\"&gt;\n        &lt;joint name=\"hip\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n        &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n        &lt;body name=\"shin\" pos=\"0 0 -0.2\"&gt;\n          &lt;joint name=\"knee\" type=\"hinge\" axis=\"0 1 0\"/&gt;\n          &lt;geom type=\"capsule\" fromto=\"0 0 0  0 0 -0.2\" size=\"0.02\" rgba=\"1 0.5 0 1\"/&gt;\n          &lt;geom name=\"foot\" type=\"sphere\" pos=\"0 0 -0.2\" size=\"0.03\" rgba=\"0.2 0.2 0.2 1\"/&gt;\n        &lt;/body&gt;\n      &lt;/body&gt;\n    &lt;/body&gt;\n  &lt;/worldbody&gt;\n  &lt;actuator&gt;\n    &lt;position name=\"hip\" joint=\"hip\" kp=\"60\" kv=\"2\"/&gt;\n    &lt;position name=\"knee\" joint=\"knee\" kp=\"60\" kv=\"2\"/&gt;\n  &lt;/actuator&gt;\n&lt;/mujoco&gt;\n\"\"\"\nCROUCH = np.radians([-30, 60])   # hip, knee\nSTAND = 0.43                     # pelvis height when the leg is straight (m)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#part-2-writing-a-gym.env",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#part-2-writing-a-gym.env",
+    "title": "Lab 4 — Our own Gymnasium environment: a leg that has to stand up",
+    "section": "Part 2: writing a gym.Env",
+    "text": "Part 2: writing a gym.Env\nA Gymnasium environment is a class with 4 things, matching the MDP table from Lab 3:\n\n\n\n\n\n\n\npart\nin the MDP\n\n\n\n\nobservation_space\nstate: 6 numbers (pelvis height and speed, hip/knee angles and speeds)\n\n\naction_space\naction: 2 numbers · offsets from the crouch, from −1 to 1 rad (like Microduck, which sends offsets from its standing pose)\n\n\nreset\nthe start: the crouch + a little randomness\n\n\nstep\nsend the action → 0.02 s of physics (50 Hz) → reward, terminated, truncated\n\n\n\nclass StandLeg(gym.Env):\n    def __init__(self):\n        self.model = mujoco.MjModel.from_xml_string(LEG)\n        self.data = mujoco.MjData(self.model)\n        # ✏️ TODO 1 (▶ video 2:11): action: 2 numbers from −1 to 1\n        self.observation_space = spaces.Box(-np.inf, np.inf, shape=(6,), dtype=np.float64)\n        self.action_space = ___\n\n    def _obs(self):\n        d = self.data\n        height = 0.48 + d.qpos[0]\n        return np.array([height, d.qvel[0], d.qpos[1], d.qpos[2], d.qvel[1], d.qvel[2]])\n\n    def reset(self, seed=None, options=None):\n        super().reset(seed=seed)\n        mujoco.mj_resetData(self.model, self.data)\n        self.data.qpos[1:3] = CROUCH + self.np_random.uniform(-0.05, 0.05, size=2)\n        self.data.ctrl[:] = self.data.qpos[1:3]\n        for _ in range(500):\n            mujoco.mj_step(self.model, self.data)   # 0.5 s to settle onto the floor\n        self.last_action, self.steps = np.zeros(2), 0\n        return self._obs(), {}\n\n    # ✏️ TODO 2 (▶ video 3:04): The servos' target angles = the crouch + action\n    def step(self, action):\n        action = np.clip(action, -1.0, 1.0)\n        self.data.ctrl[:] = ___\n        for _ in range(20):\n            mujoco.mj_step(self.model, self.data)   # 20 x 0.001 s = one step at 50 Hz\n        # ✏️ TODO 3 (▶ video 3:23): reward = 1 − |height − STAND| / 0.1 − 0.1 × the sum of (action − last_action)²\n        obs = self._obs()\n        height = obs[0]\n        reward = ___\n        # ✏️ TODO 4 (▶ video 3:39): End with terminated when the pelvis is below 0.25 m\n        terminated = ___\n        if terminated:\n            reward -= 100.0\n        self.last_action, self.steps = action.copy(), self.steps + 1\n        truncated = self.steps &gt;= 200\n        return obs, reward, terminated, truncated, {}\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nclass StandLeg(gym.Env):\n    def __init__(self):\n        self.model = mujoco.MjModel.from_xml_string(LEG)\n        self.data = mujoco.MjData(self.model)\n        self.observation_space = spaces.Box(-np.inf, np.inf, shape=(6,), dtype=np.float64)\n        self.action_space = spaces.Box(-1.0, 1.0, shape=(2,), dtype=np.float64)\n\n    def _obs(self):\n        d = self.data\n        height = 0.48 + d.qpos[0]\n        return np.array([height, d.qvel[0], d.qpos[1], d.qpos[2], d.qvel[1], d.qvel[2]])\n\n    def reset(self, seed=None, options=None):\n        super().reset(seed=seed)\n        mujoco.mj_resetData(self.model, self.data)\n        self.data.qpos[1:3] = CROUCH + self.np_random.uniform(-0.05, 0.05, size=2)\n        self.data.ctrl[:] = self.data.qpos[1:3]\n        for _ in range(500):\n            mujoco.mj_step(self.model, self.data)   # 0.5 s to settle onto the floor\n        self.last_action, self.steps = np.zeros(2), 0\n        return self._obs(), {}\n\n    def step(self, action):\n        action = np.clip(action, -1.0, 1.0)\n        self.data.ctrl[:] = CROUCH + action\n        for _ in range(20):\n            mujoco.mj_step(self.model, self.data)   # 20 x 0.001 s = one step at 50 Hz\n        obs = self._obs()\n        height = obs[0]\n        reward = 1.0 - abs(height - STAND) / 0.1 - 0.1 * np.sum((action - self.last_action) ** 2)\n        terminated = bool(height &lt; 0.25)\n        if terminated:\n            reward -= 100.0\n        self.last_action, self.steps = action.copy(), self.steps + 1\n        truncated = self.steps &gt;= 200\n        return obs, reward, terminated, truncated, {}\n\n\n\nrenderer, cam = None, mujoco.MjvCamera()\ncam.lookat[:] = [0, 0, 0.25]\ncam.distance, cam.azimuth, cam.elevation = 1.1, 90, -5\n\ndef snapshot(env):\n    global renderer\n    if renderer is None:\n        renderer = mujoco.Renderer(env.model, height=360, width=320)\n    renderer.update_scene(env.data, camera=cam)\n    return renderer.render()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#part-3-checking-with-check_env",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#part-3-checking-with-check_env",
+    "title": "Lab 4 — Our own Gymnasium environment: a leg that has to stand up",
+    "section": "Part 3: checking with check_env",
+    "text": "Part 3: checking with check_env\nGymnasium has a checker that the environment follows the rules: reset returns values inside observation_space, step returns five values of the right types, the same seed gives the same result\nenv = StandLeg()\ncheck_env(env, skip_render_check=True)\nprint(\"check_env: passed\")\ncheck_env: passed\n\n.../site-packages/gymnasium/utils/env_checker.py:372: UserWarning: WARN: A Box observation space minimum value is -infinity. This is probably too low.\n  logger.warn(\n.../site-packages/gymnasium/utils/env_checker.py:376: UserWarning: WARN: A Box observation space maximum value is infinity. This is probably too high.\n  logger.warn(\nobs, info = env.reset(seed=0)\nprint(\"obs:\", obs.round(3))\nprint(\"pelvis height:\", obs[0].round(3), \"| standing height:\", STAND)\nplt.imshow(snapshot(env)); plt.axis(\"off\"); plt.show()\nobs: [ 0.376 -0.    -0.516  1.041  0.005  0.003]\npelvis height: 0.376 | standing height: 0.43",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#part-4-trying-policies-by-hand",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#part-4-trying-policies-by-hand",
+    "title": "Lab 4 — Our own Gymnasium environment: a leg that has to stand up",
+    "section": "Part 4: trying policies by hand",
+    "text": "Part 4: trying policies by hand\nevaluate as in Lab 2, but it also gives the policy the step number · the best possible return is 200 (1 per step × 200 steps)\n\nstay crouched: action 0 = keep the crouch\nstraighten: action = −CROUCH → target angles 0, 0 = straighten at once\nrandom: random · deep squat: crouch deeper\n\ndef evaluate(policy, seeds=range(20)):\n    returns, falls = [], 0\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        env.action_space.seed(seed)\n        total, t, done = 0.0, 0, False\n        while not done:\n            obs, reward, terminated, truncated, info = env.step(policy(obs, t))\n            total, t, done = total + reward, t + 1, terminated or truncated\n        returns.append(total); falls += terminated\n    print(f\"mean {np.mean(returns):8.2f} | falls {falls} of {len(returns)}\")\n\nPOLICIES = {\n    \"stay crouched\": lambda obs, t: np.zeros(2),\n    \"straighten\":    lambda obs, t: -CROUCH,\n    \"random\":        lambda obs, t: env.action_space.sample(),\n    \"deep squat\":    lambda obs, t: np.array([-0.5, 1.0]),\n}\nfor name, policy in POLICIES.items():\n    print(f\"{name:&gt;13}:\", end=\" \"); evaluate(policy)\nstay crouched: mean    86.87 | falls 0 of 20\n   straighten: mean   192.21 | falls 0 of 20\n       random: mean    41.71 | falls 2 of 20\n   deep squat: mean  -101.76 | falls 20 of 20",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#part-5-straighten-at-once-vs-straighten-gradually",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#part-5-straighten-at-once-vs-straighten-gradually",
+    "title": "Lab 4 — Our own Gymnasium environment: a leg that has to stand up",
+    "section": "Part 5: straighten at once vs straighten gradually",
+    "text": "Part 5: straighten at once vs straighten gradually\nStraightening at once still doesn’t reach 200 · let’s look at the pelvis height step by step, next to a policy that straightens gradually over 10 steps (0.2 seconds)\n# ✏️ TODO 5 (▶ video 6:52): The target goes t/n of the way from the crouch (0) to standing (−CROUCH) · never past the whole way\ndef ramp(obs, t, n=10):\n    return ___\n\nprint(\"ramp 10 steps:\", end=\" \"); evaluate(ramp)\nfig, ax = plt.subplots(figsize=(8, 3))\nframes = {}\nfor name, policy in [(\"straighten\", POLICIES[\"straighten\"]), (\"ramp 10 steps\", ramp)]:\n    obs, info = env.reset(seed=0); heights = [obs[0]]; frames[name] = [snapshot(env)]\n    for t in range(200):\n        obs, reward, terminated, truncated, info = env.step(policy(obs, t))\n        heights.append(obs[0]); frames[name].append(snapshot(env))\n    ax.plot(heights[:40], marker=\".\", label=name)\n    print(f\"{name}: highest {max(heights):.3f} at step {int(np.argmax(heights))}\")\nax.axhline(STAND, color=\"green\", ls=\"--\", label=\"standing height\")\nax.set_xlabel(\"step\"); ax.set_ylabel(\"pelvis height (m)\"); ax.legend(); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef ramp(obs, t, n=10):\n    return -CROUCH * min(1.0, t / n)\n\nprint(\"ramp 10 steps:\", end=\" \"); evaluate(ramp)\nfig, ax = plt.subplots(figsize=(8, 3))\nframes = {}\nfor name, policy in [(\"straighten\", POLICIES[\"straighten\"]), (\"ramp 10 steps\", ramp)]:\n    obs, info = env.reset(seed=0); heights = [obs[0]]; frames[name] = [snapshot(env)]\n    for t in range(200):\n        obs, reward, terminated, truncated, info = env.step(policy(obs, t))\n        heights.append(obs[0]); frames[name].append(snapshot(env))\n    ax.plot(heights[:40], marker=\".\", label=name)\n    print(f\"{name}: highest {max(heights):.3f} at step {int(np.argmax(heights))}\")\nax.axhline(STAND, color=\"green\", ls=\"--\", label=\"standing height\")\nax.set_xlabel(\"step\"); ax.set_ylabel(\"pelvis height (m)\"); ax.legend(); plt.show()\n\n\n\nramp 10 steps: mean   195.31 | falls 0 of 20\nstraighten: highest 0.496 at step 7\nramp 10 steps: highest 0.429 at step 200\nfig, axes = plt.subplots(1, 3, figsize=(10, 3.5))\nfor a, (name, k) in zip(axes, [(\"straighten\", 0), (\"straighten\", 7), (\"ramp 10 steps\", 7)]):\n    a.imshow(frames[name][k]); a.set_title(f\"{name}, step {k}\"); a.axis(\"off\")\nplt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
+    ]
+  },
+  {
+    "objectID": "ep06-rl-mdp/ep06-lab4-own-env.html#summary-try-it",
+    "href": "ep06-rl-mdp/ep06-lab4-own-env.html#summary-try-it",
+    "title": "Lab 4 — Our own Gymnasium environment: a leg that has to stand up",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\npolicy\nmean return (20 episodes, best 200)\n\n\n\n\ndeep squat\n−101.76 · collapses all 20 times\n\n\nrandom\n41.71 · collapses twice\n\n\nstay crouched\n86.87\n\n\nstraighten at once\n192.21 · springs up to 0.496 m\n\n\nstraighten over 10 steps\n195.31 · stops at 0.429 m, no spring\n\n\n\n\ngym.Env = observation_space + action_space + reset + step · matching the state, the action, the start and the agent–environment loop\ncheck_env checks that it follows Gymnasium’s rules\nWe wrote every policy here · to find the best ramp length we’d have to try values one by one: a learning agent will do the trying for us\n\nTry it: change the ramp’s n to 25 and 50 · try changing the reward to count only the pelvis height, and see which policy wins\nNext: the EP06 recap",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
     ]
   }
 ]
