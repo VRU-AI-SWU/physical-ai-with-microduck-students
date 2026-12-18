@@ -2599,5 +2599,489 @@
       "Season 2 · การเรียนรู้ (EP06–EP09)",
       "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — สร้าง Gymnasium environment ของเราเอง: ขาที่ต้องยืนตรง</span>"
     ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html",
+    "href": "ep07-value-q-learning/index.html",
+    "title": "EP07 Value และ Q-learning",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#จดประสงคการเรยนร",
+    "href": "ep07-value-q-learning/index.html#จดประสงคการเรยนร",
+    "title": "EP07 Value และ Q-learning",
+    "section": "",
+    "text": "อธิบายว่า value ของ state กับ action value (ค่า Q) ต่างกันอย่างไร และทำไมรู้ค่า Q แล้วได้ policy มาฟรี\nอธิบายแนวคิดของ Bellman equation: value ของที่นี่ ต่อกับ value ของที่ถัดไป\nอธิบาย TD learning และ TD error ด้วยตัวอย่างการขับรถกลับบ้าน\nอัปเดตค่า Q หนึ่งครั้งด้วยมือ จากค่า α, r, γ และค่า Q ที่กำหนด\nอธิบายว่าทำไมต้องใช้ epsilon-greedy และทำไมจึงลด ε ลงระหว่าง train\nเขียน Q-learning เองบน FrozenLake และอ่าน value ที่เรียนได้บนแผนที่\nอธิบายผลของ learning rate, discount และ epsilon ต่อการเรียนรู้ จากผลที่วัดหลาย seed\nแบ่งค่าที่ต่อเนื่องเป็นช่อง และอธิบายว่าทำไม Q-table ใช้กับหุ่นจริงอย่าง Microduck ไม่ได้",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#ทานดหรอไมด",
+    "href": "ep07-value-q-learning/index.html#ทานดหรอไมด",
+    "title": "EP07 Value และ Q-learning",
+    "section": "ท่านี้ดีหรือไม่ดี",
+    "text": "ท่านี้ดีหรือไม่ดี\nEP06 จบด้วยคำถามค้าง: policy ทุกตัวที่ใช้ เราเขียนเองทั้งหมด ถ้าไม่เขียนเอง agent จะรู้ได้อย่างไรว่าสถานการณ์ไหนดี ลองนึกถึง Microduck ที่กำลังก้าว ตัวเอนไปข้างหน้านิดหนึ่ง ท่านี้ดีหรือไม่ดี ยังตอบทันทีไม่ได้ เพราะขึ้นอยู่กับว่าต่อจากนี้จะเกิดอะไร ถ้าเอนต่อ อีกครึ่งวินาทีก็ล้ม ถ้าดึงตัวกลับ ก็ยืนได้ EP นี้ให้ตัวเลขกับคำว่า “ดี” นั้น เรียกว่า value แล้วเขียน algorithm เรียนรู้ตัวแรกของเรา คือ Q-learning ที่หาตัวเลขพวกนี้ได้เองจากการลองผิดลองถูก",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#value-ทนดแคไหน",
+    "href": "ep07-value-q-learning/index.html#value-ทนดแคไหน",
+    "title": "EP07 Value และ Q-learning",
+    "section": "Value: ที่นี่ดีแค่ไหน",
+    "text": "Value: ที่นี่ดีแค่ไหน\nตำรา RL ใช้ตัวอย่างกอล์ฟ (Sutton และ Barto 2018): เป้าหมายคือตีลงหลุมด้วยจำนวนครั้งน้อยที่สุด ทุกครั้งที่ตีจึงเหมือนได้คะแนน −1 ลูกที่จุดเริ่มอาจต้องตีอีกราวสี่ครั้ง ลูกกลางสนามอีกสองครั้ง ลูกบนกรีนข้างหลุมอีกครั้งเดียว ทั้งที่ยังไม่มีใครตีลูกไหนเลย เราก็บอกได้แล้วว่าลูกบนกรีนอยู่ในสถานการณ์ที่ดีที่สุด\nvalue ของ state (\\(V\\)) คือ return ที่คาดว่าจะได้ ถ้าเริ่มจากตรงนี้แล้วเล่นตาม policy ของเราต่อไปจนจบ reward บอกว่า ตอนนี้ ได้อะไร ส่วน value บอกว่า จากตรงนี้ไป จะได้อีกเท่าไร และ value ขึ้นอยู่กับ policy ด้วย: ถ้าเป็นนักกอล์ฟมือใหม่ ลูกบนกรีนอาจต้องตีอีกสามครั้ง",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#action-value-ทำ-action-นทน-ดแคไหน",
+    "href": "ep07-value-q-learning/index.html#action-value-ทำ-action-นทน-ดแคไหน",
+    "title": "EP07 Value และ Q-learning",
+    "section": "Action value: ทำ action นี้ที่นี่ ดีแค่ไหน",
+    "text": "Action value: ทำ action นี้ที่นี่ ดีแค่ไหน\nvalue ยังไม่ได้บอกว่าควรทำอะไร เราจึงต้องมีตัวเลขอีกตัว กลับไปที่ลูกกลางสนาม:\n\n\n\nตารางที่ 26.1: ค่า Q ของลูกกลางสนาม (ตีหนึ่งครั้งได้ −1)\n\n\n\n\n\nไม้ที่เลือก (action)\nเกิดอะไรขึ้น\nต้องตีอีก\nค่า Q\n\n\n\n\ndriver (ตีไกล)\nลูกเลยกรีน\n3\n−3\n\n\niron (ระยะกลาง)\nลูกขึ้นกรีนพอดี\n2\n−2\n\n\nputter\nลูกกลิ้งไปแค่สิบเมตร\n3\n−3\n\n\n\n\n\n\nตัวเลขที่ผูกกับคู่ state และ action แบบนี้เรียกว่า action value หรือ ค่า Q: \\(Q(s, a)\\) คือ return ที่คาดว่าจะได้ ถ้าที่ state \\(s\\) เราทำ action \\(a\\) ก่อน แล้วเล่นตาม policy ต่อไป ข้อดีคือ เมื่อรู้ค่า Q แล้ว policy ก็ได้มาฟรี: ในแต่ละ state เลือก action ที่ค่า Q สูงที่สุด ไม่ต้องมองไกลกว่าหนึ่งก้าว เพราะค่า Q คิดเรื่องอนาคตไว้ให้แล้ว สั้นๆ คือ V บอกว่าที่นี่ดีแค่ไหน ส่วน Q บอกว่าที่นี่ ทำแบบนี้ ดีแค่ไหน",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#bellman-equation-value-ของทน-ตอกบ-value-ของทถดไป",
+    "href": "ep07-value-q-learning/index.html#bellman-equation-value-ของทน-ตอกบ-value-ของทถดไป",
+    "title": "EP07 Value และ Q-learning",
+    "section": "Bellman equation: value ของที่นี่ ต่อกับ value ของที่ถัดไป",
+    "text": "Bellman equation: value ของที่นี่ ต่อกับ value ของที่ถัดไป\nนึกถึงก้อนหินข้ามลำธาร ก้อนสุดท้ายมีธงเป้าหมาย ก้าวไปถึงธงได้ reward 1 ก้อนที่อยู่ติดธงจึงมี value 1 ก้อนก่อนหน้านั้นยังไม่ได้ reward อะไร แต่ก้าวเดียวก็ถึงก้อนที่มีค่า 1 จึงได้ \\(1 \\times \\gamma\\) ถ้า \\(\\gamma = 0.9\\) ก็ได้ 0.9 ก้อนก่อนหน้านั้นอีกได้ 0.81\n\n\n\n\n\n\nflowchart TB\n  A[\"ก้อนที่ห่างสามก้าว&lt;br/&gt;0.81\"] --&gt; B[\"ก้อนที่ห่างสองก้าว&lt;br/&gt;0.9\"]\n  B --&gt; C[\"ก้อนติดธง&lt;br/&gt;1\"]\n  C --&gt; F[\"🚩 ธง: reward 1\"]\n\n\n value ไหลย้อนจากเป้าหมายทีละก้าว (γ = 0.9) \n\n\n\nนี่คือหัวใจของ Bellman equation: value ของที่นี่ เท่ากับ reward ที่ได้ตอนนี้ บวก discount คูณ value ของที่ที่จะไปถึงต่อ ถ้าพื้นลื่นแล้วไปถึงได้หลายที่ ก็เฉลี่ยตามโอกาสของแต่ละที่ ข้อดีคือไม่ต้องรอจนจบเกมแล้วนับ return ทั้งก้อน แค่ดูหนึ่งก้าวข้างหน้าแล้วเชื่อค่าของก้าวถัดไป value จะค่อยๆ ไหลย้อนจากเป้าหมายมาถึงจุดเริ่มเอง",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#td-learning-อปเดตทนท-ไมตองรอถงปลายทาง",
+    "href": "ep07-value-q-learning/index.html#td-learning-อปเดตทนท-ไมตองรอถงปลายทาง",
+    "title": "EP07 Value และ Q-learning",
+    "section": "TD learning: อัปเดตทันที ไม่ต้องรอถึงปลายทาง",
+    "text": "TD learning: อัปเดตทันที ไม่ต้องรอถึงปลายทาง\nagent ไม่รู้กติกาของโลกล่วงหน้า ต้องเรียนจากสิ่งที่เจอ ตำรายกตัวอย่างการขับรถกลับบ้าน: ออกจากที่ทำงาน ทายว่าจะถึงบ้านในสามสิบนาที พอขึ้นทางด่วนเจอรถติด ก็ทายใหม่ทันทีว่าน่าจะสี่สิบห้านาที ไม่ต้องรอถึงบ้านก่อน ถึงจะรู้ว่าการทายครั้งแรกมองโลกในแง่ดีเกินไป\nการเรียนแบบนี้เรียกว่า TD learning (temporal difference): เอาค่าที่ทายไว้ตอนนี้ไปเทียบกับ เป้าใหม่ ซึ่งคือ reward ที่เพิ่งได้ บวกค่าที่ทายของก้าวถัดไป ส่วนต่างเรียกว่า TD error บอกว่าเราประหลาดใจแค่ไหน แล้วขยับค่าที่ทายไว้ไปทางเป้าใหม่ทีละน้อย ขยับมากหรือน้อยกำหนดด้วย learning rate \\(\\alpha\\): \\(\\alpha\\) เล็กคือค่อยๆ เชื่อ \\(\\alpha\\) ใหญ่คือเปลี่ยนใจเร็ว",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#q-learning-อปเดตคา-q-หนงครง",
+    "href": "ep07-value-q-learning/index.html#q-learning-อปเดตคา-q-หนงครง",
+    "title": "EP07 Value และ Q-learning",
+    "section": "Q-learning: อัปเดตค่า Q หนึ่งครั้ง",
+    "text": "Q-learning: อัปเดตค่า Q หนึ่งครั้ง\nเอา TD มาใช้กับค่า Q ก็ได้ Q-learning:\n\\[\nQ(s, a) \\leftarrow Q(s, a) + \\alpha \\big[\\, r + \\gamma \\max_{a'} Q(s', a') - Q(s, a) \\,\\big]\n\\]\nอ่านทีละส่วน: ค่า Q เดิม บวก \\(\\alpha\\) คูณ TD error ส่วน TD error คือเป้าใหม่ลบค่า Q เดิม และเป้าใหม่คือ reward ที่เพิ่งได้ บวก discount คูณ ค่า Q ที่ดีที่สุดของ state ถัดไป ที่ใช้ค่าที่ดีที่สุด เพราะเราอยากรู้ว่าถ้าต่อจากนี้เล่นให้ดีที่สุดจะได้เท่าไร ถึง agent จะยังลองมั่วๆ อยู่ก็ตาม\n\n\n\nตารางที่ 26.2: อัปเดต Q หนึ่งครั้ง (\\(\\alpha = 0.1\\), \\(\\gamma = 0.9\\))\n\n\n\n\n\nขั้น\nคำนวณ\nผล\n\n\n\n\nค่าเดิม\n\\(Q(s, \\text{right})\\)\n0.5\n\n\nเป้าใหม่\n\\(r + \\gamma \\max Q(s') = 0 + 0.9 \\times 0.8\\)\n0.72\n\n\nTD error\n\\(0.72 - 0.5\\)\n0.22\n\n\nค่าใหม่\n\\(0.5 + 0.1 \\times 0.22\\)\n0.522\n\n\n\n\n\n\nค่า Q ทั้งหมดเก็บใน Q-table: หนึ่งแถวต่อหนึ่ง state หนึ่งช่องต่อหนึ่ง action ทุกครั้งที่ agent เดินหนึ่งก้าว ก็แก้ตัวเลขในตารางหนึ่งช่อง",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#epsilon-greedy-สวนใหญใชสงทร-บางครงลองของใหม",
+    "href": "ep07-value-q-learning/index.html#epsilon-greedy-สวนใหญใชสงทร-บางครงลองของใหม",
+    "title": "EP07 Value และ Q-learning",
+    "section": "Epsilon-greedy: ส่วนใหญ่ใช้สิ่งที่รู้ บางครั้งลองของใหม่",
+    "text": "Epsilon-greedy: ส่วนใหญ่ใช้สิ่งที่รู้ บางครั้งลองของใหม่\nถ้า agent เลือก action ที่ค่า Q สูงสุดทุกครั้งตั้งแต่ต้น จะมีปัญหา: ตอนเริ่มค่า Q เป็นศูนย์ทั้งตาราง อะไรที่บังเอิญได้ผลก่อนจะถูกเลือกซ้ำไปเรื่อยๆ โดยไม่เคยลองทางอื่น นี่คือเรื่อง exploration กับ exploitation จาก EP06 (ร้านอาหารร้านโปรด) วิธีที่ง่ายที่สุดคือ epsilon-greedy: ก่อนเลือกทุกครั้ง ด้วยความน่าจะเป็น \\(\\varepsilon\\) (เช่นหนึ่งในสิบ) เลือก action แบบสุ่ม นอกนั้นเลือก action ที่ค่า Q สูงที่สุด เรียกว่าการเลือกแบบ greedy ใน lab เราเริ่ม \\(\\varepsilon = 1\\) คือสุ่มทุกครั้งเพราะยังไม่รู้อะไร แล้วค่อยๆ ลดลงเหลือ 0.05\n\n\n\n\n\n\nflowchart TB\n  S[\"state s\"] --&gt; E{\"สุ่มได้น้อยกว่า ε?\"}\n  E --&gt;|ใช่| R[\"action แบบสุ่ม\"]\n  E --&gt;|ไม่| G[\"action ที่ค่า Q สูงสุด\"]\n  R --&gt; T[\"เดินหนึ่งก้าว ได้ r และ s′\"]\n  G --&gt; T\n  T --&gt; U[\"อัปเดต Q(s, a) ไปทาง r + γ max Q(s′)\"]\n\n\n หนึ่งก้าวของ Q-learning",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#frozenlake-value-ไหลยอนจากเปาหมาย",
+    "href": "ep07-value-q-learning/index.html#frozenlake-value-ไหลยอนจากเปาหมาย",
+    "title": "EP07 Value และ Q-learning",
+    "section": "FrozenLake: value ไหลย้อนจากเป้าหมาย",
+    "text": "FrozenLake: value ไหลย้อนจากเป้าหมาย\nLab 1 ลองทั้งหมดนี้บน FrozenLake ของ Gymnasium: ทะเลสาบน้ำแข็ง 4 × 4 ช่อง เริ่มมุมบนซ้าย เป้าหมายมุมล่างขวา ระหว่างทางมีหลุมสี่หลุม ตกหลุมแล้วจบเกม มีสองอย่างที่ทำให้ไม่ง่าย: reward มีแค่ตอนถึงเป้าหมาย (ได้ 1 นอกนั้นได้ 0) และพื้นลื่น สั่งไปทางขวา ไปทางขวาจริงแค่หนึ่งในสาม อีกสองในสามลื่นไปทางตั้งฉาก\nตอนต้น agent สุ่มเดินและตกหลุมเกือบทุกครั้ง แต่เมื่อไรที่บังเอิญถึงเป้าหมาย ช่องข้างเป้าหมายก็ได้ค่า Q ขึ้นมาก่อน รอบต่อๆ ไปช่องที่เดินมาถึงช่องนั้นก็ได้ค่าตาม value จึงค่อยๆ ไหลย้อนจากเป้าหมายกลับมาถึงจุดเริ่ม เหมือนก้อนหินข้ามลำธาร เอกสารของ Gymnasium บอกว่า policy ที่ดีที่สุดของเกมนี้ถึงเป้าหมายได้ราว 74% ไม่ถึงร้อย เพราะพื้นลื่น",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#ทำไม-q-table-ใชกบหนจรงไมได",
+    "href": "ep07-value-q-learning/index.html#ทำไม-q-table-ใชกบหนจรงไมได",
+    "title": "EP07 Value และ Q-learning",
+    "section": "ทำไม Q-table ใช้กับหุ่นจริงไม่ได้",
+    "text": "ทำไม Q-table ใช้กับหุ่นจริงไม่ได้\nFrozenLake มี 16 state และ 4 action ตาราง Q จึงมีแค่ 64 ตัวเลข แต่มุมของข้อต่อ Microduck เป็นค่าต่อเนื่อง ต้อง แบ่งเป็นช่อง (discretize) ก่อน ถ้าแบ่งมุมของแต่ละข้อต่อเป็น 10 ช่อง Microduck มี 14 ข้อต่อ จำนวน state คือ \\(10^{14}\\) หรือหนึ่งร้อยล้านล้าน ถ้าไปเยี่ยมแต่ละ state แค่ครั้งเดียว 50 state ต่อวินาที ก็ต้องใช้เวลาราว หกหมื่นสามพันปี และนี่ยังไม่รวมความเร็วของข้อต่อและความเอียงของลำตัว\nปัญหาที่ลึกกว่าคือ ช่องในตารางไม่ช่วยกันเลย: เรียนรู้ว่าเอนไปข้างหน้าสิบองศาแล้วล้ม ไม่ได้ช่วยให้รู้ว่าเอนสิบเอ็ดองศาก็ล้มเหมือนกัน state ที่ไม่เคยไปถึง ค่า Q ก็เป็นศูนย์อยู่อย่างนั้น Lab 3 ลองของจริงกับ cart-pole จาก EP06 ซึ่งมีแค่สี่ตัวเลข",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#สงท-lab-แสดงใหเหน",
+    "href": "ep07-value-q-learning/index.html#สงท-lab-แสดงใหเหน",
+    "title": "EP07 Value และ Q-learning",
+    "section": "สิ่งที่ lab แสดงให้เห็น",
+    "text": "สิ่งที่ lab แสดงให้เห็น\n\nLab 1 — เขียน Q-learning บน FrozenLake: state เป็น Discrete(16) action เป็น Discrete(4) Q-table เริ่มจากศูนย์ 16 × 4 epsilon-greedy สุ่มเลือกเมื่อค่าเท่ากัน อัปเดตหนึ่งครั้งด้วยมือได้ 0.522 ตรงกับทฤษฎี บนทะเลสาบที่ไม่ลื่น 1,000 episode พา agent จาก 3% (100 episode แรก) ถึง 96% (100 episode สุดท้าย) และ policy แบบ greedy ถึงเป้าหมาย 100% บนทะเลสาบจริงที่ลื่น 20,000 episode ได้ 73.7% ใกล้ค่าที่ดีที่สุดราว 74% value ที่เรียนได้บนแผนที่สูงสุดข้างเป้าหมาย (0.87) แล้วลดลงทีละก้าวถึงจุดเริ่ม (0.51) และลูกศรที่จุดเริ่มชี้ซ้ายเข้ากำแพง เพราะจากมุมนั้นจะอยู่ที่เดิมหรือลื่นลงหนึ่งช่อง ไม่มีทางตกหลุม\n\n\nLab 2 — กวาด learning rate, discount และ epsilon: ทะเลสาบที่ลื่น 10,000 episode วัดเป็น learning curve เฉลี่ยห้า seed ค่าตั้งต้น (α 0.1, γ 0.99, ε 1 → 0.05) ได้ 73.1% ถึง 60% ที่ episode 2,000 α 0.01 เรียนช้าเกินไป (15.3% ไม่ถึง 60% เลย) α 0.5 เร็วแต่แกว่ง (66.2%) γ 0.9 มองใกล้เกินไป (52.3%) ส่วน γ 1.0 ขึ้นเกิน 60% แล้วตกถึง 0% เพราะไม่มี discount การรอก็ไม่เสียอะไร ทุก action ที่จุดเริ่มมีค่าราว 0.853 เท่ากัน agent เลยดันขึ้นชนกำแพงด้านบนไปเรื่อยๆ จนครบ 100 step ได้ reward 0 ε แบบคงที่ 0.01 ได้ 70.5% (ถึง 60% ที่ 5,000) และ 0.5 ได้ 73.0% (ถึง 60% ที่ 1,000)\n\n\nLab 3 — Q-table กับรถเข็นตั้งไม้: หั่นตัวเลขทั้งสี่ของ cart-pole เป็นช่อง observation หนึ่งค่ากลายเป็นหนึ่งแถว (state 734 จาก 1,296 เมื่อใช้ 6 ช่อง) ที่ 6 ช่อง code ชุดเดิมตั้งไม้ได้เฉลี่ย 131.6 step ราว 6 เท่าของการสุ่มใน EP06 (22) โดยไม่รู้ฟิสิกส์เลย แต่ไปถึงแค่ 353 แถว (27.2%) หั่นละเอียดขึ้น ตารางโตแบบ \\(n^4\\) (81, 1,296, 10,000, 160,000 แถว) และส่วนที่ไปถึงลดจาก 60.9% เหลือ 31.6%, 15.7% และ 2.5% ผลแกว่งตาม seed มาก (20 ช่อง: 483 / 176 / 240) และแถวข้างเคียงไม่ได้เรียนไปด้วยกัน: รอบแถวที่ไปบ่อยที่สุด ช่องมุมห่างกันช่องละราว 1.2° ถูกไปถึง 25,416 ครั้ง แต่ห่างไปสามช่องเหลือ 533 ครั้ง",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#lab",
+    "href": "ep07-value-q-learning/index.html#lab",
+    "title": "EP07 Value และ Q-learning",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 26.3: notebook ของ EP07 (ทุก lab มีส่วนเตรียมตัวของตัวเองและ pin Gymnasium 1.4.0)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — เขียน Q-learning บน FrozenLake\nเฉลย + output\nColab\nColab\n\n\nLab 2 — กวาด learning rate, discount และ epsilon\nเฉลย + output\nColab\nColab\n\n\nLab 3 — Q-table กับรถเข็นตั้งไม้\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nผลลัพธ์ข้างบนทั้งหมดมาจากการรันจริงด้วย seed ที่กำหนดไว้ จำนวนข้อต่อของ Microduck (14 ตัว ที่ 50 Hz) มาจาก microduck_rl ของ Pollen Robotics ที่ commit bae39f5 (Apache-2.0)\nCheckpoint ของ Class 7: state value กับ action value ต่างกันอย่างไร (ทฤษฎี); ค่า Q 0.5, α 0.1, r 0, γ 0.9, max Q′ 0.8 ได้ค่า Q ใหม่เท่าไร (ทฤษฎี · Lab 1); ถ้าแบ่งมุม 14 ข้อต่อเป็น 10 ช่อง ตารางมีกี่ state (ทฤษฎี); agent ถึงเป้าหมายได้เกิน 70% (Lab 1); parameter ตัวไหนมีผลกับความเร็วการเรียนรู้มากที่สุด (Lab 2); และแบ่งละเอียดขึ้นแล้วตารางโตเท่าไร agent ไปถึงกี่เปอร์เซ็นต์ของตาราง (Lab 3)\nคำถามค้าง (ข้ามสอบกลางภาค): ถ้าตารางใหญ่เกินไป จะใช้อะไรแทน? EP08 จะเปลี่ยนตารางเป็น neural network",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#คำถามทบทวน",
+    "href": "ep07-value-q-learning/index.html#คำถามทบทวน",
+    "title": "EP07 Value และ Q-learning",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nvalue ของ state กับค่า Q ต่างกันอย่างไร ยกตัวอย่างจากกอล์ฟ\nทำไมรู้ค่า Q แล้วเลือก action ได้ทันที โดยไม่ต้องมองไกลกว่าหนึ่งก้าว\nก้อนหินที่ห่างจากธงสามก้าวมี value เท่าไร เมื่อ reward ที่ธงเป็น 1 และ γ = 0.9\nTD learning ต่างจากการรอจนจบ episode แล้วนับ return อย่างไร\nอัปเดต Q หนึ่งครั้ง: Q = 0.5, α = 0.1, r = 0, γ = 0.9, max Q′ = 0.8 ได้ค่าใหม่เท่าไร\nทำไมต้องใช้ epsilon-greedy และทำไมจึงเริ่ม ε ที่ 1 แล้วค่อยๆ ลด\nใน Lab 1 ทำไมทะเลสาบที่ลื่นได้ 73.7% ไม่ใช่ 100%\nใน Lab 2 ทำไม γ = 1 จึงตกถึง 0% ทั้งที่ช่วงแรกขึ้นไปเกิน 60%\nใน Lab 3 ทำไมหั่นช่องละเอียดขึ้นแล้ว agent ไปถึงส่วนของตารางน้อยลง และทำไมจึงเป็นปัญหาสำหรับ Microduck",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#อานเพม",
+    "href": "ep07-value-q-learning/index.html#อานเพม",
+    "title": "EP07 Value และ Q-learning",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nReinforcement Learning: An Introduction §2.2 (ε-greedy), §3.5–3.6 (value และ Bellman equation), §6.1 (TD learning) และ §6.5 (Q-learning) เปิดให้อ่านฟรี (Sutton และ Barto 2018)\nGymnasium: FrozenLake-v1, CartPole-v1\nHugging Face Deep RL Course: Unit 2: Q-learning\nMicroduck: microduck_rl ของ Pollen Robotics",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#อางอง",
+    "href": "ep07-value-q-learning/index.html#อางอง",
+    "title": "EP07 Value และ Q-learning",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nSutton, Richard S., และ Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd พิมพ์ครั้งที่. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value และ Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "",
+    "text": "เตรียมตัว\nEP07 · Value และ Q-learning · คลิปก่อนหน้า: ทฤษฎี EP07\nทะเลสาบน้ำแข็ง 4×4: เริ่มที่ S ไปให้ถึง G โดยไม่ตกหลุม H · reward 1 เมื่อถึง G เท่านั้น · พื้นลื่น\nLab นี้เราเขียน Q-learning เองทั้งหมด: Q-table, epsilon-greedy, การอัปเดตค่า Q และ loop การ train Checkpoint: agent ถึงเป้าหมายได้เกิน 70%",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#เตรยมตว",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#เตรยมตว",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "",
+    "text": "Gymnasium 1.4.0 ชุดเดียวกับ EP06 · FrozenLake อยู่ในกลุ่ม toy_text มากับ Gymnasium เลย · pygame-ce 2.5.8 ใช้วาดภาพทะเลสาบ\nรันบน Colab หรือ Python 3.10+ ได้ · ไม่ต้องใช้ GPU · train สองหมื่น episode ใช้เวลาไม่กี่วินาที\nการสุ่มทั้งหมด (พื้นลื่น และ epsilon-greedy) กำหนดด้วย seed · รันกี่ครั้งก็ได้ตัวเลขเดิม\nLab 2 และ Lab 3 ใช้ชุดเดียวกัน\n\n%pip install -q \"gymnasium[toy-text]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-1-รจก-frozenlake",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-1-รจก-frozenlake",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 1: รู้จัก FrozenLake",
+    "text": "ส่วนที่ 1: รู้จัก FrozenLake\nเริ่มจากทะเลสาบที่ ไม่ลื่น (is_slippery=False) ก่อน · state คือเลขช่อง 0–15 (แถวละ 4 ช่อง) · action: 0 ซ้าย · 1 ลง · 2 ขวา · 3 ขึ้น\nenv = gym.make(\"FrozenLake-v1\", is_slippery=False, render_mode=\"rgb_array\")\nobs, info = env.reset(seed=0)\nprint(env.observation_space, env.action_space, \"start:\", obs)\nplt.imshow(env.render()); plt.axis(\"off\"); plt.show()\nDiscrete(16) Discrete(4) start: 0\n\nobs, reward, terminated, truncated, info = env.step(2)\nprint(\"state\", obs, \"| reward\", reward, \"| terminated\", terminated)\nstate 1 | reward 0 | terminated False",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-2-q-table",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-2-q-table",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 2: Q-table",
+    "text": "ส่วนที่ 2: Q-table\nแถวละหนึ่ง state · ช่องละหนึ่ง action · เริ่มเป็น 0 ทั้งตาราง: ยังไม่รู้อะไรเลย\nQ = np.zeros((env.observation_space.n, env.action_space.n))\nprint(Q.shape)\n(16, 4)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-3-epsilon-greedy",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-3-epsilon-greedy",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 3: epsilon-greedy",
+    "text": "ส่วนที่ 3: epsilon-greedy\nด้วยความน่าจะเป็น eps เลือก action แบบสุ่ม (explore) · นอกนั้นเลือก action ที่ค่า Q สูงสุด (exploit)\nตอนเริ่ม ค่า Q เท่ากันหมด ถ้าใช้ argmax ตรงๆ จะได้ action 0 (ซ้าย) ทุกครั้ง · เราจึง สุ่มเลือกในกลุ่มที่สูงสุดเท่ากัน\n# ✏️ TODO 1 (▶ วิดีโอ 3:11): explore: สุ่ม action จาก 0 ถึง Q.shape[1] - 1\ndef epsilon_greedy(Q, s, eps, rng):\n    if rng.random() &lt; eps:\n        return ___\n    # ✏️ TODO 2 (▶ วิดีโอ 3:26): exploit: หา action ทุกตัวที่ค่า Q เท่ากับค่าสูงสุด แล้วสุ่มเลือกหนึ่งตัว\n    best = ___\n    return int(rng.choice(best))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef epsilon_greedy(Q, s, eps, rng):\n    if rng.random() &lt; eps:\n        return int(rng.integers(Q.shape[1]))\n    best = np.flatnonzero(Q[s] == Q[s].max())\n    return int(rng.choice(best))",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-4-อปเดตคา-q-หนงครง",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-4-อปเดตคา-q-หนงครง",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 4: อัปเดตค่า Q หนึ่งครั้ง",
+    "text": "ส่วนที่ 4: อัปเดตค่า Q หนึ่งครั้ง\ntarget = r + γ · max Q(s′) · ถ้าเกม จบจริง (ถึง G หรือตกหลุม) ไม่มีอนาคตแล้ว: target = r\nQ[s, a] += α · (target − Q[s, a]) · ส่วนในวงเล็บคือ TD error\n# ✏️ TODO 3 (▶ วิดีโอ 3:59): เป้าใหม่: ถ้าจบแล้ว = r · ไม่อย่างนั้น = r + gamma × ค่า Q สูงสุดของ s2\ndef q_update(Q, s, a, r, s2, terminated, alpha, gamma):\n    target = ___\n    # ✏️ TODO 4 (▶ วิดีโอ 4:15): ขยับ Q[s, a] ไปทางเป้า ทีละ alpha × TD error\n    Q[s, a] += ___\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef q_update(Q, s, a, r, s2, terminated, alpha, gamma):\n    target = r if terminated else r + gamma * Q[s2].max()\n    Q[s, a] += alpha * (target - Q[s, a])\n\n\n\nQt = np.zeros((16, 4))\nq_update(Qt, s=0, a=2, r=0.0, s2=1, terminated=False, alpha=0.1, gamma=0.9)\nQt[1] = [0.0, 0.8, 0.0, 0.0]; Qt[0, 2] = 0.5\nq_update(Qt, s=0, a=2, r=0.0, s2=1, terminated=False, alpha=0.1, gamma=0.9)\nprint(round(Qt[0, 2], 3))\n0.522",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-5-loop-การ-train",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-5-loop-การ-train",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 5: loop การ train",
+    "text": "ส่วนที่ 5: loop การ train\nทุก episode: reset → เลือก action ด้วย epsilon-greedy → step → อัปเดต Q → ทำซ้ำจนจบ\nepsilon เริ่มที่ 1 (สุ่มทุกครั้ง) แล้วลดลงเป็นเส้นตรง จนเหลือ 0.05 เมื่อผ่านไป 60% ของการ train\ndef train(env, episodes, alpha=0.1, gamma=0.99, eps_end=0.05, seed=0):\n    rng = np.random.default_rng(seed)\n    Q = np.zeros((env.observation_space.n, env.action_space.n))\n    wins = np.zeros(episodes)\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        eps = max(eps_end, 1 - ep / (0.6 * episodes))\n        s, info = env.reset()\n        done = False\n        # ✏️ TODO 5 (▶ วิดีโอ 5:43): เลือก action ด้วย epsilon_greedy แล้วอัปเดตค่า Q ด้วย q_update\n        while not done:\n            a = ___\n            s2, r, terminated, truncated, info = env.step(a)\n            ___\n            s, done = s2, terminated or truncated\n        wins[ep] = r\n    return Q, wins\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef train(env, episodes, alpha=0.1, gamma=0.99, eps_end=0.05, seed=0):\n    rng = np.random.default_rng(seed)\n    Q = np.zeros((env.observation_space.n, env.action_space.n))\n    wins = np.zeros(episodes)\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        eps = max(eps_end, 1 - ep / (0.6 * episodes))\n        s, info = env.reset()\n        done = False\n        while not done:\n            a = epsilon_greedy(Q, s, eps, rng)\n            s2, r, terminated, truncated, info = env.step(a)\n            q_update(Q, s, a, r, s2, terminated, alpha, gamma)\n            s, done = s2, terminated or truncated\n        wins[ep] = r\n    return Q, wins",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-6-วดผล",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-6-วดผล",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 6: วัดผล",
+    "text": "ส่วนที่ 6: วัดผล\nเล่น 1,000 episode ด้วย policy แบบ greedy (ไม่สุ่มเลย: เลือก action ที่ค่า Q สูงสุดเสมอ) แล้วนับว่าถึง G กี่ครั้ง · ใช้ seed 10,000 ขึ้นไป ไม่ซ้ำกับตอน train\ndef success_rate(env, Q, n=1000):\n    wins = 0\n    for i in range(n):\n        s, info = env.reset(seed=10_000 + i)\n        done = False\n        # ✏️ TODO 6 (▶ วิดีโอ 6:36): policy แบบ greedy: เลือก action ที่ค่า Q ของ s สูงสุด\n        while not done:\n            s, r, terminated, truncated, info = env.step(___)\n            done = terminated or truncated\n        wins += r\n    return wins / n\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef success_rate(env, Q, n=1000):\n    wins = 0\n    for i in range(n):\n        s, info = env.reset(seed=10_000 + i)\n        done = False\n        while not done:\n            s, r, terminated, truncated, info = env.step(int(Q[s].argmax()))\n            done = terminated or truncated\n        wins += r\n    return wins / n",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-7-ทะเลสาบทไมลน",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-7-ทะเลสาบทไมลน",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 7: ทะเลสาบที่ไม่ลื่น",
+    "text": "ส่วนที่ 7: ทะเลสาบที่ไม่ลื่น\ntrain 1,000 episode · ดูว่าตอนต้นกับตอนท้ายของการ train ถึงเป้าหมายบ่อยแค่ไหน แล้ววัดด้วย greedy\nQ, wins = train(env, 1000)\nprint(f\"first 100 episodes: {wins[:100].mean():.0%} reach G | last 100: {wins[-100:].mean():.0%}\")\nprint(f\"greedy success: {success_rate(env, Q):.1%}\")\nfirst 100 episodes: 3% reach G | last 100: 96%\ngreedy success: 100.0%",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-8-ทะเลสาบลนของจรง",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-8-ทะเลสาบลนของจรง",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 8: ทะเลสาบลื่นของจริง",
+    "text": "ส่วนที่ 8: ทะเลสาบลื่นของจริง\nสั่งไปทางไหน ไปทางนั้นจริงแค่ 1/3 · train 20,000 episode · Gymnasium บอกว่า policy ที่ดีที่สุดถึง G ได้ประมาณ 74%\nslippery = gym.make(\"FrozenLake-v1\", render_mode=\"rgb_array\")\nQ, wins = train(slippery, 20_000)\nprint(f\"greedy success on the slippery lake: {success_rate(slippery, Q):.1%}\")\ngreedy success on the slippery lake: 73.7%",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-9-ด-value-ทเรยนไดบนแผนท",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สวนท-9-ด-value-ทเรยนไดบนแผนท",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "ส่วนที่ 9: ดู value ที่เรียนได้บนแผนที่",
+    "text": "ส่วนที่ 9: ดู value ที่เรียนได้บนแผนที่\nV(s) = max Q(s, ·) · สีเข้ม = value สูง · ลูกศร = action ที่ policy แบบ greedy เลือก\ndef show_q(Q, desc):\n    V = Q.max(axis=1).reshape(4, 4)\n    fig, ax = plt.subplots(figsize=(4.5, 4.5))\n    ax.imshow(V, cmap=\"Oranges\", vmin=0, vmax=1)\n    arrows = \"←↓→↑\"\n    for i in range(16):\n        r, c = divmod(i, 4)\n        ch = desc[r][c].decode()\n        label = ch if ch in \"HG\" else arrows[Q[i].argmax()]\n        ax.text(c, r, f\"{label}\\n{V[r, c]:.2f}\", ha=\"center\", va=\"center\", fontsize=13)\n    ax.set_xticks([]); ax.set_yticks([]); plt.show()\n\nshow_q(Q, slippery.unwrapped.desc)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สรป-ลองเอง",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#สรป-ลองเอง",
+    "title": "Lab 1 — เขียน Q-learning บน FrozenLake",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\nทะเลสาบ\nepisode\nถึง G (greedy, 1,000 episode)\n\n\n\n\nไม่ลื่น\n1,000\n100%\n\n\nลื่น\n20,000\n73.7% (ดีที่สุดที่เป็นไปได้ ≈ 74%)\n\n\n\n\nทั้งหมดคือ Q-table 16 × 4 กับบรรทัดเดียว Q[s, a] += alpha * (target - Q[s, a])\nลูกศรบางช่องดูแปลก เช่นที่จุดเริ่มสั่งไป ซ้าย ชนขอบ: ที่มุมนี้ ผลมีแค่อยู่ที่เดิม หรือไถลลงไปช่องข้างล่าง ไม่มีทางตกหลุม\n\nลองเอง: train ทะเลสาบลื่นแค่ 2,000 episode แล้ววัดผล · เปลี่ยน alpha, gamma หรือ eps_end ทีละตัว (Lab 2 จะทำแบบเป็นระบบ)\nถัดไป: Lab 2 กวาด learning rate, discount และ epsilon",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — เขียน Q-learning บน FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "",
+    "text": "เตรียมตัว\nEP07 · Value และ Q-learning · คลิปก่อนหน้า: Lab 1 เขียน Q-learning บน FrozenLake\nLab 1 ใช้ α = 0.1, γ = 0.99, ε ลดจาก 1 ถึง 0.05 แล้วได้ 73.7% · ค่าพวกนี้เรียกว่า hyperparameter: เราเป็นคนตั้ง agent ไม่ได้เรียนเอง\nLab นี้เปลี่ยนทีละตัว แล้ววัดว่าเรียนเร็วแค่ไหน และไปจบที่ไหน Checkpoint: parameter ตัวไหนมีผลกับความเร็วการเรียนรู้มากที่สุด",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#เตรยมตว",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#เตรยมตว",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "",
+    "text": "ชุดเดียวกับ Lab 1 (Gymnasium 1.4.0 + toy-text) · เหตุผลที่เลือกอยู่ใน Lab 1\nฟังก์ชัน epsilon_greedy, q_update, success_rate มาจาก Lab 1 ตรงๆ\n\n%pip install -q \"gymnasium[toy-text]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\nlake = gym.make(\"FrozenLake-v1\")\ndef epsilon_greedy(Q, s, eps, rng):\n    if rng.random() &lt; eps:\n        return int(rng.integers(Q.shape[1]))\n    best = np.flatnonzero(Q[s] == Q[s].max())\n    return int(rng.choice(best))\n\ndef q_update(Q, s, a, r, s2, terminated, alpha, gamma):\n    target = r if terminated else r + gamma * Q[s2].max()\n    Q[s, a] += alpha * (target - Q[s, a])\n\ndef success_rate(env, Q, n=1000):\n    wins = 0\n    for i in range(n):\n        s, info = env.reset(seed=10_000 + i)\n        done = False\n        while not done:\n            s, r, terminated, truncated, info = env.step(int(Q[s].argmax()))\n            done = terminated or truncated\n        wins += r\n    return wins / n",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-1-train-พรอมกราฟการเรยนร",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-1-train-พรอมกราฟการเรยนร",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "ส่วนที่ 1: train พร้อมกราฟการเรียนรู้",
+    "text": "ส่วนที่ 1: train พร้อมกราฟการเรียนรู้\nเหมือน train ของ Lab 1 แต่ทุก 500 episode หยุดวัด policy แบบ greedy (200 episode) เก็บเป็น learning curve · eps=None คือ ε ลดจาก 1 ถึง 0.05 แบบ Lab 1 · ใส่ตัวเลขคือ ε คงที่ตลอด\ndef train_curve(env, episodes=10_000, alpha=0.1, gamma=0.99, eps=None, seed=0, every=500):\n    rng = np.random.default_rng(seed)\n    Q = np.zeros((env.observation_space.n, env.action_space.n))\n    curve = []\n    env.reset(seed=seed)\n    # ✏️ TODO 1 (▶ วิดีโอ 1:38): ε ของรอบนี้: ถ้า eps เป็น None ลดจาก 1 ถึง 0.05 แบบ Lab 1 · ไม่อย่างนั้นใช้ eps\n    for ep in range(episodes):\n        e = ___\n        s, info = env.reset()\n        done = False\n        while not done:\n            a = epsilon_greedy(Q, s, e, rng)\n            s2, r, terminated, truncated, info = env.step(a)\n            q_update(Q, s, a, r, s2, terminated, alpha, gamma)\n            s, done = s2, terminated or truncated\n        # ✏️ TODO 2 (▶ วิดีโอ 1:52): ทุก every episode: วัด success_rate 200 episode แล้วเก็บใน curve\n        if (ep + 1) % every == 0:\n            ___\n    return Q, curve\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef train_curve(env, episodes=10_000, alpha=0.1, gamma=0.99, eps=None, seed=0, every=500):\n    rng = np.random.default_rng(seed)\n    Q = np.zeros((env.observation_space.n, env.action_space.n))\n    curve = []\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        e = max(0.05, 1 - ep / (0.6 * episodes)) if eps is None else eps\n        s, info = env.reset()\n        done = False\n        while not done:\n            a = epsilon_greedy(Q, s, e, rng)\n            s2, r, terminated, truncated, info = env.step(a)\n            q_update(Q, s, a, r, s2, terminated, alpha, gamma)\n            s, done = s2, terminated or truncated\n        if (ep + 1) % every == 0:\n            curve.append(success_rate(env, Q, n=200))\n    return Q, curve",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-2-วดหลาย-seed",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-2-วดหลาย-seed",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "ส่วนที่ 2: วัดหลาย seed",
+    "text": "ส่วนที่ 2: วัดหลาย seed\nผลจาก run เดียวอาจโชคดีหรือโชคร้าย · run(name, ...) train 5 seed แล้วเฉลี่ย learning curve · บอกว่าเส้นเฉลี่ยถึง 60% ครั้งแรกที่ episode ไหน (ความเร็ว) และได้กี่ % ตอนจบ (วัด 500 episode)\ndef run(name, seeds=range(5), **kw):\n    finals, curves = [], []\n    for seed in seeds:\n        Q, curve = train_curve(lake, seed=seed, **kw)\n        finals.append(success_rate(lake, Q, n=500))\n        curves.append(curve)\n    # ✏️ TODO 3 (▶ วิดีโอ 2:36): เฉลี่ย learning curve ของทุก seed ทีละจุด (axis=0)\n    mean = ___\n    hit = np.flatnonzero(mean &gt;= 0.6)\n    speed = f\"episode {(hit[0] + 1) * 500:,}\" if len(hit) else \"never\"\n    seeds_txt = \" \".join(f\"{x:.0%}\" for x in finals)\n    print(f\"{name:&gt;12} | final {np.mean(finals):6.1%} (seeds: {seeds_txt}) | reaches 60% at: {speed}\")\n    return mean\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef run(name, seeds=range(5), **kw):\n    finals, curves = [], []\n    for seed in seeds:\n        Q, curve = train_curve(lake, seed=seed, **kw)\n        finals.append(success_rate(lake, Q, n=500))\n        curves.append(curve)\n    mean = np.mean(curves, axis=0)\n    hit = np.flatnonzero(mean &gt;= 0.6)\n    speed = f\"episode {(hit[0] + 1) * 500:,}\" if len(hit) else \"never\"\n    seeds_txt = \" \".join(f\"{x:.0%}\" for x in finals)\n    print(f\"{name:&gt;12} | final {np.mean(finals):6.1%} (seeds: {seeds_txt}) | reaches 60% at: {speed}\")\n    return mean\n\n\n\ndef plot(results, title):\n    x = np.arange(1, 21) * 500\n    for name, mean in results.items():\n        plt.plot(x, mean, label=name)\n    plt.axhline(0.74, ls=\"--\", c=\"gray\", label=\"best possible ≈ 0.74\")\n    plt.xlabel(\"episode\"); plt.ylabel(\"greedy success\"); plt.ylim(0, 1)\n    plt.title(title); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-3-learning-rate-α",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-3-learning-rate-α",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "ส่วนที่ 3: learning rate α",
+    "text": "ส่วนที่ 3: learning rate α\nค่าของ Lab 1 (α = 0.1) เป็นฐาน · ลอง 0.01 (ขยับทีละนิด) และ 0.5 (ขยับครึ่งทาง)\n# ✏️ TODO 4 (▶ วิดีโอ 3:25): รันฐาน แล้วรัน alpha = 0.01 และ 0.5\nbase = run(\"base\")\nalpha = {\"alpha 0.1 (base)\": base,\n         \"alpha 0.01\": ___,\n         \"alpha 0.5\": ___}\nplot(alpha, \"learning rate\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nbase = run(\"base\")\nalpha = {\"alpha 0.1 (base)\": base,\n         \"alpha 0.01\": run(\"alpha 0.01\", alpha=0.01),\n         \"alpha 0.5\": run(\"alpha 0.5\", alpha=0.5)}\nplot(alpha, \"learning rate\")\n\n\n\n        base | final  73.1% (seeds: 73% 73% 73% 73% 73%) | reaches 60% at: episode 2,000\n  alpha 0.01 | final  15.3% (seeds: 32% 9% 6% 13% 16%) | reaches 60% at: never\n   alpha 0.5 | final  66.2% (seeds: 73% 72% 73% 40% 73%) | reaches 60% at: episode 6,000",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-4-discount-γ",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-4-discount-γ",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "ส่วนที่ 4: discount γ",
+    "text": "ส่วนที่ 4: discount γ\nลอง 0.9 (มองใกล้) และ 1.0 (ไม่ลดค่าอนาคตเลย)\ngamma = {\"gamma 0.99 (base)\": base,\n         \"gamma 0.9\": run(\"gamma 0.9\", gamma=0.9),\n         \"gamma 1.0\": run(\"gamma 1.0\", gamma=1.0)}\nplot(gamma, \"discount\")\n   gamma 0.9 | final  52.3% (seeds: 51% 43% 55% 67% 45%) | reaches 60% at: never\n   gamma 1.0 | final   0.0% (seeds: 0% 0% 0% 0% 0%) | reaches 60% at: episode 2,500",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-5-ทำไม-γ-1-รวงเปนศนย",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-5-ทำไม-γ-1-รวงเปนศนย",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "ส่วนที่ 5: ทำไม γ = 1 ร่วงเป็นศูนย์",
+    "text": "ส่วนที่ 5: ทำไม γ = 1 ร่วงเป็นศูนย์\nดูค่า Q ที่จุดเริ่ม แล้วเล่นหนึ่ง episode ด้วย policy แบบ greedy\nQ1, _ = train_curve(lake, gamma=1.0)\nprint(\"Q at the start (left, down, right, up):\", Q1[0].round(3))\ns, info = lake.reset(seed=10_000)\npath, done = [s], False\nwhile not done:\n    s, r, terminated, truncated, info = lake.step(int(Q1[s].argmax()))\n    path.append(s); done = terminated or truncated\nprint(\"squares:\", path[:20], \"...\", f\"| steps {len(path) - 1} | reward {r} | truncated {truncated}\")\nQ at the start (left, down, right, up): [0.853 0.852 0.852 0.853]\nsquares: [0, 0, 0, 1, 2, 1, 1, 1, 0, 1, 2, 1, 2, 3, 3, 3, 3, 3, 3, 3] ... | steps 100 | reward 0 | truncated True\nagent จึงเลือกสั่ง ขึ้น ชนขอบบนไปเรื่อยๆ: ปลอดภัย ไม่ตกหลุม แต่ไม่ไปไหน · จนครบ 100 ก้าว เกมถูกตัดจบ (truncated) ได้ reward 0\nγ &lt; 1 ทำให้ ถึงเร็วดีกว่าถึงช้า · discount จึงไม่ใช่แค่ตัวเลขทางคณิต แต่บอก agent ว่าเวลามีค่า",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-6-epsilon-ε",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สวนท-6-epsilon-ε",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "ส่วนที่ 6: epsilon ε",
+    "text": "ส่วนที่ 6: epsilon ε\nแทนที่จะลดลง ลองใช้ ε คงที่ ตลอดการ train: 0.01 (แทบไม่ลองของใหม่) และ 0.5 (สุ่มครึ่งหนึ่ง)\nepsilon = {\"eps 1 → 0.05 (base)\": base,\n           \"eps 0.01\": run(\"eps 0.01\", eps=0.01),\n           \"eps 0.5\": run(\"eps 0.5\", eps=0.5)}\nplot(epsilon, \"epsilon\")\n    eps 0.01 | final  70.5% (seeds: 72% 69% 68% 73% 72%) | reaches 60% at: episode 5,000\n     eps 0.5 | final  73.0% (seeds: 73% 73% 73% 73% 73%) | reaches 60% at: episode 1,000",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สรป-ลองเอง",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#สรป-ลองเอง",
+    "title": "Lab 2 — กวาด learning rate, discount และ epsilon",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\nเปลี่ยน\nค่า\nผลตอนจบ (5 seed)\nถึง 60% ที่\n\n\n\n\nฐาน\nα 0.1 · γ 0.99 · ε 1 → 0.05\n73.1%\nepisode 2,000\n\n\nα\n0.01\n15.3%\nไม่ถึง\n\n\nα\n0.5\n66.2% (seed หนึ่ง 40%)\nepisode 6,000 · แกว่ง\n\n\nγ\n0.9\n52.3%\nไม่ถึง\n\n\nγ\n1.0\n0%\nเรียนได้ก่อน แล้วร่วง\n\n\nε\n0.01 คงที่\n70.5%\nepisode 5,000\n\n\nε\n0.5 คงที่\n73.0%\nepisode 1,000\n\n\n\n\nความเร็ว: learning rate มีผลมากที่สุด · α 0.01 ไม่ถึง 60% ใน 10,000 episode · ε เปลี่ยนความเร็วได้ 5 เท่า\nไปจบที่ไหน: γ เปลี่ยนสิ่งที่ agent ให้ค่า · γ = 1 ทำให้ “รอไปเรื่อยๆ” ดีเท่า “ไปถึงเป้าหมาย”\nค่าที่ดีบนทะเลสาบ 4×4 อาจไม่ดีกับงานอื่น · การวัดหลาย seed สำคัญเสมอ\n\nลองเอง: ลอง α = 0.05 และ 0.2 · ลอง γ = 0.95 · ลด episode เหลือ 5,000 แล้วดูว่าตัวไหนยังผ่าน 70%\nถัดไป: Lab 3 ใช้ Q-table กับรถเข็นตั้งไม้จาก EP06",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — กวาด learning rate, discount และ epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html",
+    "title": "Lab 3 — Q-table กับรถเข็นตั้งไม้",
+    "section": "",
+    "text": "เตรียมตัว\nEP07 · Value และ Q-learning · คลิปก่อนหน้า: Lab 2 กวาด learning rate, discount และ epsilon\nFrozenLake มี 16 state · รถเข็นตั้งไม้ของ EP06 มี state เป็น ตัวเลขต่อเนื่อง 4 ตัว (ตำแหน่ง, ความเร็ว, มุม, ความเร็วเชิงมุม) · Q-table มีแถวไม่พอสำหรับตัวเลขทุกค่า เราจึง แบ่งเป็นช่อง (bin)\nเทียบกับ EP06: สุ่มได้เฉลี่ย 22.15 ก้าว · policy ที่เราเขียนเองได้ 500 Checkpoint: แบ่งละเอียดขึ้นแล้วตารางโตเท่าไร และ agent ไปถึงกี่เปอร์เซ็นต์ของตาราง",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — Q-table กับรถเข็นตั้งไม้</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#เตรยมตว",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#เตรยมตว",
+    "title": "Lab 3 — Q-table กับรถเข็นตั้งไม้",
+    "section": "",
+    "text": "Gymnasium 1.4.0 + classic-control (มี CartPole และ pygame-ce 2.5.8) ชุดเดียวกับ EP06 · การสุ่มทั้งหมดกำหนดด้วย seed\nepsilon_greedy มาจาก Lab 1 ตรงๆ\ntrain ทั้งหมดใน Lab นี้ใช้เวลาราว 1 นาที\n\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\nenv = gym.make(\"CartPole-v1\")\ndef epsilon_greedy(Q, s, eps, rng):\n    if rng.random() &lt; eps:\n        return int(rng.integers(Q.shape[1]))\n    best = np.flatnonzero(Q[s] == Q[s].max())\n    return int(rng.choice(best))",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — Q-table กับรถเข็นตั้งไม้</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สวนท-1-แบงตวเลขเปนชอง",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สวนท-1-แบงตวเลขเปนชอง",
+    "title": "Lab 3 — Q-table กับรถเข็นตั้งไม้",
+    "section": "ส่วนที่ 1: แบ่งตัวเลขเป็นช่อง",
+    "text": "ส่วนที่ 1: แบ่งตัวเลขเป็นช่อง\n\n\n\nตัวแปร\nช่วงที่แบ่ง\n\n\n\n\n\nตำแหน่ง\n±2.4\nเกมจบที่ขอบนี้\n\n\nความเร็ว\n±3.0\nเราเลือก\n\n\nมุม\n±0.21 rad (≈ 12°)\nเกมจบที่มุมนี้\n\n\nความเร็วเชิงมุม\n±3.5\nเราเลือก\n\n\n\nค่าที่เกินช่วง ตกช่องริมสุด · n ช่องต่อตัวแปร → ตาราง n⁴ แถว\nLIMITS = [(-2.4, 2.4), (-3.0, 3.0), (-0.21, 0.21), (-3.5, 3.5)]\n\ndef make_bins(n):\n    return [np.linspace(lo, hi, n + 1)[1:-1] for lo, hi in LIMITS]\n\n# ✏️ TODO 1 (▶ วิดีโอ 1:39): เลขช่องของ x (ใช้ np.digitize กับเส้นแบ่ง e) ต่อท้ายแบบเลขฐาน n\n\ndef to_state(obs, edges, n):\n    s = 0\n    for x, e in zip(obs, edges):\n        s = ___\n    return s\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nLIMITS = [(-2.4, 2.4), (-3.0, 3.0), (-0.21, 0.21), (-3.5, 3.5)]\n\ndef make_bins(n):\n    return [np.linspace(lo, hi, n + 1)[1:-1] for lo, hi in LIMITS]\n\ndef to_state(obs, edges, n):\n    s = 0\n    for x, e in zip(obs, edges):\n        s = s * n + int(np.digitize(x, e))\n    return s\n\n\n\nobs, info = env.reset(seed=0)\nprint(\"observation:\", obs.round(3), \"→ state\", to_state(obs, make_bins(6), 6), \"of\", 6 ** 4)\nobservation: [ 0.014 -0.023 -0.046 -0.048] → state 734 of 1296",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — Q-table กับรถเข็นตั้งไม้</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สวนท-2-train-และวดผล",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สวนท-2-train-และวดผล",
+    "title": "Lab 3 — Q-table กับรถเข็นตั้งไม้",
+    "section": "ส่วนที่ 2: train และวัดผล",
+    "text": "ส่วนที่ 2: train และวัดผล\nเหมือน Lab 1 แต่ state มาจาก to_state · reward +1 ทุกก้าวที่ไม้ยังตั้งอยู่ · เกมถูกตัดจบที่ 500 ก้าว (truncated: ยัง bootstrap ต่อ) · วัดผลด้วย greedy บน 20 seed\n# ✏️ TODO 2 (▶ วิดีโอ 2:30): Q-table ศูนย์ทั้งตาราง: n⁴ แถว · หนึ่งช่องต่อหนึ่ง action\ndef train(env, n, episodes=3000, alpha=0.1, gamma=0.99, seed=0):\n    edges, rng = make_bins(n), np.random.default_rng(seed)\n    Q = ___\n    visits = np.zeros(n ** 4, dtype=int)\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        eps = max(0.05, 1 - ep / (0.6 * episodes))\n        obs, info = env.reset()\n        s, done = to_state(obs, edges, n), False\n        while not done:\n            visits[s] += 1\n            a = epsilon_greedy(Q, s, eps, rng)\n            obs, r, terminated, truncated, info = env.step(a)\n            s2 = to_state(obs, edges, n)\n            # ✏️ TODO 3 (▶ วิดีโอ 2:57): สองบรรทัดของ Q-learning: เป้าใหม่ แล้วขยับ Q[s, a] ไปทางเป้า\n            target = ___\n            Q[s, a] += ___\n            s, done = s2, terminated or truncated\n    return Q, visits\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef train(env, n, episodes=3000, alpha=0.1, gamma=0.99, seed=0):\n    edges, rng = make_bins(n), np.random.default_rng(seed)\n    Q = np.zeros((n ** 4, env.action_space.n))\n    visits = np.zeros(n ** 4, dtype=int)\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        eps = max(0.05, 1 - ep / (0.6 * episodes))\n        obs, info = env.reset()\n        s, done = to_state(obs, edges, n), False\n        while not done:\n            visits[s] += 1\n            a = epsilon_greedy(Q, s, eps, rng)\n            obs, r, terminated, truncated, info = env.step(a)\n            s2 = to_state(obs, edges, n)\n            target = r if terminated else r + gamma * Q[s2].max()\n            Q[s, a] += alpha * (target - Q[s, a])\n            s, done = s2, terminated or truncated\n    return Q, visits\n\n\n\ndef evaluate(env, Q, n, seeds=range(20)):\n    edges, steps = make_bins(n), []\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        done, total = False, 0\n        while not done:\n            a = int(Q[to_state(obs, edges, n)].argmax())\n            obs, r, terminated, truncated, info = env.step(a)\n            total += r; done = terminated or truncated\n        steps.append(total)\n    return np.mean(steps)\nQ, visits = train(env, 6)\nprint(f\"6 bins: {6 ** 4:,} states, visited {(visits &gt; 0).sum():,} ({(visits &gt; 0).mean():.1%})\")\nprint(f\"greedy mean over 20 seeds: {evaluate(env, Q, 6):.1f} steps\")\n6 bins: 1,296 states, visited 353 (27.2%)\ngreedy mean over 20 seeds: 131.6 steps",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — Q-table กับรถเข็นตั้งไม้</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สวนท-3-แบงละเอยดขน",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สวนท-3-แบงละเอยดขน",
+    "title": "Lab 3 — Q-table กับรถเข็นตั้งไม้",
+    "section": "ส่วนที่ 3: แบ่งละเอียดขึ้น",
+    "text": "ส่วนที่ 3: แบ่งละเอียดขึ้น\nลอง 3, 6, 10, 20 ช่อง · train 3 seed ต่อขนาด · ดูขนาดตาราง เปอร์เซ็นต์ที่ไปถึง และผลของแต่ละ seed\nsizes, reached = [3, 6, 10, 20], []\nfor n in sizes:\n    runs = [train(env, n, seed=seed) for seed in range(3)]\n    # ✏️ TODO 4 (▶ วิดีโอ 4:07): เปอร์เซ็นต์ของแถวที่เคยไปถึง (visits &gt; 0) เฉลี่ยทุก seed\n    share = ___\n    scores = \" / \".join(f\"{evaluate(env, Q, n):5.1f}\" for Q, v in runs)\n    reached.append(share)\n    print(f\"{n:2} bins | {n ** 4:7,} states | reached {share:6.1%} | greedy mean per seed: {scores}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nsizes, reached = [3, 6, 10, 20], []\nfor n in sizes:\n    runs = [train(env, n, seed=seed) for seed in range(3)]\n    share = np.mean([(v &gt; 0).mean() for Q, v in runs])\n    scores = \" / \".join(f\"{evaluate(env, Q, n):5.1f}\" for Q, v in runs)\n    reached.append(share)\n    print(f\"{n:2} bins | {n ** 4:7,} states | reached {share:6.1%} | greedy mean per seed: {scores}\")\n\n\n\n 3 bins |      81 states | reached  60.9% | greedy mean per seed:  12.1 /  12.1 / 154.9\n 6 bins |   1,296 states | reached  31.6% | greedy mean per seed: 131.6 / 190.1 / 135.8\n10 bins |  10,000 states | reached  15.7% | greedy mean per seed: 144.9 / 245.3 / 213.6\n20 bins | 160,000 states | reached   2.5% | greedy mean per seed: 483.0 / 176.2 / 240.4\nfig, ax = plt.subplots(figsize=(6, 3.5))\nax.bar([f\"{n} bins\\n{n ** 4:,} states\" for n in sizes], reached, color=\"tab:orange\")\nax.set_ylabel(\"share of the table ever reached\"); ax.set_ylim(0, 1)\nplt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — Q-table กับรถเข็นตั้งไม้</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สวนท-4-เพอนบานไมไดชวยกนเรยน",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สวนท-4-เพอนบานไมไดชวยกนเรยน",
+    "title": "Lab 3 — Q-table กับรถเข็นตั้งไม้",
+    "section": "ส่วนที่ 4: เพื่อนบ้านไม่ได้ช่วยกันเรียน",
+    "text": "ส่วนที่ 4: เพื่อนบ้านไม่ได้ช่วยกันเรียน\nตาราง 20 ช่อง · ดูแถวที่ agent ไปบ่อยที่สุด แล้วขยับแค่ มุม ไปทีละช่อง (ช่องละ 0.021 rad ≈ 1.2°)\nn = 20\nQ, visits = train(env, n, seed=0)\ntop = np.unravel_index(visits.argmax(), (n,) * 4)\nfor k in range(-3, 4):\n    cell = list(top); cell[2] += k\n    s = np.ravel_multi_index(cell, (n,) * 4)\n    print(f\"angle bin {cell[2]:2} | visits {visits[s]:6,} | Q left {Q[s, 0]:5.1f}, right {Q[s, 1]:5.1f}\")\nangle bin  7 | visits    568 | Q left  24.6, right  67.9\nangle bin  8 | visits  1,309 | Q left  83.1, right  61.9\nangle bin  9 | visits  5,000 | Q left  84.3, right  81.5\nangle bin 10 | visits 25,416 | Q left  82.5, right  84.8\nangle bin 11 | visits 11,912 | Q left  79.2, right  83.0\nangle bin 12 | visits  1,993 | Q left  55.0, right  76.1\nangle bin 13 | visits    533 | Q left  10.6, right  34.9",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — Q-table กับรถเข็นตั้งไม้</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สรป-ลองเอง",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#สรป-ลองเอง",
+    "title": "Lab 3 — Q-table กับรถเข็นตั้งไม้",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\nช่องต่อตัวแปร\nแถวในตาราง\nไปถึง\ngreedy เฉลี่ย (seed 0 / 1 / 2)\n\n\n\n\n3\n81\n~60%\n12 / 12 / 155\n\n\n6\n1,296\n~31%\n132 / 190 / 136\n\n\n10\n10,000\n~16%\n145 / 245 / 214\n\n\n20\n160,000\n~2.5%\n483 / 176 / 240\n\n\n\nเทียบ EP06: สุ่ม 22 · policy ที่เขียนเอง 500\n\nQ-learning โค้ดเดิมทุกบรรทัด เรียนรถเข็นได้ดีกว่าสุ่มหลายเท่า โดยไม่รู้ฟิสิกส์\nแต่ตารางโต n⁴ และ agent ไปถึงส่วนเล็กลงเรื่อยๆ · แต่ละแถวเรียนแยกกัน · ผลขึ้นกับ seed มาก\nMicroduck มีข้อต่อ 14 ตัว: ตารางเป็นไปไม่ได้ (คลิปทฤษฎี: 10¹⁴ state)\n\nลองเอง: train 10 ช่อง 10,000 episode · ลองแบ่งความเร็วกับมุมละเอียด แต่ตำแหน่งแค่ 2 ช่อง\nถัดไป: สรุป EP07",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — Q-table กับรถเข็นตั้งไม้</span>"
+    ]
   }
 ]

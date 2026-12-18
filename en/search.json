@@ -2599,5 +2599,489 @@
       "Season 2 · Learning (EP06–EP09)",
       "<span class='chapter-number'>25</span>  <span class='chapter-title'>Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span>"
     ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html",
+    "href": "ep07-value-q-learning/index.html",
+    "title": "EP07 Value and Q-learning",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP, you will be able to",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#learning-objectives",
+    "href": "ep07-value-q-learning/index.html#learning-objectives",
+    "title": "EP07 Value and Q-learning",
+    "section": "",
+    "text": "explain how the value of a state differs from an action value (Q), and why knowing Q gives you a policy for free\nexplain the idea of the Bellman equation: the value of here is tied to the value of what comes next\nexplain TD learning and the TD error with the drive-home example\ndo one Q update by hand from given α, r, γ and Q values\nexplain why we use epsilon-greedy, and why ε is lowered during training\nwrite Q-learning yourself on FrozenLake and read the learned values on the map\nexplain how the learning rate, discount and epsilon change learning, from results measured over several seeds\ncut a continuous value into bins, and explain why a Q-table can’t work for a real robot like Microduck",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#is-this-pose-good-or-bad",
+    "href": "ep07-value-q-learning/index.html#is-this-pose-good-or-bad",
+    "title": "EP07 Value and Q-learning",
+    "section": "Is this pose good or bad?",
+    "text": "Is this pose good or bad?\nEP06 ended with an open question: we wrote every policy ourselves, so without that, how will the agent know which situations are good? Picture Microduck mid-step, leaning a little forward. Is that a good pose or a bad one? We can’t say right away, because it depends on what happens next. If it keeps leaning, it falls half a second later; if it pulls itself back, it stays up. This EP puts a number on that “good”, called value, and writes our first learning algorithm, Q-learning, which finds those numbers by itself through trial and error.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#value-how-good-is-this-place",
+    "href": "ep07-value-q-learning/index.html#value-how-good-is-this-place",
+    "title": "EP07 Value and Q-learning",
+    "section": "Value: how good is this place?",
+    "text": "Value: how good is this place?\nThe RL textbook uses golf as an example (Sutton and Barto 2018): the goal is to sink the ball in as few shots as possible, so every shot scores −1. A ball at the tee might need about four more shots, one in the middle of the fairway two more, and one on the green next to the hole just one. Before anyone hits anything, we can already say the ball on the green is in the best situation.\nThe value of a state (\\(V\\)) is the return we expect if we start here and keep following our policy until the end. The reward says what we get now; the value says how much more we’ll get from here on. And value depends on the policy: for a beginner, the ball on the green might need three more shots.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#action-value-how-good-is-this-action-here",
+    "href": "ep07-value-q-learning/index.html#action-value-how-good-is-this-action-here",
+    "title": "EP07 Value and Q-learning",
+    "section": "Action value: how good is this action here?",
+    "text": "Action value: how good is this action here?\nValue doesn’t tell us what to do, so we need one more number. Back to the ball on the fairway:\n\n\n\nTable 26.1: Q values for the ball on the fairway (each shot scores −1)\n\n\n\n\n\nClub (action)\nWhat happens\nShots left\nQ\n\n\n\n\ndriver\nthe ball flies past the green\n3\n−3\n\n\niron\nthe ball lands on the green\n2\n−2\n\n\nputter\nthe ball rolls just ten metres\n3\n−3\n\n\n\n\n\n\nA number tied to a pair of a state and an action like this is an action value, or Q value: \\(Q(s, a)\\) is the return we expect if, in state \\(s\\), we take action \\(a\\) first and then keep following our policy. The good news is that once we know Q, the policy comes for free: in each state, pick the action with the highest Q. No need to look further than one step ahead, because Q has already thought about the future. In short, V says how good it is here; Q says how good it is to do this, here.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#the-bellman-equation-the-value-of-here-is-tied-to-the-value-of-what-comes-next",
+    "href": "ep07-value-q-learning/index.html#the-bellman-equation-the-value-of-here-is-tied-to-the-value-of-what-comes-next",
+    "title": "EP07 Value and Q-learning",
+    "section": "The Bellman equation: the value of here is tied to the value of what comes next",
+    "text": "The Bellman equation: the value of here is tied to the value of what comes next\nPicture stepping stones across a river. The last stone has a goal flag: step onto it and you get a reward of 1, so the stone next to the flag is worth 1. The stone before that gets no reward yet, but it’s one step from a stone worth 1, so it’s worth \\(1 \\times \\gamma\\): with \\(\\gamma = 0.9\\), that’s 0.9. The stone before that is worth 0.81.\n\n\n\n\n\n\nflowchart TB\n  A[\"three steps from the flag&lt;br/&gt;0.81\"] --&gt; B[\"two steps from the flag&lt;br/&gt;0.9\"]\n  B --&gt; C[\"next to the flag&lt;br/&gt;1\"]\n  C --&gt; F[\"🚩 flag: reward 1\"]\n\n\n Value flows back from the goal, one step at a time (γ = 0.9) \n\n\n\nThat’s the heart of the Bellman equation: the value of here equals the reward you get now, plus the discount times the value of where you go next. If the ground is slippery and you might land in several places, you average them by how likely each one is. The good part: we don’t have to wait until the game ends and add up the whole return. We look one step ahead and trust the value of the next step, and value slowly flows back from the goal to the start.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#td-learning-update-right-away-dont-wait-for-the-end",
+    "href": "ep07-value-q-learning/index.html#td-learning-update-right-away-dont-wait-for-the-end",
+    "title": "EP07 Value and Q-learning",
+    "section": "TD learning: update right away, don’t wait for the end",
+    "text": "TD learning: update right away, don’t wait for the end\nThe agent doesn’t know the rules of the world in advance; it learns from what it experiences. The book’s example is driving home: you leave the office and guess you’ll be home in thirty minutes. On the highway you hit a traffic jam, and right away you guess again: probably forty-five. You don’t have to get home first to find out your first guess was too hopeful.\nLearning like this is TD learning (temporal difference): compare your current guess with a new target, the reward you just got plus your guess for the next step. The difference is the TD error, how surprised you were. Then nudge your guess a little toward the target. How far is set by the learning rate \\(\\alpha\\): a small \\(\\alpha\\) changes its mind slowly, a large one quickly.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#q-learning-one-q-update",
+    "href": "ep07-value-q-learning/index.html#q-learning-one-q-update",
+    "title": "EP07 Value and Q-learning",
+    "section": "Q-learning: one Q update",
+    "text": "Q-learning: one Q update\nApply TD to Q values and you get Q-learning:\n\\[\nQ(s, a) \\leftarrow Q(s, a) + \\alpha \\big[\\, r + \\gamma \\max_{a'} Q(s', a') - Q(s, a) \\,\\big]\n\\]\nRead it piece by piece: the old Q value, plus \\(\\alpha\\) times the TD error. The TD error is the new target minus the old Q value, and the new target is the reward we just got plus the discount times the best Q value of the next state. Why the best one? Because we want to know how much we’d get if we played as well as possible from here on, even while the agent is still trying things at random.\n\n\n\nTable 26.2: One Q update (\\(\\alpha = 0.1\\), \\(\\gamma = 0.9\\))\n\n\n\n\n\nStep\nCalculation\nResult\n\n\n\n\nold value\n\\(Q(s, \\text{right})\\)\n0.5\n\n\nnew target\n\\(r + \\gamma \\max Q(s') = 0 + 0.9 \\times 0.8\\)\n0.72\n\n\nTD error\n\\(0.72 - 0.5\\)\n0.22\n\n\nnew value\n\\(0.5 + 0.1 \\times 0.22\\)\n0.522\n\n\n\n\n\n\nAll the Q values live in a Q-table: one row per state, one column per action. Every step the agent takes changes one number in that table.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#epsilon-greedy-mostly-use-what-you-know-sometimes-try-something-new",
+    "href": "ep07-value-q-learning/index.html#epsilon-greedy-mostly-use-what-you-know-sometimes-try-something-new",
+    "title": "EP07 Value and Q-learning",
+    "section": "Epsilon-greedy: mostly use what you know, sometimes try something new",
+    "text": "Epsilon-greedy: mostly use what you know, sometimes try something new\nIf the agent always picks the action with the highest Q from the very start, there’s a problem: at first the whole table is zero, so whatever happens to work first gets picked again and again, and the agent never tries anything else. This is exploration versus exploitation from EP06 (the favourite food stall). The simplest fix is epsilon-greedy: before each choice, with probability \\(\\varepsilon\\) (say one in ten) pick a random action; otherwise pick the action with the highest Q, which is called the greedy choice. In the labs, \\(\\varepsilon\\) starts at 1, every choice random because we know nothing yet, and falls bit by bit to 0.05.\n\n\n\n\n\n\nflowchart TB\n  S[\"state s\"] --&gt; E{\"random number below ε?\"}\n  E --&gt;|yes| R[\"random action\"]\n  E --&gt;|no| G[\"action with the highest Q\"]\n  R --&gt; T[\"take one step: get r and s′\"]\n  G --&gt; T\n  T --&gt; U[\"move Q(s, a) toward r + γ max Q(s′)\"]\n\n\n One step of Q-learning",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#frozenlake-value-flows-back-from-the-goal",
+    "href": "ep07-value-q-learning/index.html#frozenlake-value-flows-back-from-the-goal",
+    "title": "EP07 Value and Q-learning",
+    "section": "FrozenLake: value flows back from the goal",
+    "text": "FrozenLake: value flows back from the goal\nLab 1 tries all of this on Gymnasium’s FrozenLake: an icy lake of 4 × 4 squares, start in the top-left corner, goal in the bottom-right, and four holes on the way; fall in one and the game is over. Two things make it hard: there’s a reward only at the goal (1, and 0 for every other step), and the ice is slippery: ask to go right and you really go right only one time in three; the other two times you slide sideways.\nAt first the agent wanders at random and falls in almost every time. But whenever it happens to reach the goal, the square next to the goal gets a Q value first; in later rounds the squares that lead there pick it up too, so value slowly flows back from the goal to the start, just like the stepping stones. The Gymnasium docs say the best possible policy reaches the goal about 74% of the time, not 100%, because the ice is slippery.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#why-a-q-table-cant-hold-a-real-robot",
+    "href": "ep07-value-q-learning/index.html#why-a-q-table-cant-hold-a-real-robot",
+    "title": "EP07 Value and Q-learning",
+    "section": "Why a Q-table can’t hold a real robot",
+    "text": "Why a Q-table can’t hold a real robot\nFrozenLake has 16 states and 4 actions, so its Q-table holds just 64 numbers. But Microduck’s joint angles are continuous, so they must first be cut into bins (discretized). Cut each joint’s angle into 10 bins, and with 14 joints the number of states is \\(10^{14}\\), a hundred trillion. Visiting each state just once, at 50 states a second, would take about 63,000 years, and that still leaves out the joint speeds and the body’s tilt.\nThe deeper problem is that the squares of a table don’t help each other: learning that leaning forward ten degrees makes you fall says nothing about leaning eleven degrees. For a state it never reached, the Q value just stays at zero. Lab 3 tries it for real on EP06’s cart-pole, which has only four numbers.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#what-the-labs-showed",
+    "href": "ep07-value-q-learning/index.html#what-the-labs-showed",
+    "title": "EP07 Value and Q-learning",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — Writing Q-learning on FrozenLake: states are Discrete(16), actions Discrete(4), and the Q-table starts as 16 × 4 zeros; epsilon-greedy breaks ties at random; one update by hand gives 0.522, as in the theory. On a lake that isn’t slippery, 1,000 episodes take the agent from 3% (first 100) to 96% (last 100), and the greedy policy reaches the goal 100% of the time. On the real, slippery lake, 20,000 episodes give 73.7%, close to the best possible ≈ 74%. On the map, the learned value is highest next to the goal (0.87) and falls step by step to the start (0.51), and the start’s arrow points left into the wall: from that corner you either stay put or slide down one square, never into a hole.\n\n\nLab 2 — Sweeping the learning rate, discount and epsilon: the slippery lake, 10,000 episodes, measured as a learning curve averaged over 5 seeds. The base (α 0.1, γ 0.99, ε 1 → 0.05) reaches 73.1%, and 60% by episode 2,000. α 0.01 learns too slowly (15.3%, never reaches 60%); α 0.5 is fast but wobbly (66.2%). γ 0.9 is short-sighted (52.3%), and γ 1.0 climbs past 60%, then falls to 0%: with no discount, waiting costs nothing, every action at the start is worth about 0.853, so the agent keeps pushing up into the top wall until 100 steps are up, with reward 0. ε held fixed: 0.01 gives 70.5% (60% at 5,000), 0.5 gives 73.0% (60% at 1,000).\n\n\nLab 3 — A Q-table for the cart-pole: each of the cart-pole’s four numbers is cut into bins, so one observation becomes one row (state 734 of 1,296 with 6 bins). With 6 bins the same code holds the pole 131.6 steps on average, about 6× EP06’s random policy (22), without knowing any physics, but it reached only 353 rows (27.2%). With finer bins the table grows as \\(n^4\\) (81, 1,296, 10,000, 160,000 rows) and the share reached falls from 60.9% to 31.6%, 15.7% and 2.5%. Results swing a lot with the seed (20 bins: 483 / 176 / 240), and neighbours don’t learn together: around the most visited row, angle bins about 1.2° apart were visited 25,416 times, and only 533 times three bins away.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#lab",
+    "href": "ep07-value-q-learning/index.html#lab",
+    "title": "EP07 Value and Q-learning",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 26.3: EP07 notebooks (each lab has its own setup and pins Gymnasium 1.4.0)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Writing Q-learning on FrozenLake\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Sweeping the learning rate, discount and epsilon\nanswers + outputs\nColab\nColab\n\n\nLab 3 — A Q-table for the cart-pole\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nAll results above come from real runs with fixed seeds. Microduck’s joint count (14 joints at 50 Hz) comes from Pollen Robotics’ microduck_rl at commit bae39f5 (Apache-2.0).\nClass 7 checkpoints: how a state value differs from an action value (theory); the new Q value from Q 0.5, α 0.1, r 0, γ 0.9, max Q′ 0.8 (theory · Lab 1); how many states a table has if each of 14 joints is cut into 10 bins (theory); an agent that reaches the goal more than 70% of the time (Lab 1); which parameter changed learning speed the most (Lab 2); and how fast the table grows with finer bins, and what share of it the agent ever reaches (Lab 3).\nOpen question (across the midterm): if the table is too big, what do we use instead? EP08 replaces the table with a neural network.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#review-questions",
+    "href": "ep07-value-q-learning/index.html#review-questions",
+    "title": "EP07 Value and Q-learning",
+    "section": "Review questions",
+    "text": "Review questions\n\nHow does the value of a state differ from a Q value? Give an example from golf.\nWhy does knowing Q let you pick an action right away, without looking further than one step ahead?\nWhat is a stone three steps from the flag worth, if the flag gives a reward of 1 and γ = 0.9?\nHow does TD learning differ from waiting until the episode ends and adding up the return?\nOne Q update: Q = 0.5, α = 0.1, r = 0, γ = 0.9, max Q′ = 0.8. What is the new value?\nWhy do we need epsilon-greedy, and why does ε start at 1 and fall over time?\nIn Lab 1, why does the slippery lake reach 73.7% and not 100%?\nIn Lab 2, why does γ = 1 fall to 0%, even though it first climbs past 60%?\nIn Lab 3, why does the agent reach a smaller share of the table as the bins get finer, and why is that a problem for Microduck?",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#further-reading",
+    "href": "ep07-value-q-learning/index.html#further-reading",
+    "title": "EP07 Value and Q-learning",
+    "section": "Further reading",
+    "text": "Further reading\n\nReinforcement Learning: An Introduction §2.2 (ε-greedy), §3.5–3.6 (value and the Bellman equation), §6.1 (TD learning) and §6.5 (Q-learning), free to read online (Sutton and Barto 2018)\nGymnasium: FrozenLake-v1, CartPole-v1\nHugging Face Deep RL Course: Unit 2: Q-learning\nMicroduck: Pollen Robotics’ microduck_rl",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/index.html#references",
+    "href": "ep07-value-q-learning/index.html#references",
+    "title": "EP07 Value and Q-learning",
+    "section": "References",
+    "text": "References\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>EP07 Value and Q-learning</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "",
+    "text": "Setup\nEP07 · Value and Q-learning · Previous video: the EP07 theory\nA 4×4 frozen lake: start at S and reach G without falling into a hole H · reward 1 only at G · the ice is slippery\nIn this lab we write all of Q-learning ourselves: the Q-table, epsilon-greedy, the Q update and the training loop Checkpoint: the agent reaches the goal more than 70% of the time",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#setup",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#setup",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "",
+    "text": "Gymnasium 1.4.0, the same as EP06 · FrozenLake is in the toy_text group that comes with Gymnasium · pygame-ce 2.5.8 draws the lake\nRuns on Colab or Python 3.10+ · no GPU needed · training twenty thousand episodes takes a few seconds\nAll the randomness (the slippery ice and epsilon-greedy) is fixed with a seed · every run gives the same numbers\nLab 2 and Lab 3 use the same setup\n\n%pip install -q \"gymnasium[toy-text]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-1-meet-frozenlake",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-1-meet-frozenlake",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 1: meet FrozenLake",
+    "text": "Part 1: meet FrozenLake\nWe start with a lake that is not slippery (is_slippery=False) · the state is the square number 0–15 (4 per row) · actions: 0 left · 1 down · 2 right · 3 up\nenv = gym.make(\"FrozenLake-v1\", is_slippery=False, render_mode=\"rgb_array\")\nobs, info = env.reset(seed=0)\nprint(env.observation_space, env.action_space, \"start:\", obs)\nplt.imshow(env.render()); plt.axis(\"off\"); plt.show()\nDiscrete(16) Discrete(4) start: 0\n\nobs, reward, terminated, truncated, info = env.step(2)\nprint(\"state\", obs, \"| reward\", reward, \"| terminated\", terminated)\nstate 1 | reward 0 | terminated False",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-2-the-q-table",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-2-the-q-table",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 2: the Q-table",
+    "text": "Part 2: the Q-table\nOne row per state · one column per action · it starts as all zeros: we know nothing yet\nQ = np.zeros((env.observation_space.n, env.action_space.n))\nprint(Q.shape)\n(16, 4)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-3-epsilon-greedy",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-3-epsilon-greedy",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 3: epsilon-greedy",
+    "text": "Part 3: epsilon-greedy\nWith probability eps, pick a random action (explore) · otherwise pick the action with the highest Q (exploit)\nAt the start every Q is equal; a plain argmax would pick action 0 (left) every time · so we pick at random among the tied best\n# ✏️ TODO 1 (▶ video 3:11): Explore: return a random action from 0 to Q.shape[1] - 1\ndef epsilon_greedy(Q, s, eps, rng):\n    if rng.random() &lt; eps:\n        return ___\n    # ✏️ TODO 2 (▶ video 3:26): Exploit: find every action whose Q equals the max, then pick one at random\n    best = ___\n    return int(rng.choice(best))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef epsilon_greedy(Q, s, eps, rng):\n    if rng.random() &lt; eps:\n        return int(rng.integers(Q.shape[1]))\n    best = np.flatnonzero(Q[s] == Q[s].max())\n    return int(rng.choice(best))",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-4-one-q-update",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-4-one-q-update",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 4: one Q update",
+    "text": "Part 4: one Q update\ntarget = r + γ · max Q(s′) · if the game really ended (reached G or fell in a hole) there’s no future: target = r\nQ[s, a] += α · (target − Q[s, a]) · the part in brackets is the TD error\n# ✏️ TODO 3 (▶ video 3:59): The new target: r if terminated, else r + gamma × the highest Q of s2\ndef q_update(Q, s, a, r, s2, terminated, alpha, gamma):\n    target = ___\n    # ✏️ TODO 4 (▶ video 4:15): Move Q[s, a] toward the target by alpha × the TD error\n    Q[s, a] += ___\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef q_update(Q, s, a, r, s2, terminated, alpha, gamma):\n    target = r if terminated else r + gamma * Q[s2].max()\n    Q[s, a] += alpha * (target - Q[s, a])\n\n\n\nQt = np.zeros((16, 4))\nq_update(Qt, s=0, a=2, r=0.0, s2=1, terminated=False, alpha=0.1, gamma=0.9)\nQt[1] = [0.0, 0.8, 0.0, 0.0]; Qt[0, 2] = 0.5\nq_update(Qt, s=0, a=2, r=0.0, s2=1, terminated=False, alpha=0.1, gamma=0.9)\nprint(round(Qt[0, 2], 3))\n0.522",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-5-the-training-loop",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-5-the-training-loop",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 5: the training loop",
+    "text": "Part 5: the training loop\nEvery episode: reset → pick an action with epsilon-greedy → step → update Q → repeat until it ends\nEpsilon starts at 1 (always random) and falls in a straight line to 0.05 by 60% of the way through training\ndef train(env, episodes, alpha=0.1, gamma=0.99, eps_end=0.05, seed=0):\n    rng = np.random.default_rng(seed)\n    Q = np.zeros((env.observation_space.n, env.action_space.n))\n    wins = np.zeros(episodes)\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        eps = max(eps_end, 1 - ep / (0.6 * episodes))\n        s, info = env.reset()\n        done = False\n        # ✏️ TODO 5 (▶ video 5:43): Pick the action with epsilon_greedy, then update Q with q_update\n        while not done:\n            a = ___\n            s2, r, terminated, truncated, info = env.step(a)\n            ___\n            s, done = s2, terminated or truncated\n        wins[ep] = r\n    return Q, wins\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef train(env, episodes, alpha=0.1, gamma=0.99, eps_end=0.05, seed=0):\n    rng = np.random.default_rng(seed)\n    Q = np.zeros((env.observation_space.n, env.action_space.n))\n    wins = np.zeros(episodes)\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        eps = max(eps_end, 1 - ep / (0.6 * episodes))\n        s, info = env.reset()\n        done = False\n        while not done:\n            a = epsilon_greedy(Q, s, eps, rng)\n            s2, r, terminated, truncated, info = env.step(a)\n            q_update(Q, s, a, r, s2, terminated, alpha, gamma)\n            s, done = s2, terminated or truncated\n        wins[ep] = r\n    return Q, wins",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-6-measuring-it",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-6-measuring-it",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 6: measuring it",
+    "text": "Part 6: measuring it\nPlay 1,000 episodes with the greedy policy (no randomness: always the action with the highest Q) and count how often it reaches G · seeds from 10,000 up, different from training\ndef success_rate(env, Q, n=1000):\n    wins = 0\n    for i in range(n):\n        s, info = env.reset(seed=10_000 + i)\n        done = False\n        # ✏️ TODO 6 (▶ video 6:36): The greedy policy: pick the action with the highest Q in s\n        while not done:\n            s, r, terminated, truncated, info = env.step(___)\n            done = terminated or truncated\n        wins += r\n    return wins / n\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef success_rate(env, Q, n=1000):\n    wins = 0\n    for i in range(n):\n        s, info = env.reset(seed=10_000 + i)\n        done = False\n        while not done:\n            s, r, terminated, truncated, info = env.step(int(Q[s].argmax()))\n            done = terminated or truncated\n        wins += r\n    return wins / n",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-7-the-lake-that-isnt-slippery",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-7-the-lake-that-isnt-slippery",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 7: the lake that isn’t slippery",
+    "text": "Part 7: the lake that isn’t slippery\nTrain for 1,000 episodes · see how often it reaches the goal at the start and at the end of training, then measure the greedy policy\nQ, wins = train(env, 1000)\nprint(f\"first 100 episodes: {wins[:100].mean():.0%} reach G | last 100: {wins[-100:].mean():.0%}\")\nprint(f\"greedy success: {success_rate(env, Q):.1%}\")\nfirst 100 episodes: 3% reach G | last 100: 96%\ngreedy success: 100.0%",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-8-the-real-slippery-lake",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-8-the-real-slippery-lake",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 8: the real, slippery lake",
+    "text": "Part 8: the real, slippery lake\nWhatever way you ask, you really go that way only 1/3 of the time · train for 20,000 episodes · Gymnasium says the best possible policy reaches G about 74% of the time\nslippery = gym.make(\"FrozenLake-v1\", render_mode=\"rgb_array\")\nQ, wins = train(slippery, 20_000)\nprint(f\"greedy success on the slippery lake: {success_rate(slippery, Q):.1%}\")\ngreedy success on the slippery lake: 73.7%",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-9-the-learned-values-on-the-map",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#part-9-the-learned-values-on-the-map",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Part 9: the learned values on the map",
+    "text": "Part 9: the learned values on the map\nV(s) = max Q(s, ·) · darker = higher value · arrows = the action the greedy policy picks\ndef show_q(Q, desc):\n    V = Q.max(axis=1).reshape(4, 4)\n    fig, ax = plt.subplots(figsize=(4.5, 4.5))\n    ax.imshow(V, cmap=\"Oranges\", vmin=0, vmax=1)\n    arrows = \"←↓→↑\"\n    for i in range(16):\n        r, c = divmod(i, 4)\n        ch = desc[r][c].decode()\n        label = ch if ch in \"HG\" else arrows[Q[i].argmax()]\n        ax.text(c, r, f\"{label}\\n{V[r, c]:.2f}\", ha=\"center\", va=\"center\", fontsize=13)\n    ax.set_xticks([]); ax.set_yticks([]); plt.show()\n\nshow_q(Q, slippery.unwrapped.desc)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#summary-try-it",
+    "href": "ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html#summary-try-it",
+    "title": "Lab 1 — Writing Q-learning on FrozenLake",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\nlake\nepisodes\nreaches G (greedy, 1,000 episodes)\n\n\n\n\nnot slippery\n1,000\n100%\n\n\nslippery\n20,000\n73.7% (best possible ≈ 74%)\n\n\n\n\nAll of it is a 16 × 4 Q-table and one line, Q[s, a] += alpha * (target - Q[s, a])\nSome arrows look odd, like left into the wall at the start: from that corner you either stay put or slide down one square, never into a hole\n\nTry it: train the slippery lake for just 2,000 episodes and measure it · change alpha, gamma or eps_end one at a time (Lab 2 does this systematically)\nNext: Lab 2, sweeping the learning rate, discount and epsilon",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Lab 1 — Writing Q-learning on FrozenLake</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "",
+    "text": "Setup\nEP07 · Value and Q-learning · Previous video: Lab 1, writing Q-learning on FrozenLake\nLab 1 used α = 0.1, γ = 0.99 and ε falling from 1 to 0.05, and got 73.7% · these values are called hyperparameters: we set them, the agent doesn’t learn them\nIn this lab we change one at a time and measure how fast it learns, and where it ends up Checkpoint: which parameter affects learning speed the most?",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#setup",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#setup",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "",
+    "text": "Same as Lab 1 (Gymnasium 1.4.0 + toy-text) · Lab 1 explains why\nThe functions epsilon_greedy, q_update and success_rate come straight from Lab 1\n\n%pip install -q \"gymnasium[toy-text]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\nlake = gym.make(\"FrozenLake-v1\")\ndef epsilon_greedy(Q, s, eps, rng):\n    if rng.random() &lt; eps:\n        return int(rng.integers(Q.shape[1]))\n    best = np.flatnonzero(Q[s] == Q[s].max())\n    return int(rng.choice(best))\n\ndef q_update(Q, s, a, r, s2, terminated, alpha, gamma):\n    target = r if terminated else r + gamma * Q[s2].max()\n    Q[s, a] += alpha * (target - Q[s, a])\n\ndef success_rate(env, Q, n=1000):\n    wins = 0\n    for i in range(n):\n        s, info = env.reset(seed=10_000 + i)\n        done = False\n        while not done:\n            s, r, terminated, truncated, info = env.step(int(Q[s].argmax()))\n            done = terminated or truncated\n        wins += r\n    return wins / n",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-1-training-with-a-learning-curve",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-1-training-with-a-learning-curve",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "Part 1: training with a learning curve",
+    "text": "Part 1: training with a learning curve\nLike Lab 1’s train, but every 500 episodes it stops to measure the greedy policy (200 episodes) and keeps it as a learning curve · eps=None means ε falls from 1 to 0.05 as in Lab 1 · a number means a fixed ε the whole time\ndef train_curve(env, episodes=10_000, alpha=0.1, gamma=0.99, eps=None, seed=0, every=500):\n    rng = np.random.default_rng(seed)\n    Q = np.zeros((env.observation_space.n, env.action_space.n))\n    curve = []\n    env.reset(seed=seed)\n    # ✏️ TODO 1 (▶ video 1:38): This round's ε: if eps is None, fall from 1 to 0.05 as in Lab 1 · otherwise use eps\n    for ep in range(episodes):\n        e = ___\n        s, info = env.reset()\n        done = False\n        while not done:\n            a = epsilon_greedy(Q, s, e, rng)\n            s2, r, terminated, truncated, info = env.step(a)\n            q_update(Q, s, a, r, s2, terminated, alpha, gamma)\n            s, done = s2, terminated or truncated\n        # ✏️ TODO 2 (▶ video 1:52): Every `every` episodes: measure success_rate on 200 episodes and keep it in curve\n        if (ep + 1) % every == 0:\n            ___\n    return Q, curve\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef train_curve(env, episodes=10_000, alpha=0.1, gamma=0.99, eps=None, seed=0, every=500):\n    rng = np.random.default_rng(seed)\n    Q = np.zeros((env.observation_space.n, env.action_space.n))\n    curve = []\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        e = max(0.05, 1 - ep / (0.6 * episodes)) if eps is None else eps\n        s, info = env.reset()\n        done = False\n        while not done:\n            a = epsilon_greedy(Q, s, e, rng)\n            s2, r, terminated, truncated, info = env.step(a)\n            q_update(Q, s, a, r, s2, terminated, alpha, gamma)\n            s, done = s2, terminated or truncated\n        if (ep + 1) % every == 0:\n            curve.append(success_rate(env, Q, n=200))\n    return Q, curve",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-2-measuring-over-several-seeds",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-2-measuring-over-several-seeds",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "Part 2: measuring over several seeds",
+    "text": "Part 2: measuring over several seeds\nOne run can be lucky or unlucky · run(name, ...) trains 5 seeds and averages the learning curves · it reports the first episode where the average reaches 60% (speed) and the final success (on 500 episodes)\ndef run(name, seeds=range(5), **kw):\n    finals, curves = [], []\n    for seed in seeds:\n        Q, curve = train_curve(lake, seed=seed, **kw)\n        finals.append(success_rate(lake, Q, n=500))\n        curves.append(curve)\n    # ✏️ TODO 3 (▶ video 2:36): Average the seeds' learning curves point by point (axis=0)\n    mean = ___\n    hit = np.flatnonzero(mean &gt;= 0.6)\n    speed = f\"episode {(hit[0] + 1) * 500:,}\" if len(hit) else \"never\"\n    seeds_txt = \" \".join(f\"{x:.0%}\" for x in finals)\n    print(f\"{name:&gt;12} | final {np.mean(finals):6.1%} (seeds: {seeds_txt}) | reaches 60% at: {speed}\")\n    return mean\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef run(name, seeds=range(5), **kw):\n    finals, curves = [], []\n    for seed in seeds:\n        Q, curve = train_curve(lake, seed=seed, **kw)\n        finals.append(success_rate(lake, Q, n=500))\n        curves.append(curve)\n    mean = np.mean(curves, axis=0)\n    hit = np.flatnonzero(mean &gt;= 0.6)\n    speed = f\"episode {(hit[0] + 1) * 500:,}\" if len(hit) else \"never\"\n    seeds_txt = \" \".join(f\"{x:.0%}\" for x in finals)\n    print(f\"{name:&gt;12} | final {np.mean(finals):6.1%} (seeds: {seeds_txt}) | reaches 60% at: {speed}\")\n    return mean\n\n\n\ndef plot(results, title):\n    x = np.arange(1, 21) * 500\n    for name, mean in results.items():\n        plt.plot(x, mean, label=name)\n    plt.axhline(0.74, ls=\"--\", c=\"gray\", label=\"best possible ≈ 0.74\")\n    plt.xlabel(\"episode\"); plt.ylabel(\"greedy success\"); plt.ylim(0, 1)\n    plt.title(title); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-3-the-learning-rate-α",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-3-the-learning-rate-α",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "Part 3: the learning rate α",
+    "text": "Part 3: the learning rate α\nLab 1’s value (α = 0.1) is the baseline · try 0.01 (tiny steps) and 0.5 (halfway each time)\n# ✏️ TODO 4 (▶ video 3:25): Run the baseline, then alpha = 0.01 and 0.5\nbase = run(\"base\")\nalpha = {\"alpha 0.1 (base)\": base,\n         \"alpha 0.01\": ___,\n         \"alpha 0.5\": ___}\nplot(alpha, \"learning rate\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nbase = run(\"base\")\nalpha = {\"alpha 0.1 (base)\": base,\n         \"alpha 0.01\": run(\"alpha 0.01\", alpha=0.01),\n         \"alpha 0.5\": run(\"alpha 0.5\", alpha=0.5)}\nplot(alpha, \"learning rate\")\n\n\n\n        base | final  73.1% (seeds: 73% 73% 73% 73% 73%) | reaches 60% at: episode 2,000\n  alpha 0.01 | final  15.3% (seeds: 32% 9% 6% 13% 16%) | reaches 60% at: never\n   alpha 0.5 | final  66.2% (seeds: 73% 72% 73% 40% 73%) | reaches 60% at: episode 6,000",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-4-the-discount-γ",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-4-the-discount-γ",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "Part 4: the discount γ",
+    "text": "Part 4: the discount γ\nTry 0.9 (short-sighted) and 1.0 (no discount on the future at all)\ngamma = {\"gamma 0.99 (base)\": base,\n         \"gamma 0.9\": run(\"gamma 0.9\", gamma=0.9),\n         \"gamma 1.0\": run(\"gamma 1.0\", gamma=1.0)}\nplot(gamma, \"discount\")\n   gamma 0.9 | final  52.3% (seeds: 51% 43% 55% 67% 45%) | reaches 60% at: never\n   gamma 1.0 | final   0.0% (seeds: 0% 0% 0% 0% 0%) | reaches 60% at: episode 2,500",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-5-why-γ-1-falls-to-zero",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-5-why-γ-1-falls-to-zero",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "Part 5: why γ = 1 falls to zero",
+    "text": "Part 5: why γ = 1 falls to zero\nLook at the Q values at the start, then play one episode with the greedy policy\nQ1, _ = train_curve(lake, gamma=1.0)\nprint(\"Q at the start (left, down, right, up):\", Q1[0].round(3))\ns, info = lake.reset(seed=10_000)\npath, done = [s], False\nwhile not done:\n    s, r, terminated, truncated, info = lake.step(int(Q1[s].argmax()))\n    path.append(s); done = terminated or truncated\nprint(\"squares:\", path[:20], \"...\", f\"| steps {len(path) - 1} | reward {r} | truncated {truncated}\")\nQ at the start (left, down, right, up): [0.853 0.852 0.852 0.853]\nsquares: [0, 0, 0, 1, 2, 1, 1, 1, 0, 1, 2, 1, 2, 3, 3, 3, 3, 3, 3, 3] ... | steps 100 | reward 0 | truncated True\nSo the agent keeps pushing up into the top wall: safe, never in a hole, but going nowhere · until 100 steps are up and the game is cut off (truncated) with reward 0\nγ &lt; 1 makes arriving sooner better than arriving later · so the discount isn’t just maths: it tells the agent that time matters",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-6-epsilon-ε",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#part-6-epsilon-ε",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "Part 6: epsilon ε",
+    "text": "Part 6: epsilon ε\nInstead of falling, try a fixed ε for the whole of training: 0.01 (hardly ever tries anything new) and 0.5 (random half the time)\nepsilon = {\"eps 1 → 0.05 (base)\": base,\n           \"eps 0.01\": run(\"eps 0.01\", eps=0.01),\n           \"eps 0.5\": run(\"eps 0.5\", eps=0.5)}\nplot(epsilon, \"epsilon\")\n    eps 0.01 | final  70.5% (seeds: 72% 69% 68% 73% 72%) | reaches 60% at: episode 5,000\n     eps 0.5 | final  73.0% (seeds: 73% 73% 73% 73% 73%) | reaches 60% at: episode 1,000",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab2-sweep-params.html#summary-try-it",
+    "href": "ep07-value-q-learning/ep07-lab2-sweep-params.html#summary-try-it",
+    "title": "Lab 2 — Sweeping the learning rate, discount and epsilon",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\nchange\nvalue\nfinal (5 seeds)\nreaches 60% at\n\n\n\n\nbaseline\nα 0.1 · γ 0.99 · ε 1 → 0.05\n73.1%\nepisode 2,000\n\n\nα\n0.01\n15.3%\nnever\n\n\nα\n0.5\n66.2% (one seed 40%)\nepisode 6,000 · wobbly\n\n\nγ\n0.9\n52.3%\nnever\n\n\nγ\n1.0\n0%\nlearns, then collapses\n\n\nε\n0.01 fixed\n70.5%\nepisode 5,000\n\n\nε\n0.5 fixed\n73.0%\nepisode 1,000\n\n\n\n\nSpeed: the learning rate matters most · α 0.01 never reaches 60% in 10,000 episodes · ε changes the speed by 5 times\nWhere it ends up: γ changes what the agent values · γ = 1 makes “waiting forever” as good as “reaching the goal”\nValues that work on a 4×4 lake may not work elsewhere · measuring over several seeds always matters\n\nTry it: try α = 0.05 and 0.2 · try γ = 0.95 · cut training to 5,000 episodes and see which settings still pass 70%\nNext: Lab 3, a Q-table for the cart-pole from EP06",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Lab 2 — Sweeping the learning rate, discount and epsilon</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html",
+    "title": "Lab 3 — A Q-table for the cart-pole",
+    "section": "",
+    "text": "Setup\nEP07 · Value and Q-learning · Previous video: Lab 2, sweeping the learning rate, discount and epsilon\nFrozenLake has 16 states · EP06’s cart-pole has a state of 4 continuous numbers (position, velocity, angle, spin) · a Q-table can’t have a row for every value, so we cut them into bins\nCompare with EP06: random actions averaged 22.15 steps · the policy we wrote by hand got 500 Checkpoint: how fast does the table grow with finer bins, and what share of it does the agent ever reach?",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — A Q-table for the cart-pole</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#setup",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#setup",
+    "title": "Lab 3 — A Q-table for the cart-pole",
+    "section": "",
+    "text": "Gymnasium 1.4.0 + classic-control (it brings CartPole and pygame-ce 2.5.8), the same as EP06 · all randomness is fixed with seeds\nepsilon_greedy comes straight from Lab 1\nAll the training in this lab takes about a minute\n\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport gymnasium as gym\nimport numpy as np\nimport matplotlib.pyplot as plt\nenv = gym.make(\"CartPole-v1\")\ndef epsilon_greedy(Q, s, eps, rng):\n    if rng.random() &lt; eps:\n        return int(rng.integers(Q.shape[1]))\n    best = np.flatnonzero(Q[s] == Q[s].max())\n    return int(rng.choice(best))",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — A Q-table for the cart-pole</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#part-1-cutting-numbers-into-bins",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#part-1-cutting-numbers-into-bins",
+    "title": "Lab 3 — A Q-table for the cart-pole",
+    "section": "Part 1: cutting numbers into bins",
+    "text": "Part 1: cutting numbers into bins\n\n\n\nvariable\nrange we cut\n\n\n\n\n\nposition\n±2.4\nthe game ends at this edge\n\n\nvelocity\n±3.0\nour choice\n\n\nangle\n±0.21 rad (≈ 12°)\nthe game ends at this angle\n\n\nspin\n±3.5\nour choice\n\n\n\nValues outside the range land in the outermost bin · n bins per variable → a table of n⁴ rows\nLIMITS = [(-2.4, 2.4), (-3.0, 3.0), (-0.21, 0.21), (-3.5, 3.5)]\n\ndef make_bins(n):\n    return [np.linspace(lo, hi, n + 1)[1:-1] for lo, hi in LIMITS]\n\n# ✏️ TODO 1 (▶ video 1:39): Append x's bin number (np.digitize with the edges e) as a base-n digit\n\ndef to_state(obs, edges, n):\n    s = 0\n    for x, e in zip(obs, edges):\n        s = ___\n    return s\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nLIMITS = [(-2.4, 2.4), (-3.0, 3.0), (-0.21, 0.21), (-3.5, 3.5)]\n\ndef make_bins(n):\n    return [np.linspace(lo, hi, n + 1)[1:-1] for lo, hi in LIMITS]\n\ndef to_state(obs, edges, n):\n    s = 0\n    for x, e in zip(obs, edges):\n        s = s * n + int(np.digitize(x, e))\n    return s\n\n\n\nobs, info = env.reset(seed=0)\nprint(\"observation:\", obs.round(3), \"→ state\", to_state(obs, make_bins(6), 6), \"of\", 6 ** 4)\nobservation: [ 0.014 -0.023 -0.046 -0.048] → state 734 of 1296",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — A Q-table for the cart-pole</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#part-2-training-and-measuring",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#part-2-training-and-measuring",
+    "title": "Lab 3 — A Q-table for the cart-pole",
+    "section": "Part 2: training and measuring",
+    "text": "Part 2: training and measuring\nLike Lab 1, but the state comes from to_state · reward +1 for every step the pole stays up · the game is cut off at 500 steps (truncated: still bootstraps) · measured with the greedy policy on 20 seeds\n# ✏️ TODO 2 (▶ video 2:30): A Q-table of zeros: n⁴ rows · one column per action\ndef train(env, n, episodes=3000, alpha=0.1, gamma=0.99, seed=0):\n    edges, rng = make_bins(n), np.random.default_rng(seed)\n    Q = ___\n    visits = np.zeros(n ** 4, dtype=int)\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        eps = max(0.05, 1 - ep / (0.6 * episodes))\n        obs, info = env.reset()\n        s, done = to_state(obs, edges, n), False\n        while not done:\n            visits[s] += 1\n            a = epsilon_greedy(Q, s, eps, rng)\n            obs, r, terminated, truncated, info = env.step(a)\n            s2 = to_state(obs, edges, n)\n            # ✏️ TODO 3 (▶ video 2:57): The two Q-learning lines: the new target, then move Q[s, a] toward it\n            target = ___\n            Q[s, a] += ___\n            s, done = s2, terminated or truncated\n    return Q, visits\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef train(env, n, episodes=3000, alpha=0.1, gamma=0.99, seed=0):\n    edges, rng = make_bins(n), np.random.default_rng(seed)\n    Q = np.zeros((n ** 4, env.action_space.n))\n    visits = np.zeros(n ** 4, dtype=int)\n    env.reset(seed=seed)\n    for ep in range(episodes):\n        eps = max(0.05, 1 - ep / (0.6 * episodes))\n        obs, info = env.reset()\n        s, done = to_state(obs, edges, n), False\n        while not done:\n            visits[s] += 1\n            a = epsilon_greedy(Q, s, eps, rng)\n            obs, r, terminated, truncated, info = env.step(a)\n            s2 = to_state(obs, edges, n)\n            target = r if terminated else r + gamma * Q[s2].max()\n            Q[s, a] += alpha * (target - Q[s, a])\n            s, done = s2, terminated or truncated\n    return Q, visits\n\n\n\ndef evaluate(env, Q, n, seeds=range(20)):\n    edges, steps = make_bins(n), []\n    for seed in seeds:\n        obs, info = env.reset(seed=seed)\n        done, total = False, 0\n        while not done:\n            a = int(Q[to_state(obs, edges, n)].argmax())\n            obs, r, terminated, truncated, info = env.step(a)\n            total += r; done = terminated or truncated\n        steps.append(total)\n    return np.mean(steps)\nQ, visits = train(env, 6)\nprint(f\"6 bins: {6 ** 4:,} states, visited {(visits &gt; 0).sum():,} ({(visits &gt; 0).mean():.1%})\")\nprint(f\"greedy mean over 20 seeds: {evaluate(env, Q, 6):.1f} steps\")\n6 bins: 1,296 states, visited 353 (27.2%)\ngreedy mean over 20 seeds: 131.6 steps",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — A Q-table for the cart-pole</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#part-3-finer-bins",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#part-3-finer-bins",
+    "title": "Lab 3 — A Q-table for the cart-pole",
+    "section": "Part 3: finer bins",
+    "text": "Part 3: finer bins\nTry 3, 6, 10 and 20 bins · train 3 seeds per size · look at the table size, the share reached, and each seed’s result\nsizes, reached = [3, 6, 10, 20], []\nfor n in sizes:\n    runs = [train(env, n, seed=seed) for seed in range(3)]\n    # ✏️ TODO 4 (▶ video 4:07): The share of rows ever reached (visits &gt; 0), averaged over the seeds\n    share = ___\n    scores = \" / \".join(f\"{evaluate(env, Q, n):5.1f}\" for Q, v in runs)\n    reached.append(share)\n    print(f\"{n:2} bins | {n ** 4:7,} states | reached {share:6.1%} | greedy mean per seed: {scores}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nsizes, reached = [3, 6, 10, 20], []\nfor n in sizes:\n    runs = [train(env, n, seed=seed) for seed in range(3)]\n    share = np.mean([(v &gt; 0).mean() for Q, v in runs])\n    scores = \" / \".join(f\"{evaluate(env, Q, n):5.1f}\" for Q, v in runs)\n    reached.append(share)\n    print(f\"{n:2} bins | {n ** 4:7,} states | reached {share:6.1%} | greedy mean per seed: {scores}\")\n\n\n\n 3 bins |      81 states | reached  60.9% | greedy mean per seed:  12.1 /  12.1 / 154.9\n 6 bins |   1,296 states | reached  31.6% | greedy mean per seed: 131.6 / 190.1 / 135.8\n10 bins |  10,000 states | reached  15.7% | greedy mean per seed: 144.9 / 245.3 / 213.6\n20 bins | 160,000 states | reached   2.5% | greedy mean per seed: 483.0 / 176.2 / 240.4\nfig, ax = plt.subplots(figsize=(6, 3.5))\nax.bar([f\"{n} bins\\n{n ** 4:,} states\" for n in sizes], reached, color=\"tab:orange\")\nax.set_ylabel(\"share of the table ever reached\"); ax.set_ylim(0, 1)\nplt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — A Q-table for the cart-pole</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#part-4-neighbours-dont-learn-together",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#part-4-neighbours-dont-learn-together",
+    "title": "Lab 3 — A Q-table for the cart-pole",
+    "section": "Part 4: neighbours don’t learn together",
+    "text": "Part 4: neighbours don’t learn together\nThe 20-bin table · take the row the agent visits most, then move only the angle, one bin at a time (0.021 rad ≈ 1.2° per bin)\nn = 20\nQ, visits = train(env, n, seed=0)\ntop = np.unravel_index(visits.argmax(), (n,) * 4)\nfor k in range(-3, 4):\n    cell = list(top); cell[2] += k\n    s = np.ravel_multi_index(cell, (n,) * 4)\n    print(f\"angle bin {cell[2]:2} | visits {visits[s]:6,} | Q left {Q[s, 0]:5.1f}, right {Q[s, 1]:5.1f}\")\nangle bin  7 | visits    568 | Q left  24.6, right  67.9\nangle bin  8 | visits  1,309 | Q left  83.1, right  61.9\nangle bin  9 | visits  5,000 | Q left  84.3, right  81.5\nangle bin 10 | visits 25,416 | Q left  82.5, right  84.8\nangle bin 11 | visits 11,912 | Q left  79.2, right  83.0\nangle bin 12 | visits  1,993 | Q left  55.0, right  76.1\nangle bin 13 | visits    533 | Q left  10.6, right  34.9",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — A Q-table for the cart-pole</span>"
+    ]
+  },
+  {
+    "objectID": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#summary-try-it",
+    "href": "ep07-value-q-learning/ep07-lab3-cartpole-bins.html#summary-try-it",
+    "title": "Lab 3 — A Q-table for the cart-pole",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n\n\n\n\n\n\nbins per variable\nrows in the table\nreached\ngreedy mean (seed 0 / 1 / 2)\n\n\n\n\n3\n81\n~60%\n12 / 12 / 155\n\n\n6\n1,296\n~31%\n132 / 190 / 136\n\n\n10\n10,000\n~16%\n145 / 245 / 214\n\n\n20\n160,000\n~2.5%\n483 / 176 / 240\n\n\n\nCompare EP06: random 22 · the hand-written policy 500\n\nThe very same Q-learning code learns the cart-pole many times better than random, without knowing any physics\nBut the table grows as n⁴ and the agent reaches a smaller and smaller part of it · each row learns alone · results depend a lot on the seed\nMicroduck has 14 joints: a table is impossible (theory video: 10¹⁴ states)\n\nTry it: train 10 bins for 10,000 episodes · try fine bins for the speeds and angle but only 2 for the position\nNext: the EP07 recap",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — A Q-table for the cart-pole</span>"
+    ]
   }
 ]
