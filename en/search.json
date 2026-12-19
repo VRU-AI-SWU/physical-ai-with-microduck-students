@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP07: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP08: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient coming soon REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -3082,6 +3082,479 @@
     "crumbs": [
       "Season 2 · Learning (EP06–EP09)",
       "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — A Q-table for the cart-pole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html",
+    "href": "ep08-neural-policy-gradient/index.html",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP, you will be able to",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#learning-objectives",
+    "href": "ep08-neural-policy-gradient/index.html#learning-objectives",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "",
+    "text": "explain why a function can answer for a state it has never seen, while a table can’t\nname the parts of a neural network and count the parameters of a 4 → 64 → 2 network\ndo one step of gradient descent by hand and in PyTorch\ncompare value-based and policy-based methods, and say when a policy should be random\nexplain how a policy picks its action, both from separate choices (softmax) and from a continuous range (mean and std)\nexplain the idea of policy gradient, and compute the returns REINFORCE uses\nwrite REINFORCE yourself on CartPole and read its learning curve\nexplain what variance is, why REINFORCE has a lot of it, and why results should be reported over several seeds",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#a-table-that-never-fills-up",
+    "href": "ep08-neural-policy-gradient/index.html#a-table-that-never-fills-up",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "A table that never fills up",
+    "text": "A table that never fills up\nEP07 ended with an open question: a Q-table for Microduck would need \\(10^{14}\\) rows, and each row learns on its own. If it has learned that leaning forward ten degrees makes it fall, the table still knows nothing about leaning eleven. This EP changes two things: the table becomes a function that can learn, a neural network; and instead of learning Q values and then picking an action, the network learns the policy directly, which is called policy gradient.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#from-a-table-to-a-function",
+    "href": "ep08-neural-policy-gradient/index.html#from-a-table-to-a-function",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "From a table to a function",
+    "text": "From a table to a function\nPicture a mango stall. If the seller uses a price table (1 kg is 60 baht, 2 kg is 120 baht), a customer with a 1.37 kg bag gets no answer, because there’s no row for it. With a single rule, price = 60 × weight, the answer comes right away: 82.20 baht.\n\n\n\nTable 30.1: A table and a function\n\n\n\n\n\n\n\n\n\n\n\nTable\nFunction\n\n\n\n\nWhat it stores\none box per case\none rule for every case\n\n\nMeets a new case\nno answer\na sensible answer (it generalizes)\n\n\nWhat learning tunes\none box at a time\nthe parameters (weights), like the 60\n\n\nFor a robot\n\\(10^{14}\\) rows\na few hundred numbers\n\n\n\n\n\n\nSimilar states go through the same weights, so they get similar answers. Learning from one state also helps its neighbours.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#a-neural-network-a-function-that-can-bend",
+    "href": "ep08-neural-policy-gradient/index.html#a-neural-network-a-function-that-can-bend",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "A neural network: a function that can bend",
+    "text": "A neural network: a function that can bend\nThe seller’s rule is a straight line, but a robot’s world isn’t. A neural network (Herath and St-Onge 2022) is built from small units. Each one multiplies its inputs by weights, adds them up, then bends the result with a simple function. The most popular is ReLU: keep positive numbers, turn negative ones into zero. Several units that read the same inputs form a layer, and the more layers we stack, the more the function can bend.\n\n\n\n\n\n\nflowchart TB\n  S[\"state: 4 numbers&lt;br/&gt;cart position, cart velocity, pole angle, pole spin\"] --&gt; H[\"middle layer: 64 units + ReLU&lt;br/&gt;4×64 + 64 = 320 parameters\"]\n  H --&gt; O[\"output: 2 values (left, right)&lt;br/&gt;64×2 + 2 = 130 parameters\"]\n\n\n The CartPole policy network: 450 parameters \n\n\n\nThe continuous numbers go straight in, with no bins like those in EP07’s Lab 3.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#loss-and-gradient-descent-walking-downhill-in-the-fog",
+    "href": "ep08-neural-policy-gradient/index.html#loss-and-gradient-descent-walking-downhill-in-the-fog",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "Loss and gradient descent: walking downhill in the fog",
+    "text": "Loss and gradient descent: walking downhill in the fog\nThe loss is one number that says how wrong the network is; lower is better. The gradient is the slope of the loss for each weight. It’s like walking down a hill in the fog: you can’t see the valley, but your feet can feel which way the ground slopes, so you take one small step down at a time. That is gradient descent, and the size of the step is the learning rate.\n\n\n\nTable 30.2: One step of gradient descent (learning rate 0.05)\n\n\n\n\n\n\n\n\n\n\nStep\nCalculation\nResult\n\n\n\n\nguess\n\\(w \\cdot x = 1 \\times 2\\) (the target is 6)\n2\n\n\nloss\n\\((2 - 6)^2\\)\n16\n\n\ngradient\n\\(2(wx - y)x = 2 \\times (-4) \\times 2\\)\n−16\n\n\nstep\n\\(w \\leftarrow 1 - 0.05 \\times (-16)\\)\n1.8\n\n\nnew guess\n\\(1.8 \\times 2 = 3.6\\), so the loss is \\((3.6 - 6)^2\\)\n5.76\n\n\n\n\n\n\nA network has hundreds of weights, but PyTorch finds the slope of every one of them in a single pass, with a method called backpropagation.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#value-based-and-policy-based",
+    "href": "ep08-neural-policy-gradient/index.html#value-based-and-policy-based",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "Value-based and policy-based",
+    "text": "Value-based and policy-based\nEP07 learned Q values first, then picked the action with the highest one. That is value-based. In a policy-based method, the network outputs how likely each action is, say left 0.3 and right 0.7, and we roll a die by those chances. The RL textbook gives three reasons (Sutton and Barto 2018):\n\nIt changes smoothly: if a Q value moves just from 0.501 to 0.499, the chosen action can flip at once, while probabilities shift gradually.\nIt can be random when it should be: in rock, paper, scissors, always playing rock loses every time to someone who notices. The best policy plays each a third of the time.\nA policy is sometimes simpler than a value: knowing what to do can be easier than knowing how many points you’ll get.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#softmax-and-continuous-actions",
+    "href": "ep08-neural-policy-gradient/index.html#softmax-and-continuous-actions",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "Softmax and continuous actions",
+    "text": "Softmax and continuous actions\nThe numbers that come straight out of the network aren’t chances yet. They are raw scores called logits, and softmax turns them into chances that add up to one: left 0.0 and right 0.85 become 30% and 70%.\nMicroduck’s joints don’t have just a left and a right, though. Its action is a target angle for each of 14 joints, which is a continuous number. So the network outputs the mean and std of a bell curve, and the angle is sampled from that curve. For a knee with mean 0.20 rad and std 0.05, about 95% of the samples land between 0.10 and 0.30. Early on the std is wide, so the robot tries many things; as it learns, the curve narrows.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#policy-gradient-do-more-of-what-worked",
+    "href": "ep08-neural-policy-gradient/index.html#policy-gradient-do-more-of-what-worked",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "Policy gradient: do more of what worked",
+    "text": "Policy gradient: do more of what worked\nIn RL nobody tells us the right action; there is only reward. Think of throwing paper balls into a bin. Whatever goes in, you do more often next time; whatever misses, you do less. You don’t need the physics of paper at all.\nPolicy gradient does the same. Let \\(J(\\theta)\\) be the return we expect from the policy with weights \\(\\theta\\), and nudge the weights in the direction that raises \\(J\\). It is gradient descent turned around, walking uphill, so it’s called gradient ascent. The textbook has a theorem saying we can find this direction just by playing, without knowing the world’s formula.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#reinforce-play-to-the-end-then-push-every-action-by-its-return",
+    "href": "ep08-neural-policy-gradient/index.html#reinforce-play-to-the-end-then-push-every-action-by-its-return",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "REINFORCE: play to the end, then push every action by its return",
+    "text": "REINFORCE: play to the end, then push every action by its return\nThe first and simplest algorithm is REINFORCE (Williams, 1992).\n\n\n\n\n\n\nflowchart TB\n  P[\"play one episode to the end&lt;br/&gt;note log P and reward at every step\"] --&gt; G[\"compute the return G&lt;br/&gt;of every step\"]\n  G --&gt; L[\"loss = −Σ log P · G\"]\n  L --&gt; U[\"nudge the weights one step\"]\n  U --&gt; P\n\n\n One round of REINFORCE \n\n\n\nTake an episode of three steps with a reward of 1 each and \\(\\gamma = 0.9\\). Working back from the end, the returns are \\(G_2 = 1\\), \\(G_1 = 1 + 0.9 \\times 1 = 1.9\\) and \\(G_0 = 1 + 0.9 \\times 1.9 = 2.71\\), so the first action gets the strongest push. The minus sign in the loss is there because optimizers are built to make a number smaller; lowering this loss raises the chance of actions followed by a high return. Q-learning updates at every step, but REINFORCE has to wait until the episode ends.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#reinforces-problem-high-variance",
+    "href": "ep08-neural-policy-gradient/index.html#reinforces-problem-high-variance",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "REINFORCE’s problem: high variance",
+    "text": "REINFORCE’s problem: high variance\nLet the same random policy play the cart-pole 1,000 times. Sometimes the pole falls in 8 steps, sometimes it stays up for 76: almost ten times apart, just because of the starting point and luck. A result that jumps around like this has high variance. REINFORCE sees only one episode per update, so in a lucky episode every action gets pushed up, including the bad ones. It’s like a student who guesses on an exam, happens to score 90, and concludes that guessing is a good method.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#what-the-labs-showed",
+    "href": "ep08-neural-policy-gradient/index.html#what-the-labs-showed",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — PyTorch for a policy: loss.backward() gives a slope of −16, and one step takes the loss from 16 to 5.76, the same as by hand. The 4 → 64 → 2 network has 450 parameters. Untrained, it gives 55% left and 45% right, and holds the pole for 19.74 steps on average over 100 episodes (10 to 58). Then five steps with loss = −log P(right) raise the chance of pushing right from 45% to 67%. For continuous actions, about 94% of samples from Normal(0.20, 0.05) land between 0.10 and 0.30.\n\n\nLab 2 — REINFORCE on CartPole: the return function gives [2.71, 1.9, 1.0], as in the theory. Training for 500 episodes takes about 10 seconds (seed 0, learning rate 0.002). The pole first stays up for all 500 steps at episode 203, and the last 100 episodes average 398 steps, with no table and no bins. But the 50-episode mean climbs to almost 490, then falls back to about 350 before it climbs again.\n\n\nLab 3 — REINFORCE across seeds: the same code, line for line, with only the seed changed, gives last-100 means from 181 to 401 (331 over the five seeds). With steps five times bigger (learning rate 0.01), four of the five seeds reach 500 sooner, but then the policies crash and the mean drops to 188. Seed 3, for example, climbs to about 290, then falls to about 30, because a worse policy makes worse data for itself to learn from.\n\n\n\n\nTable 30.3: REINFORCE over five seeds (Lab 3)\n\n\n\n\n\n\n\n\n\n\n\nLearning rate\nFirst full 500 (episode)\nMean of the last 100 episodes\nWorst–best\n\n\n\n\n0.002\n161–454\n331\n181–401\n\n\n0.01\n92–240\n188\n106–385",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#lab",
+    "href": "ep08-neural-policy-gradient/index.html#lab",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 30.4: EP08 notebooks (each lab has its own setup and pins PyTorch 2.15.0 and Gymnasium 1.4.0)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — PyTorch for a policy\nanswers + outputs\nColab\nColab\n\n\nLab 2 — REINFORCE on CartPole\nanswers + outputs\nColab\nColab\n\n\nLab 3 — REINFORCE across seeds\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nAll results above come from real runs with fixed seeds. Microduck’s joint count (14 joints at 50 Hz) comes from Pollen Robotics’ microduck_rl at commit bae39f5 (Apache-2.0).\nClass 8 checkpoints: why a network can answer for a state it has never seen (theory); how a policy that outputs a mean and a std picks its action (theory · Lab 1); why one lucky episode can change the policy a lot (theory · Lab 2); and why different seeds give different results (Lab 3).\nOpen questions: how do we lower the variance, and how do we stop the policy from changing too hard? EP09 uses actor-critic and PPO.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#review-questions",
+    "href": "ep08-neural-policy-gradient/index.html#review-questions",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhy can the rule “price = 60 × weight” answer for a 1.37 kg bag when the price table can’t, and what does that have to do with Microduck?\nHow many parameters does a 5 → 32 → 3 network have (with biases in every layer)?\nWith \\(y = wx\\), \\(x = 2\\), a target of 6, \\(w = 1.8\\) and a learning rate of 0.05, what is \\(w\\) after the next step?\nWhy does the best policy for rock, paper, scissors have to be random?\nA knee policy outputs mean 0.20 and std 0.05. How does the robot pick the angle, and what does a smaller std mean?\nAn episode has four steps with a reward of 1 each and γ = 0.9. What is the return of the first step?\nWhy does REINFORCE’s loss have a minus sign?\nIn Lab 2, how can the average fall after it has climbed to almost 490?\nIn Lab 3, what would readers get wrong if we reported only the best seed?",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#further-reading",
+    "href": "ep08-neural-policy-gradient/index.html#further-reading",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "Further reading",
+    "text": "Further reading\n\nFoundations of Robotics §15.4 (loss, generalization and neural networks) and §15.5 (deep RL), free to read online (Herath and St-Onge 2022)\nReinforcement Learning: An Introduction §13.1–13.3 (policy gradient and REINFORCE) and §13.7 (continuous actions), free to read online (Sutton and Barto 2018)\nPyTorch: torch.distributions\nGymnasium: CartPole-v1\nMicroduck: Pollen Robotics’ microduck_rl",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#references",
+    "href": "ep08-neural-policy-gradient/index.html#references",
+    "title": "EP08 Neural networks and policy gradient",
+    "section": "References",
+    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural networks and policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "",
+    "text": "Setup\nEP08 · Neural networks and policy gradient · Previous video: the EP08 theory\nIn the theory video we replaced the table with a neural network, and let the network give the probability of each action In this lab we build every piece with PyTorch: tensors · one gradient step · a 4 → 64 → 2 network · softmax and sampling an action · nudging the policy with a gradient · and a mean/std policy\nCheckpoint: the untrained network plays CartPole, and after a few gradient steps the probability of the action we chose goes up",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#setup",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#setup",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "",
+    "text": "PyTorch 2.15.0, the CPU build · our network is small (450 numbers), the CPU is fast enough, no GPU needed\nGymnasium 1.4.0 and pygame-ce 2.5.8, the same as EP06–EP07\nEvery version has been out for at least two weeks · on Colab it installs over the PyTorch already there\nAll the randomness (the network’s starting weights, sampling actions, CartPole) is fixed with a seed · every run gives the same numbers\nLab 2 and Lab 3 use the same setup\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\ntorch.manual_seed(0);",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-1-tensors",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-1-tensors",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "Part 1: tensors",
+    "text": "Part 1: tensors\nA tensor is PyTorch’s array (like numpy) that remembers how it was computed, so it can find gradients by itself A CartPole state has 4 numbers: cart position · cart velocity · pole angle · angular velocity\nenv = gym.make(\"CartPole-v1\")\nobs, info = env.reset(seed=0)\ns = torch.tensor(obs)\nprint(s, s.shape, s.dtype)\ntensor([ 0.0137, -0.0230, -0.0459, -0.0483]) torch.Size([4]) torch.float32",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-2-one-step-of-gradient-descent",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-2-one-step-of-gradient-descent",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "Part 2: one step of gradient descent",
+    "text": "Part 2: one step of gradient descent\nThe same example as the theory video: guess y = w · x · x = 2 · the right answer = 6 · start at w = 1 loss = (w·x − 6)² · PyTorch finds the gradient (the slope) by itself with backward() · then we move w against the slope\nw = torch.tensor(1.0, requires_grad=True)\nx, y = torch.tensor(2.0), torch.tensor(6.0)\n# ✏️ TODO 1 (▶ video 2:52): loss = (guess − right answer)², then let PyTorch find the slope with backward()\nloss = ___\n___\nprint(\"loss:\", loss.item(), \" slope:\", w.grad.item())\n# ✏️ TODO 2 (▶ video 3:06): Move w against the slope with a learning rate of 0.05\nwith torch.no_grad():\n    w -= ___\nprint(\"w:\", w.item(), \" guess:\", (w * x).item(), \" loss:\", ((w * x - y) ** 2).item())\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nw = torch.tensor(1.0, requires_grad=True)\nx, y = torch.tensor(2.0), torch.tensor(6.0)\nloss = (w * x - y) ** 2\nloss.backward()\nprint(\"loss:\", loss.item(), \" slope:\", w.grad.item())\nwith torch.no_grad():\n    w -= 0.05 * w.grad\nprint(\"w:\", w.item(), \" guess:\", (w * x).item(), \" loss:\", ((w * x - y) ** 2).item())\n\n\n\nloss: 16.0  slope: -16.0\nw: 1.7999999523162842  guess: 3.5999999046325684  loss: 5.760000228881836",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-3-a-4-64-2-policy-network",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-3-a-4-64-2-policy-network",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "Part 3: a 4 → 64 → 2 policy network",
+    "text": "Part 3: a 4 → 64 → 2 policy network\nIn: the 4 state numbers · a middle layer of 64 neurons + ReLU · out: 2 numbers (logits), one per action (0 left · 1 right)\n# ✏️ TODO 3 (▶ video 3:55): Chain the layers: Linear 4 → 64 · ReLU · Linear 64 → 2\npolicy = nn.Sequential(\n    ___,\n    ___,\n    ___,\n)\nprint(policy)\nprint(\"parameters:\", sum(p.numel() for p in policy.parameters()))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\npolicy = nn.Sequential(\n    nn.Linear(4, 64),\n    nn.ReLU(),\n    nn.Linear(64, 2),\n)\nprint(policy)\nprint(\"parameters:\", sum(p.numel() for p in policy.parameters()))\n\n\n\nSequential(\n  (0): Linear(in_features=4, out_features=64, bias=True)\n  (1): ReLU()\n  (2): Linear(in_features=64, out_features=2, bias=True)\n)\nparameters: 450",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-4-logits-softmax-sample-an-action",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-4-logits-softmax-sample-an-action",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "Part 4: logits → softmax → sample an action",
+    "text": "Part 4: logits → softmax → sample an action\nsoftmax turns logits into probabilities that add up to 1 · Categorical is a die weighted by those probabilities We sample the action from the die (not always the biggest) · and keep the log probability of that action for training\n# ✏️ TODO 4 (▶ video 5:00): Turn the logits into probabilities with softmax along the action axis\nfrom torch.distributions import Categorical\n\nlogits = policy(s)\nprobs = ___\nprint(\"logits:\", logits, \"\\nprobs:\", probs)\n# ✏️ TODO 5 (▶ video 5:12): Build a Categorical from the logits and sample one action\ndist = ___\na = ___\nprint(\"action:\", a.item(), \" log prob:\", dist.log_prob(a).item())\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfrom torch.distributions import Categorical\n\nlogits = policy(s)\nprobs = torch.softmax(logits, dim=-1)\nprint(\"logits:\", logits, \"\\nprobs:\", probs)\ndist = Categorical(logits=logits)\na = dist.sample()\nprint(\"action:\", a.item(), \" log prob:\", dist.log_prob(a).item())\n\n\n\nlogits: tensor([0.2043, 0.0186], grad_fn=&lt;UnsafeViewBackward0&gt;) \nprobs: tensor([0.5463, 0.4537], grad_fn=&lt;SoftmaxBackward0&gt;)\naction: 0  log prob: -0.6045858860015869",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-5-let-the-untrained-network-play-cartpole",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-5-let-the-untrained-network-play-cartpole",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "Part 5: let the untrained network play CartPole",
+    "text": "Part 5: let the untrained network play CartPole\nOne episode = roll the die at every step until the pole falls (or 500 steps) · playing needs no gradients, so we use torch.no_grad()\ndef play(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    steps = 0\n    while True:\n        # ✏️ TODO 6 (▶ video 6:02): Feed the state to the policy, then sample an action from a Categorical\n        with torch.no_grad():\n            logits = ___\n        a = ___\n        obs, reward, terminated, truncated, info = env.step(a)\n        steps += 1\n        if terminated or truncated:\n            return steps\n\nscores = [play(env, policy, seed) for seed in range(100)]\nprint(\"mean:\", sum(scores) / len(scores), \" min:\", min(scores), \" max:\", max(scores))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef play(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    steps = 0\n    while True:\n        with torch.no_grad():\n            logits = policy(torch.tensor(obs))\n        a = Categorical(logits=logits).sample().item()\n        obs, reward, terminated, truncated, info = env.step(a)\n        steps += 1\n        if terminated or truncated:\n            return steps\n\nscores = [play(env, policy, seed) for seed in range(100)]\nprint(\"mean:\", sum(scores) / len(scores), \" min:\", min(scores), \" max:\", max(scores))\n\n\n\nmean: 19.74  min: 10  max: 58",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-6-nudge-the-policy-with-a-gradient",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-6-nudge-the-policy-with-a-gradient",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "Part 6: nudge the policy with a gradient",
+    "text": "Part 6: nudge the policy with a gradient\nWe want action 1 (right) in state s to happen more often: make log P(right | s) higher Optimizers like to lower a loss · so we use loss = −log P · this is the heart of REINFORCE (Lab 2 multiplies it by the return)\nopt = torch.optim.Adam(policy.parameters(), lr=0.01)\nright = torch.tensor(1)\nprint(\"start P(right):\", round(torch.softmax(policy(s), dim=-1)[1].item(), 3))\n# ✏️ TODO 7 (▶ video 7:34): loss = −log P(right) · clear old gradients · find gradients · move the weights\nfor step in range(5):\n    loss = ___\n    opt.zero_grad()\n    ___\n    ___\n    print(step, \"P(right):\", round(torch.softmax(policy(s), dim=-1)[1].item(), 3))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nopt = torch.optim.Adam(policy.parameters(), lr=0.01)\nright = torch.tensor(1)\nprint(\"start P(right):\", round(torch.softmax(policy(s), dim=-1)[1].item(), 3))\nfor step in range(5):\n    loss = -Categorical(logits=policy(s)).log_prob(right)\n    opt.zero_grad()\n    loss.backward()\n    opt.step()\n    print(step, \"P(right):\", round(torch.softmax(policy(s), dim=-1)[1].item(), 3))\n\n\n\nstart P(right): 0.454\n0 P(right): 0.5\n1 P(right): 0.545\n2 P(right): 0.59\n3 P(right): 0.633\n4 P(right): 0.674",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-7-continuous-actions-mean-and-std",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#part-7-continuous-actions-mean-and-std",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "Part 7: continuous actions (mean and std)",
+    "text": "Part 7: continuous actions (mean and std)\nRobots like Microduck command joint angles as continuous numbers, not left/right · so the network gives a mean and a std, and we sample from a Gaussian (Normal) The theory video’s example: knee angle mean 0.20 rad · std 0.05 → about 95% of samples land in 0.10–0.30\n# ✏️ TODO 8 (▶ video 8:38): Build the knee-angle Gaussian: mean 0.20 · std 0.05, then draw 1,000 samples\nfrom torch.distributions import Normal\n\nknee = ___\nsamples = ___\ninside = ((samples &gt; 0.10) & (samples &lt; 0.30)).float().mean()\nprint(\"inside 0.10-0.30:\", inside.item())\nplt.hist(samples.numpy(), bins=30); plt.xlabel(\"knee angle (rad)\"); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfrom torch.distributions import Normal\n\nknee = Normal(torch.tensor(0.20), torch.tensor(0.05))\nsamples = knee.sample((1000,))\ninside = ((samples &gt; 0.10) & (samples &lt; 0.30)).float().mean()\nprint(\"inside 0.10-0.30:\", inside.item())\nplt.hist(samples.numpy(), bins=30); plt.xlabel(\"knee angle (rad)\"); plt.show()\n\n\n\ninside 0.10-0.30: 0.9419999718666077",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#summary-try-it",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#summary-try-it",
+    "title": "Lab 1 — PyTorch for a policy",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n\n\n\n\npiece\nin PyTorch\n\n\n\n\none gradient step\nloss.backward() → w.grad · loss 16 → 5.76\n\n\npolicy network\nnn.Sequential(Linear(4, 64), ReLU(), Linear(64, 2)) · 450 parameters\n\n\nsample an action\nCategorical(logits=…) · .sample() · .log_prob(a)\n\n\nnudge the policy\nloss = −log_prob · zero_grad · backward · step\n\n\ncontinuous actions\nNormal(mean, std)\n\n\n\nTry it: in Part 6, change right to action 0 and watch P(right) go down · try lr = 0.1 and see how much bigger the steps get\nNext: Lab 2, the full REINFORCE on CartPole",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch for a policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "",
+    "text": "Setup\nEP08 · Neural networks and policy gradient · Previous video: Lab 1, PyTorch for a policy\nREINFORCE in four steps: play one episode with the policy · compute the return of every step · loss = −Σ log P(a) · G · take one gradient step · then repeat\nCheckpoint: CartPole stays up for the full 500 steps, and the mean of the last 100 episodes is above 300",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#setup",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#setup",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "",
+    "text": "The same as Lab 1: PyTorch 2.15.0 (CPU) · Gymnasium 1.4.0 · pygame-ce 2.5.8 · why these versions is in Lab 1\nTraining 500 episodes on a CPU takes about 10 seconds\nThe seed fixes the network’s starting weights, the action sampling and CartPole · every run draws the same graph\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport time\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-1-the-policy-network-from-lab-1",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-1-the-policy-network-from-lab-1",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "Part 1: the policy network (from Lab 1)",
+    "text": "Part 1: the policy network (from Lab 1)\nThe same 4 → 64 → 2 network as Lab 1 · wrapped in a function so we can make a fresh one every time we start training\ndef make_policy():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, 2))",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-2-play-one-episode-and-keep-notes",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-2-play-one-episode-and-keep-notes",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "Part 2: play one episode and keep notes",
+    "text": "Part 2: play one episode and keep notes\nWhile playing, record the log P(a) of every action rolled and the reward of every step · this time we do not use no_grad, because we need gradients through log P later\ndef run_episode(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    log_probs, rewards = [], []\n    while True:\n        # ✏️ TODO 1 (▶ video 1:59): Roll an action from the die, then record its log P in log_probs\n        dist = Categorical(logits=policy(torch.tensor(obs)))\n        a = ___\n        log_probs.append(___)\n        obs, reward, terminated, truncated, info = env.step(a.item())\n        rewards.append(reward)\n        if terminated or truncated:\n            return log_probs, rewards\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef run_episode(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    log_probs, rewards = [], []\n    while True:\n        dist = Categorical(logits=policy(torch.tensor(obs)))\n        a = dist.sample()\n        log_probs.append(dist.log_prob(a))\n        obs, reward, terminated, truncated, info = env.step(a.item())\n        rewards.append(reward)\n        if terminated or truncated:\n            return log_probs, rewards",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-3-the-return-of-every-step",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-3-the-return-of-every-step",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "Part 3: the return of every step",
+    "text": "Part 3: the return of every step\nThe return of step t = the rewards from step t to the end, with later ones discounted by γ: G_t = r_t + γ · G_{t+1} It’s easiest from the end backwards · test it on the theory video’s example: rewards [1, 1, 1] · γ = 0.9 → [2.71, 1.9, 1]\n# ✏️ TODO 2 (▶ video 2:48): This step's return = this step's reward + gamma × the next step's return\ndef returns_of(rewards, gamma):\n    G, out = 0.0, []\n    for r in reversed(rewards):\n        G = ___\n        out.append(G)\n    return out[::-1]\n\nprint([round(g, 2) for g in returns_of([1, 1, 1], 0.9)])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef returns_of(rewards, gamma):\n    G, out = 0.0, []\n    for r in reversed(rewards):\n        G = r + gamma * G\n        out.append(G)\n    return out[::-1]\n\nprint([round(g, 2) for g in returns_of([1, 1, 1], 0.9)])\n\n\n\n[2.71, 1.9, 1.0]",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-4-the-training-loop",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-4-the-training-loop",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "Part 4: the training loop",
+    "text": "Part 4: the training loop\nEvery episode: play → returns → loss = −Σ log P(a) · G → zero_grad · backward · step Actions followed by a high return get pushed up a lot · a low return, only a little We use γ = 0.99 · Adam lr = 0.002 · 500 episodes · seed 0\ndef train(seed, episodes=500, lr=0.002, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    steps = []\n    for ep in range(episodes):\n        log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        # ✏️ TODO 3 (▶ video 4:05): The REINFORCE loss = minus the sum of log P × the return of the same step\n        loss = ___\n        # ✏️ TODO 4 (▶ video 4:19): Clear the old gradients · find the gradients · move the weights\n        opt.zero_grad()\n        ___\n        ___\n        steps.append(len(rewards))\n    return policy, steps\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef train(seed, episodes=500, lr=0.002, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    steps = []\n    for ep in range(episodes):\n        log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        loss = -(torch.stack(log_probs) * G).sum()\n        opt.zero_grad()\n        loss.backward()\n        opt.step()\n        steps.append(len(rewards))\n    return policy, steps\n\n\n\nstart = time.time()\npolicy, steps = train(seed=0)\nprint(f\"{time.time() - start:.0f} s\")\n11 s",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-5-the-learning-curve",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#part-5-the-learning-curve",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "Part 5: the learning curve",
+    "text": "Part 5: the learning curve\nFaint dots = steps in each episode · dark line = the mean of the last 50 episodes · dashed line = 500 (stayed up the whole time)\nsteps = np.array(steps)\navg = np.convolve(steps, np.ones(50) / 50, mode=\"valid\")\nplt.plot(steps, \".\", alpha=0.3, label=\"steps in the episode\")\nplt.plot(range(49, len(steps)), avg, label=\"mean of last 50\")\nplt.axhline(500, ls=\"--\", c=\"gray\")\nplt.xlabel(\"episode\"); plt.ylabel(\"steps\"); plt.legend(); plt.show()\nprint(\"first 500:\", int(np.argmax(steps == 500)), \" episodes at 500:\", int((steps == 500).sum()),\n      \" mean of last 100:\", steps[-100:].mean())\nfirst 500: 203  episodes at 500: 148  mean of last 100: 398.22",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#notice-the-graph-swings-a-lot",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#notice-the-graph-swings-a-lot",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "Notice: the graph swings a lot",
+    "text": "Notice: the graph swings a lot\nThe average climbs to almost 490 around episode 360, then falls back to ~350 before climbing again · the last hundred episodes still range from 133 to 500 This is the high variance the theory video talked about: REINFORCE learns from the return of a single episode, which swings a lot · Lab 3 trains several seeds and compares them",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#summary-try-it",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#summary-try-it",
+    "title": "Lab 2 — REINFORCE on CartPole",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\nREINFORCE = play → returns → loss = −Σ log P · G → gradient step · no table, no cutting the state into bins\nseed 0: the 50-episode mean climbs from ~27 to almost 490 · first full 500 at episode 203 · the last 100 episodes average 398\nthe graph swings a lot: the average fell from ~490 to ~350 and climbed back · high variance\n\nTry it: lr = 0.01 (faster but shakier) · γ = 0.9 (more short-sighted) · train 1,000 episodes\nNext: Lab 3, training several seeds and comparing the graphs",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE on CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html",
+    "title": "Lab 3 — REINFORCE across seeds",
+    "section": "",
+    "text": "Setup\nEP08 · Neural networks and policy gradient · Previous video: Lab 2, REINFORCE on CartPole\nIn Lab 2 we trained with a single seed · the seed is the training’s “luck”: the network’s starting weights, the action rolls and CartPole This lab uses every line of the same code and changes only the seed (0–4), then puts the graphs side by side · then we try bigger steps (lr 0.01)\nCheckpoint: five seeds’ curves on one chart, and a table of every seed’s mean over the last 100 episodes",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#setup",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#setup",
+    "title": "Lab 3 — REINFORCE across seeds",
+    "section": "",
+    "text": "The same as Labs 1–2: PyTorch 2.15.0 (CPU) · Gymnasium 1.4.0 · pygame-ce 2.5.8 · why these versions is in Lab 1\nTen training runs in all (5 seeds × 2 learning rates) take about 1–2 minutes on a CPU\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-1-reinforce-from-lab-2",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-1-reinforce-from-lab-2",
+    "title": "Lab 3 — REINFORCE across seeds",
+    "section": "Part 1: REINFORCE from Lab 2",
+    "text": "Part 1: REINFORCE from Lab 2\nmake_policy · run_episode · returns_of · train are line-for-line the same as Lab 2 · train(seed, lr=…) returns the policy and every episode’s step count\ndef make_policy():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, 2))\n\ndef run_episode(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    log_probs, rewards = [], []\n    while True:\n        dist = Categorical(logits=policy(torch.tensor(obs)))\n        a = dist.sample()\n        log_probs.append(dist.log_prob(a))\n        obs, reward, terminated, truncated, info = env.step(a.item())\n        rewards.append(reward)\n        if terminated or truncated:\n            return log_probs, rewards\n\ndef returns_of(rewards, gamma):\n    G, out = 0.0, []\n    for r in reversed(rewards):\n        G = r + gamma * G\n        out.append(G)\n    return out[::-1]\n\ndef train(seed, episodes=500, lr=0.002, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    steps = []\n    for ep in range(episodes):\n        log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        loss = -(torch.stack(log_probs) * G).sum()\n        opt.zero_grad()\n        loss.backward()\n        opt.step()\n        steps.append(len(rewards))\n    return policy, steps",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-2-train-five-seeds",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-2-train-five-seeds",
+    "title": "Lab 3 — REINFORCE across seeds",
+    "section": "Part 2: train five seeds",
+    "text": "Part 2: train five seeds\nThe same code, the same learning rate (0.002) · only the seed differs · two numbers per seed: the first episode to last 500, and the mean of the last 100 episodes\n# ✏️ TODO 1 (▶ video 2:01): Train with this seed, then store the step counts as an array in runs[seed]\nseeds = [0, 1, 2, 3, 4]\nruns = {}\nfor seed in seeds:\n    _, steps = ___\n    runs[seed] = ___\n    s = runs[seed]\n    print(f\"seed {seed}: first 500 at episode {int(np.argmax(s == 500))}, last 100 mean {s[-100:].mean():.0f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nseeds = [0, 1, 2, 3, 4]\nruns = {}\nfor seed in seeds:\n    _, steps = train(seed)\n    runs[seed] = np.array(steps)\n    s = runs[seed]\n    print(f\"seed {seed}: first 500 at episode {int(np.argmax(s == 500))}, last 100 mean {s[-100:].mean():.0f}\")\n\n\n\nseed 0: first 500 at episode 203, last 100 mean 398\nseed 1: first 500 at episode 237, last 100 mean 401\nseed 2: first 500 at episode 161, last 100 mean 330\nseed 3: first 500 at episode 226, last 100 mean 346\nseed 4: first 500 at episode 454, last 100 mean 181",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-3-five-seeds-on-one-chart",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-3-five-seeds-on-one-chart",
+    "title": "Lab 3 — REINFORCE across seeds",
+    "section": "Part 3: five seeds on one chart",
+    "text": "Part 3: five seeds on one chart\nUse the 50-episode moving average (as in Lab 2) to see the trend rather than single episodes\n# ✏️ TODO 2 (▶ video 2:52): The k-episode moving average with np.convolve\ndef smooth(steps, k=50):\n    return ___\n\nfor seed in seeds:\n    plt.plot(range(49, 500), smooth(runs[seed]), label=f\"seed {seed}\")\nplt.axhline(500, ls=\"--\", c=\"gray\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef smooth(steps, k=50):\n    return np.convolve(steps, np.ones(k) / k, mode=\"valid\")\n\nfor seed in seeds:\n    plt.plot(range(49, 500), smooth(runs[seed]), label=f\"seed {seed}\")\nplt.axhline(500, ls=\"--\", c=\"gray\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-4-honest-reporting-mean-and-range",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-4-honest-reporting-mean-and-range",
+    "title": "Lab 3 — REINFORCE across seeds",
+    "section": "Part 4: honest reporting — mean and range",
+    "text": "Part 4: honest reporting — mean and range\nWhen comparing RL methods, report several seeds: a mean line + a band from the worst seed to the best\n# ✏️ TODO 3 (▶ video 3:35): Band = min to max over the seeds · line = the mean over the seeds (along the seed axis)\ncurves = np.array([smooth(runs[s]) for s in seeds])\nx = range(49, 500)\nplt.fill_between(x, ___, ___, alpha=0.3, label=\"worst to best seed\")\nplt.plot(x, ___, label=\"mean of 5 seeds\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()\nlast = np.array([runs[s][-100:].mean() for s in seeds])\nprint(\"last 100 over 5 seeds: mean\", round(last.mean()), \" worst\", round(last.min()), \" best\", round(last.max()))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ncurves = np.array([smooth(runs[s]) for s in seeds])\nx = range(49, 500)\nplt.fill_between(x, curves.min(axis=0), curves.max(axis=0), alpha=0.3, label=\"worst to best seed\")\nplt.plot(x, curves.mean(axis=0), label=\"mean of 5 seeds\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()\nlast = np.array([runs[s][-100:].mean() for s in seeds])\nprint(\"last 100 over 5 seeds: mean\", round(last.mean()), \" worst\", round(last.min()), \" best\", round(last.max()))\n\n\n\nlast 100 over 5 seeds: mean 331  worst 181  best 401",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-5-bigger-steps-lr-0.01",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#part-5-bigger-steps-lr-0.01",
+    "title": "Lab 3 — REINFORCE across seeds",
+    "section": "Part 5: bigger steps (lr 0.01)",
+    "text": "Part 5: bigger steps (lr 0.01)\nIf it swings this much, should we take steps five times bigger? Will it learn faster? · train the same five seeds with lr 0.01 and put the two sets of curves side by side\n# ✏️ TODO 4 (▶ video 4:25): Train the same five seeds with a learning rate of 0.01\nfast = {}\nfor seed in seeds:\n    _, steps = ___\n    fast[seed] = np.array(steps)\n    s = fast[seed]\n    print(f\"seed {seed}: first 500 at episode {int(np.argmax(s == 500))}, last 100 mean {s[-100:].mean():.0f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfast = {}\nfor seed in seeds:\n    _, steps = train(seed, lr=0.01)\n    fast[seed] = np.array(steps)\n    s = fast[seed]\n    print(f\"seed {seed}: first 500 at episode {int(np.argmax(s == 500))}, last 100 mean {s[-100:].mean():.0f}\")\n\n\n\nseed 0: first 500 at episode 112, last 100 mean 385\nseed 1: first 500 at episode 177, last 100 mean 204\nseed 2: first 500 at episode 240, last 100 mean 106\nseed 3: first 500 at episode 140, last 100 mean 117\nseed 4: first 500 at episode 92, last 100 mean 128\nfig, axes = plt.subplots(1, 2, figsize=(12, 4), sharey=True)\nfor ax, (name, rs) in zip(axes, [(\"lr = 0.002\", runs), (\"lr = 0.01\", fast)]):\n    for seed in seeds:\n        ax.plot(range(49, 500), smooth(rs[seed]), label=f\"seed {seed}\")\n    ax.set_title(name); ax.set_xlabel(\"episode\")\naxes[0].set_ylabel(\"mean steps (last 50)\"); axes[0].legend(); plt.show()\nfast_last = np.array([fast[s][-100:].mean() for s in seeds])\nprint(\"last 100 over 5 seeds: lr 0.002 mean\", round(last.mean()), \" | lr 0.01 mean\", round(fast_last.mean()))\nlast 100 over 5 seeds: lr 0.002 mean 331  | lr 0.01 mean 188",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#summary-try-it",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#summary-try-it",
+    "title": "Lab 3 — REINFORCE across seeds",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n\n\n\n\n\nlearning rate\nfirst full 500 (episode)\nlast-100 mean: mean over 5 seeds (worst–best)\n\n\n\n\n0.002\n161–454\n331 (181–401)\n\n\n0.01\n92–240\n188 (106–385)\n\n\n\n\nThe same code, only the seed differs, and results can differ by over 200 steps → always report the mean and range over several seeds\nBigger steps usually learn faster at first (4 of 5 seeds), but the policy changes too hard and crashes\nThe open question: how do we lower the variance, and how do we stop the policy from changing too hard? → EP09, actor-critic and PPO\n\nTry it: add seeds 5–9 · try lr 0.005 · train 1,000 episodes and see whether the range narrows\nNext: the EP08 recap",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
     ]
   }
 ]

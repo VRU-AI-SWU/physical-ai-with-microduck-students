@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP07 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP08 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient เร็วๆ นี้ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -3082,6 +3082,479 @@
     "crumbs": [
       "Season 2 · การเรียนรู้ (EP06–EP09)",
       "<span class='chapter-number'>29</span>  <span class='chapter-title'>Lab 3 — Q-table กับรถเข็นตั้งไม้</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html",
+    "href": "ep08-neural-policy-gradient/index.html",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#จดประสงคการเรยนร",
+    "href": "ep08-neural-policy-gradient/index.html#จดประสงคการเรยนร",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "",
+    "text": "อธิบายว่าทำไมฟังก์ชันตอบ state ที่ไม่เคยเห็นได้ แต่ตารางตอบไม่ได้\nบอกส่วนประกอบของ neural network และนับจำนวน parameter ของ network 4 → 64 → 2 ได้\nทำ gradient descent หนึ่งก้าวด้วยมือ และด้วย PyTorch\nเปรียบเทียบ value-based กับ policy-based และบอกว่าเมื่อไรควรใช้ policy ที่สุ่ม\nอธิบายว่า policy เลือก action อย่างไร ทั้งแบบแยกเป็นตัวเลือก (softmax) และแบบต่อเนื่อง (mean กับ std)\nอธิบายแนวคิดของ policy gradient และคำนวณ return ที่ REINFORCE ใช้ได้\nเขียน REINFORCE เองบน CartPole และอ่านกราฟการเรียนรู้\nอธิบายว่า variance คืออะไร ทำไม REINFORCE จึงมี variance สูง และทำไมต้องรายงานผลหลาย seed",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#ตารางทไมมวนเตม",
+    "href": "ep08-neural-policy-gradient/index.html#ตารางทไมมวนเตม",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "ตารางที่ไม่มีวันเต็ม",
+    "text": "ตารางที่ไม่มีวันเต็ม\nEP07 จบด้วยคำถามค้าง: Q-table ของ Microduck ต้องมี \\(10^{14}\\) แถว และแต่ละแถวเรียนแยกกัน ถ้ามันเรียนแล้วว่าเอนไปข้างหน้าสิบองศาแล้วล้ม ตารางก็ยังไม่รู้อะไรเลยเรื่องเอนสิบเอ็ดองศา EP นี้เปลี่ยนสองอย่าง: เปลี่ยนตารางเป็นฟังก์ชันที่เรียนรู้ได้ เรียกว่า neural network และเปลี่ยนวิธีเรียน จากเรียนค่า Q แล้วค่อยเลือก action มาเป็นให้ network เรียน policy โดยตรง เรียกว่า policy gradient",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#จากตารางสฟงกชน",
+    "href": "ep08-neural-policy-gradient/index.html#จากตารางสฟงกชน",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "จากตารางสู่ฟังก์ชัน",
+    "text": "จากตารางสู่ฟังก์ชัน\nนึกถึงร้านขายมะม่วง ถ้าแม่ค้าใช้ตารางราคา (1 กิโล 60 บาท, 2 กิโล 120 บาท) ลูกค้าที่ถือถุง 1.37 กิโลมาจะไม่ได้คำตอบ เพราะไม่มีแถวนี้ แต่ถ้าใช้กฎข้อเดียว ราคา = 60 × น้ำหนัก ก็ตอบได้ทันทีว่า 82.20 บาท\n\n\n\nตารางที่ 30.1: ตารางกับฟังก์ชัน\n\n\n\n\n\n\nตาราง\nฟังก์ชัน\n\n\n\n\nเก็บอะไร\nหนึ่งช่องต่อหนึ่งกรณี\nกฎข้อเดียวสำหรับทุกกรณี\n\n\nเจอกรณีใหม่\nไม่มีคำตอบ\nตอบได้อย่างสมเหตุสมผล (generalize)\n\n\nสิ่งที่การเรียนรู้ปรับ\nทีละช่อง\nparameter (weight) เช่นเลข 60\n\n\nสำหรับหุ่นยนต์\n\\(10^{14}\\) แถว\nตัวเลขไม่กี่ร้อยตัว\n\n\n\n\n\n\nเมื่อ state ที่คล้ายกันผ่าน weight ชุดเดียวกัน ก็ได้คำตอบที่คล้ายกัน การเรียนจาก state หนึ่งจึงช่วย state ข้างเคียงไปด้วย",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#neural-network-ฟงกชนทโคงงอได",
+    "href": "ep08-neural-policy-gradient/index.html#neural-network-ฟงกชนทโคงงอได",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "Neural network: ฟังก์ชันที่โค้งงอได้",
+    "text": "Neural network: ฟังก์ชันที่โค้งงอได้\nกฎของแม่ค้าเป็นเส้นตรง แต่โลกของหุ่นยนต์ไม่ใช่ neural network (Herath และ St-Onge 2022) ประกอบจากหน่วยเล็กๆ แต่ละหน่วยเอา input คูณ weight แล้วบวกกัน จากนั้นงอผลลัพธ์ด้วยฟังก์ชันง่ายๆ ที่นิยมที่สุดคือ ReLU: ค่าบวกเก็บไว้ ค่าลบให้เป็นศูนย์ หลายหน่วยที่อ่าน input ชุดเดียวกันเรียกว่าหนึ่ง layer ยิ่งซ้อน layer ฟังก์ชันก็ยิ่งโค้งงอได้มาก\n\n\n\n\n\n\nflowchart TB\n  S[\"state: 4 ตัวเลข&lt;br/&gt;ตำแหน่งรถ, ความเร็วรถ, มุมไม้, ความเร็วหมุน\"] --&gt; H[\"layer กลาง: 64 หน่วย + ReLU&lt;br/&gt;4×64 + 64 = 320 parameter\"]\n  H --&gt; O[\"output: 2 ค่า (ซ้าย, ขวา)&lt;br/&gt;64×2 + 2 = 130 parameter\"]\n\n\n policy network ของ CartPole: 450 parameter \n\n\n\nตัวเลขต่อเนื่องเข้าไปได้ตรงๆ ไม่ต้องแบ่งช่องเหมือน Lab 3 ของ EP07",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#loss-และ-gradient-descent-เดนลงเขาในหมอก",
+    "href": "ep08-neural-policy-gradient/index.html#loss-และ-gradient-descent-เดนลงเขาในหมอก",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "Loss และ gradient descent: เดินลงเขาในหมอก",
+    "text": "Loss และ gradient descent: เดินลงเขาในหมอก\nloss คือตัวเลขหนึ่งตัวที่บอกว่า network ผิดแค่ไหน ยิ่งน้อยยิ่งดี gradient คือความชันของ loss เทียบกับ weight แต่ละตัว เหมือนคนเดินลงเขาในหมอก มองไม่เห็นหุบเขา แต่ใช้เท้าคลำได้ว่าพื้นลาดไปทางไหน แล้วก้าวลงทีละนิด วิธีนี้เรียกว่า gradient descent และขนาดของก้าวคือ learning rate\n\n\n\nตารางที่ 30.2: gradient descent หนึ่งก้าว (learning rate 0.05)\n\n\n\n\n\nขั้น\nคำนวณ\nผล\n\n\n\n\nทาย\n\\(w \\cdot x = 1 \\times 2\\) (เป้าคือ 6)\n2\n\n\nloss\n\\((2 - 6)^2\\)\n16\n\n\ngradient\n\\(2(wx - y)x = 2 \\times (-4) \\times 2\\)\n−16\n\n\nก้าว\n\\(w \\leftarrow 1 - 0.05 \\times (-16)\\)\n1.8\n\n\nทายใหม่\n\\(1.8 \\times 2 = 3.6\\) แล้ว loss \\((3.6 - 6)^2\\)\n5.76\n\n\n\n\n\n\nnetwork มี weight หลายร้อยตัว แต่ PyTorch หาความชันของทุกตัวให้ในครั้งเดียว ด้วยวิธีที่เรียกว่า backpropagation",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#value-based-กบ-policy-based",
+    "href": "ep08-neural-policy-gradient/index.html#value-based-กบ-policy-based",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "Value-based กับ policy-based",
+    "text": "Value-based กับ policy-based\nEP07 เรียนค่า Q ก่อน แล้วเลือก action ที่ค่าสูงสุด แบบนี้เรียกว่า value-based ส่วน policy-based ให้ network ส่งความน่าจะเป็นของแต่ละ action ออกมาเลย เช่น ซ้าย 0.3 ขวา 0.7 แล้วทอยลูกเต๋าตามนั้น ตำรา RL ให้เหตุผลไว้สามข้อ (Sutton และ Barto 2018):\n\nเปลี่ยนอย่างนุ่มนวล: ค่า Q ขยับนิดเดียวจาก 0.501 เป็น 0.499 action ที่เลือกก็อาจสลับทันที แต่ความน่าจะเป็นค่อยๆ เปลี่ยน\nสุ่มได้เมื่อควรสุ่ม: ในเกมเป่ายิ้งฉุบ ถ้าออกค้อนทุกครั้งคู่แข่งก็ชนะตลอด policy ที่ดีที่สุดคือออกอย่างละหนึ่งในสาม\nบางปัญหา policy ง่ายกว่า value: รู้ว่าควรทำอะไร ง่ายกว่ารู้ว่าจะได้คะแนนเท่าไร",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#softmax-และ-action-แบบตอเนอง",
+    "href": "ep08-neural-policy-gradient/index.html#softmax-และ-action-แบบตอเนอง",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "Softmax และ action แบบต่อเนื่อง",
+    "text": "Softmax และ action แบบต่อเนื่อง\nตัวเลขที่ออกจาก network ตรงๆ ยังไม่ใช่ความน่าจะเป็น เรียกว่า logits ฟังก์ชัน softmax เปลี่ยนให้เป็นความน่าจะเป็นที่รวมกันได้หนึ่ง เช่น ซ้าย 0.0 ขวา 0.85 กลายเป็น 30% กับ 70%\nแต่ข้อต่อของ Microduck ไม่ได้มีแค่ซ้ายกับขวา action คือมุมเป้าหมายของ 14 ข้อต่อ ซึ่งเป็นตัวเลขต่อเนื่อง network จึงส่งค่า mean กับ std ของโค้งระฆังออกมา แล้วสุ่มมุมจากโค้งนั้น ถ้าเข่ามี mean 0.20 rad และ std 0.05 ค่าที่สุ่มได้ราว 95% จะอยู่ระหว่าง 0.10 ถึง 0.30 ช่วงแรก std กว้าง คือลองหลายแบบ พอเรียนรู้แล้วจึงค่อยๆ แคบลง",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#policy-gradient-ทำสงทไดผลใหบอยขน",
+    "href": "ep08-neural-policy-gradient/index.html#policy-gradient-ทำสงทไดผลใหบอยขน",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "Policy gradient: ทำสิ่งที่ได้ผลให้บ่อยขึ้น",
+    "text": "Policy gradient: ทำสิ่งที่ได้ผลให้บ่อยขึ้น\nใน RL ไม่มีใครบอกว่า action ที่ถูกคืออะไร มีแค่ reward ลองนึกถึงการโยนกระดาษลงถังขยะ ท่าที่ลงถัง ครั้งหน้าก็ทำบ่อยขึ้น ท่าที่พลาดก็ทำน้อยลง โดยไม่ต้องรู้ฟิสิกส์ของกระดาษเลย\npolicy gradient ทำแบบเดียวกัน: ให้ \\(J(\\theta)\\) คือ return ที่คาดว่าจะได้จาก policy ที่มี weight ชุด \\(\\theta\\) แล้วขยับ weight ไปทางที่ \\(J\\) สูงขึ้น เหมือน gradient descent แต่กลับทิศเป็นเดินขึ้นเขา จึงเรียกว่า gradient ascent และตำรามีทฤษฎีที่บอกว่า หาทิศนี้ได้จากการลองเล่นจริง ไม่ต้องรู้สูตรของโลก",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#reinforce-เลนใหจบ-แลวดนทก-action-ตาม-return",
+    "href": "ep08-neural-policy-gradient/index.html#reinforce-เลนใหจบ-แลวดนทก-action-ตาม-return",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "REINFORCE: เล่นให้จบ แล้วดันทุก action ตาม return",
+    "text": "REINFORCE: เล่นให้จบ แล้วดันทุก action ตาม return\nalgorithm แรกและง่ายที่สุดชื่อ REINFORCE (Williams, 1992)\n\n\n\n\n\n\nflowchart TB\n  P[\"เล่นหนึ่ง episode จนจบ&lt;br/&gt;จด log P และ reward ทุก step\"] --&gt; G[\"คำนวณ return G&lt;br/&gt;ของทุก step\"]\n  G --&gt; L[\"loss = −Σ log P · G\"]\n  L --&gt; U[\"ขยับ weight หนึ่งก้าว\"]\n  U --&gt; P\n\n\n REINFORCE หนึ่งรอบ \n\n\n\nถ้า episode มีสาม step ได้ reward 1 ทุก step และ \\(\\gamma = 0.9\\) return คิดย้อนจากท้ายได้ \\(G_2 = 1\\), \\(G_1 = 1 + 0.9 \\times 1 = 1.9\\) และ \\(G_0 = 1 + 0.9 \\times 1.9 = 2.71\\) action แรกจึงถูกดันแรงที่สุด ส่วนที่มีเครื่องหมายลบใน loss เพราะ optimizer ถูกสร้างมาให้ ลด ตัวเลข การลด loss นี้จึงเท่ากับเพิ่มโอกาสของ action ที่ตามด้วย return สูง ต่างจาก Q-learning ที่อัปเดตทุก step ตรงที่ REINFORCE ต้องรอให้จบ episode ก่อน",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#ปญหาของ-reinforce-variance-สง",
+    "href": "ep08-neural-policy-gradient/index.html#ปญหาของ-reinforce-variance-สง",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "ปัญหาของ REINFORCE: variance สูง",
+    "text": "ปัญหาของ REINFORCE: variance สูง\nให้ policy สุ่มตัวเดียวกันเล่น cart-pole 1,000 รอบ บางรอบไม้ล้มใน 8 step บางรอบอยู่ได้ถึง 76 step ต่างกันเกือบสิบเท่าเพราะจุดเริ่มต้นกับโชค การที่ผลกระโดดไปมาแบบนี้เรียกว่า variance REINFORCE ดูแค่ episode เดียวต่อการอัปเดตหนึ่งครั้ง เมื่อเจอ episode ที่โชคดี ทุก action ในนั้นจึงถูกดันขึ้นหมด รวมถึง action ที่ไม่ดี เหมือนนักเรียนที่เดาข้อสอบแล้วบังเอิญได้ 90 เลยสรุปว่าการเดาเป็นวิธีที่ดี",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#สงท-lab-แสดงใหเหน",
+    "href": "ep08-neural-policy-gradient/index.html#สงท-lab-แสดงใหเหน",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "สิ่งที่ lab แสดงให้เห็น",
+    "text": "สิ่งที่ lab แสดงให้เห็น\n\nLab 1 — PyTorch สำหรับ policy: loss.backward() ได้ความชัน −16 และก้าวเดียวพา loss จาก 16 ลงมา 5.76 ตรงกับที่คิดด้วยมือ network 4 → 64 → 2 มี 450 parameter ตอนยังไม่ได้ train ให้ซ้าย 55% ขวา 45% และตั้งไม้ได้เฉลี่ย 19.74 step จาก 100 episode (10 ถึง 58) จากนั้นใช้ loss = −log P(right) ดันห้าก้าว โอกาสดันขวาขึ้นจาก 45% เป็น 67% ส่วน action ต่อเนื่อง สุ่มจาก Normal(0.20, 0.05) ได้ค่าในช่วง 0.10–0.30 ราว 94%\n\n\nLab 2 — REINFORCE บน CartPole: ฟังก์ชัน return ให้ [2.71, 1.9, 1.0] ตรงกับทฤษฎี train 500 episode ใช้เวลาราว 10 วินาที (seed 0, learning rate 0.002) ไม้ตั้งได้ครบ 500 step ครั้งแรกที่ episode 203 และ 100 episode สุดท้ายเฉลี่ย 398 step โดยไม่มีตารางและไม่ต้องแบ่งช่อง แต่ค่าเฉลี่ย 50 episode ขึ้นไปเกือบ 490 แล้วตกลงมาราว 350 ก่อนจะขึ้นใหม่\n\n\nLab 3 — REINFORCE หลาย seed: code เดียวกันทุกบรรทัด เปลี่ยนแค่ seed ได้ผลเฉลี่ย 100 episode สุดท้ายตั้งแต่ 181 ถึง 401 (เฉลี่ยห้า seed 331) พอทำก้าวให้ใหญ่ขึ้นห้าเท่า (learning rate 0.01) สี่ในห้า seed ถึง 500 เร็วขึ้น แต่แล้ว policy ก็ร่วง ค่าเฉลี่ยเหลือ 188 เช่น seed 3 ขึ้นไปราว 290 แล้วตกเหลือราว 30 เพราะ policy ที่แย่ลงสร้างข้อมูลที่แย่ลงให้ตัวเองเรียนต่อ\n\n\n\n\nตารางที่ 30.3: REINFORCE ห้า seed (Lab 3)\n\n\n\n\n\n\n\n\n\n\n\nlearning rate\nถึง 500 ครั้งแรก (episode)\nเฉลี่ย 100 episode สุดท้าย\nแย่สุด–ดีสุด\n\n\n\n\n0.002\n161–454\n331\n181–401\n\n\n0.01\n92–240\n188\n106–385",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#lab",
+    "href": "ep08-neural-policy-gradient/index.html#lab",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 30.4: notebook ของ EP08 (ทุก lab มีส่วนเตรียมตัวของตัวเองและ pin PyTorch 2.15.0 กับ Gymnasium 1.4.0)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — PyTorch สำหรับ policy\nเฉลย + output\nColab\nColab\n\n\nLab 2 — REINFORCE บน CartPole\nเฉลย + output\nColab\nColab\n\n\nLab 3 — REINFORCE หลาย seed\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nผลลัพธ์ข้างบนทั้งหมดมาจากการรันจริงด้วย seed ที่กำหนดไว้ จำนวนข้อต่อของ Microduck (14 ตัว ที่ 50 Hz) มาจาก microduck_rl ของ Pollen Robotics ที่ commit bae39f5 (Apache-2.0)\nCheckpoint ของ Class 8: ทำไม network ตอบ state ที่ไม่เคยเห็นได้ (ทฤษฎี); policy ที่ส่ง mean กับ std เลือก action อย่างไร (ทฤษฎี · Lab 1); ทำไม episode ที่โชคดีรอบเดียวเปลี่ยน policy ได้มาก (ทฤษฎี · Lab 2); และทำไม seed ต่างกันจึงให้ผลต่างกัน (Lab 3)\nคำถามค้าง: จะลด variance ได้อย่างไร และจะกัน policy ไม่ให้เปลี่ยนแรงเกินไปได้อย่างไร? EP09 จะใช้ actor-critic และ PPO",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#คำถามทบทวน",
+    "href": "ep08-neural-policy-gradient/index.html#คำถามทบทวน",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nทำไมกฎ “ราคา = 60 × น้ำหนัก” ตอบถุง 1.37 กิโลได้ แต่ตารางราคาตอบไม่ได้ และเรื่องนี้เกี่ยวกับ Microduck อย่างไร\nnetwork 5 → 32 → 3 (มี bias ทุก layer) มี parameter กี่ตัว\nให้ \\(y = wx\\), \\(x = 2\\), เป้า 6, \\(w = 1.8\\) และ learning rate 0.05 ก้าวถัดไปได้ \\(w\\) เท่าไร\nทำไม policy ที่ดีที่สุดของเกมเป่ายิ้งฉุบต้องสุ่ม\npolicy ของข้อเข่าส่ง mean 0.20 กับ std 0.05 ออกมา หุ่นเลือกมุมอย่างไร และ std ที่เล็กลงแปลว่าอะไร\nepisode มีสี่ step ได้ reward 1 ทุก step และ γ = 0.9 return ของ step แรกเป็นเท่าไร\nทำไม loss ของ REINFORCE จึงมีเครื่องหมายลบ\nใน Lab 2 ทำไมค่าเฉลี่ยขึ้นไปเกือบ 490 แล้วจึงตกลงมาได้\nใน Lab 3 ถ้ารายงานแค่ seed ที่ดีที่สุด ผู้อ่านจะเข้าใจผิดอย่างไร",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#อานเพม",
+    "href": "ep08-neural-policy-gradient/index.html#อานเพม",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nFoundations of Robotics §15.4 (loss, การ generalize และ neural network) และ §15.5 (deep RL) เปิดให้อ่านฟรี (Herath และ St-Onge 2022)\nReinforcement Learning: An Introduction §13.1–13.3 (policy gradient และ REINFORCE) และ §13.7 (action ต่อเนื่อง) เปิดให้อ่านฟรี (Sutton และ Barto 2018)\nPyTorch: torch.distributions\nGymnasium: CartPole-v1\nMicroduck: microduck_rl ของ Pollen Robotics",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/index.html#อางอง",
+    "href": "ep08-neural-policy-gradient/index.html#อางอง",
+    "title": "EP08 Neural network และ policy gradient",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nHerath, Damith, และ David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nSutton, Richard S., และ Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd พิมพ์ครั้งที่. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>EP08 Neural network และ policy gradient</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "",
+    "text": "เตรียมตัว\nEP08 · Neural network และ policy gradient · คลิปก่อนหน้า: ทฤษฎี EP08\nในคลิปทฤษฎี เราเปลี่ยนตารางเป็น neural network และให้ network บอก ความน่าจะเป็น ของแต่ละ action Lab นี้เราสร้างทุกชิ้นด้วย PyTorch: tensor · gradient หนึ่งก้าว · network 4 → 64 → 2 · softmax และการสุ่ม action · การดัน policy ด้วย gradient · และ policy แบบ mean/std\nCheckpoint: network ที่ยังไม่ได้ train เล่น CartPole ได้ และหลังดัน gradient ไม่กี่ก้าว ความน่าจะเป็นของ action ที่เราเลือกเพิ่มขึ้น",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#เตรยมตว",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#เตรยมตว",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "",
+    "text": "PyTorch 2.15.0 รุ่น CPU · network ของเราเล็ก (450 ค่า) CPU เร็วพอ ไม่ต้องใช้ GPU\nGymnasium 1.4.0 และ pygame-ce 2.5.8 ชุดเดียวกับ EP06–EP07\nทุก version ออกมาแล้วอย่างน้อยสองสัปดาห์ · บน Colab ติดตั้งทับ PyTorch ที่มีอยู่ได้เลย\nการสุ่มทั้งหมด (ค่าเริ่มต้นของ network, การสุ่ม action, CartPole) กำหนดด้วย seed · รันกี่ครั้งก็ได้ตัวเลขเดิม\nLab 2 และ Lab 3 ใช้ชุดเดียวกัน\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\ntorch.manual_seed(0);",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-1-tensor",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-1-tensor",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "ส่วนที่ 1: tensor",
+    "text": "ส่วนที่ 1: tensor\ntensor คือ array ของ PyTorch (เหมือน numpy) ที่จำได้ว่าตัวเองถูกคำนวณมาอย่างไร จึงหา gradient ได้เอง state ของ CartPole มี 4 ตัวเลข: ตำแหน่งรถ · ความเร็วรถ · มุมเสา · ความเร็วเชิงมุม\nenv = gym.make(\"CartPole-v1\")\nobs, info = env.reset(seed=0)\ns = torch.tensor(obs)\nprint(s, s.shape, s.dtype)\ntensor([ 0.0137, -0.0230, -0.0459, -0.0483]) torch.Size([4]) torch.float32",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-2-gradient-descent-หนงกาว",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-2-gradient-descent-หนงกาว",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "ส่วนที่ 2: gradient descent หนึ่งก้าว",
+    "text": "ส่วนที่ 2: gradient descent หนึ่งก้าว\nตัวอย่างเดียวกับคลิปทฤษฎี: เดา y = w · x · x = 2 · คำตอบที่ถูก = 6 · เริ่มที่ w = 1 loss = (w·x − 6)² · PyTorch หา gradient (ความชัน) ให้เองด้วย backward() · แล้วเราขยับ w สวนทางความชัน\nw = torch.tensor(1.0, requires_grad=True)\nx, y = torch.tensor(2.0), torch.tensor(6.0)\n# ✏️ TODO 1 (▶ วิดีโอ 2:52): loss = (คำตอบที่เดา − คำตอบที่ถูก)² แล้วให้ PyTorch หาความชันด้วย backward()\nloss = ___\n___\nprint(\"loss:\", loss.item(), \" slope:\", w.grad.item())\n# ✏️ TODO 2 (▶ วิดีโอ 3:06): ขยับ w สวนทางความชัน ด้วย learning rate 0.05\nwith torch.no_grad():\n    w -= ___\nprint(\"w:\", w.item(), \" guess:\", (w * x).item(), \" loss:\", ((w * x - y) ** 2).item())\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nw = torch.tensor(1.0, requires_grad=True)\nx, y = torch.tensor(2.0), torch.tensor(6.0)\nloss = (w * x - y) ** 2\nloss.backward()\nprint(\"loss:\", loss.item(), \" slope:\", w.grad.item())\nwith torch.no_grad():\n    w -= 0.05 * w.grad\nprint(\"w:\", w.item(), \" guess:\", (w * x).item(), \" loss:\", ((w * x - y) ** 2).item())\n\n\n\nloss: 16.0  slope: -16.0\nw: 1.7999999523162842  guess: 3.5999999046325684  loss: 5.760000228881836",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-3-policy-network-4-64-2",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-3-policy-network-4-64-2",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "ส่วนที่ 3: policy network 4 → 64 → 2",
+    "text": "ส่วนที่ 3: policy network 4 → 64 → 2\nเข้า: state 4 ตัวเลข · ชั้นกลาง 64 neuron + ReLU · ออก: 2 ตัวเลข (logits) หนึ่งตัวต่อ action (0 ซ้าย · 1 ขวา)\n# ✏️ TODO 3 (▶ วิดีโอ 3:55): ต่อชั้น: Linear 4 → 64 · ReLU · Linear 64 → 2\npolicy = nn.Sequential(\n    ___,\n    ___,\n    ___,\n)\nprint(policy)\nprint(\"parameters:\", sum(p.numel() for p in policy.parameters()))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\npolicy = nn.Sequential(\n    nn.Linear(4, 64),\n    nn.ReLU(),\n    nn.Linear(64, 2),\n)\nprint(policy)\nprint(\"parameters:\", sum(p.numel() for p in policy.parameters()))\n\n\n\nSequential(\n  (0): Linear(in_features=4, out_features=64, bias=True)\n  (1): ReLU()\n  (2): Linear(in_features=64, out_features=2, bias=True)\n)\nparameters: 450",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-4-logits-softmax-สม-action",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-4-logits-softmax-สม-action",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "ส่วนที่ 4: logits → softmax → สุ่ม action",
+    "text": "ส่วนที่ 4: logits → softmax → สุ่ม action\nsoftmax เปลี่ยน logits เป็นความน่าจะเป็นที่รวมกันได้ 1 · Categorical คือลูกเต๋าที่ถ่วงน้ำหนักตามความน่าจะเป็นนั้น เราสุ่ม action จากลูกเต๋า (ไม่ได้เลือกตัวที่มากสุดเสมอ) · และขอ log probability ของ action นั้นไว้ใช้ตอน train\n# ✏️ TODO 4 (▶ วิดีโอ 5:00): เปลี่ยน logits เป็นความน่าจะเป็นด้วย softmax ตามแกน action\nfrom torch.distributions import Categorical\n\nlogits = policy(s)\nprobs = ___\nprint(\"logits:\", logits, \"\\nprobs:\", probs)\n# ✏️ TODO 5 (▶ วิดีโอ 5:12): สร้าง Categorical จาก logits แล้วสุ่ม action หนึ่งตัว\ndist = ___\na = ___\nprint(\"action:\", a.item(), \" log prob:\", dist.log_prob(a).item())\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nfrom torch.distributions import Categorical\n\nlogits = policy(s)\nprobs = torch.softmax(logits, dim=-1)\nprint(\"logits:\", logits, \"\\nprobs:\", probs)\ndist = Categorical(logits=logits)\na = dist.sample()\nprint(\"action:\", a.item(), \" log prob:\", dist.log_prob(a).item())\n\n\n\nlogits: tensor([0.2043, 0.0186], grad_fn=&lt;UnsafeViewBackward0&gt;) \nprobs: tensor([0.5463, 0.4537], grad_fn=&lt;SoftmaxBackward0&gt;)\naction: 0  log prob: -0.6045858860015869",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-5-ให-network-ทยงไมได-train-เลน-cartpole",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-5-ให-network-ทยงไมได-train-เลน-cartpole",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "ส่วนที่ 5: ให้ network ที่ยังไม่ได้ train เล่น CartPole",
+    "text": "ส่วนที่ 5: ให้ network ที่ยังไม่ได้ train เล่น CartPole\nหนึ่ง episode = ทอยลูกเต๋าทุก step จนเสาล้ม (หรือครบ 500 step) · ตอนเล่นไม่ต้องหา gradient จึงใช้ torch.no_grad()\ndef play(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    steps = 0\n    while True:\n        # ✏️ TODO 6 (▶ วิดีโอ 6:02): ส่ง state เข้า policy แล้วสุ่ม action จาก Categorical\n        with torch.no_grad():\n            logits = ___\n        a = ___\n        obs, reward, terminated, truncated, info = env.step(a)\n        steps += 1\n        if terminated or truncated:\n            return steps\n\nscores = [play(env, policy, seed) for seed in range(100)]\nprint(\"mean:\", sum(scores) / len(scores), \" min:\", min(scores), \" max:\", max(scores))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef play(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    steps = 0\n    while True:\n        with torch.no_grad():\n            logits = policy(torch.tensor(obs))\n        a = Categorical(logits=logits).sample().item()\n        obs, reward, terminated, truncated, info = env.step(a)\n        steps += 1\n        if terminated or truncated:\n            return steps\n\nscores = [play(env, policy, seed) for seed in range(100)]\nprint(\"mean:\", sum(scores) / len(scores), \" min:\", min(scores), \" max:\", max(scores))\n\n\n\nmean: 19.74  min: 10  max: 58",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-6-ดน-policy-ดวย-gradient",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-6-ดน-policy-ดวย-gradient",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "ส่วนที่ 6: ดัน policy ด้วย gradient",
+    "text": "ส่วนที่ 6: ดัน policy ด้วย gradient\nอยากให้ action 1 (ขวา) ใน state s เกิดบ่อยขึ้น: ทำให้ log P(ขวา | s) สูงขึ้น optimizer ชอบ ลด loss · เราจึงใช้ loss = −log P · นี่คือหัวใจของ REINFORCE (Lab 2 จะคูณด้วย return)\nopt = torch.optim.Adam(policy.parameters(), lr=0.01)\nright = torch.tensor(1)\nprint(\"start P(right):\", round(torch.softmax(policy(s), dim=-1)[1].item(), 3))\n# ✏️ TODO 7 (▶ วิดีโอ 7:34): loss = −log P(right) · ล้าง gradient เก่า · หา gradient · ขยับน้ำหนัก\nfor step in range(5):\n    loss = ___\n    opt.zero_grad()\n    ___\n    ___\n    print(step, \"P(right):\", round(torch.softmax(policy(s), dim=-1)[1].item(), 3))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nopt = torch.optim.Adam(policy.parameters(), lr=0.01)\nright = torch.tensor(1)\nprint(\"start P(right):\", round(torch.softmax(policy(s), dim=-1)[1].item(), 3))\nfor step in range(5):\n    loss = -Categorical(logits=policy(s)).log_prob(right)\n    opt.zero_grad()\n    loss.backward()\n    opt.step()\n    print(step, \"P(right):\", round(torch.softmax(policy(s), dim=-1)[1].item(), 3))\n\n\n\nstart P(right): 0.454\n0 P(right): 0.5\n1 P(right): 0.545\n2 P(right): 0.59\n3 P(right): 0.633\n4 P(right): 0.674",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-7-action-ตอเนอง-mean-และ-std",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สวนท-7-action-ตอเนอง-mean-และ-std",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "ส่วนที่ 7: action ต่อเนื่อง (mean และ std)",
+    "text": "ส่วนที่ 7: action ต่อเนื่อง (mean และ std)\nหุ่นอย่าง Microduck สั่งมุมข้อต่อเป็นตัวเลขต่อเนื่อง ไม่ใช่ซ้าย/ขวา · network จึงบอก mean และ std แล้วสุ่มจาก Gaussian (Normal) ตัวอย่างจากคลิปทฤษฎี: มุมเข่า mean 0.20 rad · std 0.05 → ราว 95% ของค่าที่สุ่มได้อยู่ใน 0.10–0.30\n# ✏️ TODO 8 (▶ วิดีโอ 8:38): สร้าง Gaussian ของมุมเข่า: mean 0.20 · std 0.05 แล้วสุ่ม 1,000 ค่า\nfrom torch.distributions import Normal\n\nknee = ___\nsamples = ___\ninside = ((samples &gt; 0.10) & (samples &lt; 0.30)).float().mean()\nprint(\"inside 0.10-0.30:\", inside.item())\nplt.hist(samples.numpy(), bins=30); plt.xlabel(\"knee angle (rad)\"); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nfrom torch.distributions import Normal\n\nknee = Normal(torch.tensor(0.20), torch.tensor(0.05))\nsamples = knee.sample((1000,))\ninside = ((samples &gt; 0.10) & (samples &lt; 0.30)).float().mean()\nprint(\"inside 0.10-0.30:\", inside.item())\nplt.hist(samples.numpy(), bins=30); plt.xlabel(\"knee angle (rad)\"); plt.show()\n\n\n\ninside 0.10-0.30: 0.9419999718666077",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สรป-ลองเอง",
+    "href": "ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html#สรป-ลองเอง",
+    "title": "Lab 1 — PyTorch สำหรับ policy",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\n\n\n\n\nชิ้นส่วน\nใน PyTorch\n\n\n\n\ngradient หนึ่งก้าว\nloss.backward() → w.grad · loss 16 → 5.76\n\n\npolicy network\nnn.Sequential(Linear(4, 64), ReLU(), Linear(64, 2)) · 450 parameter\n\n\nสุ่ม action\nCategorical(logits=…) · .sample() · .log_prob(a)\n\n\nดัน policy\nloss = −log_prob · zero_grad · backward · step\n\n\naction ต่อเนื่อง\nNormal(mean, std)\n\n\n\nลองเอง: ในส่วนที่ 6 เปลี่ยน right เป็น action 0 แล้วดูว่า P(ขวา) ลดลง · ลอง lr = 0.1 แล้วดูว่าก้าวใหญ่ขึ้นแค่ไหน\nถัดไป: Lab 2 เขียน REINFORCE เต็ม ๆ บน CartPole",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Lab 1 — PyTorch สำหรับ policy</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "",
+    "text": "เตรียมตัว\nEP08 · Neural network และ policy gradient · คลิปก่อนหน้า: Lab 1 PyTorch สำหรับ policy\nREINFORCE สี่ขั้น: เล่น หนึ่ง episode ด้วย policy · คิด return ของทุก step · loss = −Σ log P(a) · G · ก้าว gradient หนึ่งครั้ง · แล้ววนใหม่\nCheckpoint: CartPole ยืนได้ครบ 500 step และค่าเฉลี่ย 100 episode สุดท้ายเกิน 300",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#เตรยมตว",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#เตรยมตว",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "",
+    "text": "ชุดเดียวกับ Lab 1: PyTorch 2.15.0 (CPU) · Gymnasium 1.4.0 · pygame-ce 2.5.8 · เหตุผลที่เลือก version อยู่ใน Lab 1\ntrain 500 episode บน CPU ใช้เวลาราว 10 วินาที\nseed กำหนดทั้งค่าเริ่มต้นของ network การสุ่ม action และ CartPole · รันกี่ครั้งก็ได้กราฟเดิม\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport time\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-1-policy-network-จาก-lab-1",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-1-policy-network-จาก-lab-1",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "ส่วนที่ 1: policy network (จาก Lab 1)",
+    "text": "ส่วนที่ 1: policy network (จาก Lab 1)\nnetwork 4 → 64 → 2 แบบเดียวกับ Lab 1 · ห่อเป็นฟังก์ชัน เพื่อสร้างตัวใหม่ได้ทุกครั้งที่เริ่ม train\ndef make_policy():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, 2))",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-2-เลนหนง-episode-แลวจดไว",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-2-เลนหนง-episode-แลวจดไว",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "ส่วนที่ 2: เล่นหนึ่ง episode แล้วจดไว้",
+    "text": "ส่วนที่ 2: เล่นหนึ่ง episode แล้วจดไว้\nระหว่างเล่น จด log P(a) ของทุก action ที่ทอยได้ และ reward ของทุก step · ตอนนี้ ไม่ ใช้ no_grad เพราะต้องหา gradient ผ่าน log P ทีหลัง\ndef run_episode(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    log_probs, rewards = [], []\n    while True:\n        # ✏️ TODO 1 (▶ วิดีโอ 1:59): ทอย action จากลูกเต๋า แล้วจด log P ของ action นั้นลง log_probs\n        dist = Categorical(logits=policy(torch.tensor(obs)))\n        a = ___\n        log_probs.append(___)\n        obs, reward, terminated, truncated, info = env.step(a.item())\n        rewards.append(reward)\n        if terminated or truncated:\n            return log_probs, rewards\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef run_episode(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    log_probs, rewards = [], []\n    while True:\n        dist = Categorical(logits=policy(torch.tensor(obs)))\n        a = dist.sample()\n        log_probs.append(dist.log_prob(a))\n        obs, reward, terminated, truncated, info = env.step(a.item())\n        rewards.append(reward)\n        if terminated or truncated:\n            return log_probs, rewards",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-3-return-ของทก-step",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-3-return-ของทก-step",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "ส่วนที่ 3: return ของทุก step",
+    "text": "ส่วนที่ 3: return ของทุก step\nreturn ของ step t = reward ตั้งแต่ step t ไปจนจบ โดยของที่ไกลออกไปลดค่าด้วย γ: G_t = r_t + γ · G_{t+1} คิดจาก ท้ายไปหน้า จะง่ายที่สุด · ทดสอบด้วยตัวอย่างจากคลิปทฤษฎี: reward [1, 1, 1] · γ = 0.9 → [2.71, 1.9, 1]\n# ✏️ TODO 2 (▶ วิดีโอ 2:48): return ของ step นี้ = reward ของ step นี้ + gamma × return ของ step ถัดไป\ndef returns_of(rewards, gamma):\n    G, out = 0.0, []\n    for r in reversed(rewards):\n        G = ___\n        out.append(G)\n    return out[::-1]\n\nprint([round(g, 2) for g in returns_of([1, 1, 1], 0.9)])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef returns_of(rewards, gamma):\n    G, out = 0.0, []\n    for r in reversed(rewards):\n        G = r + gamma * G\n        out.append(G)\n    return out[::-1]\n\nprint([round(g, 2) for g in returns_of([1, 1, 1], 0.9)])\n\n\n\n[2.71, 1.9, 1.0]",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-4-loop-การ-train",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-4-loop-การ-train",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "ส่วนที่ 4: loop การ train",
+    "text": "ส่วนที่ 4: loop การ train\nทุก episode: เล่น → return → loss = −Σ log P(a) · G → zero_grad · backward · step action ที่ตามมาด้วย return สูง ถูกดันให้เกิดบ่อยขึ้นมาก · return ต่ำ ถูกดันน้อย ใช้ γ = 0.99 · Adam lr = 0.002 · 500 episode · seed 0\ndef train(seed, episodes=500, lr=0.002, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    steps = []\n    for ep in range(episodes):\n        log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        # ✏️ TODO 3 (▶ วิดีโอ 4:05): loss ของ REINFORCE = ลบ ผลรวมของ log P × return ของ step เดียวกัน\n        loss = ___\n        # ✏️ TODO 4 (▶ วิดีโอ 4:19): ล้าง gradient เก่า · หา gradient · ขยับน้ำหนัก\n        opt.zero_grad()\n        ___\n        ___\n        steps.append(len(rewards))\n    return policy, steps\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef train(seed, episodes=500, lr=0.002, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    steps = []\n    for ep in range(episodes):\n        log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        loss = -(torch.stack(log_probs) * G).sum()\n        opt.zero_grad()\n        loss.backward()\n        opt.step()\n        steps.append(len(rewards))\n    return policy, steps\n\n\n\nstart = time.time()\npolicy, steps = train(seed=0)\nprint(f\"{time.time() - start:.0f} s\")\n11 s",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-5-กราฟการเรยนร",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สวนท-5-กราฟการเรยนร",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "ส่วนที่ 5: กราฟการเรียนรู้",
+    "text": "ส่วนที่ 5: กราฟการเรียนรู้\nจุดจาง = จำนวน step ของแต่ละ episode · เส้นเข้ม = ค่าเฉลี่ย 50 episode ล่าสุด · เส้นประ = 500 (ยืนได้ครบ)\nsteps = np.array(steps)\navg = np.convolve(steps, np.ones(50) / 50, mode=\"valid\")\nplt.plot(steps, \".\", alpha=0.3, label=\"steps in the episode\")\nplt.plot(range(49, len(steps)), avg, label=\"mean of last 50\")\nplt.axhline(500, ls=\"--\", c=\"gray\")\nplt.xlabel(\"episode\"); plt.ylabel(\"steps\"); plt.legend(); plt.show()\nprint(\"first 500:\", int(np.argmax(steps == 500)), \" episodes at 500:\", int((steps == 500).sum()),\n      \" mean of last 100:\", steps[-100:].mean())\nfirst 500: 203  episodes at 500: 148  mean of last 100: 398.22",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สงเกต-กราฟแกวงมาก",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สงเกต-กราฟแกวงมาก",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "สังเกต: กราฟแกว่งมาก",
+    "text": "สังเกต: กราฟแกว่งมาก\nเส้นเฉลี่ยขึ้นไปเกือบ 490 ราว episode 360 แล้ว ตกลงมาเหลือ ~350 ก่อนไต่กลับ · ร้อย episode สุดท้ายยังกระจายตั้งแต่ 133 ถึง 500 นี่คือ variance สูงที่คลิปทฤษฎีพูดถึง: REINFORCE เรียนจาก return ของ episode เดียว ซึ่งแกว่งมาก · Lab 3 จะ train หลาย seed แล้วเทียบกัน",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สรป-ลองเอง",
+    "href": "ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html#สรป-ลองเอง",
+    "title": "Lab 2 — REINFORCE บน CartPole",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\nREINFORCE = เล่น → return → loss = −Σ log P · G → ก้าว gradient · ไม่มีตาราง ไม่ต้องแบ่ง state เป็นช่อง\nseed 0: ค่าเฉลี่ย 50 episode จาก ~27 ขึ้นไปเกือบ 490 · ครบ 500 ครั้งแรกที่ episode 203 · 100 episode สุดท้ายเฉลี่ย 398\nกราฟแกว่งมาก: เส้นเฉลี่ยตกจาก ~490 เหลือ ~350 แล้วไต่กลับ · variance สูง\n\nลองเอง: lr = 0.01 (เร็วขึ้นแต่แกว่งกว่า) · γ = 0.9 (สายตาสั้นลง) · train 1,000 episode\nถัดไป: Lab 3 train หลาย seed แล้วเทียบกราฟ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Lab 2 — REINFORCE บน CartPole</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html",
+    "title": "Lab 3 — REINFORCE หลาย seed",
+    "section": "",
+    "text": "เตรียมตัว\nEP08 · Neural network และ policy gradient · คลิปก่อนหน้า: Lab 2 REINFORCE บน CartPole\nใน Lab 2 เรา train ด้วย seed เดียว · seed คือ “ดวง” ของการ train: ค่าเริ่มต้นของ network การทอย action และ CartPole Lab นี้ใช้ code เดิมทุกบรรทัด เปลี่ยนแค่ seed (0–4) แล้วเอากราฟมาวางเทียบกัน · จากนั้นลองก้าวที่ใหญ่ขึ้น (lr 0.01)\nCheckpoint: กราฟห้า seed บนรูปเดียว และตารางค่าเฉลี่ย 100 episode สุดท้ายของทุก seed",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#เตรยมตว",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#เตรยมตว",
+    "title": "Lab 3 — REINFORCE หลาย seed",
+    "section": "",
+    "text": "ชุดเดียวกับ Lab 1–2: PyTorch 2.15.0 (CPU) · Gymnasium 1.4.0 · pygame-ce 2.5.8 · เหตุผลที่เลือก version อยู่ใน Lab 1\ntrain ทั้งหมด 10 ครั้ง (5 seed × 2 learning rate) ใช้เวลาราว 1–2 นาทีบน CPU\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-1-reinforce-จาก-lab-2",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-1-reinforce-จาก-lab-2",
+    "title": "Lab 3 — REINFORCE หลาย seed",
+    "section": "ส่วนที่ 1: REINFORCE จาก Lab 2",
+    "text": "ส่วนที่ 1: REINFORCE จาก Lab 2\nmake_policy · run_episode · returns_of · train เหมือน Lab 2 ทุกบรรทัด · train(seed, lr=…) คืน policy และจำนวน step ของทุก episode\ndef make_policy():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, 2))\n\ndef run_episode(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    log_probs, rewards = [], []\n    while True:\n        dist = Categorical(logits=policy(torch.tensor(obs)))\n        a = dist.sample()\n        log_probs.append(dist.log_prob(a))\n        obs, reward, terminated, truncated, info = env.step(a.item())\n        rewards.append(reward)\n        if terminated or truncated:\n            return log_probs, rewards\n\ndef returns_of(rewards, gamma):\n    G, out = 0.0, []\n    for r in reversed(rewards):\n        G = r + gamma * G\n        out.append(G)\n    return out[::-1]\n\ndef train(seed, episodes=500, lr=0.002, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    steps = []\n    for ep in range(episodes):\n        log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        loss = -(torch.stack(log_probs) * G).sum()\n        opt.zero_grad()\n        loss.backward()\n        opt.step()\n        steps.append(len(rewards))\n    return policy, steps",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-2-train-หา-seed",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-2-train-หา-seed",
+    "title": "Lab 3 — REINFORCE หลาย seed",
+    "section": "ส่วนที่ 2: train ห้า seed",
+    "text": "ส่วนที่ 2: train ห้า seed\ncode เดิม learning rate เดิม (0.002) · ต่างกันแค่ seed · จดสองตัวเลขต่อ seed: episode แรกที่ยืนครบ 500 และค่าเฉลี่ย 100 episode สุดท้าย\n# ✏️ TODO 1 (▶ วิดีโอ 2:01): train ด้วย seed นี้ แล้วเก็บจำนวน step เป็น array ไว้ใน runs[seed]\nseeds = [0, 1, 2, 3, 4]\nruns = {}\nfor seed in seeds:\n    _, steps = ___\n    runs[seed] = ___\n    s = runs[seed]\n    print(f\"seed {seed}: first 500 at episode {int(np.argmax(s == 500))}, last 100 mean {s[-100:].mean():.0f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nseeds = [0, 1, 2, 3, 4]\nruns = {}\nfor seed in seeds:\n    _, steps = train(seed)\n    runs[seed] = np.array(steps)\n    s = runs[seed]\n    print(f\"seed {seed}: first 500 at episode {int(np.argmax(s == 500))}, last 100 mean {s[-100:].mean():.0f}\")\n\n\n\nseed 0: first 500 at episode 203, last 100 mean 398\nseed 1: first 500 at episode 237, last 100 mean 401\nseed 2: first 500 at episode 161, last 100 mean 330\nseed 3: first 500 at episode 226, last 100 mean 346\nseed 4: first 500 at episode 454, last 100 mean 181",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-3-กราฟหา-seed-บนรปเดยว",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-3-กราฟหา-seed-บนรปเดยว",
+    "title": "Lab 3 — REINFORCE หลาย seed",
+    "section": "ส่วนที่ 3: กราฟห้า seed บนรูปเดียว",
+    "text": "ส่วนที่ 3: กราฟห้า seed บนรูปเดียว\nใช้ค่าเฉลี่ยเคลื่อนที่ 50 episode (แบบเดียวกับ Lab 2) เพื่อให้เห็นแนวโน้ม ไม่ใช่จุดของแต่ละ episode\n# ✏️ TODO 2 (▶ วิดีโอ 2:52): ค่าเฉลี่ยเคลื่อนที่ k episode ด้วย np.convolve\ndef smooth(steps, k=50):\n    return ___\n\nfor seed in seeds:\n    plt.plot(range(49, 500), smooth(runs[seed]), label=f\"seed {seed}\")\nplt.axhline(500, ls=\"--\", c=\"gray\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef smooth(steps, k=50):\n    return np.convolve(steps, np.ones(k) / k, mode=\"valid\")\n\nfor seed in seeds:\n    plt.plot(range(49, 500), smooth(runs[seed]), label=f\"seed {seed}\")\nplt.axhline(500, ls=\"--\", c=\"gray\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-4-รายงานแบบซอสตย-คาเฉลยและชวง",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-4-รายงานแบบซอสตย-คาเฉลยและชวง",
+    "title": "Lab 3 — REINFORCE หลาย seed",
+    "section": "ส่วนที่ 4: รายงานแบบซื่อสัตย์ — ค่าเฉลี่ยและช่วง",
+    "text": "ส่วนที่ 4: รายงานแบบซื่อสัตย์ — ค่าเฉลี่ยและช่วง\nเวลาเทียบวิธี RL ให้รายงาน หลาย seed: เส้นค่าเฉลี่ย + แถบจาก seed ที่แย่ที่สุดถึงดีที่สุด\n# ✏️ TODO 3 (▶ วิดีโอ 3:35): แถบ = ค่าต่ำสุดถึงสูงสุดของทุก seed · เส้น = ค่าเฉลี่ยของทุก seed (ตามแกน seed)\ncurves = np.array([smooth(runs[s]) for s in seeds])\nx = range(49, 500)\nplt.fill_between(x, ___, ___, alpha=0.3, label=\"worst to best seed\")\nplt.plot(x, ___, label=\"mean of 5 seeds\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()\nlast = np.array([runs[s][-100:].mean() for s in seeds])\nprint(\"last 100 over 5 seeds: mean\", round(last.mean()), \" worst\", round(last.min()), \" best\", round(last.max()))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ncurves = np.array([smooth(runs[s]) for s in seeds])\nx = range(49, 500)\nplt.fill_between(x, curves.min(axis=0), curves.max(axis=0), alpha=0.3, label=\"worst to best seed\")\nplt.plot(x, curves.mean(axis=0), label=\"mean of 5 seeds\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()\nlast = np.array([runs[s][-100:].mean() for s in seeds])\nprint(\"last 100 over 5 seeds: mean\", round(last.mean()), \" worst\", round(last.min()), \" best\", round(last.max()))\n\n\n\nlast 100 over 5 seeds: mean 331  worst 181  best 401",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-5-กาวใหญขน-lr-0.01",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สวนท-5-กาวใหญขน-lr-0.01",
+    "title": "Lab 3 — REINFORCE หลาย seed",
+    "section": "ส่วนที่ 5: ก้าวใหญ่ขึ้น (lr 0.01)",
+    "text": "ส่วนที่ 5: ก้าวใหญ่ขึ้น (lr 0.01)\nถ้าแกว่งมาก ลองก้าวให้ใหญ่ขึ้นห้าเท่าดีไหม จะเรียนเร็วขึ้นหรือเปล่า · train ห้า seed เดิมด้วย lr 0.01 แล้ววางกราฟสองแบบคู่กัน\n# ✏️ TODO 4 (▶ วิดีโอ 4:25): train ห้า seed เดิม ด้วย learning rate 0.01\nfast = {}\nfor seed in seeds:\n    _, steps = ___\n    fast[seed] = np.array(steps)\n    s = fast[seed]\n    print(f\"seed {seed}: first 500 at episode {int(np.argmax(s == 500))}, last 100 mean {s[-100:].mean():.0f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nfast = {}\nfor seed in seeds:\n    _, steps = train(seed, lr=0.01)\n    fast[seed] = np.array(steps)\n    s = fast[seed]\n    print(f\"seed {seed}: first 500 at episode {int(np.argmax(s == 500))}, last 100 mean {s[-100:].mean():.0f}\")\n\n\n\nseed 0: first 500 at episode 112, last 100 mean 385\nseed 1: first 500 at episode 177, last 100 mean 204\nseed 2: first 500 at episode 240, last 100 mean 106\nseed 3: first 500 at episode 140, last 100 mean 117\nseed 4: first 500 at episode 92, last 100 mean 128\nfig, axes = plt.subplots(1, 2, figsize=(12, 4), sharey=True)\nfor ax, (name, rs) in zip(axes, [(\"lr = 0.002\", runs), (\"lr = 0.01\", fast)]):\n    for seed in seeds:\n        ax.plot(range(49, 500), smooth(rs[seed]), label=f\"seed {seed}\")\n    ax.set_title(name); ax.set_xlabel(\"episode\")\naxes[0].set_ylabel(\"mean steps (last 50)\"); axes[0].legend(); plt.show()\nfast_last = np.array([fast[s][-100:].mean() for s in seeds])\nprint(\"last 100 over 5 seeds: lr 0.002 mean\", round(last.mean()), \" | lr 0.01 mean\", round(fast_last.mean()))\nlast 100 over 5 seeds: lr 0.002 mean 331  | lr 0.01 mean 188",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
+    ]
+  },
+  {
+    "objectID": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สรป-ลองเอง",
+    "href": "ep08-neural-policy-gradient/ep08-lab3-seeds.html#สรป-ลองเอง",
+    "title": "Lab 3 — REINFORCE หลาย seed",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\n\n\n\n\n\nlearning rate\nยืนครบ 500 ครั้งแรก (episode)\nเฉลี่ย 100 episode สุดท้าย: ค่าเฉลี่ย 5 seed (ต่ำสุด–สูงสุด)\n\n\n\n\n0.002\n161–454\n331 (181–401)\n\n\n0.01\n92–240\n188 (106–385)\n\n\n\n\ncode เดียวกัน ต่างกันแค่ seed ผลต่างกันได้กว่า 200 step → รายงานผลเป็นค่าเฉลี่ยและช่วงของหลาย seed เสมอ\nก้าวใหญ่มักเรียนเร็วขึ้นในช่วงแรก (4 ใน 5 seed) แต่ policy เปลี่ยนแรงเกินไป แล้วร่วง\nคำถามที่ยังค้าง: ลด variance ได้อย่างไร และจะกัน policy ไม่ให้เปลี่ยนแรงเกินไปได้อย่างไร → EP09 actor-critic และ PPO\n\nลองเอง: เพิ่ม seed 5–9 · ลอง lr 0.005 · train 1,000 episode แล้วดูว่าช่วงแคบลงไหม\nถัดไป: สรุป EP08",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
     ]
   }
 ]
