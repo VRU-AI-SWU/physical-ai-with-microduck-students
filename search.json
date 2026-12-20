@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP08 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP09 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO เร็วๆ นี้ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO พร้อมเรียน ▶ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -3555,6 +3555,666 @@
     "crumbs": [
       "Season 2 · การเรียนรู้ (EP06–EP09)",
       "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE หลาย seed</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html",
+    "href": "ep09-actor-critic-ppo/index.html",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#จดประสงคการเรยนร",
+    "href": "ep09-actor-critic-ppo/index.html#จดประสงคการเรยนร",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "",
+    "text": "อธิบายความหมายของ advantage ที่เป็นบวกและลบ และบอกว่าทำไมการลบ baseline จึงลด variance ได้\nแยกหน้าที่ของ actor กับ critic และคำนวณ value loss ได้\nคำนวณ advantage แบบก้าวเดียว และบอกว่า λ ใน GAE ทำอะไร\nอธิบายว่าทำไมก้าวที่ใหญ่เกินไปใน RL จึงเสียหายกว่า machine learning ทั่วไป\nคำนวณ probability ratio และคะแนนที่ clip แล้วของ PPO\nเขียน PPO ครบหนึ่งรอบ และ train ยานให้ลงจอดได้จริง\nเปลี่ยน hyperparameter ทีละตัว และอธิบายได้ว่าแต่ละค่าที่ผิดพังแบบไหน\nอ่าน return, value loss, explained variance, entropy และ clip fraction ประกอบกันเพื่อวินิจฉัย training\nจับคู่ argument ของ Stable-Baselines3 กับ code ที่เขียนเอง และตรวจค่าเริ่มต้นเป็น",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#สองปญหาทคางจาก-ep08",
+    "href": "ep09-actor-critic-ppo/index.html#สองปญหาทคางจาก-ep08",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "สองปัญหาที่ค้างจาก EP08",
+    "text": "สองปัญหาที่ค้างจาก EP08\nREINFORCE สอนรถเข็นให้ตั้งไม้ได้จริง แต่มีปัญหาสองอย่าง ผลแกว่งไปตามโชค เปลี่ยนแค่ seed ก็ได้กราฟคนละเรื่อง และพอก้าวใหญ่ขึ้นห้าเท่า policy ที่เก่งแล้วก็พัง EP นี้แก้ทีละข้อ: ข้อแรกด้วย critic ข้อที่สองด้วย PPO ซึ่ง code ที่ใช้ train Microduck ให้เดินก็ใช้เช่นกัน",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#advantage-ดกวาทคาดไวแคไหน",
+    "href": "ep09-actor-critic-ppo/index.html#advantage-ดกวาทคาดไวแคไหน",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "Advantage: ดีกว่าที่คาดไว้แค่ไหน",
+    "text": "Advantage: ดีกว่าที่คาดไว้แค่ไหน\nนักเรียนสองคนสอบได้ 80 เท่ากัน คนแรกปกติได้ 60 วันนี้จึงดีกว่าที่คาด 20 คะแนน คนที่สองปกติได้ 90 วันนี้จึงแย่กว่าที่คาด 10 คะแนน คะแนนเท่ากันแต่ความหมายต่างกัน\nREINFORCE ดูแค่ 80 ใน CartPole reward เป็นบวกทุก step ทุก action จึงถูกดันขึ้นหมด ต่างกันแค่แรงมากแรงน้อย เราจึงเปลี่ยนมาดันตาม\n\\[\\text{advantage} = \\text{ผลที่ได้} - \\text{ผลที่คาดไว้}\\]\nถ้าเป็นบวก แปลว่า action นี้ให้ผลดีกว่าที่คาดจาก state นั้น ให้ทำบ่อยขึ้น ถ้าติดลบให้ทำน้อยลง ตัวเลขที่เอามาลบเรียกว่า baseline ถ้า baseline ไม่ขึ้นกับ action การลบนี้ไม่ทำให้ทิศเฉลี่ยของการเรียนเปลี่ยน แต่ลด variance ได้มาก (Sutton และ Barto 2018)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#actor-กบ-critic-นกกฬากบโคช",
+    "href": "ep09-actor-critic-ppo/index.html#actor-กบ-critic-นกกฬากบโคช",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "Actor กับ critic: นักกีฬากับโค้ช",
+    "text": "Actor กับ critic: นักกีฬากับโค้ช\nผลที่คาดไว้จาก state หนึ่งก็คือ \\(V(s)\\) จาก EP07 พอดี เราจึง train network อีกตัวให้ทายค่านี้\n\n\n\nตารางที่ 34.1: สอง network ที่เรียนไปพร้อมกัน\n\n\n\n\n\n\n\n\n\n\n\nActor\nCritic\n\n\n\n\nเปรียบเหมือน\nนักกีฬา\nโค้ช\n\n\nอ่าน\nstate\nstate\n\n\nให้ผลเป็น\nความน่าจะเป็นของแต่ละ action\nตัวเลขหนึ่งตัว \\(V(s)\\)\n\n\nหน้าที่\nเลือก action\nบอกว่าควรคาดไว้เท่าไร ไม่เคยเลือก action\n\n\nเรียนจาก\nadvantage\nvalue loss: ทาย 10 ได้จริง 14 → \\((10-14)^2 = 16\\)\n\n\n\n\n\n\nเรื่องชื่อ: ถ้าใช้ \\(V\\) แค่เป็นตัวลบ ตำรา RL เรียกว่า REINFORCE with baseline (คือ Lab 1) ส่วนคำว่า actor-critic ใช้เมื่อ \\(V\\) ช่วยประเมิน state ถัดไปด้วย ซึ่งเป็นหัวข้อต่อไป",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#มองกาวเดยว-หรอมองจนจบ-gae",
+    "href": "ep09-actor-critic-ppo/index.html#มองกาวเดยว-หรอมองจนจบ-gae",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "มองก้าวเดียว หรือมองจนจบ: GAE",
+    "text": "มองก้าวเดียว หรือมองจนจบ: GAE\nพอมี critic เราไม่ต้องรอให้จบ episode แล้ว ประเมิน action จากที่ที่มันพาไปได้เลย\n\\[\\delta = r + \\gamma V(s') - V(s)\\]\n\n\n\nตารางที่ 34.2: advantage แบบก้าวเดียว\n\n\n\n\n\n\\(V(s)\\)\nreward\n\\(V(s')\\)\n\\(\\delta\\) เมื่อ \\(\\gamma = 0.9\\)\nแปลว่า\n\n\n\n\n10\n1\n12\n$1 + 10.8 - 10 = $ +1.8\nพาไปที่ที่ดีขึ้น\n\n\n10\n1\n8\n$1 + 7.2 - 10 = $ −1.8\nreward เท่ากัน แต่พาไปที่ที่แย่ลง\n\n\n\n\n\n\nการมองก้าวเดียวนิ่งดี แต่ถ้า critic ทายผิดเราก็ผิดตาม ส่วนการมองจนจบใช้ผลจริง แต่แกว่งไปตามโชค GAE ผสมทั้งสองแบบด้วยปุ่มหมุนตัวเดียวคือ λ: 0 คือมองก้าวเดียว 1 คือมองจนจบ ค่าที่ใช้บ่อยคือ 0.95 และ Microduck ก็ใช้ค่านี้",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#ทำไมกาวใหญกาวเดยวจงเสยหายมาก",
+    "href": "ep09-actor-critic-ppo/index.html#ทำไมกาวใหญกาวเดยวจงเสยหายมาก",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "ทำไมก้าวใหญ่ก้าวเดียวจึงเสียหายมาก",
+    "text": "ทำไมก้าวใหญ่ก้าวเดียวจึงเสียหายมาก\nในงานแยกรูปแมวกับหมา train พลาดไปหนึ่งก้าว รูปก็ยังเป็นชุดเดิม ก้าวต่อไปแก้ได้ แต่ใน RL ข้อมูลมาจาก policy ของเราเอง policy ที่พังเล่นแย่ ได้ข้อมูลแย่ แล้วต้องเรียนจากข้อมูลนั้นวนไป เหมือนเดินบนสันเขาแคบๆ ในหมอก พลาดนิดเดียวก็ยังอยู่บนสันเขา แต่กระโดดไกลครั้งเดียวอาจตกลงไปในหุบเขา\nเรายังอยากใช้ข้อมูลชุดเดิมเรียนซ้ำหลายรอบ แทนที่จะใช้ครั้งเดียวแล้วทิ้ง แต่ยิ่งเรียนซ้ำ policy ก็ยิ่งห่างจากตัวที่ไปเก็บข้อมูลมา จึงต้องมีวิธีวัดว่าเปลี่ยนไปแค่ไหน และมีเบรก",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#ratio-policy-เปลยนไปแคไหน",
+    "href": "ep09-actor-critic-ppo/index.html#ratio-policy-เปลยนไปแคไหน",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "Ratio: policy เปลี่ยนไปแค่ไหน",
+    "text": "Ratio: policy เปลี่ยนไปแค่ไหน\nตอนเก็บข้อมูล เราจดไว้ว่า policy ให้ความน่าจะเป็นกับ action ที่ทำไปเท่าไร ตอนเรียนก็ถาม policy ตัวใหม่ด้วยคำถามเดียวกัน แล้วหารกัน\n\\[\\text{ratio} = \\frac{\\text{ความน่าจะเป็นของ action นั้นใน policy ใหม่}}{\\text{ความน่าจะเป็นใน policy เก่า}}\\]\nถ้าโอกาสจุดเครื่องยนต์หลักเปลี่ยนจาก 0.4 เป็น 0.6 ratio คือ 1.5 จาก 0.4 เหลือ 0.2 คือ 0.5 และถ้าไม่เปลี่ยนเลยคือ 1",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#ppo-clip-เบรกของ-policy",
+    "href": "ep09-actor-critic-ppo/index.html#ppo-clip-เบรกของ-policy",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "PPO-Clip: เบรกของ policy",
+    "text": "PPO-Clip: เบรกของ policy\nPPO มีกติกาข้อเดียว: ถ้า ratio ออกนอกช่วงที่กำหนดแล้ว ดันต่อก็ไม่ได้คะแนนเพิ่ม ค่า clip ที่นิยมคือ 0.2 ช่วงจึงเป็น 0.8 ถึง 1.2\n\\[\\text{score} = \\min\\big(\\text{ratio} \\cdot A,\\ \\ \\text{clip}(\\text{ratio},\\, 0.8,\\, 1.2) \\cdot A\\big)\\]\n\n\n\nตารางที่ 34.3: คะแนนที่ clip แล้ว (clip 0.2)\n\n\n\n\n\nAdvantage \\(A\\)\nRatio\nไม่มี clip\nคะแนนของ PPO\nเกิดอะไรขึ้น\n\n\n\n\n+2\n1.1\n2.2\n2.2\nยังอยู่ในช่วง ดันต่อได้\n\n\n+2\n1.5\n3.0\n2.4\nกราฟแบนแล้ว action นี้หยุดดัน\n\n\n−2\n0.5\n−1.0\n−1.6\nลดลงพอแล้ว ไม่ได้คะแนนเพิ่ม\n\n\n−2\n1.5\n−3.0\n−3.0\nขยับผิดทาง จึงไม่เบรก ให้ดันกลับได้เต็มแรง\n\n\n\n\n\n\nนี่เป็นเบรกแบบนุ่ม ไม่ใช่กำแพง Spinning Up บอกไว้ว่า clip แล้ว policy ก็ยังไปไกลเกินได้ เช่นเมื่อ learning rate สูงมาก",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#ppo-ครบหนงรอบ",
+    "href": "ep09-actor-critic-ppo/index.html#ppo-ครบหนงรอบ",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "PPO ครบหนึ่งรอบ",
+    "text": "PPO ครบหนึ่งรอบ\n\n\n\n\n\n\nflowchart TB\n  C[\"1 · เก็บข้อมูล&lt;br/&gt;ยาน 16 ลำ × 512 step = 8,192 step\"] --&gt; J[\"2 · ประเมิน&lt;br/&gt;critic + GAE → advantage\"]\n  J --&gt; N[\"3 · เรียน&lt;br/&gt;4 รอบ กองละ 256 = 128 ก้าวเล็ก\"]\n  N --&gt; W[\"4 · ทิ้งข้อมูลเก่า\"]\n  W --&gt; C\n\n\n PPO หนึ่งรอบ ตามตัวเลขของ Lab 2 \n\n\n\nloss มีสามส่วน: policy loss ที่ clip แล้ว, value loss ของ critic และ entropy bonus เล็กน้อย entropy วัดว่า policy ยังเลือกหลายอย่างอยู่ไหม สี่ action ที่โอกาสเท่ากันได้ราว 1.39 ถ้าเลือก action เดิมเสมอได้ 0 bonus นี้ช่วยไม่ให้ policy ปักใจเร็วเกินไป",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#sec-graphs",
+    "href": "ep09-actor-critic-ppo/index.html#sec-graphs",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "อ่านกราฟ training เหมือนหมออ่านผลตรวจ",
+    "text": "อ่านกราฟ training เหมือนหมออ่านผลตรวจ\n\n\n\nตารางที่ 34.4: หกค่าที่ต้องดูประกอบกัน\n\n\n\n\n\n\n\n\n\n\nค่าที่อ่าน\nแข็งแรง\nระวัง\n\n\n\n\nReturn\nค่อยๆ ขึ้น มีสะดุดบ้าง\nดูตัวนี้ก่อน แต่ return ที่ขึ้นไม่ได้พิสูจน์ว่างานสำเร็จ (Lab 2)\n\n\nValue loss\nเริ่มสูงแล้วลดลง\nกระโดดขึ้นได้ตอน agent เก่งขึ้น ไม่ได้แปลว่าพัง\n\n\nPolicy loss\nแกว่งใกล้ 0\nอย่าใช้ตัดสินว่าเก่งขึ้นหรือยัง\n\n\nEntropy\nค่อยๆ ลดลง\nดิ่งลงขณะที่ return ยังต่ำ แปลว่าเลิกลองของใหม่แล้ว\n\n\nExplained variance\nขึ้นเข้าใกล้ 1\nค้างที่ 0 แปลว่า critic ไม่ได้ทายอะไรได้เลย\n\n\nClip fraction\nต่ำ (ราว 0.1 ในการรันของเรา)\nใกล้ 1 แปลว่า policy ขยับแรงเกินไปทุกรอบ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#สงท-lab-แสดงใหเหน",
+    "href": "ep09-actor-critic-ppo/index.html#สงท-lab-แสดงใหเหน",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "สิ่งที่ lab แสดงให้เห็น",
+    "text": "สิ่งที่ lab แสดงให้เห็น\n\nLab 1 — critic ให้ REINFORCE: CartPole ตัวเดิม ห้า seed เดิม เพิ่ม code ไม่กี่บรรทัด ค่าเฉลี่ย 100 episode สุดท้ายขึ้นจาก 331 เป็น 488 และ seed ที่แย่ที่สุดจาก 181 เป็น 472 ตอนไม่มี critic แรงดันเป็นบวก 100% พอมีแล้วเหลือ 65–69% และขนาดเล็กลงราวสี่เท่า\n\n\nLab 2 — PPO บน LunarLander: ก่อน train ลงจอด 0 จาก 20 return เฉลี่ย −170 หลัง train 60 รอบ (ราวครึ่งนาทีบน MacBook Air M3) ลงจอด 94 จาก 100 episode ใหม่ return เฉลี่ย 258 แต่ที่รอบ 20 return ขึ้นมาถึง 123 แล้ว ทั้งที่ลงจอดแค่ 2%: ยานยืนอยู่บนพื้นแล้วจุดเครื่องยนต์ข้างไม่หยุด\n\n\nLab 3 — hyperparameter ทีละตัว: ตัวเลขผิดตัวเดียวก็ลงจอดไม่ได้เลย และพังคนละแบบ (ตาราง) gamma 0.9 ลอยค้าง เพราะโบนัส +100 ที่อยู่ห่างไป 50 step มีค่าเหลือแค่ 0.52 เทียบกับ 60.5 เมื่อ gamma 0.99 ส่วน learning rate ต่ำไม่ได้พัง แค่ช้า: train นานขึ้นสามเท่า ขึ้นจาก 12% เป็น 72% (seed 0)\n\n\n\n\nตารางที่ 34.5: สัดส่วนที่ลงจอดได้ใน 50 episode สุดท้ายของการ train (Lab 3)\n\n\n\n\n\nเปลี่ยนอะไร\nลงจอด (2 seed)\nเฉลี่ย\nพังแบบไหน\n\n\n\n\nปกติ\n90%, 82%\n86%\n\n\n\nlearning rate ÷ 10\n12%, 24%\n18%\nยังเรียนไม่เสร็จ\n\n\nlearning rate × 10\n0%, 0%\n0%\nพุ่งขึ้นหลุดจอ\n\n\ngamma 0.9\n0%, 0%\n0%\nลอยค้างจนหมดเวลา\n\n\nไม่มี clip\n6%, 78%\n42%\nเรียนได้แล้วก็ลืม ผลเชื่อถือไม่ได้\n\n\nน้ำหนัก entropy 0.1\n0%, 0%\n0%\nถึงพื้นแล้วแต่ไม่ยอมดับเครื่อง\n\n\n\n\n\n\n\nLab 4 — คลินิกกราฟ: training จริงห้ารอบ มีให้ดูแค่กราฟ รายหนึ่ง value loss ลดสวยจาก 1,761 เหลือ 17 ทั้งที่ critic ไม่ได้เรียนอะไรเลย และมีรายหนึ่งที่ไม่ได้ป่วย ลองวินิจฉัยให้ครบทั้งห้าก่อนเปิดเฉลย\n\n\nLab 5 — Stable-Baselines3: argument ทุกตัวตรงกับบรรทัดที่เราเขียนเอง ด้วยค่าเดียวกัน SB3 ลงจอด 92 จาก 100 return เฉลี่ย 258 (ของเรา 94 และ 258; seed 0 ผลเปลี่ยนตาม seed) แต่ ค่าเริ่มต้นห้าตัวต่างจากของเรา: n_steps, n_epochs, batch_size, ent_coef และ learning_rate เวลาบอกว่าใช้ PPO จึงต้องบอกตัวเลขด้วย",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#ปมชดเดยวกนบน-microduck",
+    "href": "ep09-actor-critic-ppo/index.html#ปมชดเดยวกนบน-microduck",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "ปุ่มชุดเดียวกันบน Microduck",
+    "text": "ปุ่มชุดเดียวกันบน Microduck\n\n\n\nตารางที่ 34.6: สามที่ ปุ่มชุดเดียวกัน\n\n\n\n\n\n\nPPO ของเรา\nStable-Baselines3\nMicroduck (rsl_rl)\n\n\n\n\nstep ต่อหุ่นต่อรอบ\nT = 512\nn_steps\n24\n\n\ndiscount γ\n0.99\ngamma\n0.99\n\n\nGAE λ\n0.95\ngae_lambda\n0.95\n\n\nclip\n0.2\nclip_range\n0.2\n\n\nน้ำหนัก entropy\n0.01\nent_coef\n0.01\n\n\n\n\n\n\nMicroduck เก็บแค่ 24 step ต่อหุ่น เพราะรันหุ่นจำลองจำนวนมากพร้อมกัน ค่าเหล่านี้มาจาก microduck_rl ของ Pollen Robotics (งานเดิน) ที่ commit bae39f5 (Apache-2.0)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#lab",
+    "href": "ep09-actor-critic-ppo/index.html#lab",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 34.7: notebook ของ EP09 (ทุก lab มีส่วนเตรียมตัวของตัวเองและ pin version ไว้)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — เติม critic ให้ REINFORCE\nเฉลย + output\nColab\nColab\n\n\nLab 2 — เขียน PPO บน LunarLander\nเฉลย + output\nColab\nColab\n\n\nLab 3 — เปลี่ยน hyperparameter ทีละตัว\nเฉลย + output\nColab\nColab\n\n\nLab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง\nเฉลย + output\nColab\nColab\n\n\nLab 5 — PPO ตัวเดิมด้วย Stable-Baselines3\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nผลลัพธ์ข้างบนทั้งหมดมาจากการรันจริงด้วย seed ที่กำหนดไว้\nCheckpoint ของ Class 9: advantage ที่เป็นบวกแปลว่าอะไร (ทฤษฎี · Lab 1); ทำไม PPO ต้อง clip ratio (ทฤษฎี · Lab 2 และ 3); entropy ดิ่งลงตั้งแต่ต้นขณะที่ return ยังต่ำแปลว่าอะไร (ทฤษฎี · Lab 4); และทำไมดูแค่ seed เดียวจึงไม่พอ (Lab 1, 3 และ 5)\nคำถามค้าง: PPO ที่ลงจอดยานได้ จะสอนหุ่นสองขาให้เดินได้ไหม? ยานมีให้เลือกแค่สี่ action แต่ Microduck ต้องสั่งข้อต่อหลายข้อพร้อมกัน และล้มได้ทุกก้าว EP10 จะเอา PPO ไปใช้กับ Microduck",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#คำถามทบทวน",
+    "href": "ep09-actor-critic-ppo/index.html#คำถามทบทวน",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\ncritic คาดไว้ 90 จาก state หนึ่ง แต่ return จริงได้ 80 advantage เป็นเท่าไร และโอกาสของ action นั้นควรเปลี่ยนอย่างไร\nให้ \\(V(s) = 5\\), reward 2, \\(V(s') = 4\\) และ \\(\\gamma = 0.9\\) advantage แบบก้าวเดียวเป็นเท่าไร\nทำไม critic ที่ยังไม่ได้เรียนอะไรจึงไม่ช่วย REINFORCE\nโอกาสของ action หนึ่งเปลี่ยนจาก 0.5 เป็น 0.7 ratio เป็นเท่าไร และถ้า advantage เป็น +1 กับ clip 0.2 PPO ให้คะแนนเท่าไร\nทำไม PPO ไม่เบรก เมื่อ action ที่แย่กลับมีโอกาสมากขึ้น\nใน Lab 2 ทำไม return 123 จึงยังไม่ได้แปลว่ายานลงจอดเป็น\nทำไมยานที่ใช้ gamma 0.9 จึงลอยค้างแทนที่จะลงจอด\ntraining รอบหนึ่ง value loss ลดลงสวย แต่ explained variance ค้างที่ 0 คุณสงสัยอะไร และจะตรวจอะไร\nเพื่อนบอกว่า “ใช้ PPO ของ SB3 แล้วไม่ได้ผล” คุณจะถามอะไรก่อน",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#อานเพม",
+    "href": "ep09-actor-critic-ppo/index.html#อานเพม",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "อ่านเพิ่ม",
+    "text": "อ่านเพิ่ม\n\nReinforcement Learning: An Introduction §13.4 (REINFORCE with baseline) และ §13.5 (actor-critic) เปิดให้อ่านฟรี (Sutton และ Barto 2018)\nSpinning Up: Proximal Policy Optimization\nHugging Face Deep RL Course: Unit 8 เรื่อง PPO\nGymnasium: LunarLander\nStable-Baselines3: PPO",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#อางอง",
+    "href": "ep09-actor-critic-ppo/index.html#อางอง",
+    "title": "EP09 Actor-critic และ PPO",
+    "section": "อ้างอิง",
+    "text": "อ้างอิง\n\n\nSutton, Richard S., และ Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd พิมพ์ครั้งที่. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic และ PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "",
+    "text": "เตรียมตัว\nEP09 · Actor-critic และ PPO · คลิปก่อนหน้า: ทฤษฎี\nเอา REINFORCE ของ EP08 มาเติม critic network ที่ทายว่า state นี้น่าจะได้ return เท่าไร · แล้วดัน policy ด้วย advantage = G − V แทน G ตำรา RL เรียกแบบนี้ว่า REINFORCE with baseline (§13.4)\nCheckpoint: เทียบห้า seed แบบไม่มีกับมี critic ผลต่างกันเท่าไร และช่วงแคบลงไหม",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#เตรยมตว",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#เตรยมตว",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "",
+    "text": "ชุดเดียวกับ EP08: PyTorch 2.15.0 (CPU) · Gymnasium 1.4.0 · pygame-ce 2.5.8 · ตรึง version เพื่อให้ตัวเลขตรงกับคลิป\nไม่ต้องใช้ GPU: network เล็กมาก · train ทั้งหมด 10 ครั้งใช้เวลาราว 2 นาทีบน CPU ของ MacBook Air M3 (Colab อาจนานกว่านี้)\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-1-ของเดมจาก-ep08",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-1-ของเดมจาก-ep08",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "ส่วนที่ 1: ของเดิมจาก EP08",
+    "text": "ส่วนที่ 1: ของเดิมจาก EP08\nmake_policy · returns_of เหมือนเดิม · run_episode เพิ่มอย่างเดียว: เก็บ state ของทุก step ไว้ด้วย เพราะ critic ต้องใช้\ndef make_policy():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, 2))\n\ndef returns_of(rewards, gamma):\n    G, out = 0.0, []\n    for r in reversed(rewards):\n        G = r + gamma * G\n        out.append(G)\n    return out[::-1]\n\ndef run_episode(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    states, log_probs, rewards = [], [], []\n    while True:\n        states.append(torch.tensor(obs))\n        dist = Categorical(logits=policy(states[-1]))\n        a = dist.sample()\n        log_probs.append(dist.log_prob(a))\n        obs, reward, terminated, truncated, info = env.step(a.item())\n        rewards.append(reward)\n        if terminated or truncated:\n            return torch.stack(states), log_probs, rewards",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-2-critic-network-ททาย-return",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-2-critic-network-ททาย-return",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "ส่วนที่ 2: critic — network ที่ทาย return",
+    "text": "ส่วนที่ 2: critic — network ที่ทาย return\nรับ state เดียวกับ policy · ส่งออก ตัวเลขเดียว คือ V(s) · ไม่ได้เลือก action\n# ✏️ TODO 1 (▶ วิดีโอ 1:42): critic รับ 4 ค่า ผ่าน 64 หน่วย แล้วส่งออกกี่ค่า\ndef make_critic():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, ___))\n\ntorch.manual_seed(0)\nenv = gym.make(\"CartPole-v1\")\npolicy, critic = make_policy(), make_critic()\nstates, log_probs, rewards = run_episode(env, policy, seed=0)\nG = torch.tensor(returns_of(rewards, 0.99))\nV = critic(states).squeeze(-1)\nprint(len(rewards), \"steps\")\nprint(\"G    \", [round(g, 1) for g in G[:5].tolist()])\nprint(\"V    \", [round(v, 1) for v in V[:5].tolist()])\nprint(\"G - V\", [round(a, 1) for a in (G - V)[:5].tolist()])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef make_critic():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, 1))\n\ntorch.manual_seed(0)\nenv = gym.make(\"CartPole-v1\")\npolicy, critic = make_policy(), make_critic()\nstates, log_probs, rewards = run_episode(env, policy, seed=0)\nG = torch.tensor(returns_of(rewards, 0.99))\nV = critic(states).squeeze(-1)\nprint(len(rewards), \"steps\")\nprint(\"G    \", [round(g, 1) for g in G[:5].tolist()])\nprint(\"V    \", [round(v, 1) for v in V[:5].tolist()])\nprint(\"G - V\", [round(a, 1) for a in (G - V)[:5].tolist()])\n\n\n\n14 steps\nG     [13.1, 12.2, 11.4, 10.5, 9.6]\nV     [-0.0, -0.0, -0.0, -0.1, -0.1]\nG - V [13.2, 12.3, 11.4, 10.5, 9.6]",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-3-สอน-critic-ดวย-value-loss",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-3-สอน-critic-ดวย-value-loss",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "ส่วนที่ 3: สอน critic ด้วย value loss",
+    "text": "ส่วนที่ 3: สอน critic ด้วย value loss\nvalue loss = ค่าเฉลี่ยของ (V − G)² · ยิ่งทายใกล้ return จริง ยิ่งน้อย · ลองสอนซ้ำ 200 ก้าวด้วย episode เดียวนี้ก่อน\n# ✏️ TODO 2 (▶ วิดีโอ 2:43): value loss = ค่าเฉลี่ยของ (ค่าที่ทาย − return จริง) ยกกำลังสอง\ncritic_opt = torch.optim.Adam(critic.parameters(), lr=0.02)\nfor i in range(200):\n    V = critic(states).squeeze(-1)\n    value_loss = ___\n    if i == 0:\n        print(\"value loss before:\", round(value_loss.item(), 1))\n    critic_opt.zero_grad()\n    value_loss.backward()\n    critic_opt.step()\nV = critic(states).squeeze(-1).detach()\nprint(\"value loss after: \", round(((V - G) ** 2).mean().item(), 2))\nprint(\"G    \", [round(g, 1) for g in G[:5].tolist()])\nprint(\"V    \", [round(v, 1) for v in V[:5].tolist()])\nprint(\"G - V\", [round(a, 1) for a in (G - V)[:5].tolist()])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ncritic_opt = torch.optim.Adam(critic.parameters(), lr=0.02)\nfor i in range(200):\n    V = critic(states).squeeze(-1)\n    value_loss = ((V - G) ** 2).mean()\n    if i == 0:\n        print(\"value loss before:\", round(value_loss.item(), 1))\n    critic_opt.zero_grad()\n    value_loss.backward()\n    critic_opt.step()\nV = critic(states).squeeze(-1).detach()\nprint(\"value loss after: \", round(((V - G) ** 2).mean().item(), 2))\nprint(\"G    \", [round(g, 1) for g in G[:5].tolist()])\nprint(\"V    \", [round(v, 1) for v in V[:5].tolist()])\nprint(\"G - V\", [round(a, 1) for a in (G - V)[:5].tolist()])\n\n\n\nvalue loss before: 66.6\nvalue loss after:  0.14\nG     [13.1, 12.2, 11.4, 10.5, 9.6]\nV     [12.4, 11.5, 11.7, 10.8, 9.4]\nG - V [0.7, 0.7, -0.4, -0.3, 0.1]",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-4-train-พรอมกนสอง-network",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-4-train-พรอมกนสอง-network",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "ส่วนที่ 4: train พร้อมกันสอง network",
+    "text": "ส่วนที่ 4: train พร้อมกันสอง network\nทุก episode: เล่น → return → critic ทาย V → push = G − V → สอน critic → ดัน policy ด้วย −Σ log P · push use_critic=False คือ REINFORCE เดิมของ EP08 ทุกตัวเลข · จะได้เทียบกันตรง ๆ\ndef train(seed, use_critic, episodes=500, lr=0.002, critic_lr=0.02, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    if use_critic:\n        critic = make_critic()\n        critic_opt = torch.optim.Adam(critic.parameters(), lr=critic_lr)\n    steps, pushes = [], []\n    for ep in range(episodes):\n        states, log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        push = G\n        # ✏️ TODO 3 (▶ วิดีโอ 4:18): advantage = return จริง − ค่าที่ critic ทาย (อย่าลืม detach)\n        if use_critic:\n            V = critic(states).squeeze(-1)\n            push = ___\n            value_loss = ((V - G) ** 2).mean()\n            critic_opt.zero_grad()\n            value_loss.backward()\n            critic_opt.step()\n        # ✏️ TODO 4 (▶ วิดีโอ 4:34): loss = ลบ ผลรวมของ log P × push\n        loss = ___\n        opt.zero_grad()\n        loss.backward()\n        opt.step()\n        steps.append(len(rewards))\n        pushes.append(push)\n    return np.array(steps), pushes\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef train(seed, use_critic, episodes=500, lr=0.002, critic_lr=0.02, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    if use_critic:\n        critic = make_critic()\n        critic_opt = torch.optim.Adam(critic.parameters(), lr=critic_lr)\n    steps, pushes = [], []\n    for ep in range(episodes):\n        states, log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        push = G\n        if use_critic:\n            V = critic(states).squeeze(-1)\n            push = G - V.detach()\n            value_loss = ((V - G) ** 2).mean()\n            critic_opt.zero_grad()\n            value_loss.backward()\n            critic_opt.step()\n        loss = -(torch.stack(log_probs) * push).sum()\n        opt.zero_grad()\n        loss.backward()\n        opt.step()\n        steps.append(len(rewards))\n        pushes.append(push)\n    return np.array(steps), pushes",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-5-หา-seed-ไมม-critic-กบ-ม-critic",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-5-หา-seed-ไมม-critic-กบ-ม-critic",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "ส่วนที่ 5: ห้า seed ไม่มี critic กับ มี critic",
+    "text": "ส่วนที่ 5: ห้า seed ไม่มี critic กับ มี critic\nseed 0–4 ชุดเดียวกับ EP08 Lab 3 · จดค่าเฉลี่ย 100 episode สุดท้ายของแต่ละ seed\nseeds = [0, 1, 2, 3, 4]\nplain = {s: train(s, use_critic=False) for s in seeds}\nwith_critic = {s: train(s, use_critic=True) for s in seeds}\n\nfor name, runs in [(\"no critic\", plain), (\"critic\", with_critic)]:\n    last = np.array([runs[s][0][-100:].mean() for s in seeds])\n    print(f\"{name:9}\", last.round().astype(int), f\" mean {last.mean():.0f}, worst {last.min():.0f}, best {last.max():.0f}\")\nno critic [398 401 330 346 181]  mean 331, worst 181, best 401\ncritic    [481 500 494 472 492]  mean 488, worst 472, best 500\ndef smooth(steps, k=50):\n    return np.convolve(steps, np.ones(k) / k, mode=\"valid\")\n\nfor name, runs in [(\"no critic\", plain), (\"critic\", with_critic)]:\n    curves = np.array([smooth(runs[s][0]) for s in seeds])\n    plt.fill_between(range(49, 500), curves.min(axis=0), curves.max(axis=0), alpha=0.3)\n    plt.plot(range(49, 500), curves.mean(axis=0), label=name)\nplt.axhline(500, ls=\"--\", c=\"gray\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-6-ทำไมถงนงขน-ดแรงดน",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สวนท-6-ทำไมถงนงขน-ดแรงดน",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "ส่วนที่ 6: ทำไมถึงนิ่งขึ้น — ดูแรงดัน",
+    "text": "ส่วนที่ 6: ทำไมถึงนิ่งขึ้น — ดูแรงดัน\nดู push ของ 100 episode สุดท้าย: แรงเฉลี่ยเท่าไร (ไม่สนเครื่องหมาย) และเป็นบวกกี่เปอร์เซ็นต์\nfor name, runs in [(\"no critic\", plain), (\"critic\", with_critic)]:\n    for s in seeds:\n        p = torch.cat(runs[s][1][-100:])\n        print(f\"{name:9} seed {s}: average size {p.abs().mean():4.1f}, positive {(p &gt; 0).float().mean():.0%}\")\nno critic seed 0: average size 76.2, positive 100%\nno critic seed 1: average size 76.5, positive 100%\nno critic seed 2: average size 71.9, positive 100%\nno critic seed 3: average size 74.2, positive 100%\nno critic seed 4: average size 58.9, positive 100%\ncritic    seed 0: average size 18.2, positive 65%\ncritic    seed 1: average size 17.9, positive 67%\ncritic    seed 2: average size 16.5, positive 68%\ncritic    seed 3: average size 17.5, positive 69%\ncritic    seed 4: average size 16.2, positive 68%",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สรป-ลองเอง",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#สรป-ลองเอง",
+    "title": "Lab 1 — เติม critic ให้ REINFORCE",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\n\n\n\n\n\n\n\nเฉลี่ย 100 episode สุดท้าย: ค่าเฉลี่ย 5 seed (ต่ำสุด–สูงสุด)\nแรงดันเฉลี่ย\nเป็นบวก\n\n\n\n\nREINFORCE (EP08)\n331 (181–401)\n59–77\n100%\n\n\n+ critic\n488 (472–500)\n16–18\n65–69%\n\n\n\n\ncritic = network อีกตัวที่ทาย return · สอนด้วย value loss (V − G)²\nadvantage = G − V · ดัน action ที่ดีกว่าที่คาดขึ้น และดัน action ที่แย่กว่าที่คาดลง\nผลนี้มาจาก 5 seed บน CartPole งานเดียว · งานอื่นอาจดีขึ้นไม่เท่านี้\n\nลองเอง: critic_lr = 0.002 (critic เรียนช้า) · ลบ G ด้วยค่าเฉลี่ยของ G ทั้ง episode แทน V จาก critic · lr = 0.01 แบบ EP08 Lab 3 แล้วดูว่ายังร่วงไหม\nถัดไป: Lab 2 เขียน PPO บน LunarLander",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — เติม critic ให้ REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "",
+    "text": "เตรียมตัว\nEP09 · Actor-critic และ PPO · คลิปก่อนหน้า: Lab 1 เติม critic ให้ REINFORCE\nเอา critic จาก Lab 1 มารวมกับ GAE และ clip เป็น PPO ครบหนึ่งตัว แล้ว train ให้ยานลงจอดบนดวงจันทร์\nCheckpoint: ยานลงจอดได้จริงใน episode ใหม่ที่ไม่เคยเจอตอน train",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#เตรยมตว",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#เตรยมตว",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "",
+    "text": "ชุดเดิมจาก Lab 1 (PyTorch 2.15.0 CPU · Gymnasium 1.4.0 · pygame-ce 2.5.8) เพิ่ม Box2D 2.3.10 ตัวจำลองฟิสิกส์ 2 มิติของ LunarLander\ntrain หนึ่งครั้งใช้เวลาราวครึ่งนาทีบน CPU ของ MacBook Air M3 (Colab อาจนานกว่านี้) · ไม่ต้องใช้ GPU\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"box2d==2.3.10\" \"pygame-ce==2.5.8\"\n\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom gymnasium.vector import AutoresetMode\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-1-รจกยาน",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-1-รจกยาน",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "ส่วนที่ 1: รู้จักยาน",
+    "text": "ส่วนที่ 1: รู้จักยาน\n\nstate 8 ค่า: ตำแหน่ง x, y · ความเร็ว x, y · มุมเอียง · ความเร็วการหมุน · ขาซ้ายแตะพื้น · ขาขวาแตะพื้น\naction 4 แบบ: ไม่ทำอะไร · เครื่องยนต์ข้างซ้าย · เครื่องยนต์หลัก · เครื่องยนต์ข้างขวา\nreward: เข้าใกล้ฐาน ช้าลง ตั้งตรง ได้คะแนน · ใช้เชื้อเพลิงเสียนิดหน่อย · ลงจอดนิ่ง +100 · ชน −100 · รวมเกิน 200 ถือว่าทำได้ดี\n\ndef make_net(outputs):\n    return nn.Sequential(nn.Linear(8, 64), nn.Tanh(), nn.Linear(64, 64), nn.Tanh(), nn.Linear(64, outputs))\n\ndef fly(policy, seed, render=False):\n    env = gym.make(\"LunarLander-v3\", render_mode=\"rgb_array\" if render else None)\n    obs, info = env.reset(seed=seed)\n    total, frames = 0.0, []\n    while True:\n        with torch.no_grad():\n            a = Categorical(logits=policy(torch.tensor(obs))).sample().item()\n        obs, reward, terminated, truncated, info = env.step(a)\n        total += reward\n        if render:\n            frames.append(env.render())\n        if terminated or truncated:\n            env.close()\n            return total, bool(reward == 100), frames\n\ntorch.manual_seed(0)\nuntrained = make_net(4)\nflights = [fly(untrained, seed) for seed in range(20)]\nprint(\"untrained: landed\", sum(f[1] for f in flights), \"of 20, mean return\", round(np.mean([f[0] for f in flights])))\nuntrained: landed 0 of 20, mean return -170",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-2-เกบขอมลดวยยาน-16-ลำ",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-2-เกบขอมลดวยยาน-16-ลำ",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "ส่วนที่ 2: เก็บข้อมูลด้วยยาน 16 ลำ",
+    "text": "ส่วนที่ 2: เก็บข้อมูลด้วยยาน 16 ลำ\n16 ลำ × 512 step = 8,192 step ต่อรอบ · ทุก step จด: state, action, log P ของ policy ตอนนั้น, ค่าที่ critic ทาย, reward, จบหรือยัง\ndef collect(envs, actor, critic, obs, T=512):\n    rows = []\n    with torch.no_grad():\n        for t in range(T):\n            dist = Categorical(logits=actor(obs))\n            a = dist.sample()\n            next_obs, reward, terminated, truncated, info = envs.step(a.numpy())\n            done = terminated | truncated\n            rows.append((obs, a, dist.log_prob(a), critic(obs).squeeze(-1),\n                         torch.tensor(reward).float(), torch.tensor(done).float()))\n            obs = torch.tensor(next_obs)\n        last_val = critic(obs).squeeze(-1)\n    return [torch.stack(x) for x in zip(*rows)], last_val, obs",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-3-gae",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-3-gae",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "ส่วนที่ 3: GAE",
+    "text": "ส่วนที่ 3: GAE\nไล่จากท้ายมาหน้า:\n\nผลก้าวเดียว: delta = reward + γ × V(next) − V(now)\nสะสม: running = delta + γ × λ × running\nถ้า episode จบที่ step นี้ (done = 1) ตัดอนาคตทิ้ง\n\n(ทำให้ง่าย: episode ที่โดนตัดเพราะครบ 1,000 step เรานับเหมือนจบจริง)\n# ✏️ TODO 1 (▶ วิดีโอ 3:25): delta = reward + γ × V(next) × (1 − done) − V(now)\ndef gae(rew, done, val, last_val, gamma=0.99, lam=0.95):\n    adv = torch.zeros_like(rew)\n    next_val, running = last_val, 0.0\n    for t in reversed(range(len(rew))):\n        delta = ___\n        running = delta + gamma * lam * (1 - done[t]) * running\n        adv[t] = running\n        next_val = val[t]\n    return adv\n\none = torch.tensor([[1.0]])\nfor v_next in [12.0, 8.0]:\n    print(\"V next\", v_next, \"-&gt; advantage\", round(gae(one, 0 * one, 10 * one, torch.tensor([v_next]), gamma=0.9).item(), 2))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef gae(rew, done, val, last_val, gamma=0.99, lam=0.95):\n    adv = torch.zeros_like(rew)\n    next_val, running = last_val, 0.0\n    for t in reversed(range(len(rew))):\n        delta = rew[t] + gamma * next_val * (1 - done[t]) - val[t]\n        running = delta + gamma * lam * (1 - done[t]) * running\n        adv[t] = running\n        next_val = val[t]\n    return adv\n\none = torch.tensor([[1.0]])\nfor v_next in [12.0, 8.0]:\n    print(\"V next\", v_next, \"-&gt; advantage\", round(gae(one, 0 * one, 10 * one, torch.tensor([v_next]), gamma=0.9).item(), 2))\n\n\n\nV next 12.0 -&gt; advantage 1.8\nV next 8.0 -&gt; advantage -1.8",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-4-clip-เบรกของ-ppo",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-4-clip-เบรกของ-ppo",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "ส่วนที่ 4: clip — เบรกของ PPO",
+    "text": "ส่วนที่ 4: clip — เบรกของ PPO\nratio = P ใหม่ / P เก่า = exp(log P ใหม่ − log P เก่า)\nคะแนน = min( ratio × A , clip(ratio, 0.8, 1.2) × A )\n# ✏️ TODO 2 (▶ วิดีโอ 4:20): ratio จาก log P ใหม่และเก่า · แล้วเอาค่าที่น้อยกว่า ระหว่าง ratio × A กับ ratio ที่ตัดแล้ว × A\ndef clipped_score(new_logp, old_logp, adv, clip=0.2):\n    ratio = ___\n    return torch.min(ratio * adv, ___)\n\nold = torch.tensor(0.4).log()\nfor p_new in [0.44, 0.6, 0.8]:\n    score = clipped_score(torch.tensor(p_new).log(), old, adv=2.0)\n    print(f\"P 0.4 -&gt; {p_new}: ratio {p_new / 0.4:.1f}, score {score:.1f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef clipped_score(new_logp, old_logp, adv, clip=0.2):\n    ratio = (new_logp - old_logp).exp()\n    return torch.min(ratio * adv, ratio.clamp(1 - clip, 1 + clip) * adv)\n\nold = torch.tensor(0.4).log()\nfor p_new in [0.44, 0.6, 0.8]:\n    score = clipped_score(torch.tensor(p_new).log(), old, adv=2.0)\n    print(f\"P 0.4 -&gt; {p_new}: ratio {p_new / 0.4:.1f}, score {score:.1f}\")\n\n\n\nP 0.4 -&gt; 0.44: ratio 1.1, score 2.2\nP 0.4 -&gt; 0.6: ratio 1.5, score 2.4\nP 0.4 -&gt; 0.8: ratio 2.0, score 2.4",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-5-เรยนจากขอมลชดเดม-4-รอบ",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-5-เรยนจากขอมลชดเดม-4-รอบ",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "ส่วนที่ 5: เรียนจากข้อมูลชุดเดิม 4 รอบ",
+    "text": "ส่วนที่ 5: เรียนจากข้อมูลชุดเดิม 4 รอบ\nสับ 8,192 step เป็นกองละ 256 · 32 กอง × 4 รอบ = 128 ก้าวเล็ก ๆ\nloss = policy loss + 0.5 × value loss − 0.01 × entropy\ndef learn(actor, critic, opt, obs, act, old_logp, adv, target, epochs=4, batch=256, ent_coef=0.01):\n    for epoch in range(epochs):\n        for idx in torch.randperm(len(obs)).split(batch):\n            dist = Categorical(logits=actor(obs[idx]))\n            a = adv[idx]\n            a = (a - a.mean()) / (a.std() + 1e-8)\n            policy_loss = -clipped_score(dist.log_prob(act[idx]), old_logp[idx], a).mean()\n            value_loss = ((critic(obs[idx]).squeeze(-1) - target[idx]) ** 2).mean()\n            # ✏️ TODO 3 (▶ วิดีโอ 5:38): loss = policy loss + 0.5 × value loss − ent_coef × entropy เฉลี่ย\n            loss = ___\n            opt.zero_grad()\n            loss.backward()\n            for net in (actor, critic):\n                nn.utils.clip_grad_norm_(net.parameters(), 0.5)\n            opt.step()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef learn(actor, critic, opt, obs, act, old_logp, adv, target, epochs=4, batch=256, ent_coef=0.01):\n    for epoch in range(epochs):\n        for idx in torch.randperm(len(obs)).split(batch):\n            dist = Categorical(logits=actor(obs[idx]))\n            a = adv[idx]\n            a = (a - a.mean()) / (a.std() + 1e-8)\n            policy_loss = -clipped_score(dist.log_prob(act[idx]), old_logp[idx], a).mean()\n            value_loss = ((critic(obs[idx]).squeeze(-1) - target[idx]) ** 2).mean()\n            loss = policy_loss + 0.5 * value_loss - ent_coef * dist.entropy().mean()\n            opt.zero_grad()\n            loss.backward()\n            for net in (actor, critic):\n                nn.utils.clip_grad_norm_(net.parameters(), 0.5)\n            opt.step()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-6-ตอทกชนเขาดวยกน",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-6-ตอทกชนเขาดวยกน",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "ส่วนที่ 6: ต่อทุกชิ้นเข้าด้วยกัน",
+    "text": "ส่วนที่ 6: ต่อทุกชิ้นเข้าด้วยกัน\nหนึ่งรอบ = เก็บ → ประเมิน → เรียน → ทิ้ง · ทำ 60 รอบ ≈ 490,000 step\nSAME_STEP: ลำไหนจบ episode ก็เริ่มใหม่ทันที ไม่ต้องรอลำอื่น\nclass Scoreboard:\n    def __init__(self, n):\n        self.score, self.steps, self.finished = np.zeros(n), np.zeros(n), []\n\n    def add(self, rew, done):\n        for r, d in zip(rew.numpy(), done.numpy()):\n            self.score += r\n            self.steps += 1\n            for i in np.flatnonzero(d):\n                self.finished.append((self.score[i], r[i] == 100, self.steps[i]))\n                self.score[i] = self.steps[i] = 0\n\n    def last50(self):\n        return np.mean(self.finished[-50:], axis=0)\ndef train(seed=0, rounds=60, n=16, lr=0.003):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    board, history = Scoreboard(n), []\n    # ✏️ TODO 4 (▶ วิดีโอ 6:35): advantage จาก GAE · เป้าหมายของ critic = advantage + ค่าที่ทายไว้\n    for r in range(1, rounds + 1):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = ___\n        target = ___\n        learn(actor, critic, opt, *(x.flatten(0, 1) for x in (o, act, logp, adv, target)))\n        board.add(rew, done)\n        history.append(board.last50())\n        if r == 1 or r % 10 == 0:\n            ret, landed, steps = history[-1]\n            print(f\"round {r:2}: return {ret:5.0f}, landed {landed:4.0%}, episode length {steps:4.0f}\")\n    return actor, np.array(history)\n\nactor, history = train()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef train(seed=0, rounds=60, n=16, lr=0.003):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    board, history = Scoreboard(n), []\n    for r in range(1, rounds + 1):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = gae(rew, done, val, last_val)\n        target = adv + val\n        learn(actor, critic, opt, *(x.flatten(0, 1) for x in (o, act, logp, adv, target)))\n        board.add(rew, done)\n        history.append(board.last50())\n        if r == 1 or r % 10 == 0:\n            ret, landed, steps = history[-1]\n            print(f\"round {r:2}: return {ret:5.0f}, landed {landed:4.0%}, episode length {steps:4.0f}\")\n    return actor, np.array(history)\n\nactor, history = train()\n\n\n\nround  1: return  -191, landed   0%, episode length   93\nround 10: return   -23, landed   0%, episode length  184\nround 20: return   123, landed   2%, episode length  944\nround 30: return   113, landed   8%, episode length  827\nround 40: return   230, landed  92%, episode length  320\nround 50: return   251, landed  94%, episode length  298\nround 60: return   242, landed  90%, episode length  286\nfig, axes = plt.subplots(1, 3, figsize=(13, 3.5))\nfor ax, y, name in zip(axes, history.T, [\"return\", \"share landed\", \"episode length\"]):\n    ax.plot(range(1, 61), y)\n    ax.set_title(name); ax.set_xlabel(\"round\")\nplt.show()\n\n\nรอบที่ 20 ยานทำอะไรอยู่\nได้คะแนนเกินร้อย แต่แทบไม่มี “landed” และ episode ยาวเกือบ 1,000 step · train ใหม่ด้วย seed เดิมแค่ 20 รอบ แล้วดูภาพสุดท้าย\nearly, _ = train(rounds=20)\ntorch.manual_seed(1)\ntotal, landed, frames = fly(early, seed=500, render=True)\nplt.imshow(frames[-1]); plt.axis(\"off\")\nplt.title(f\"round 20: {len(frames)} steps, return {total:.0f}, landed: {landed}\")\nplt.show()\nround  1: return  -191, landed   0%, episode length   93\nround 10: return   -23, landed   0%, episode length  184\nround 20: return   123, landed   2%, episode length  944",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-7-ลงจอดไดจรงไหม",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สวนท-7-ลงจอดไดจรงไหม",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "ส่วนที่ 7: ลงจอดได้จริงไหม",
+    "text": "ส่วนที่ 7: ลงจอดได้จริงไหม\nทดสอบกับ 100 episode ใหม่ที่ไม่ได้ใช้ตอน train แล้ววาดเส้นทางบิน ก่อนและหลัง train\ntorch.manual_seed(0)\nflights = [fly(actor, seed) for seed in range(10000, 10100)]\nprint(\"trained: landed\", sum(f[1] for f in flights), \"of 100, mean return\", round(np.mean([f[0] for f in flights])))\n\nfig, axes = plt.subplots(1, 2, figsize=(12, 4))\nfor ax, (name, policy) in zip(axes, [(\"untrained\", untrained), (\"trained\", actor)]):\n    torch.manual_seed(0)\n    total, landed, frames = fly(policy, seed=10000, render=True)\n    ax.imshow(np.max(frames[::20], axis=0))\n    ax.set_title(f\"{name}: return {total:.0f}, landed: {landed}\"); ax.axis(\"off\")\nplt.show()\ntrained: landed 94 of 100, mean return 258",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สรป-ลองเอง",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#สรป-ลองเอง",
+    "title": "Lab 2 — เขียน PPO บน LunarLander",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\n\nลงจอดได้\nคะแนนเฉลี่ย\n\n\n\n\nก่อน train (20 episode)\n0%\n−170\n\n\nหลัง train 60 รอบ (100 episode ใหม่)\n94%\n258\n\n\n\n\nPPO หนึ่งรอบ = เก็บ 8,192 step → GAE → เรียน 128 ก้าวเล็ก ๆ โดยมี clip เป็นเบรก → ทิ้งข้อมูล\nคะแนนขึ้นไม่ได้แปลว่าทำงานสำเร็จ: รอบที่ 20 ยานยืนบนพื้นแล้วแต่ไม่ยอมดับเครื่อง\nผลในตารางคือ seed 0 · เราลอง seed 1–4 ด้วย ลงจอดได้ 79–92 จาก 100\n\nลองเอง: train(seed=1) · rounds=30 · ให้ fly เลือก action ที่น่าจะเป็นสูงสุดแทนการสุ่ม แล้วลงจอดได้มากขึ้นไหม\nถัดไป: Lab 3 เปลี่ยน hyperparameter ทีละตัว",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — เขียน PPO บน LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "",
+    "text": "เตรียมตัว\nEP09 · Actor-critic และ PPO · คลิปก่อนหน้า: Lab 2 เขียน PPO จนยานลงจอดได้\nPPO ตัวเดิมทุกบรรทัด เปลี่ยนแค่ ตัวเลขทีละตัว แล้วดูว่าตัวไหนทำให้ยานลงจอดไม่ได้ และพังแบบไหน\nCheckpoint: ตารางผลอย่างน้อย 3 การทดลอง",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#เตรยมตว",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#เตรยมตว",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "",
+    "text": "ชุดเดียวกับ Lab 2 · ไม่ต้องใช้ GPU\ntrain ทั้งหมด 13 ครั้ง รวมราว 5 นาทีบน MacBook Air M3 (Colab อาจนานกว่านี้)\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"box2d==2.3.10\" \"pygame-ce==2.5.8\"\n\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom gymnasium.vector import AutoresetMode\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-1-ppo-จาก-lab-2",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-1-ppo-จาก-lab-2",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "ส่วนที่ 1: PPO จาก Lab 2",
+    "text": "ส่วนที่ 1: PPO จาก Lab 2\nยกมาทั้งชุด: make_net · fly · collect · gae · clipped_score · learn · Scoreboard\nต่างจากเดิมข้อเดียว: learn รับ clip กับ ent_coef เข้ามา แทนที่จะใช้ค่าตายตัว\ndef make_net(outputs):\n    return nn.Sequential(nn.Linear(8, 64), nn.Tanh(), nn.Linear(64, 64), nn.Tanh(), nn.Linear(64, outputs))\n\ndef fly(policy, seed, render=False):\n    env = gym.make(\"LunarLander-v3\", render_mode=\"rgb_array\" if render else None)\n    obs, info = env.reset(seed=seed)\n    total, frames = 0.0, []\n    while True:\n        with torch.no_grad():\n            a = Categorical(logits=policy(torch.tensor(obs))).sample().item()\n        obs, reward, terminated, truncated, info = env.step(a)\n        total += reward\n        if render:\n            frames.append(env.render())\n        if terminated or truncated:\n            env.close()\n            return total, bool(reward == 100), frames\n\ndef collect(envs, actor, critic, obs, T=512):\n    rows = []\n    with torch.no_grad():\n        for t in range(T):\n            dist = Categorical(logits=actor(obs))\n            a = dist.sample()\n            next_obs, reward, terminated, truncated, info = envs.step(a.numpy())\n            done = terminated | truncated\n            rows.append((obs, a, dist.log_prob(a), critic(obs).squeeze(-1),\n                         torch.tensor(reward).float(), torch.tensor(done).float()))\n            obs = torch.tensor(next_obs)\n        last_val = critic(obs).squeeze(-1)\n    return [torch.stack(x) for x in zip(*rows)], last_val, obs\ndef gae(rew, done, val, last_val, gamma=0.99, lam=0.95):\n    adv = torch.zeros_like(rew)\n    next_val, running = last_val, 0.0\n    for t in reversed(range(len(rew))):\n        delta = rew[t] + gamma * next_val * (1 - done[t]) - val[t]\n        running = delta + gamma * lam * (1 - done[t]) * running\n        adv[t] = running\n        next_val = val[t]\n    return adv\n\ndef clipped_score(new_logp, old_logp, adv, clip=0.2):\n    ratio = (new_logp - old_logp).exp()\n    return torch.min(ratio * adv, ratio.clamp(1 - clip, 1 + clip) * adv)\n\ndef learn(actor, critic, opt, obs, act, old_logp, adv, target, clip, ent_coef, epochs=4, batch=256):\n    for epoch in range(epochs):\n        for idx in torch.randperm(len(obs)).split(batch):\n            dist = Categorical(logits=actor(obs[idx]))\n            a = adv[idx]\n            a = (a - a.mean()) / (a.std() + 1e-8)\n            policy_loss = -clipped_score(dist.log_prob(act[idx]), old_logp[idx], a, clip).mean()\n            value_loss = ((critic(obs[idx]).squeeze(-1) - target[idx]) ** 2).mean()\n            loss = policy_loss + 0.5 * value_loss - ent_coef * dist.entropy().mean()\n            opt.zero_grad()\n            loss.backward()\n            for net in (actor, critic):\n                nn.utils.clip_grad_norm_(net.parameters(), 0.5)\n            opt.step()\n\nclass Scoreboard:\n    def __init__(self, n):\n        self.score, self.steps, self.finished = np.zeros(n), np.zeros(n), []\n\n    def add(self, rew, done):\n        for r, d in zip(rew.numpy(), done.numpy()):\n            self.score += r\n            self.steps += 1\n            for i in np.flatnonzero(d):\n                self.finished.append((self.score[i], r[i] == 100, self.steps[i]))\n                self.score[i] = self.steps[i] = 0\n\n    def last50(self):\n        return np.mean(self.finished[-50:], axis=0)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-2-ทำใหตวเลขเปลยนได",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-2-ทำใหตวเลขเปลยนได",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "ส่วนที่ 2: ทำให้ตัวเลขเปลี่ยนได้",
+    "text": "ส่วนที่ 2: ทำให้ตัวเลขเปลี่ยนได้\n\n\n\nhyperparameter\nค่าปกติ\nคุมอะไร\n\n\n\n\nlr\n0.003\nก้าวเรียนแต่ละครั้งใหญ่แค่ไหน\n\n\ngamma\n0.99\nให้น้ำหนัก reward ในอนาคตแค่ไหน\n\n\nclip\n0.2\npolicy ขยับได้แค่ไหนก่อนเลิกได้คะแนนเพิ่ม\n\n\nent_coef\n0.01\nให้รางวัลกับการลองของใหม่แค่ไหน\n\n\n\ndef train(seed, lr=0.003, gamma=0.99, clip=0.2, ent_coef=0.01, rounds=60, n=16):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    board, history = Scoreboard(n), []\n    # ✏️ TODO 1 (▶ วิดีโอ 1:57): ส่ง gamma ให้ gae · ส่ง clip กับ ent_coef ให้ learn\n    for r in range(rounds):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = gae(rew, done, val, last_val, ___)\n        data = [x.flatten(0, 1) for x in (o, act, logp, adv, adv + val)]\n        learn(actor, critic, opt, *data, ___, ___)\n        board.add(rew, done)\n        history.append(board.last50())\n    return actor, np.array(history)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef train(seed, lr=0.003, gamma=0.99, clip=0.2, ent_coef=0.01, rounds=60, n=16):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    board, history = Scoreboard(n), []\n    for r in range(rounds):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = gae(rew, done, val, last_val, gamma)\n        data = [x.flatten(0, 1) for x in (o, act, logp, adv, adv + val)]\n        learn(actor, critic, opt, *data, clip, ent_coef)\n        board.add(rew, done)\n        history.append(board.last50())\n    return actor, np.array(history)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-3-กตกาการทดลอง",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-3-กตกาการทดลอง",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "ส่วนที่ 3: กติกาการทดลอง",
+    "text": "ส่วนที่ 3: กติกาการทดลอง\n\nเปลี่ยนทีละตัว ที่เหลือเป็นค่าปกติ\nเทียบกับค่าปกติ ที่ใช้ seed ชุดเดียวกัน\nมากกว่าหนึ่ง seed เพราะรันเดียวอาจฟลุก\nทายก่อนรัน แล้วค่อยดูผล\n\n# ✏️ TODO 2 (▶ วิดีโอ 2:44): เขียนแต่ละการทดลองเป็นสิ่งที่ต่างจากค่าปกติเพียงตัวเดียว\nexperiments = {\n    \"normal\":        {},\n    \"lr 10x lower\":  {\"lr\": ___},\n    \"lr 10x higher\": {\"lr\": ___},\n    \"gamma 0.9\":     {\"gamma\": 0.9},\n    \"no clip\":       {\"clip\": ___},\n    \"entropy 0.1\":   {\"ent_coef\": 0.1},\n}\n\n# ✏️ TODO 3 (▶ วิดีโอ 3:02): เรียก train ด้วย seed นี้ และกาง change ออกเป็น argument\n\nactors, results = {}, {}\nfor name, change in experiments.items():\n    for seed in [0, 1]:\n        actors[name, seed], results[name, seed] = ___\n    print(f\"{name:14} landed\", [f\"{results[name, s][-1, 1]:.0%}\" for s in [0, 1]])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nexperiments = {\n    \"normal\":        {},\n    \"lr 10x lower\":  {\"lr\": 0.0003},\n    \"lr 10x higher\": {\"lr\": 0.03},\n    \"gamma 0.9\":     {\"gamma\": 0.9},\n    \"no clip\":       {\"clip\": float(\"inf\")},\n    \"entropy 0.1\":   {\"ent_coef\": 0.1},\n}\n\nactors, results = {}, {}\nfor name, change in experiments.items():\n    for seed in [0, 1]:\n        actors[name, seed], results[name, seed] = train(seed, **change)\n    print(f\"{name:14} landed\", [f\"{results[name, s][-1, 1]:.0%}\" for s in [0, 1]])\n\n\n\nnormal         landed ['90%', '82%']\nlr 10x lower   landed ['12%', '24%']\nlr 10x higher  landed ['0%', '0%']\ngamma 0.9      landed ['0%', '0%']\nno clip        landed ['6%', '78%']\nentropy 0.1    landed ['0%', '0%']",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-4-ตารางผล",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-4-ตารางผล",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "ส่วนที่ 4: ตารางผล",
+    "text": "ส่วนที่ 4: ตารางผล\nลงจอดได้กี่ % บอกว่า พังไหม · คะแนนกับความยาว episode ช่วยบอกว่า พังแบบไหน\n# ✏️ TODO 4 (▶ วิดีโอ 3:54): เฉลี่ยผลรอบสุดท้ายของ seed 0 และ 1\nprint(f\"{'experiment':14} {'landed':&gt;7} {'return':&gt;7} {'length':&gt;7}\")\nfor name in experiments:\n    ret, landed, steps = ___\n    print(f\"{name:14} {landed:7.0%} {ret:7.0f} {steps:7.0f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nprint(f\"{'experiment':14} {'landed':&gt;7} {'return':&gt;7} {'length':&gt;7}\")\nfor name in experiments:\n    ret, landed, steps = np.mean([results[name, s][-1] for s in [0, 1]], axis=0)\n    print(f\"{name:14} {landed:7.0%} {ret:7.0f} {steps:7.0f}\")\n\n\n\nexperiment      landed  return  length\nnormal             86%     234     268\nlr 10x lower       18%      76     875\nlr 10x higher       0%    -623     164\ngamma 0.9           0%    -103     974\nno clip            42%      28     490\nentropy 0.1         0%      82     679\nfig, axes = plt.subplots(2, 3, figsize=(13, 6), sharex=True, sharey=True)\nfor ax, name in zip(axes.flat, experiments):\n    for seed in [0, 1]:\n        ax.plot(range(1, 61), results[name, seed][:, 1], label=f\"seed {seed}\")\n    ax.set_title(name); ax.set_ylim(0, 1)\naxes[0, 0].set_ylabel(\"share landed\"); axes[0, 0].legend()\nplt.show()",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-5-พงแบบไหน-ไปดของจรง",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-5-พงแบบไหน-ไปดของจรง",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "ส่วนที่ 5: พังแบบไหน ไปดูของจริง",
+    "text": "ส่วนที่ 5: พังแบบไหน ไปดูของจริง\nให้ policy 4 แบบบินจากจุดเริ่มเดียวกัน แล้วซ้อนภาพทุก 20 step เป็นเส้นทางบิน\nfig, axes = plt.subplots(2, 2, figsize=(12, 8))\nfor ax, name in zip(axes.flat, [\"normal\", \"lr 10x higher\", \"gamma 0.9\", \"entropy 0.1\"]):\n    torch.manual_seed(0)\n    total, landed, frames = fly(actors[name, 0], seed=10000, render=True)\n    ax.imshow(np.max(frames[::20], axis=0))\n    ax.set_title(f\"{name}: {len(frames)} steps, return {total:.0f}, landed: {landed}\"); ax.axis(\"off\")\nplt.show()\n\n\nทำไม gamma 0.9 ถึงไม่ยอมลง\nreward ที่อยู่ไกล k step มีน้ำหนัก gamma ** k\nfor k in [10, 50, 100]:\n    print(f\"+100 in {k:3} steps is worth\", [f\"{100 * g ** k:.2f} (gamma {g})\" for g in [0.99, 0.9]])\n+100 in  10 steps is worth ['90.44 (gamma 0.99)', '34.87 (gamma 0.9)']\n+100 in  50 steps is worth ['60.50 (gamma 0.99)', '0.52 (gamma 0.9)']\n+100 in 100 steps is worth ['36.60 (gamma 0.99)', '0.00 (gamma 0.9)']",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-6-การทดลองของเราเอง",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สวนท-6-การทดลองของเราเอง",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "ส่วนที่ 6: การทดลองของเราเอง",
+    "text": "ส่วนที่ 6: การทดลองของเราเอง\nตั้งคำถาม → ทาย → เปลี่ยนตัวเดียว → เทียบกับ normal\nคำถามของผม: lr เล็ก 10 เท่า พัง หรือแค่ ช้า ? ทดสอบโดยให้เวลา 3 เท่า\n# ✏️ TODO 5 (▶ วิดีโอ 7:14): ตั้งคำถามของตัวเอง แล้วเปลี่ยนค่าเดียว (ตัวอย่างในคลิป: lr=0.0003, rounds=180)\n_, longer = train(0, ___, rounds=180)\nfor r in [60, 120, 180]:\n    ret, landed, steps = longer[r - 1]\n    print(f\"round {r:3}: landed {landed:4.0%}, return {ret:4.0f}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\n_, longer = train(0, lr=0.0003, rounds=180)\nfor r in [60, 120, 180]:\n    ret, landed, steps = longer[r - 1]\n    print(f\"round {r:3}: landed {landed:4.0%}, return {ret:4.0f}\")\n\n\n\nround  60: landed  12%, return   43\nround 120: landed  40%, return   98\nround 180: landed  72%, return  184",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สรป-ลองเอง",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#สรป-ลองเอง",
+    "title": "Lab 3 — เปลี่ยน hyperparameter ทีละตัว",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\nตั้งค่า\nลงจอดได้\nคะแนน\nความยาว\nพังแบบไหน\n\n\n\n\nnormal\n86%\n234\n268\n—\n\n\nlr ต่ำ 10 เท่า\n18%\n76\n875\nแค่ช้า (72% ที่รอบ 180, seed 0)\n\n\nlr สูง 10 เท่า\n0%\n−623\n164\nพุ่งขึ้นหลุดจอ\n\n\ngamma 0.9\n0%\n−103\n974\nลอยค้าง ไม่ยอมลง\n\n\nไม่มี clip\n42%\n28\n490\nขึ้นแล้วร่วง เอาแน่ไม่ได้\n\n\nentropy 0.1\n0%\n82\n679\nถึงพื้นแต่ไม่หยุดนิ่ง\n\n\n\n(เฉลี่ย 2 seed · 50 episode สุดท้ายของการ train)\n\nเปลี่ยนทีละตัว · เทียบกับ normal บน seed เดียวกัน · ใช้มากกว่าหนึ่ง seed\n0% เหมือนกัน แต่พังคนละแบบ: ดูคะแนน + ความยาว episode + ภาพจริง\nค่าพวกนี้ใช้ได้กับ LunarLander และ PPO ตัวนี้ งานอื่นต้องลองใหม่\n\nลองเอง: เพิ่มแถวใน experiments: ent_coef=0 · clip=0.05 · gamma=0.999 แล้วทายก่อนรัน\nถัดไป: Lab 4 คลินิกกราฟ: ดูกราฟที่ป่วย แล้วหาสาเหตุ",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — เปลี่ยน hyperparameter ทีละตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html",
+    "title": "Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง",
+    "section": "",
+    "text": "ส่วนที่ 1: เครื่องตรวจสองชิ้นใหม่\nEP09 · Actor-critic และ PPO · คลิปก่อนหน้า: Lab 3 เปลี่ยน hyperparameter ทีละตัว\nวันนี้เราเป็นหมอ มีคนไข้ 5 ราย คือการ train 5 ครั้งที่มีแต่ กราฟ ไม่มีใครบอกว่าเปลี่ยนอะไรไป\nCheckpoint: ระบุได้ว่าแต่ละรายเป็นอะไร จากกราฟ\nใช้คู่กับสี่กราฟจากคลิปทฤษฎี: return · policy loss · value loss · entropy",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-1-เครองตรวจสองชนใหม",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-1-เครองตรวจสองชนใหม",
+    "title": "Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง",
+    "section": "",
+    "text": "ตรวจอะไร\nถามว่า\nปกติ\n\n\n\n\nclip fraction\nข้อมูลกี่ส่วนที่ ratio หลุดช่วง 0.8–1.2 หลังเรียนจบรอบ\nราว 0.1\n\n\nexplained variance\ncritic อธิบายความขึ้นลงของเป้าหมายได้แค่ไหน\nขึ้นไปใกล้ 1\n\n\n\n\n# ✏️ TODO 1 (▶ วิดีโอ 1:05): ratio จาก log P · แล้วหาสัดส่วนที่ ratio ห่างจาก 1 เกิน clip\ndef clip_fraction(new_logp, old_logp, clip=0.2):\n    ratio = ___\n    return (___).float().mean().item()\n\n# ✏️ TODO 2 (▶ วิดีโอ 1:15): 1 − (variance ของส่วนที่ทายพลาด ÷ variance ของเป้าหมาย)\n\ndef explained_variance(guess, target):\n    return 1 - (___).item()\n\nold = torch.tensor([0.4, 0.4, 0.4, 0.4]).log()\nnew = torch.tensor([0.44, 0.6, 0.8, 0.3]).log()\nprint(\"clip fraction:\", clip_fraction(new, old))\n\ntarget = torch.tensor([10.0, 20.0, 30.0])\nfor guess in [[12.0, 18.0, 33.0], [20.0, 20.0, 20.0]]:\n    print(\"guess\", guess, \"-&gt; explained variance\", round(explained_variance(torch.tensor(guess), target), 2))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef clip_fraction(new_logp, old_logp, clip=0.2):\n    ratio = (new_logp - old_logp).exp()\n    return ((ratio - 1).abs() &gt; clip).float().mean().item()\n\ndef explained_variance(guess, target):\n    return 1 - ((target - guess).var() / target.var()).item()\n\nold = torch.tensor([0.4, 0.4, 0.4, 0.4]).log()\nnew = torch.tensor([0.44, 0.6, 0.8, 0.3]).log()\nprint(\"clip fraction:\", clip_fraction(new, old))\n\ntarget = torch.tensor([10.0, 20.0, 30.0])\nfor guess in [[12.0, 18.0, 33.0], [20.0, 20.0, 20.0]]:\n    print(\"guess\", guess, \"-&gt; explained variance\", round(explained_variance(torch.tensor(guess), target), 2))\n\n\n\nclip fraction: 0.75\nguess [12.0, 18.0, 33.0] -&gt; explained variance 0.93\nguess [20.0, 20.0, 20.0] -&gt; explained variance 0.0",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-2-คนทแขงแรงหนาตาเปนอยางไร",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-2-คนทแขงแรงหนาตาเปนอยางไร",
+    "title": "Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง",
+    "section": "ส่วนที่ 2: คนที่แข็งแรงหน้าตาเป็นอย่างไร",
+    "text": "ส่วนที่ 2: คนที่แข็งแรงหน้าตาเป็นอย่างไร\nPPO ตัวเดิมจาก Lab 3 เพิ่มแค่การจดผลตรวจ 6 ค่าทุกรอบ\nก่อนบอกว่าใครป่วย ต้องรู้ก่อนว่าคนปกติเป็นอย่างไร\ndef make_net(outputs):\n    return nn.Sequential(nn.Linear(8, 64), nn.Tanh(), nn.Linear(64, 64), nn.Tanh(), nn.Linear(64, outputs))\n\ndef collect(envs, actor, critic, obs, T=512):\n    rows = []\n    with torch.no_grad():\n        for t in range(T):\n            dist = Categorical(logits=actor(obs))\n            a = dist.sample()\n            next_obs, reward, terminated, truncated, info = envs.step(a.numpy())\n            done = terminated | truncated\n            rows.append((obs, a, dist.log_prob(a), critic(obs).squeeze(-1),\n                         torch.tensor(reward).float(), torch.tensor(done).float()))\n            obs = torch.tensor(next_obs)\n        last_val = critic(obs).squeeze(-1)\n    return [torch.stack(x) for x in zip(*rows)], last_val, obs\n\ndef gae(rew, done, val, last_val, gamma=0.99, lam=0.95):\n    adv = torch.zeros_like(rew)\n    next_val, running = last_val, 0.0\n    for t in reversed(range(len(rew))):\n        delta = rew[t] + gamma * next_val * (1 - done[t]) - val[t]\n        running = delta + gamma * lam * (1 - done[t]) * running\n        adv[t] = running\n        next_val = val[t]\n    return adv\n\ndef clipped_score(new_logp, old_logp, adv, clip=0.2):\n    ratio = (new_logp - old_logp).exp()\n    return torch.min(ratio * adv, ratio.clamp(1 - clip, 1 + clip) * adv)\n\ndef learn(actor, critic, opt, obs, act, old_logp, adv, target, clip, ent_coef, epochs=4, batch=256):\n    log = []\n    for epoch in range(epochs):\n        for idx in torch.randperm(len(obs)).split(batch):\n            dist = Categorical(logits=actor(obs[idx]))\n            a = adv[idx]\n            a = (a - a.mean()) / (a.std() + 1e-8)\n            policy_loss = -clipped_score(dist.log_prob(act[idx]), old_logp[idx], a, clip).mean()\n            value_loss = ((critic(obs[idx]).squeeze(-1) - target[idx]) ** 2).mean()\n            entropy = dist.entropy().mean()\n            loss = policy_loss + 0.5 * value_loss - ent_coef * entropy\n            opt.zero_grad()\n            loss.backward()\n            for net in (actor, critic):\n                nn.utils.clip_grad_norm_(net.parameters(), 0.5)\n            opt.step()\n            log.append([policy_loss.item(), value_loss.item(), entropy.item()])\n    return np.mean(log, axis=0)\ndef train(seed, lr=0.003, gamma=0.99, clip=0.2, ent_coef=0.01, rounds=60, n=16):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    score, finished, readings = np.zeros(n), [], []\n    for r in range(rounds):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = gae(rew, done, val, last_val, gamma)\n        target = adv + val\n        data = [x.flatten(0, 1) for x in (o, act, logp, adv, target)]\n        policy_loss, value_loss, entropy = learn(actor, critic, opt, *data, clip, ent_coef)\n        for step_rew, step_done in zip(rew.numpy(), done.numpy()):\n            score += step_rew\n            finished.extend(score[step_done == 1])\n            score[step_done == 1] = 0\n        with torch.no_grad():\n            new_logp = Categorical(logits=actor(o)).log_prob(act)\n        readings.append([np.mean(finished[-50:]), policy_loss, value_loss,\n                         explained_variance(val, target), entropy, clip_fraction(new_logp, logp)])\n    return np.array(readings)\n\nhealthy = train(seed=0)\nprint(\"rounds x readings:\", healthy.shape, \"· final return\", round(healthy[-1, 0]))\nrounds x readings: (60, 6) · final return 242\nNAMES = [\"return\", \"policy loss\", \"value loss\", \"explained variance\", \"entropy\", \"clip fraction\"]\n\ndef chart(run, title, compare=healthy, label=\"healthy\"):\n    fig, axes = plt.subplots(2, 3, figsize=(13, 6))\n    for i, ax in enumerate(axes.flat):\n        ax.plot(range(1, 61), compare[:, i], color=\"silver\", lw=4, label=label)\n        ax.plot(range(1, 61), run[:, i], color=\"crimson\", label=title)\n        ax.set_title(NAMES[i])\n    axes[0, 2].set_yscale(\"log\")\n    axes[1, 0].set_ylim(-0.5, 1.05); axes[1, 1].set_ylim(0, 1.45); axes[1, 2].set_ylim(0, 1.05)\n    axes[0, 0].legend()\n    plt.tight_layout(); plt.show()\n\nchart(healthy, \"healthy\")",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-3-เปดคลนก",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-3-เปดคลนก",
+    "title": "Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง",
+    "section": "ส่วนที่ 3: เปิดคลินิก",
+    "text": "ส่วนที่ 3: เปิดคลินิก\nแฟ้ม 5 แฟ้ม = การ train จริง 5 ครั้งด้วย PPO ตัวนี้ · คำตอบอยู่ในซองที่ปิดไว้\nหนึ่งรายมีหนึ่งสาเหตุ ไม่ซ้ำกัน:\n\nhealthy ไม่ได้ป่วย\nlr too high learning rate สูงเกิน\nno clip ไม่มี clip\ncritic not trained critic ไม่ได้เรียน\nentropy sign flipped ใส่เครื่องหมาย entropy bonus กลับข้าง\n\nfiles = {\n    \"A\": \"qdnnnPJkQRKDPTAtYNi/nvFgVJx2PXkws9glnrZe2DBUPQw1CtgUoy5bBDcRPZ8za9Vio+dZNTjOPF422NOJnkxZCzmAPBA21dKFm11YZTkuPDw02NN4ls1ULTqAO4g0vNTiGqRXWjlbOzY0Edckn0tR5joOPJ8xeNjjnTVQPzv2O1o0UNmOnkROiTvRO8gyMNmGmFhSSzo6O/A0qtjPEQdRFTtDOmUyVNjRGflQWzsAOjE1xNf6F7pOQTsROjI11tbnHdpMhTvYOSIz8taTG8lHsjuaOZo0s9btIoRMWDs4OaI1ItZjHgtNtDqmOPExdNWiIxZMOzt9OII1kdVVHTxDITsHOBkzRNX9IJlInzt8N3wxK9VWIWVFlzuwNlAyJNUCIeZHrzu6NWs0kNVQIZ1FvDt2NfAz79UzH2pJnTvjNCovhtZaIFhLaztgNIYtI9fzIH1LaTsRNPkzh9diIXxLpTuWM+4uidfLH/RDyTviMkoynte7IURF0TuEMqIw4NdQIN1FyTs+MjUzWtfFIE5JwTvVMeEwaNenIAhFyjsvMQQux9esHyNGojsXMbwtqdfRH5NOyzqiMEQvsNdYIJ1FxDtdMEswp9cwI+JIzTtvMNIuCdiiIu5IsDstMBQuLNhEI0lG5zsBMIwtPdjkIBBI1DvDL9QtVdgMIQ9G2DtdL9QsPthxItVJtDtAL6IuH9hvIT5GxTsVLywsD9icJGpGtTuNLnExKdjYIRRF4DtOLgQvHtgOI0pJdzuaLkYvHdiZIwJIjDv/LQAseNjfIcpHwjvaLb4sc9iyIZVE3TuvLZYvdNhAJA5F3zu3LSIvYtiiJPdD0jtyLWkyedgOIbROmDo6LTcyNNgEI3ZGljs2LXQqCdgcIIBItDsKLagvqtcbIzpE5DsBLY4vy9d6HllGrzuuLOgsmddmIxZHvTvILEQvTdf/JwZHazuOLIgu\",\n    \"B\": \"KNnvm/ljNIqAPZwvStiWnoxhRJF6PfQsI9jlnw1eTjBrPdguPdgToetbMzVdPXovVNYLok1alTY5PVgqNtVroV5aUjYbPcA0GNR1ocBZ6zfhPOQxztCOoadYWDiyPKwyRM90nThXyTl/PLIu0c+DnfVWpjpgPA0x29ANn+dVszqsPNU0MtD5nW9V6DqmPHYxlc6jmyVT5jqtPLcxh8qnnX1PfDvKPK4vwLxwnT1QajusPCAssk5BnDVNhjubPNQuwlGOl65OaTtnPJgvzFNdmy9OVDtPPNAvYFRKmRJOXzsnPJgpVVVNnBFR9ToGPLUxaVViiLlNRDuLOwwsxFUZmnNNaztVO1As+VU5l39PozpuO6UwxlaQlShPPjs8O5ouDFdkEldNAzt5O0YzN1cbkLJKijuXO+QvU1fIlSJQqjq8O6ExNFe0ABNKdjuLO8gtaVYik39RdDqHO94wAFaHEVNP9jpFO2YusFX+kcBQ2jqyOnUw7FXGmRRNUjsfOzE07FUGm3RSvTquOhg0u1bhmvVUdDrDOUsweVawlHhUiDr8OfYvV1cWn2dXtjkEOuI0XlhDlJtYlzl2OoEwxlgSjThXPjmQOkAufVmYEJdV8Dn2OVguxlmRjC9WwDljOiIt11k+Al9VuTnBOvovyFltk11X7zlUOkItelmqAd1Wyzk3OjwsPlmUCK5W4DlAOusxillICCpWWDoXOrwxrVnOkZ1WOzpDOngvVlpsgkRUkjpXOiYweVrnDNVTfzr4OfwsB1pfGXRVETpYOkEwvFlakr1UTjrFOdEx81mamDJSwzpbOgUw3lmMkw5YpzltOvAtm1nxAttXHzooOlgsC1oHgAxUezoJOggqblo2jUFUhDr3OYgvGVqND8ZVHDr6OeoxI1rYjuZTwjq5OYIuJlowmBVU7TpDOjcw81o7nGZRTDuwORAvr1q5lZNUnjpHOkYz\",\n    \"C\": \"9dmRn+FmAxiDPRwwr9iXnPBlIRd3PfAqm9l9nxZm8RdvPaQtg9eonHFkABhgPVQoJNgvn8hkxxdDPaQvqtUVn95h1hgVPRAlx9LYn7lgZxj2PGsxUNO0oGBgRRfEPIkzl9PNmUZgzBagPJAq09V6muRgcRKpPAEwNdR/nN9dxBRmPJoulc84nd1aCRNpPGQvW8zvnXdZMBdePAQtn8ZWnV9VpBVbPOExgUTxnQtVJg0gPL0xCUe7k5pU4AIjPCYujki1mWhRGJIePMwvdUqalqFOlob2OyMwzUm1m21QVg8QPAQvp8BYDDFTW44LPNAmY8odk5RQyJT8O5Qzd86ViC1NaJe1O4wrWM+HFYhMABCmO+ApGNGkmHlNQJenO54xGNIniDVMw5mEO2AxENPbkWJMJpSEOxsyu9JrFaBLtBVSO54tptIMksJL7pJYO7ItgdPZFRFNNJNTO/Yt89OOkDxMNg80O14sMtS8FilMZRUJOwYtNtSaF5ZLVJL5OtUyYNT+F3VMXQLdOswpU9RYGOJLQpTpOhYvadS+E2lN7IH7OrIufdSfFKRKLhDmOhwol9RMGFBM75S2OnAltNRRHF9KvhKyOjosw9RcF6pMpxOgOtww3NRKGjJMNROyOggn09S7GbVLABSnOkQqKtWzGY1OkI+8Oh4sT9XpFwhMygOiOkgndNWXGlJLJhSKOhguZ9V9FApQpJW1OlYsadV9FIBKcxJyOkgsfNXTFzNL6RVwOsAhktX0ETtKkhSVOjAhZtVRG6dNdA11Ok4wZ9UFHF5MYguEOvs1RtVGG6VNdRByOpQv+9T3F+tJ3BWJOuwor9Q5FTFM4JV1OkAnZNS2FrdKw4hpOmgkT9TIF/JLKIx0OuAtJdR8FXNMXphoOuIvHtSmGMRKbxIlOo4tNtTOGvBLnJcwOkQuR9S/EyVLDRU4OvwoRdSTGkpMFhEROqUw\",\n    \"D\": \"9dkirpJkAxjXOaU7Xs8WrChdm5wKMAA81uGXs4FtbCupNWM7xuLqoiFaazD9NIQ7TuAAqL5YDDh3N9E6y9sfoZ9ZLCuZN8I6CdaYqxVUdzhkNZw6hdTXptRUUTceN/46u9FGq4RajjiOMs46x9LPqDBZTzcBNXk6dsl1mC1aWjlyNc43WEWXpv1ZoDnLM7Q3elInpcdY8DlVMBI5G1TaqsJSUzj+M946O0xYoxJPjTrdLKQ6i8SbspFMBzqlK+E7+9o/r0pX0jn+LD47CdnkplNV9TnHNXE60NTTrtNYcjhAMqM5ldJeqwxSQrErNak7J9CcJFNRRDpvMaw7qsmpqxpUJjlFNI468UxHrXJXijBjMyI6Gk6XqQVP+zlKM7w6GksIEXBIeDswLuw5f05+sbhHSDv6LLQ7LFJSIR5QsDrxNbU4ZlBppi5UBDo8NAA6tlMImFhUBjmLNAU6TVYPq7lRUjnZNLU58VdnqjFRbThgNHc6JVZknYRZ0zXtM6I4IFbZpdBWUThtNeE6plYfIr9TCjgHMwg7yVUYpVJY2DbcMcI5g9AzsdZWwjmXMK05e9TfGYBU8zojNL44ONULqkJWATtJMeI4btezrDdUwjqlMv45GtgNrKdNuTsVLrw4NNi1Lx9OsTu/MZo5Ndhfpr1OgzqKMXg5QtnMKFdQkDtRKio7J9lBpaNL/DrRMDQ5mNjjr9pHVzv4Lro6a9h/pERJ1TqiMQI5d9YKpI5GHTtzNTA6D9b6tKFFETtZMB86DNTBH5BFZTuNNXw4qtOYqdFIHTsLKLY45NRPpBhORzogNG47BNU4IP5Eyjo8KfE67NSKmrNEsDvcMZ84+9QhsAlEijtAKgY7JdZ8o/ZR6Tq/NJg6HNYMsN5I4jqOMFU6BtQXmupV6zklKko43tLtqW1TWzqqLBs6TdS8p3xUXjtAMbQ5LtU4r8BUTjsMMhs6\",\n    \"E\": \"KNlkH05iNIp0PYYwtNcgIbZgUoBrPQg09tidHR1fBwBuPVo1nth6IahdAQBNPfw0WtfeHx5acTVRPVo1dtbjmsZVwDg7Pe41GNaMoYRWCjkKPcY1HtWOoJxVMTrMPHA0TtHUoWlUVzqPPBs4S9DvlmdUnzpMPFA2ddIRoN9RLjqEPMAyOdT9nAdR/TmDPPY0nNRAnDFQsTpqPBQzTdXDGJZQqTpTPMYub9UiDlJO8jprPDgmZtWynqNMLDuBPO4uJdToIfpM7DpJPCw1ctJVKV5TnzknOo43c9KzKiROtzryOlo4cNKnKilQLzpGOig5sdrTL+JZ/zaTOC84HNz+KxdaQjr6OIs5sN1zLbVdtTkkOcY2DeDOLcthlzlmOd45Td1yKcRZezrTODk5Ed16KN1XIjvvOJk0l92AKFZX5zoHOUc45tw6KfFWGTvPOCE3PNw4LkVb1zoLOUw44NsSI6VbszrUONM0oty3JO5b4zqlOJI3ad2tFXVZTjuWONg4ttp1JxlaIDqmOLQ1m9lCKRpYITntOFA3YdolKD9Xgzr0OFc2ktpnJbNUbDobOVQ1Ztp0I2tWlDpDOS01etmpKBtZEDrrOIU4A924oTFZuTnKOJE4EtxWKYFX8TnHOCg0K9yHpLBYzDmzOHw3KNpxJQxXjTrrOPI2ldh+JuJWXjnVOAw3wtd/JopXQTqfOKA1VNhjJTBZIDisOG84UtfBJ9VW4DlNOA04otZ2J4tVYjkwOIY41tWLJ2lV6TmLOMU3UNZYKfVVlDmGOBo3PNwxKANbUzlsOGE0kN1lJVla1zobOKA0vtydJEZZVztFOOcy9NzLJT9agztTOKI4K95lJydkqDrLNWozDdykJNpckTvPN7Y4F9wWJu9dDTtcON4zVNvwJXZaZjs3OCAz/dq5JMxZeDs1OOA4zNulJbNZdjuROFY18dv2JLFcEzuIODM4\",\n}\nenvelope = \"eyJBIjogeyJjYXVzZSI6ICJlbnRyb3B5IHNpZ24gZmxpcHBlZCIsICJ3aGF0IHdlIGRpZCI6ICJlbnRfY29lZiA9IC0wLjEgKHB1bmlzaGVzIHRyeWluZyBuZXcgdGhpbmdzKSJ9LCAiQiI6IHsiY2F1c2UiOiAiaGVhbHRoeSIsICJ3aGF0IHdlIGRpZCI6ICJub3RoaW5nLCBvbmx5IGFub3RoZXIgc2VlZCJ9LCAiQyI6IHsiY2F1c2UiOiAiY3JpdGljIG5vdCB0cmFpbmVkIiwgIndoYXQgd2UgZGlkIjogInRoZSBvcHRpbWl6ZXIgbmV2ZXIgZ290IHRoZSBjcml0aWMncyBwYXJhbWV0ZXJzIn0sICJEIjogeyJjYXVzZSI6ICJubyBjbGlwIiwgIndoYXQgd2UgZGlkIjogImNsaXAgPSBpbmZpbml0eSJ9LCAiRSI6IHsiY2F1c2UiOiAibHIgdG9vIGhpZ2giLCAid2hhdCB3ZSBkaWQiOiAibHIgPSAwLjAzICgxMHgpIn19\"\npatients = {name: np.frombuffer(base64.b64decode(text), np.float16).reshape(60, 6) for name, text in files.items()}\nprint({name: run.shape for name, run in patients.items()})\n{'A': (60, 6), 'B': (60, 6), 'C': (60, 6), 'D': (60, 6), 'E': (60, 6)}\nchart(patients[\"A\"], \"patient A\")\n\nchart(patients[\"B\"], \"patient B\")\n\nchart(patients[\"C\"], \"patient C\")\n\nchart(patients[\"D\"], \"patient D\")\n\nchart(patients[\"E\"], \"patient E\")\nfor name in [\"D\", \"E\"]:\n    print(name, \"clip fraction, first 5 rounds:\", patients[name][:5, 5].round(2))\nD clip fraction, first 5 rounds: [0.96 1.   0.92 0.94 0.85]\nE clip fraction, first 5 rounds: [0.14 0.25 0.33 0.31 0.33]",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-4-เขยนผลวนจฉย-แลวเปดซอง",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-4-เขยนผลวนจฉย-แลวเปดซอง",
+    "title": "Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง",
+    "section": "ส่วนที่ 4: เขียนผลวินิจฉัย แล้วเปิดซอง",
+    "text": "ส่วนที่ 4: เขียนผลวินิจฉัย แล้วเปิดซอง\n# ✏️ TODO 3 (▶ วิดีโอ 7:34): วินิจฉัยคนไข้ทั้ง 5 ราย: healthy · lr too high · no clip · critic not trained · entropy sign flipped\ndiagnosis = {\n    \"A\": \"___\",\n    \"B\": \"___\",\n    \"C\": \"___\",\n    \"D\": \"___\",\n    \"E\": \"___\",\n}\n\nanswers = json.loads(base64.b64decode(envelope))\nfor name, truth in answers.items():\n    mark = \"correct\" if diagnosis[name] == truth[\"cause\"] else \"look again\"\n    print(f\"{name}: {diagnosis[name]:22} {mark:10} | {truth['what we did']}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndiagnosis = {\n    \"A\": \"entropy sign flipped\",\n    \"B\": \"healthy\",\n    \"C\": \"critic not trained\",\n    \"D\": \"no clip\",\n    \"E\": \"lr too high\",\n}\n\nanswers = json.loads(base64.b64decode(envelope))\nfor name, truth in answers.items():\n    mark = \"correct\" if diagnosis[name] == truth[\"cause\"] else \"look again\"\n    print(f\"{name}: {diagnosis[name]:22} {mark:10} | {truth['what we did']}\")\n\n\n\nA: entropy sign flipped   correct    | ent_coef = -0.1 (punishes trying new things)\nB: healthy                correct    | nothing, only another seed\nC: critic not trained     correct    | the optimizer never got the critic's parameters\nD: no clip                correct    | clip = infinity\nE: lr too high            correct    | lr = 0.03 (10x)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-5-ยนยนผล-ทำใหปวยซำ",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สวนท-5-ยนยนผล-ทำใหปวยซำ",
+    "title": "Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง",
+    "section": "ส่วนที่ 5: ยืนยันผล — ทำให้ป่วยซ้ำ",
+    "text": "ส่วนที่ 5: ยืนยันผล — ทำให้ป่วยซ้ำ\nคำวินิจฉัยจากกราฟคือ ข้อสันนิษฐาน · ถ้าใส่สาเหตุที่สงสัยเข้าไป แล้วได้กราฟเดิม จึงมั่นใจได้\n# ✏️ TODO 4 (▶ วิดีโอ 8:12): train ด้วย seed 1 และใส่สาเหตุที่สงสัย (entropy −0.1)\nagain = train(1, ___)\nchart(again, \"our test\", compare=patients[\"A\"], label=\"patient A\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nagain = train(1, ent_coef=-0.1)\nchart(again, \"our test\", compare=patients[\"A\"], label=\"patient A\")",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สรป-ลองเอง",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#สรป-ลองเอง",
+    "title": "Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\n\n\n\n\nเห็นอะไร\nสงสัยอะไร\n\n\n\n\nentropy ลงไปเกือบศูนย์ แต่ return ยังต่ำ\nentropy bonus (เครื่องหมาย / น้ำหนัก)\n\n\nexplained variance ค้างที่ 0 แม้ value loss ลด\ncritic ไม่ได้เรียน\n\n\nclip fraction สูงตั้งแต่รอบแรก + return เหวี่ยง\nไม่มี clip\n\n\nclip fraction เริ่มปกติแล้วพุ่ง + return ร่วงไม่กลับ\nlearning rate สูงเกิน\n\n\npolicy loss ไม่ลด แต่ return ขึ้น\nไม่ได้ป่วย\n\n\n\nดู return ก่อนเสมอ แล้วหาค่าที่ต่างจากคนแข็งแรง · ตารางนี้มาจาก PPO ตัวนี้บน LunarLander งานอื่นตัวเลขจะต่างไป\nลองเอง: chart(train(seed=0, gamma=0.9), \"gamma 0.9\") กราฟบอกได้ไหมว่าป่วยเพราะอะไร หรือต้องไปดูยานบินจริง\nถัดไป: Lab 5 PPO ตัวเดิมด้วย Stable-Baselines3",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — คลินิกกราฟ: วินิจฉัย training ที่พัง</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html",
+    "title": "Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3",
+    "section": "",
+    "text": "ส่วนที่ 1: จับคู่ argument\nEP09 · Actor-critic และ PPO · คลิปก่อนหน้า: Lab 4 คลินิกกราฟ\nStable-Baselines3 (SB3) คือ library ที่มี PPO เขียนไว้ให้แล้ว · เราจะใช้มันกับยานลำเดิม ค่าเดิม แล้วดูว่าแต่ละ argument คือ code บรรทัดไหนที่เราเขียนเอง\nCheckpoint: จับคู่ argument ของ PPO(...) กับ code ใน Lab 2 ได้",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-1-จบค-argument",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-1-จบค-argument",
+    "title": "Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3",
+    "section": "",
+    "text": "SB3\ncode ของเราใน Lab 2\nค่า\n\n\n\n\nn_steps\ncollect(..., T=512)\n512 ต่อยานหนึ่งลำ\n\n\ngamma, gae_lambda\ngae(..., gamma, lam)\n0.99, 0.95\n\n\nclip_range\nclipped_score(..., clip)\n0.2\n\n\nn_epochs, batch_size\nlearn(..., epochs, batch)\n4, 256\n\n\nent_coef, vf_coef\npolicy_loss + 0.5 * value_loss - 0.01 * entropy\n0.01, 0.5\n\n\nmax_grad_norm\nclip_grad_norm_(..., 0.5)\n0.5\n\n\nlearning_rate\nAdam(..., lr=0.003)\n0.003\n\n\n\n# ✏️ TODO 1 (▶ วิดีโอ 1:18): ใส่ค่าจาก Lab 2 ให้ตรงกับชื่อ argument ของ SB3\nsettings = dict(\n    n_steps=___, gamma=___, gae_lambda=___,\n    clip_range=___, n_epochs=___, batch_size=___,\n    ent_coef=0.01, vf_coef=0.5, max_grad_norm=0.5, learning_rate=0.003,\n)\n\nenvs = make_vec_env(\"LunarLander-v3\", n_envs=16, seed=0, env_kwargs={\"render_mode\": None})\n\nmodel = PPO(\"MlpPolicy\", envs, seed=0, device=\"cpu\", **settings)\nprint(model.policy.mlp_extractor, model.policy.action_net, model.policy.value_net, sep=\"\\n\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nsettings = dict(\n    n_steps=512, gamma=0.99, gae_lambda=0.95,\n    clip_range=0.2, n_epochs=4, batch_size=256,\n    ent_coef=0.01, vf_coef=0.5, max_grad_norm=0.5, learning_rate=0.003,\n)\n\nenvs = make_vec_env(\"LunarLander-v3\", n_envs=16, seed=0, env_kwargs={\"render_mode\": None})\n\nmodel = PPO(\"MlpPolicy\", envs, seed=0, device=\"cpu\", **settings)\nprint(model.policy.mlp_extractor, model.policy.action_net, model.policy.value_net, sep=\"\\n\")\n\n\n\nMlpExtractor(\n  (policy_net): Sequential(\n    (0): Linear(in_features=8, out_features=64, bias=True)\n    (1): Tanh()\n    (2): Linear(in_features=64, out_features=64, bias=True)\n    (3): Tanh()\n  )\n  (value_net): Sequential(\n    (0): Linear(in_features=8, out_features=64, bias=True)\n    (1): Tanh()\n    (2): Linear(in_features=64, out_features=64, bias=True)\n    (3): Tanh()\n  )\n)\nLinear(in_features=64, out_features=4, bias=True)\nLinear(in_features=64, out_features=1, bias=True)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-2-train",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-2-train",
+    "title": "Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3",
+    "section": "ส่วนที่ 2: train",
+    "text": "ส่วนที่ 2: train\nเท่ากับ Lab 2: 60 รอบ × 16 ลำ × 512 step = 491,520 step · SB3 นับเป็น step รวม ไม่ได้นับเป็นรอบ\n# ✏️ TODO 2 (▶ วิดีโอ 2:25): train ให้เท่ากับ Lab 2: รอบ × ลำ × step\nmodel.set_logger(configure(\"ppo_log\", [\"csv\"]))\nstart = time.time()\nmodel.learn(total_timesteps=___)\nprint(\"trained\", model.num_timesteps, \"steps in\", round(time.time() - start), \"seconds\")\n\nrows = list(csv.DictReader(open(\"ppo_log/progress.csv\")))\nnames = [\"rollout/ep_rew_mean\", \"train/explained_variance\", \"train/entropy_loss\", \"train/clip_fraction\"]\nfig, axes = plt.subplots(1, 4, figsize=(15, 3))\nfor ax, name in zip(axes, names):\n    ax.plot([float(row[name] or \"nan\") for row in rows])\n    ax.set_title(name)\nplt.tight_layout(); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmodel.set_logger(configure(\"ppo_log\", [\"csv\"]))\nstart = time.time()\nmodel.learn(total_timesteps=60 * 16 * 512)\nprint(\"trained\", model.num_timesteps, \"steps in\", round(time.time() - start), \"seconds\")\n\nrows = list(csv.DictReader(open(\"ppo_log/progress.csv\")))\nnames = [\"rollout/ep_rew_mean\", \"train/explained_variance\", \"train/entropy_loss\", \"train/clip_fraction\"]\nfig, axes = plt.subplots(1, 4, figsize=(15, 3))\nfor ax, name in zip(axes, names):\n    ax.plot([float(row[name] or \"nan\") for row in rows])\n    ax.set_title(name)\nplt.tight_layout(); plt.show()\n\n\n\ntrained 491520 steps in 20 seconds",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-3-ลงจอดไดไหม",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-3-ลงจอดไดไหม",
+    "title": "Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3",
+    "section": "ส่วนที่ 3: ลงจอดได้ไหม",
+    "text": "ส่วนที่ 3: ลงจอดได้ไหม\nข้อสอบเดียวกับ Lab 2: 100 episode ใหม่ seed 10000–10099\n# ✏️ TODO 3 (▶ วิดีโอ 3:20): ขอ action จาก model โดยส่ง obs และตัวเลือก deterministic\ndef exam(model, deterministic):\n    torch.manual_seed(0)\n    env, scores, landings = gym.make(\"LunarLander-v3\"), [], 0\n    for seed in range(10000, 10100):\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        while not done:\n            action, _ = ___\n            obs, reward, terminated, truncated, info = env.step(int(action))\n            total, done = total + reward, terminated or truncated\n        scores.append(total)\n        landings += int(reward == 100)\n    return landings, round(np.mean(scores))\n\nprint(\"our PPO, Lab 2          (94, 258)\")\nprint(\"SB3, sampling          \", exam(model, deterministic=False))\nprint(\"SB3, most likely action\", exam(model, deterministic=True))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef exam(model, deterministic):\n    torch.manual_seed(0)\n    env, scores, landings = gym.make(\"LunarLander-v3\"), [], 0\n    for seed in range(10000, 10100):\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        while not done:\n            action, _ = model.predict(obs, deterministic=deterministic)\n            obs, reward, terminated, truncated, info = env.step(int(action))\n            total, done = total + reward, terminated or truncated\n        scores.append(total)\n        landings += int(reward == 100)\n    return landings, round(np.mean(scores))\n\nprint(\"our PPO, Lab 2          (94, 258)\")\nprint(\"SB3, sampling          \", exam(model, deterministic=False))\nprint(\"SB3, most likely action\", exam(model, deterministic=True))\n\n\n\nour PPO, Lab 2          (94, 258)\nSB3, sampling           (92, 258)\nSB3, most likely action (94, 251)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-4-ชอเดยวกน-แตไมใชตวเลขเดยวกน",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-4-ชอเดยวกน-แตไมใชตวเลขเดยวกน",
+    "title": "Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3",
+    "section": "ส่วนที่ 4: ชื่อเดียวกัน แต่ไม่ใช่ตัวเลขเดียวกัน",
+    "text": "ส่วนที่ 4: ชื่อเดียวกัน แต่ไม่ใช่ตัวเลขเดียวกัน\nถ้าเขียนแค่ PPO(\"MlpPolicy\", envs) library จะใช้ ค่าเริ่มต้น ของมันเอง\ndefaults = inspect.signature(PPO).parameters\nfor name, ours in settings.items():\n    default = defaults[name].default\n    print(f\"{name:14} ours {ours:&lt;6} default {default:&lt;7} {'' if ours == default else '&lt;- different'}\")\nn_steps        ours 512    default 2048    &lt;- different\ngamma          ours 0.99   default 0.99    \ngae_lambda     ours 0.95   default 0.95    \nclip_range     ours 0.2    default 0.2     \nn_epochs       ours 4      default 10      &lt;- different\nbatch_size     ours 256    default 64      &lt;- different\nent_coef       ours 0.01   default 0.0     &lt;- different\nvf_coef        ours 0.5    default 0.5     \nmax_grad_norm  ours 0.5    default 0.5     \nlearning_rate  ours 0.003  default 0.0003  &lt;- different",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-5-สงท-library-แถมให",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-5-สงท-library-แถมให",
+    "title": "Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3",
+    "section": "ส่วนที่ 5: สิ่งที่ library แถมให้",
+    "text": "ส่วนที่ 5: สิ่งที่ library แถมให้\n\nบันทึกและเปิด model กลับมาใช้\nรายละเอียดที่ของเราไม่มี: เมื่อ episode โดนตัดที่ 1,000 step SB3 ให้ critic ทายค่าของอนาคตที่เหลือ แทนที่จะนับว่าจบจริง\n\n# ✏️ TODO 4 (▶ วิดีโอ 5:19): เปิด model กลับมาจากไฟล์ lander\nmodel.save(\"lander\")\nloaded = ___\nprint(\"loaded model:\", exam(loaded, deterministic=True))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nmodel.save(\"lander\")\nloaded = PPO.load(\"lander\", device=\"cpu\")\nprint(\"loaded model:\", exam(loaded, deterministic=True))\n\n\n\nloaded model: (94, 251)",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-6-ปมชดเดยวกนบน-microduck",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สวนท-6-ปมชดเดยวกนบน-microduck",
+    "title": "Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3",
+    "section": "ส่วนที่ 6: ปุ่มชุดเดียวกันบน Microduck",
+    "text": "ส่วนที่ 6: ปุ่มชุดเดียวกันบน Microduck\ncode ที่สอน Microduck เดิน (microduck_rl) ใช้อีก library ชื่อ rsl_rl · ชื่อ argument ต่างไปเล็กน้อย แต่คือปุ่มชุดเดียวกัน\n\n\n\nSB3\nrsl_rl\nยานของเรา\nMicroduck เดิน\n\n\n\n\nn_steps\nnum_steps_per_env\n512\n24\n\n\ngamma\ngamma\n0.99\n0.99\n\n\ngae_lambda\nlam\n0.95\n0.95\n\n\nclip_range\nclip_param\n0.2\n0.2\n\n\nent_coef\nentropy_coef\n0.01\n0.01\n\n\nn_epochs\nnum_learning_epochs\n4\n5",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สรป-ลองเอง",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#สรป-ลองเอง",
+    "title": "Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3",
+    "section": "สรุป + ลองเอง",
+    "text": "สรุป + ลองเอง\n\n\n\n100 episode ใหม่ · seed 0\nลงจอดได้\nคะแนนเฉลี่ย\n\n\n\n\nPPO ของเรา (Lab 2)\n94\n258\n\n\nSB3 ค่าเดียวกัน\n92\n258\n\n\n\n\nargument ทุกตัวของ PPO(...) ที่เราใช้ คือ code ที่เราเขียนเองมาแล้ว\nค่าเริ่มต้นไม่ใช่ค่ากลางสำหรับทุกงาน อ่านจาก library แล้วบอกตัวเลขเสมอ\nseed อื่นของ SB3 ได้ 51–92 (ของเรา 79–92) · รายละเอียดข้างในต่างกันหลายจุด เราไม่ได้ทดสอบว่าจุดไหนเป็นสาเหตุ\n\nลองเอง: เปลี่ยน seed เป็น 2 แล้วเทียบ deterministic สองแบบ · หรือใช้ PPO(\"MlpPolicy\", \"CartPole-v1\") กับงานจาก Lab 1\nถัดไป: ทบทวน EP09",
+    "crumbs": [
+      "Season 2 · การเรียนรู้ (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
     ]
   }
 ]

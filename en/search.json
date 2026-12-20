@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP08: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP09: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO coming soon advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -3555,6 +3555,666 @@
     "crumbs": [
       "Season 2 · Learning (EP06–EP09)",
       "<span class='chapter-number'>33</span>  <span class='chapter-title'>Lab 3 — REINFORCE across seeds</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html",
+    "href": "ep09-actor-critic-ppo/index.html",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP, you will be able to",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#learning-objectives",
+    "href": "ep09-actor-critic-ppo/index.html#learning-objectives",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "",
+    "text": "explain what a positive and a negative advantage mean, and why subtracting a baseline lowers the variance\ntell the actor’s job from the critic’s, and compute a value loss\ncompute a one-step advantage, and say what λ does in GAE\nexplain why one oversized step does more damage in RL than in ordinary machine learning\ncompute a probability ratio and PPO’s clipped score\nwrite one full round of PPO and train a lander that really lands\nchange one hyperparameter at a time, and explain how each wrong value fails\nread the return, value loss, explained variance, entropy and clip fraction together to diagnose a training run\nmatch Stable-Baselines3’s arguments with your own code, and check its defaults",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#two-problems-left-over-from-ep08",
+    "href": "ep09-actor-critic-ppo/index.html#two-problems-left-over-from-ep08",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "Two problems left over from EP08",
+    "text": "Two problems left over from EP08\nREINFORCE taught the cart to balance its pole, but two things were wrong. The results swung with luck: change only the seed and you got a different graph. And when the steps were five times bigger, a policy that was already good fell apart. This EP fixes them one at a time: a critic for the first, and PPO for the second. The code that trains Microduck to walk uses PPO too.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#advantage-better-than-expected",
+    "href": "ep09-actor-critic-ppo/index.html#advantage-better-than-expected",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "Advantage: better than expected?",
+    "text": "Advantage: better than expected?\nTwo students both score 80 on an exam. One usually gets 60, so today is 20 better than expected; the other usually gets 90, so today is 10 worse. The same score means different things.\nREINFORCE only looks at the 80. In CartPole every reward is positive, so every action gets pushed up, some harder than others. Instead, we push by\n\\[\\text{advantage} = \\text{what we got} - \\text{what we expected}\\]\nA positive advantage means the action turned out better than expected from that state, so do it more often; a negative one means do it less often. The number we subtract is the baseline. As long as it doesn’t depend on the action, subtracting it leaves the average direction of learning unchanged, but it can lower the variance a lot (Sutton and Barto 2018).",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#actor-and-critic-an-athlete-and-a-coach",
+    "href": "ep09-actor-critic-ppo/index.html#actor-and-critic-an-athlete-and-a-coach",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "Actor and critic: an athlete and a coach",
+    "text": "Actor and critic: an athlete and a coach\nWhat we expect from a state is exactly \\(V(s)\\) from EP07, so we train a second network to guess it.\n\n\n\nTable 34.1: Two networks that learn together\n\n\n\n\n\n\n\n\n\n\n\nActor\nCritic\n\n\n\n\nLike\nan athlete\na coach\n\n\nReads\nthe state\nthe state\n\n\nOutputs\na chance for each action\none number, \\(V(s)\\)\n\n\nIts job\npick the action\nsay what to expect; it never picks an action\n\n\nLearns from\nthe advantage\nthe value loss: guessed 10, got 14 → \\((10-14)^2 = 16\\)\n\n\n\n\n\n\nA note on names: if \\(V\\) is only the number we subtract, the RL textbook calls it REINFORCE with baseline (that’s Lab 1). It keeps actor-critic for when \\(V\\) also judges the next state, which comes next.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#one-step-ahead-or-all-the-way-to-the-end-gae",
+    "href": "ep09-actor-critic-ppo/index.html#one-step-ahead-or-all-the-way-to-the-end-gae",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "One step ahead, or all the way to the end: GAE",
+    "text": "One step ahead, or all the way to the end: GAE\nWith a critic, we don’t have to wait for the episode to end. We can judge an action by where it took us:\n\\[\\delta = r + \\gamma V(s') - V(s)\\]\n\n\n\nTable 34.2: One-step advantage\n\n\n\n\n\n\n\n\n\n\n\n\n\\(V(s)\\)\nreward\n\\(V(s')\\)\n\\(\\delta\\) with \\(\\gamma = 0.9\\)\nMeaning\n\n\n\n\n10\n1\n12\n$1 + 10.8 - 10 = $ +1.8\ntook us somewhere better\n\n\n10\n1\n8\n$1 + 7.2 - 10 = $ −1.8\nsame reward, but a worse place\n\n\n\n\n\n\nLooking one step ahead is steady, but if the critic is wrong, so are we. Looking to the end uses the real result, but swings with luck. GAE blends the two with one dial, λ: 0 looks one step ahead, 1 looks to the end. A common value is 0.95, and Microduck uses it too.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#why-one-big-step-does-so-much-damage",
+    "href": "ep09-actor-critic-ppo/index.html#why-one-big-step-does-so-much-damage",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "Why one big step does so much damage",
+    "text": "Why one big step does so much damage\nIf you sort pictures of cats and dogs and take one bad training step, the pictures stay the same, and the next step can fix it. In RL the data comes from our own policy. A broken policy plays badly, collects bad data, then learns from it, round after round. It’s like walking a narrow ridge in fog: a small slip leaves you on the ridge, but one long jump can land you in the valley.\nWe’d also like to learn from the same data several times instead of throwing it away after one use. But the more we reuse it, the further the policy moves from the one that collected it. So we need a way to measure how far it has moved, and a brake.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#the-ratio-how-much-has-the-policy-changed",
+    "href": "ep09-actor-critic-ppo/index.html#the-ratio-how-much-has-the-policy-changed",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "The ratio: how much has the policy changed?",
+    "text": "The ratio: how much has the policy changed?\nWhile collecting data, we write down how likely the policy was to take each action. While learning, we ask the new policy the same question, and divide:\n\\[\\text{ratio} = \\frac{\\text{new policy's chance of that action}}{\\text{old policy's chance}}\\]\nIf the chance of firing the main engine goes from 0.4 to 0.6, the ratio is 1.5; from 0.4 to 0.2 it is 0.5; no change is 1.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#ppo-clip-a-brake-for-the-policy",
+    "href": "ep09-actor-critic-ppo/index.html#ppo-clip-a-brake-for-the-policy",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "PPO-Clip: a brake for the policy",
+    "text": "PPO-Clip: a brake for the policy\nPPO has one rule: once the ratio leaves the allowed range, pushing further earns nothing more. With the usual clip of 0.2, the range is 0.8 to 1.2:\n\\[\\text{score} = \\min\\big(\\text{ratio} \\cdot A,\\ \\ \\text{clip}(\\text{ratio},\\, 0.8,\\, 1.2) \\cdot A\\big)\\]\n\n\n\nTable 34.3: The clipped score (clip 0.2)\n\n\n\n\n\n\n\n\n\n\n\n\nAdvantage \\(A\\)\nRatio\nWithout the clip\nPPO’s score\nWhat happens\n\n\n\n\n+2\n1.1\n2.2\n2.2\nstill inside the range, keep going\n\n\n+2\n1.5\n3.0\n2.4\nthe graph is flat, this action stops pushing\n\n\n−2\n0.5\n−1.0\n−1.6\nreduced enough, nothing more to gain\n\n\n−2\n1.5\n−3.0\n−3.0\nmoved the wrong way: no brake, push back with full force\n\n\n\n\n\n\nIt is a soft brake, not a wall. As Spinning Up points out, the policy can still end up too far away, for example with a very high learning rate.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#one-full-round-of-ppo",
+    "href": "ep09-actor-critic-ppo/index.html#one-full-round-of-ppo",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "One full round of PPO",
+    "text": "One full round of PPO\n\n\n\n\n\n\nflowchart TB\n  C[\"1 · collect&lt;br/&gt;16 landers × 512 steps = 8,192 steps\"] --&gt; J[\"2 · judge&lt;br/&gt;critic + GAE → advantages\"]\n  J --&gt; N[\"3 · learn&lt;br/&gt;4 passes in piles of 256 = 128 small steps\"]\n  N --&gt; W[\"4 · throw the data away\"]\n  W --&gt; C\n\n\n One round of PPO, with Lab 2’s numbers \n\n\n\nThe loss has three parts: the clipped policy loss, the critic’s value loss, and a small entropy bonus. Entropy measures how spread out the policy’s choices are: four equally likely actions give about 1.39, and always the same action gives 0. The bonus keeps the policy from making up its mind too early.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#sec-graphs",
+    "href": "ep09-actor-critic-ppo/index.html#sec-graphs",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "Reading training graphs like a doctor",
+    "text": "Reading training graphs like a doctor\n\n\n\nTable 34.4: Six readings, never just one\n\n\n\n\n\n\n\n\n\n\nReading\nHealthy\nWatch out\n\n\n\n\nReturn\nclimbs, with bumps\nread this one first; but a rising return doesn’t prove the task is done (Lab 2)\n\n\nValue loss\nstarts high, comes down\nit can jump up when the agent gets better; that isn’t a fault\n\n\nPolicy loss\nwobbles near 0\ndon’t judge progress by it\n\n\nEntropy\ncomes down slowly\nplunging while the return is still low: it has stopped exploring\n\n\nExplained variance\nrises towards 1\nstuck at 0: the critic isn’t predicting anything\n\n\nClip fraction\nstays low (about 0.1 in our runs)\nclose to 1: the policy moves too hard every round",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#what-the-labs-showed",
+    "href": "ep09-actor-critic-ppo/index.html#what-the-labs-showed",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — A critic for REINFORCE: the same CartPole, the same five seeds, a few more lines. The mean of the last 100 episodes goes from 331 to 488, and the worst seed from 181 to 472. Without a critic, 100% of the pushes go up; with one, 65–69% do, and the pushes are about four times smaller.\n\n\nLab 2 — PPO on LunarLander: before training, 0 of 20 landings with a mean return of −170. After 60 rounds (about half a minute on a MacBook Air M3), 94 of 100 new episodes land, with a mean return of 258. But at round 20 the return is already 123 while only 2% land: the lander stands on the ground and keeps firing its side engines.\n\n\nLab 3 — One hyperparameter at a time: one wrong number is enough to never land, and each one fails in its own way (table). Gamma 0.9 hovers because a +100 bonus 50 steps away is worth only 0.52, against 60.5 with gamma 0.99. The low learning rate isn’t broken, just slow: with three times the training it goes from 12% to 72% (seed 0).\n\n\n\n\nTable 34.5: Share landed over the last 50 episodes of training (Lab 3)\n\n\n\n\n\n\n\n\n\n\n\nChange\nLanded (2 seeds)\nMean\nHow it fails\n\n\n\n\nnormal\n90%, 82%\n86%\n\n\n\nlearning rate ÷ 10\n12%, 24%\n18%\nnot finished learning yet\n\n\nlearning rate × 10\n0%, 0%\n0%\nshoots up off the screen\n\n\ngamma 0.9\n0%, 0%\n0%\nhovers until time runs out\n\n\nno clip\n6%, 78%\n42%\nlearns, then loses it; you can’t count on the result\n\n\nentropy weight 0.1\n0%, 0%\n0%\nreaches the ground but never stops firing\n\n\n\n\n\n\n\nLab 4 — The graph clinic: five real training runs, and only their graphs to go by. One of them has a value loss that falls nicely from 1,761 to 17 while its critic learns nothing at all. One isn’t sick. Try to diagnose all five before you open the answers.\n\n\nLab 5 — Stable-Baselines3: every argument matches a line we wrote ourselves. With the same settings, SB3 lands 92 of 100 with a mean return of 258 (ours: 94 and 258; seed 0, results change with the seed). But five defaults differ from our settings: n_steps, n_epochs, batch_size, ent_coef and learning_rate. So when you say you used PPO, say the numbers too.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#the-same-dials-on-microduck",
+    "href": "ep09-actor-critic-ppo/index.html#the-same-dials-on-microduck",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "The same dials on Microduck",
+    "text": "The same dials on Microduck\n\n\n\nTable 34.6: Three places, one set of dials\n\n\n\n\n\n\nOur PPO\nStable-Baselines3\nMicroduck (rsl_rl)\n\n\n\n\nsteps per robot per round\nT = 512\nn_steps\n24\n\n\ndiscount γ\n0.99\ngamma\n0.99\n\n\nGAE λ\n0.95\ngae_lambda\n0.95\n\n\nclip\n0.2\nclip_range\n0.2\n\n\nentropy weight\n0.01\nent_coef\n0.01\n\n\n\n\n\n\nMicroduck collects only 24 steps per robot because it runs a large number of simulated robots at once. Its values come from Pollen Robotics’ microduck_rl (the walking task) at commit bae39f5 (Apache-2.0).",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#lab",
+    "href": "ep09-actor-critic-ppo/index.html#lab",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 34.7: EP09 notebooks (each lab has its own setup and pinned versions)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Add a critic to REINFORCE\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Write PPO on LunarLander\nanswers + outputs\nColab\nColab\n\n\nLab 3 — Change one hyperparameter at a time\nanswers + outputs\nColab\nColab\n\n\nLab 4 — Graph clinic: diagnose a broken training run\nanswers + outputs\nColab\nColab\n\n\nLab 5 — The same PPO with Stable-Baselines3\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nAll results above come from real runs with fixed seeds.\nClass 9 checkpoints: what a positive advantage means (theory · Lab 1); why PPO clips the ratio (theory · Labs 2 and 3); what it means when the entropy plunges early while the return is still low (theory · Lab 4); and why one seed isn’t enough (Labs 1, 3 and 5).\nOpen question: can the PPO that lands a spacecraft teach a two-legged robot to walk? The lander picks from only four actions, while Microduck has to control many joints at once and can fall at any step. EP10 takes PPO to Microduck.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#review-questions",
+    "href": "ep09-actor-critic-ppo/index.html#review-questions",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "Review questions",
+    "text": "Review questions\n\nThe critic expected 90 from a state, and the real return was 80. What is the advantage, and what should happen to that action’s chance?\nWith \\(V(s) = 5\\), a reward of 2, \\(V(s') = 4\\) and \\(\\gamma = 0.9\\), what is the one-step advantage?\nWhy does a critic that has learned nothing not help REINFORCE?\nThe chance of an action goes from 0.5 to 0.7. What is the ratio, and what is PPO’s score when the advantage is +1 and the clip is 0.2?\nWhy does PPO not brake when a bad action has become more likely?\nIn Lab 2, why doesn’t a return of 123 mean that the lander can land?\nWhy does a lander with gamma 0.9 hover instead of landing?\nA run’s value loss falls nicely, but its explained variance stays at 0. What do you suspect, and what would you check?\nA friend says “I used SB3’s PPO, and it didn’t work.” What do you ask first?",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#further-reading",
+    "href": "ep09-actor-critic-ppo/index.html#further-reading",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "Further reading",
+    "text": "Further reading\n\nReinforcement Learning: An Introduction §13.4 (REINFORCE with baseline) and §13.5 (actor-critic methods), free to read online (Sutton and Barto 2018)\nSpinning Up: Proximal Policy Optimization\nHugging Face Deep RL Course: Unit 8, PPO\nGymnasium: LunarLander\nStable-Baselines3: PPO",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/index.html#references",
+    "href": "ep09-actor-critic-ppo/index.html#references",
+    "title": "EP09 Actor-critic and PPO",
+    "section": "References",
+    "text": "References\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>EP09 Actor-critic and PPO</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "",
+    "text": "Setup\nEP09 · Actor-critic and PPO · Previous video: the theory\nTake EP08’s REINFORCE and add a critic, a network that guesses the return from a state · then push the policy with the advantage = G − V instead of G The RL book calls this REINFORCE with baseline (§13.4)\nCheckpoint: five seeds without and with a critic: how different are the results, and is the range narrower?",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#setup",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#setup",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "",
+    "text": "The same as EP08: PyTorch 2.15.0 (CPU) · Gymnasium 1.4.0 · pygame-ce 2.5.8 · pinned so your numbers match the video\nNo GPU needed: the networks are tiny · all ten training runs take about 2 minutes on a MacBook Air M3’s CPU (Colab may take longer)\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"pygame-ce==2.5.8\"\n\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-1-what-we-had-in-ep08",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-1-what-we-had-in-ep08",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "Part 1: what we had in EP08",
+    "text": "Part 1: what we had in EP08\nmake_policy · returns_of are unchanged · run_episode has one addition: it also keeps every step’s state, because the critic needs them\ndef make_policy():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, 2))\n\ndef returns_of(rewards, gamma):\n    G, out = 0.0, []\n    for r in reversed(rewards):\n        G = r + gamma * G\n        out.append(G)\n    return out[::-1]\n\ndef run_episode(env, policy, seed):\n    obs, info = env.reset(seed=seed)\n    states, log_probs, rewards = [], [], []\n    while True:\n        states.append(torch.tensor(obs))\n        dist = Categorical(logits=policy(states[-1]))\n        a = dist.sample()\n        log_probs.append(dist.log_prob(a))\n        obs, reward, terminated, truncated, info = env.step(a.item())\n        rewards.append(reward)\n        if terminated or truncated:\n            return torch.stack(states), log_probs, rewards",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-2-the-critic-a-network-that-guesses-the-return",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-2-the-critic-a-network-that-guesses-the-return",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "Part 2: the critic — a network that guesses the return",
+    "text": "Part 2: the critic — a network that guesses the return\nIt takes the same state as the policy · it outputs one number, V(s) · it never picks an action\n# ✏️ TODO 1 (▶ video 1:42): The critic takes 4 numbers, has 64 units, and outputs how many values?\ndef make_critic():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, ___))\n\ntorch.manual_seed(0)\nenv = gym.make(\"CartPole-v1\")\npolicy, critic = make_policy(), make_critic()\nstates, log_probs, rewards = run_episode(env, policy, seed=0)\nG = torch.tensor(returns_of(rewards, 0.99))\nV = critic(states).squeeze(-1)\nprint(len(rewards), \"steps\")\nprint(\"G    \", [round(g, 1) for g in G[:5].tolist()])\nprint(\"V    \", [round(v, 1) for v in V[:5].tolist()])\nprint(\"G - V\", [round(a, 1) for a in (G - V)[:5].tolist()])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef make_critic():\n    return nn.Sequential(nn.Linear(4, 64), nn.ReLU(), nn.Linear(64, 1))\n\ntorch.manual_seed(0)\nenv = gym.make(\"CartPole-v1\")\npolicy, critic = make_policy(), make_critic()\nstates, log_probs, rewards = run_episode(env, policy, seed=0)\nG = torch.tensor(returns_of(rewards, 0.99))\nV = critic(states).squeeze(-1)\nprint(len(rewards), \"steps\")\nprint(\"G    \", [round(g, 1) for g in G[:5].tolist()])\nprint(\"V    \", [round(v, 1) for v in V[:5].tolist()])\nprint(\"G - V\", [round(a, 1) for a in (G - V)[:5].tolist()])\n\n\n\n14 steps\nG     [13.1, 12.2, 11.4, 10.5, 9.6]\nV     [-0.0, -0.0, -0.0, -0.1, -0.1]\nG - V [13.2, 12.3, 11.4, 10.5, 9.6]",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-3-teach-the-critic-with-the-value-loss",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-3-teach-the-critic-with-the-value-loss",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "Part 3: teach the critic with the value loss",
+    "text": "Part 3: teach the critic with the value loss\nvalue loss = the mean of (V − G)² · the closer the guesses are to the real returns, the smaller it is · first, try 200 steps on this one episode\n# ✏️ TODO 2 (▶ video 2:43): value loss = the mean of (guess − real return) squared\ncritic_opt = torch.optim.Adam(critic.parameters(), lr=0.02)\nfor i in range(200):\n    V = critic(states).squeeze(-1)\n    value_loss = ___\n    if i == 0:\n        print(\"value loss before:\", round(value_loss.item(), 1))\n    critic_opt.zero_grad()\n    value_loss.backward()\n    critic_opt.step()\nV = critic(states).squeeze(-1).detach()\nprint(\"value loss after: \", round(((V - G) ** 2).mean().item(), 2))\nprint(\"G    \", [round(g, 1) for g in G[:5].tolist()])\nprint(\"V    \", [round(v, 1) for v in V[:5].tolist()])\nprint(\"G - V\", [round(a, 1) for a in (G - V)[:5].tolist()])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ncritic_opt = torch.optim.Adam(critic.parameters(), lr=0.02)\nfor i in range(200):\n    V = critic(states).squeeze(-1)\n    value_loss = ((V - G) ** 2).mean()\n    if i == 0:\n        print(\"value loss before:\", round(value_loss.item(), 1))\n    critic_opt.zero_grad()\n    value_loss.backward()\n    critic_opt.step()\nV = critic(states).squeeze(-1).detach()\nprint(\"value loss after: \", round(((V - G) ** 2).mean().item(), 2))\nprint(\"G    \", [round(g, 1) for g in G[:5].tolist()])\nprint(\"V    \", [round(v, 1) for v in V[:5].tolist()])\nprint(\"G - V\", [round(a, 1) for a in (G - V)[:5].tolist()])\n\n\n\nvalue loss before: 66.6\nvalue loss after:  0.14\nG     [13.1, 12.2, 11.4, 10.5, 9.6]\nV     [12.4, 11.5, 11.7, 10.8, 9.4]\nG - V [0.7, 0.7, -0.4, -0.3, 0.1]",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-4-train-both-networks-together",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-4-train-both-networks-together",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "Part 4: train both networks together",
+    "text": "Part 4: train both networks together\nEvery episode: play → returns → the critic guesses V → push = G − V → teach the critic → push the policy with −Σ log P · push use_critic=False is EP08’s REINFORCE, number for number · so the comparison is direct\ndef train(seed, use_critic, episodes=500, lr=0.002, critic_lr=0.02, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    if use_critic:\n        critic = make_critic()\n        critic_opt = torch.optim.Adam(critic.parameters(), lr=critic_lr)\n    steps, pushes = [], []\n    for ep in range(episodes):\n        states, log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        push = G\n        # ✏️ TODO 3 (▶ video 4:18): advantage = the real return − the critic's guess (don't forget detach)\n        if use_critic:\n            V = critic(states).squeeze(-1)\n            push = ___\n            value_loss = ((V - G) ** 2).mean()\n            critic_opt.zero_grad()\n            value_loss.backward()\n            critic_opt.step()\n        # ✏️ TODO 4 (▶ video 4:34): loss = minus the sum of log P × push\n        loss = ___\n        opt.zero_grad()\n        loss.backward()\n        opt.step()\n        steps.append(len(rewards))\n        pushes.append(push)\n    return np.array(steps), pushes\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef train(seed, use_critic, episodes=500, lr=0.002, critic_lr=0.02, gamma=0.99):\n    torch.manual_seed(seed)\n    env = gym.make(\"CartPole-v1\")\n    policy = make_policy()\n    opt = torch.optim.Adam(policy.parameters(), lr=lr)\n    if use_critic:\n        critic = make_critic()\n        critic_opt = torch.optim.Adam(critic.parameters(), lr=critic_lr)\n    steps, pushes = [], []\n    for ep in range(episodes):\n        states, log_probs, rewards = run_episode(env, policy, seed * 1000 + ep)\n        G = torch.tensor(returns_of(rewards, gamma))\n        push = G\n        if use_critic:\n            V = critic(states).squeeze(-1)\n            push = G - V.detach()\n            value_loss = ((V - G) ** 2).mean()\n            critic_opt.zero_grad()\n            value_loss.backward()\n            critic_opt.step()\n        loss = -(torch.stack(log_probs) * push).sum()\n        opt.zero_grad()\n        loss.backward()\n        opt.step()\n        steps.append(len(rewards))\n        pushes.append(push)\n    return np.array(steps), pushes",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-5-five-seeds-without-and-with-a-critic",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-5-five-seeds-without-and-with-a-critic",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "Part 5: five seeds, without and with a critic",
+    "text": "Part 5: five seeds, without and with a critic\nSeeds 0–4, the same as EP08 Lab 3 · note each seed’s mean over the last 100 episodes\nseeds = [0, 1, 2, 3, 4]\nplain = {s: train(s, use_critic=False) for s in seeds}\nwith_critic = {s: train(s, use_critic=True) for s in seeds}\n\nfor name, runs in [(\"no critic\", plain), (\"critic\", with_critic)]:\n    last = np.array([runs[s][0][-100:].mean() for s in seeds])\n    print(f\"{name:9}\", last.round().astype(int), f\" mean {last.mean():.0f}, worst {last.min():.0f}, best {last.max():.0f}\")\nno critic [398 401 330 346 181]  mean 331, worst 181, best 401\ncritic    [481 500 494 472 492]  mean 488, worst 472, best 500\ndef smooth(steps, k=50):\n    return np.convolve(steps, np.ones(k) / k, mode=\"valid\")\n\nfor name, runs in [(\"no critic\", plain), (\"critic\", with_critic)]:\n    curves = np.array([smooth(runs[s][0]) for s in seeds])\n    plt.fill_between(range(49, 500), curves.min(axis=0), curves.max(axis=0), alpha=0.3)\n    plt.plot(range(49, 500), curves.mean(axis=0), label=name)\nplt.axhline(500, ls=\"--\", c=\"gray\")\nplt.xlabel(\"episode\"); plt.ylabel(\"mean steps (last 50)\"); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-6-why-is-it-steadier-look-at-the-pushes",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#part-6-why-is-it-steadier-look-at-the-pushes",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "Part 6: why is it steadier? Look at the pushes",
+    "text": "Part 6: why is it steadier? Look at the pushes\nTake the push values from the last 100 episodes: how strong are they on average (ignoring the sign), and what share is positive?\nfor name, runs in [(\"no critic\", plain), (\"critic\", with_critic)]:\n    for s in seeds:\n        p = torch.cat(runs[s][1][-100:])\n        print(f\"{name:9} seed {s}: average size {p.abs().mean():4.1f}, positive {(p &gt; 0).float().mean():.0%}\")\nno critic seed 0: average size 76.2, positive 100%\nno critic seed 1: average size 76.5, positive 100%\nno critic seed 2: average size 71.9, positive 100%\nno critic seed 3: average size 74.2, positive 100%\nno critic seed 4: average size 58.9, positive 100%\ncritic    seed 0: average size 18.2, positive 65%\ncritic    seed 1: average size 17.9, positive 67%\ncritic    seed 2: average size 16.5, positive 68%\ncritic    seed 3: average size 17.5, positive 69%\ncritic    seed 4: average size 16.2, positive 68%",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#summary-try-it",
+    "href": "ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html#summary-try-it",
+    "title": "Lab 1 — Add a critic to REINFORCE",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n\n\n\n\n\n\n\nlast-100 mean: mean over 5 seeds (worst–best)\naverage push\npositive\n\n\n\n\nREINFORCE (EP08)\n331 (181–401)\n59–77\n100%\n\n\n+ critic\n488 (472–500)\n16–18\n65–69%\n\n\n\n\nThe critic = a second network that guesses the return · taught with the value loss (V − G)²\nadvantage = G − V · actions better than expected are pushed up, and worse ones pushed down\nThis comes from 5 seeds on one task, CartPole · other tasks may not improve this much\n\nTry it: critic_lr = 0.002 (a slow critic) · subtract the episode’s mean G instead of the critic’s V · lr = 0.01 as in EP08 Lab 3, and see whether it still crashes\nNext: Lab 2, writing PPO on LunarLander",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Lab 1 — Add a critic to REINFORCE</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "",
+    "text": "Setup\nEP09 · Actor-critic and PPO · Previous video: Lab 1, adding a critic to REINFORCE\nCombine Lab 1’s critic with GAE and the clip into a complete PPO, then train a lander to touch down on the moon\nCheckpoint: the lander really lands, in new episodes it never saw during training",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#setup",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#setup",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "",
+    "text": "The same as Lab 1 (PyTorch 2.15.0 CPU · Gymnasium 1.4.0 · pygame-ce 2.5.8) plus Box2D 2.3.10, the 2D physics simulator behind LunarLander\nOne training run takes about half a minute on a MacBook Air M3’s CPU (Colab may take longer) · no GPU needed\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"box2d==2.3.10\" \"pygame-ce==2.5.8\"\n\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom gymnasium.vector import AutoresetMode\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-1-meet-the-lander",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-1-meet-the-lander",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "Part 1: meet the lander",
+    "text": "Part 1: meet the lander\n\nstate, 8 numbers: position x, y · velocity x, y · tilt angle · spin speed · left leg touching · right leg touching\naction, 4 choices: do nothing · left side engine · main engine · right side engine\nreward: points for getting closer to the pad, slowing down and staying upright · fuel costs a little · coming to rest +100 · crashing −100 · over 200 in total counts as solved\n\ndef make_net(outputs):\n    return nn.Sequential(nn.Linear(8, 64), nn.Tanh(), nn.Linear(64, 64), nn.Tanh(), nn.Linear(64, outputs))\n\ndef fly(policy, seed, render=False):\n    env = gym.make(\"LunarLander-v3\", render_mode=\"rgb_array\" if render else None)\n    obs, info = env.reset(seed=seed)\n    total, frames = 0.0, []\n    while True:\n        with torch.no_grad():\n            a = Categorical(logits=policy(torch.tensor(obs))).sample().item()\n        obs, reward, terminated, truncated, info = env.step(a)\n        total += reward\n        if render:\n            frames.append(env.render())\n        if terminated or truncated:\n            env.close()\n            return total, bool(reward == 100), frames\n\ntorch.manual_seed(0)\nuntrained = make_net(4)\nflights = [fly(untrained, seed) for seed in range(20)]\nprint(\"untrained: landed\", sum(f[1] for f in flights), \"of 20, mean return\", round(np.mean([f[0] for f in flights])))\nuntrained: landed 0 of 20, mean return -170",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-2-collect-data-with-16-landers",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-2-collect-data-with-16-landers",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "Part 2: collect data with 16 landers",
+    "text": "Part 2: collect data with 16 landers\n16 landers × 512 steps = 8,192 steps per round · at every step, record: the state, the action, the policy’s log P at that moment, the critic’s guess, the reward, and whether the episode ended\ndef collect(envs, actor, critic, obs, T=512):\n    rows = []\n    with torch.no_grad():\n        for t in range(T):\n            dist = Categorical(logits=actor(obs))\n            a = dist.sample()\n            next_obs, reward, terminated, truncated, info = envs.step(a.numpy())\n            done = terminated | truncated\n            rows.append((obs, a, dist.log_prob(a), critic(obs).squeeze(-1),\n                         torch.tensor(reward).float(), torch.tensor(done).float()))\n            obs = torch.tensor(next_obs)\n        last_val = critic(obs).squeeze(-1)\n    return [torch.stack(x) for x in zip(*rows)], last_val, obs",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-3-gae",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-3-gae",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "Part 3: GAE",
+    "text": "Part 3: GAE\nWork from the end backwards:\n\none-step result: delta = reward + γ × V(next) − V(now)\naccumulate: running = delta + γ × λ × running\nif the episode ended at this step (done = 1), drop the future\n\n(A simplification: an episode cut off at the 1,000-step limit is treated like a real ending)\n# ✏️ TODO 1 (▶ video 3:25): delta = reward + γ × V(next) × (1 − done) − V(now)\ndef gae(rew, done, val, last_val, gamma=0.99, lam=0.95):\n    adv = torch.zeros_like(rew)\n    next_val, running = last_val, 0.0\n    for t in reversed(range(len(rew))):\n        delta = ___\n        running = delta + gamma * lam * (1 - done[t]) * running\n        adv[t] = running\n        next_val = val[t]\n    return adv\n\none = torch.tensor([[1.0]])\nfor v_next in [12.0, 8.0]:\n    print(\"V next\", v_next, \"-&gt; advantage\", round(gae(one, 0 * one, 10 * one, torch.tensor([v_next]), gamma=0.9).item(), 2))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef gae(rew, done, val, last_val, gamma=0.99, lam=0.95):\n    adv = torch.zeros_like(rew)\n    next_val, running = last_val, 0.0\n    for t in reversed(range(len(rew))):\n        delta = rew[t] + gamma * next_val * (1 - done[t]) - val[t]\n        running = delta + gamma * lam * (1 - done[t]) * running\n        adv[t] = running\n        next_val = val[t]\n    return adv\n\none = torch.tensor([[1.0]])\nfor v_next in [12.0, 8.0]:\n    print(\"V next\", v_next, \"-&gt; advantage\", round(gae(one, 0 * one, 10 * one, torch.tensor([v_next]), gamma=0.9).item(), 2))\n\n\n\nV next 12.0 -&gt; advantage 1.8\nV next 8.0 -&gt; advantage -1.8",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-4-the-clip-ppos-brake",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-4-the-clip-ppos-brake",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "Part 4: the clip — PPO’s brake",
+    "text": "Part 4: the clip — PPO’s brake\nratio = new P / old P = exp(new log P − old log P)\nscore = min( ratio × A , clip(ratio, 0.8, 1.2) × A )\n# ✏️ TODO 2 (▶ video 4:20): The ratio from the new and old log P · then the smaller of ratio × A and clipped ratio × A\ndef clipped_score(new_logp, old_logp, adv, clip=0.2):\n    ratio = ___\n    return torch.min(ratio * adv, ___)\n\nold = torch.tensor(0.4).log()\nfor p_new in [0.44, 0.6, 0.8]:\n    score = clipped_score(torch.tensor(p_new).log(), old, adv=2.0)\n    print(f\"P 0.4 -&gt; {p_new}: ratio {p_new / 0.4:.1f}, score {score:.1f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef clipped_score(new_logp, old_logp, adv, clip=0.2):\n    ratio = (new_logp - old_logp).exp()\n    return torch.min(ratio * adv, ratio.clamp(1 - clip, 1 + clip) * adv)\n\nold = torch.tensor(0.4).log()\nfor p_new in [0.44, 0.6, 0.8]:\n    score = clipped_score(torch.tensor(p_new).log(), old, adv=2.0)\n    print(f\"P 0.4 -&gt; {p_new}: ratio {p_new / 0.4:.1f}, score {score:.1f}\")\n\n\n\nP 0.4 -&gt; 0.44: ratio 1.1, score 2.2\nP 0.4 -&gt; 0.6: ratio 1.5, score 2.4\nP 0.4 -&gt; 0.8: ratio 2.0, score 2.4",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-5-learn-from-the-same-data-4-times",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-5-learn-from-the-same-data-4-times",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "Part 5: learn from the same data 4 times",
+    "text": "Part 5: learn from the same data 4 times\nShuffle the 8,192 steps into piles of 256 · 32 piles × 4 passes = 128 small steps\nloss = policy loss + 0.5 × value loss − 0.01 × entropy\ndef learn(actor, critic, opt, obs, act, old_logp, adv, target, epochs=4, batch=256, ent_coef=0.01):\n    for epoch in range(epochs):\n        for idx in torch.randperm(len(obs)).split(batch):\n            dist = Categorical(logits=actor(obs[idx]))\n            a = adv[idx]\n            a = (a - a.mean()) / (a.std() + 1e-8)\n            policy_loss = -clipped_score(dist.log_prob(act[idx]), old_logp[idx], a).mean()\n            value_loss = ((critic(obs[idx]).squeeze(-1) - target[idx]) ** 2).mean()\n            # ✏️ TODO 3 (▶ video 5:38): loss = policy loss + 0.5 × value loss − ent_coef × the mean entropy\n            loss = ___\n            opt.zero_grad()\n            loss.backward()\n            for net in (actor, critic):\n                nn.utils.clip_grad_norm_(net.parameters(), 0.5)\n            opt.step()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef learn(actor, critic, opt, obs, act, old_logp, adv, target, epochs=4, batch=256, ent_coef=0.01):\n    for epoch in range(epochs):\n        for idx in torch.randperm(len(obs)).split(batch):\n            dist = Categorical(logits=actor(obs[idx]))\n            a = adv[idx]\n            a = (a - a.mean()) / (a.std() + 1e-8)\n            policy_loss = -clipped_score(dist.log_prob(act[idx]), old_logp[idx], a).mean()\n            value_loss = ((critic(obs[idx]).squeeze(-1) - target[idx]) ** 2).mean()\n            loss = policy_loss + 0.5 * value_loss - ent_coef * dist.entropy().mean()\n            opt.zero_grad()\n            loss.backward()\n            for net in (actor, critic):\n                nn.utils.clip_grad_norm_(net.parameters(), 0.5)\n            opt.step()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-6-put-the-pieces-together",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-6-put-the-pieces-together",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "Part 6: put the pieces together",
+    "text": "Part 6: put the pieces together\nOne round = collect → judge → learn → throw away · 60 rounds ≈ 490,000 steps\nSAME_STEP: a lander whose episode ends starts a new one at once, without waiting for the others\nclass Scoreboard:\n    def __init__(self, n):\n        self.score, self.steps, self.finished = np.zeros(n), np.zeros(n), []\n\n    def add(self, rew, done):\n        for r, d in zip(rew.numpy(), done.numpy()):\n            self.score += r\n            self.steps += 1\n            for i in np.flatnonzero(d):\n                self.finished.append((self.score[i], r[i] == 100, self.steps[i]))\n                self.score[i] = self.steps[i] = 0\n\n    def last50(self):\n        return np.mean(self.finished[-50:], axis=0)\ndef train(seed=0, rounds=60, n=16, lr=0.003):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    board, history = Scoreboard(n), []\n    # ✏️ TODO 4 (▶ video 6:35): The advantage from GAE · the critic's target = advantage + its guess\n    for r in range(1, rounds + 1):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = ___\n        target = ___\n        learn(actor, critic, opt, *(x.flatten(0, 1) for x in (o, act, logp, adv, target)))\n        board.add(rew, done)\n        history.append(board.last50())\n        if r == 1 or r % 10 == 0:\n            ret, landed, steps = history[-1]\n            print(f\"round {r:2}: return {ret:5.0f}, landed {landed:4.0%}, episode length {steps:4.0f}\")\n    return actor, np.array(history)\n\nactor, history = train()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef train(seed=0, rounds=60, n=16, lr=0.003):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    board, history = Scoreboard(n), []\n    for r in range(1, rounds + 1):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = gae(rew, done, val, last_val)\n        target = adv + val\n        learn(actor, critic, opt, *(x.flatten(0, 1) for x in (o, act, logp, adv, target)))\n        board.add(rew, done)\n        history.append(board.last50())\n        if r == 1 or r % 10 == 0:\n            ret, landed, steps = history[-1]\n            print(f\"round {r:2}: return {ret:5.0f}, landed {landed:4.0%}, episode length {steps:4.0f}\")\n    return actor, np.array(history)\n\nactor, history = train()\n\n\n\nround  1: return  -191, landed   0%, episode length   93\nround 10: return   -23, landed   0%, episode length  184\nround 20: return   123, landed   2%, episode length  944\nround 30: return   113, landed   8%, episode length  827\nround 40: return   230, landed  92%, episode length  320\nround 50: return   251, landed  94%, episode length  298\nround 60: return   242, landed  90%, episode length  286\nfig, axes = plt.subplots(1, 3, figsize=(13, 3.5))\nfor ax, y, name in zip(axes, history.T, [\"return\", \"share landed\", \"episode length\"]):\n    ax.plot(range(1, 61), y)\n    ax.set_title(name); ax.set_xlabel(\"round\")\nplt.show()\n\n\nWhat is the lander doing at round 20?\nThe return is over a hundred, but almost nothing counts as “landed”, and the episodes last almost 1,000 steps · train again with the same seed for only 20 rounds, and look at the last picture\nearly, _ = train(rounds=20)\ntorch.manual_seed(1)\ntotal, landed, frames = fly(early, seed=500, render=True)\nplt.imshow(frames[-1]); plt.axis(\"off\")\nplt.title(f\"round 20: {len(frames)} steps, return {total:.0f}, landed: {landed}\")\nplt.show()\nround  1: return  -191, landed   0%, episode length   93\nround 10: return   -23, landed   0%, episode length  184\nround 20: return   123, landed   2%, episode length  944",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-7-can-it-really-land",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#part-7-can-it-really-land",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "Part 7: can it really land?",
+    "text": "Part 7: can it really land?\nTest on 100 new episodes not used in training, then draw the flight path before and after training\ntorch.manual_seed(0)\nflights = [fly(actor, seed) for seed in range(10000, 10100)]\nprint(\"trained: landed\", sum(f[1] for f in flights), \"of 100, mean return\", round(np.mean([f[0] for f in flights])))\n\nfig, axes = plt.subplots(1, 2, figsize=(12, 4))\nfor ax, (name, policy) in zip(axes, [(\"untrained\", untrained), (\"trained\", actor)]):\n    torch.manual_seed(0)\n    total, landed, frames = fly(policy, seed=10000, render=True)\n    ax.imshow(np.max(frames[::20], axis=0))\n    ax.set_title(f\"{name}: return {total:.0f}, landed: {landed}\"); ax.axis(\"off\")\nplt.show()\ntrained: landed 94 of 100, mean return 258",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#summary-try-it",
+    "href": "ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html#summary-try-it",
+    "title": "Lab 2 — Write PPO on LunarLander",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n\nlanded\nmean return\n\n\n\n\nbefore training (20 episodes)\n0%\n−170\n\n\nafter 60 rounds (100 new episodes)\n94%\n258\n\n\n\n\nOne PPO round = collect 8,192 steps → GAE → 128 small learning steps with the clip as a brake → throw the data away\nA rising return doesn’t mean the job is done: at round 20, the lander stood on the ground but wouldn’t switch its engines off\nThe table is seed 0 · we also tried seeds 1–4, which landed 79–92 times out of 100\n\nTry it: train(seed=1) · rounds=30 · make fly take the most likely action instead of sampling; does it land more often?\nNext: Lab 3, changing one hyperparameter at a time",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Lab 2 — Write PPO on LunarLander</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "",
+    "text": "Setup\nEP09 · Actor-critic and PPO · Previous video: Lab 2, writing a PPO that lands\nThe same PPO, line for line. We change one number at a time, and see which ones stop the lander from landing, and how they fail\nCheckpoint: a results table with at least 3 experiments",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#setup",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#setup",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "",
+    "text": "The same as Lab 2 · no GPU needed\n13 training runs in all, about 5 minutes in total on a MacBook Air M3 (Colab may take longer)\n\n%pip install -q \"torch==2.15.0\" --index-url https://download.pytorch.org/whl/cpu\n%pip install -q \"gymnasium[classic-control]==1.4.0\" \"box2d==2.3.10\" \"pygame-ce==2.5.8\"\n\nimport numpy as np\nimport torch\nimport torch.nn as nn\nimport gymnasium as gym\nimport matplotlib.pyplot as plt\nfrom gymnasium.vector import AutoresetMode\nfrom torch.distributions import Categorical",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-1-the-ppo-from-lab-2",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-1-the-ppo-from-lab-2",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "Part 1: the PPO from Lab 2",
+    "text": "Part 1: the PPO from Lab 2\nThe whole set: make_net · fly · collect · gae · clipped_score · learn · Scoreboard\nOne difference: learn now takes clip and ent_coef as inputs instead of using fixed values\ndef make_net(outputs):\n    return nn.Sequential(nn.Linear(8, 64), nn.Tanh(), nn.Linear(64, 64), nn.Tanh(), nn.Linear(64, outputs))\n\ndef fly(policy, seed, render=False):\n    env = gym.make(\"LunarLander-v3\", render_mode=\"rgb_array\" if render else None)\n    obs, info = env.reset(seed=seed)\n    total, frames = 0.0, []\n    while True:\n        with torch.no_grad():\n            a = Categorical(logits=policy(torch.tensor(obs))).sample().item()\n        obs, reward, terminated, truncated, info = env.step(a)\n        total += reward\n        if render:\n            frames.append(env.render())\n        if terminated or truncated:\n            env.close()\n            return total, bool(reward == 100), frames\n\ndef collect(envs, actor, critic, obs, T=512):\n    rows = []\n    with torch.no_grad():\n        for t in range(T):\n            dist = Categorical(logits=actor(obs))\n            a = dist.sample()\n            next_obs, reward, terminated, truncated, info = envs.step(a.numpy())\n            done = terminated | truncated\n            rows.append((obs, a, dist.log_prob(a), critic(obs).squeeze(-1),\n                         torch.tensor(reward).float(), torch.tensor(done).float()))\n            obs = torch.tensor(next_obs)\n        last_val = critic(obs).squeeze(-1)\n    return [torch.stack(x) for x in zip(*rows)], last_val, obs\ndef gae(rew, done, val, last_val, gamma=0.99, lam=0.95):\n    adv = torch.zeros_like(rew)\n    next_val, running = last_val, 0.0\n    for t in reversed(range(len(rew))):\n        delta = rew[t] + gamma * next_val * (1 - done[t]) - val[t]\n        running = delta + gamma * lam * (1 - done[t]) * running\n        adv[t] = running\n        next_val = val[t]\n    return adv\n\ndef clipped_score(new_logp, old_logp, adv, clip=0.2):\n    ratio = (new_logp - old_logp).exp()\n    return torch.min(ratio * adv, ratio.clamp(1 - clip, 1 + clip) * adv)\n\ndef learn(actor, critic, opt, obs, act, old_logp, adv, target, clip, ent_coef, epochs=4, batch=256):\n    for epoch in range(epochs):\n        for idx in torch.randperm(len(obs)).split(batch):\n            dist = Categorical(logits=actor(obs[idx]))\n            a = adv[idx]\n            a = (a - a.mean()) / (a.std() + 1e-8)\n            policy_loss = -clipped_score(dist.log_prob(act[idx]), old_logp[idx], a, clip).mean()\n            value_loss = ((critic(obs[idx]).squeeze(-1) - target[idx]) ** 2).mean()\n            loss = policy_loss + 0.5 * value_loss - ent_coef * dist.entropy().mean()\n            opt.zero_grad()\n            loss.backward()\n            for net in (actor, critic):\n                nn.utils.clip_grad_norm_(net.parameters(), 0.5)\n            opt.step()\n\nclass Scoreboard:\n    def __init__(self, n):\n        self.score, self.steps, self.finished = np.zeros(n), np.zeros(n), []\n\n    def add(self, rew, done):\n        for r, d in zip(rew.numpy(), done.numpy()):\n            self.score += r\n            self.steps += 1\n            for i in np.flatnonzero(d):\n                self.finished.append((self.score[i], r[i] == 100, self.steps[i]))\n                self.score[i] = self.steps[i] = 0\n\n    def last50(self):\n        return np.mean(self.finished[-50:], axis=0)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-2-make-the-numbers-changeable",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-2-make-the-numbers-changeable",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "Part 2: make the numbers changeable",
+    "text": "Part 2: make the numbers changeable\n\n\n\n\n\n\n\n\nhyperparameter\nnormal\nwhat it controls\n\n\n\n\nlr\n0.003\nhow big each learning step is\n\n\ngamma\n0.99\nhow much future rewards count\n\n\nclip\n0.2\nhow far the policy can move before it stops earning more score\n\n\nent_coef\n0.01\nhow much we reward trying new things\n\n\n\ndef train(seed, lr=0.003, gamma=0.99, clip=0.2, ent_coef=0.01, rounds=60, n=16):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    board, history = Scoreboard(n), []\n    # ✏️ TODO 1 (▶ video 1:57): Pass gamma to gae · pass clip and ent_coef to learn\n    for r in range(rounds):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = gae(rew, done, val, last_val, ___)\n        data = [x.flatten(0, 1) for x in (o, act, logp, adv, adv + val)]\n        learn(actor, critic, opt, *data, ___, ___)\n        board.add(rew, done)\n        history.append(board.last50())\n    return actor, np.array(history)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef train(seed, lr=0.003, gamma=0.99, clip=0.2, ent_coef=0.01, rounds=60, n=16):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    board, history = Scoreboard(n), []\n    for r in range(rounds):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = gae(rew, done, val, last_val, gamma)\n        data = [x.flatten(0, 1) for x in (o, act, logp, adv, adv + val)]\n        learn(actor, critic, opt, *data, clip, ent_coef)\n        board.add(rew, done)\n        history.append(board.last50())\n    return actor, np.array(history)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-3-the-rules-of-the-experiment",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-3-the-rules-of-the-experiment",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "Part 3: the rules of the experiment",
+    "text": "Part 3: the rules of the experiment\n\nChange one thing at a time, and keep the rest at normal\nCompare with the normal settings on the same seeds\nMore than one seed, because a single run may be luck\nGuess before you run, then look at the result\n\n# ✏️ TODO 2 (▶ video 2:44): Write each experiment as the one thing that differs from normal\nexperiments = {\n    \"normal\":        {},\n    \"lr 10x lower\":  {\"lr\": ___},\n    \"lr 10x higher\": {\"lr\": ___},\n    \"gamma 0.9\":     {\"gamma\": 0.9},\n    \"no clip\":       {\"clip\": ___},\n    \"entropy 0.1\":   {\"ent_coef\": 0.1},\n}\n\n# ✏️ TODO 3 (▶ video 3:02): Call train with this seed, and unpack change into arguments\n\nactors, results = {}, {}\nfor name, change in experiments.items():\n    for seed in [0, 1]:\n        actors[name, seed], results[name, seed] = ___\n    print(f\"{name:14} landed\", [f\"{results[name, s][-1, 1]:.0%}\" for s in [0, 1]])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nexperiments = {\n    \"normal\":        {},\n    \"lr 10x lower\":  {\"lr\": 0.0003},\n    \"lr 10x higher\": {\"lr\": 0.03},\n    \"gamma 0.9\":     {\"gamma\": 0.9},\n    \"no clip\":       {\"clip\": float(\"inf\")},\n    \"entropy 0.1\":   {\"ent_coef\": 0.1},\n}\n\nactors, results = {}, {}\nfor name, change in experiments.items():\n    for seed in [0, 1]:\n        actors[name, seed], results[name, seed] = train(seed, **change)\n    print(f\"{name:14} landed\", [f\"{results[name, s][-1, 1]:.0%}\" for s in [0, 1]])\n\n\n\nnormal         landed ['90%', '82%']\nlr 10x lower   landed ['12%', '24%']\nlr 10x higher  landed ['0%', '0%']\ngamma 0.9      landed ['0%', '0%']\nno clip        landed ['6%', '78%']\nentropy 0.1    landed ['0%', '0%']",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-4-the-results-table",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-4-the-results-table",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "Part 4: the results table",
+    "text": "Part 4: the results table\nThe share landed says whether it failed · the return and the episode length help say how it failed\n# ✏️ TODO 4 (▶ video 3:54): Average the final-round results of seeds 0 and 1\nprint(f\"{'experiment':14} {'landed':&gt;7} {'return':&gt;7} {'length':&gt;7}\")\nfor name in experiments:\n    ret, landed, steps = ___\n    print(f\"{name:14} {landed:7.0%} {ret:7.0f} {steps:7.0f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nprint(f\"{'experiment':14} {'landed':&gt;7} {'return':&gt;7} {'length':&gt;7}\")\nfor name in experiments:\n    ret, landed, steps = np.mean([results[name, s][-1] for s in [0, 1]], axis=0)\n    print(f\"{name:14} {landed:7.0%} {ret:7.0f} {steps:7.0f}\")\n\n\n\nexperiment      landed  return  length\nnormal             86%     234     268\nlr 10x lower       18%      76     875\nlr 10x higher       0%    -623     164\ngamma 0.9           0%    -103     974\nno clip            42%      28     490\nentropy 0.1         0%      82     679\nfig, axes = plt.subplots(2, 3, figsize=(13, 6), sharex=True, sharey=True)\nfor ax, name in zip(axes.flat, experiments):\n    for seed in [0, 1]:\n        ax.plot(range(1, 61), results[name, seed][:, 1], label=f\"seed {seed}\")\n    ax.set_title(name); ax.set_ylim(0, 1)\naxes[0, 0].set_ylabel(\"share landed\"); axes[0, 0].legend()\nplt.show()",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-5-how-does-it-fail-look-at-the-real-thing",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-5-how-does-it-fail-look-at-the-real-thing",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "Part 5: how does it fail? Look at the real thing",
+    "text": "Part 5: how does it fail? Look at the real thing\nFour policies fly from the same start, with every 20th step stacked into one flight path\nfig, axes = plt.subplots(2, 2, figsize=(12, 8))\nfor ax, name in zip(axes.flat, [\"normal\", \"lr 10x higher\", \"gamma 0.9\", \"entropy 0.1\"]):\n    torch.manual_seed(0)\n    total, landed, frames = fly(actors[name, 0], seed=10000, render=True)\n    ax.imshow(np.max(frames[::20], axis=0))\n    ax.set_title(f\"{name}: {len(frames)} steps, return {total:.0f}, landed: {landed}\"); ax.axis(\"off\")\nplt.show()\n\n\nWhy won’t gamma 0.9 come down?\nA reward k steps away counts as gamma ** k\nfor k in [10, 50, 100]:\n    print(f\"+100 in {k:3} steps is worth\", [f\"{100 * g ** k:.2f} (gamma {g})\" for g in [0.99, 0.9]])\n+100 in  10 steps is worth ['90.44 (gamma 0.99)', '34.87 (gamma 0.9)']\n+100 in  50 steps is worth ['60.50 (gamma 0.99)', '0.52 (gamma 0.9)']\n+100 in 100 steps is worth ['36.60 (gamma 0.99)', '0.00 (gamma 0.9)']",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-6-an-experiment-of-our-own",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#part-6-an-experiment-of-our-own",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "Part 6: an experiment of our own",
+    "text": "Part 6: an experiment of our own\nAsk a question → guess → change one thing → compare\nMy question: is the 10x lower lr broken, or just slow? Test it by giving it 3 times as long\n# ✏️ TODO 5 (▶ video 7:14): Ask your own question, then change one value (the video's example: lr=0.0003, rounds=180)\n_, longer = train(0, ___, rounds=180)\nfor r in [60, 120, 180]:\n    ret, landed, steps = longer[r - 1]\n    print(f\"round {r:3}: landed {landed:4.0%}, return {ret:4.0f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\n_, longer = train(0, lr=0.0003, rounds=180)\nfor r in [60, 120, 180]:\n    ret, landed, steps = longer[r - 1]\n    print(f\"round {r:3}: landed {landed:4.0%}, return {ret:4.0f}\")\n\n\n\nround  60: landed  12%, return   43\nround 120: landed  40%, return   98\nround 180: landed  72%, return  184",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#summary-try-it",
+    "href": "ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html#summary-try-it",
+    "title": "Lab 3 — Change one hyperparameter at a time",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\nsetting\nlanded\nreturn\nlength\nhow it fails\n\n\n\n\nnormal\n86%\n234\n268\n—\n\n\nlr 10x lower\n18%\n76\n875\njust slow (72% at round 180, seed 0)\n\n\nlr 10x higher\n0%\n−623\n164\nshoots up off the screen\n\n\ngamma 0.9\n0%\n−103\n974\nhovers, won’t come down\n\n\nno clip\n42%\n28\n490\nclimbs, then drops; can’t be relied on\n\n\nentropy 0.1\n0%\n82\n679\nreaches the ground but never rests\n\n\n\n(mean of 2 seeds · last 50 training episodes)\n\nChange one thing at a time · compare with normal on the same seeds · use more than one seed\nThe same 0%, but different failures: look at the return + the episode length + the real picture\nThese values fit LunarLander and this PPO; another task needs its own tests\n\nTry it: add rows to experiments: ent_coef=0 · clip=0.05 · gamma=0.999, and guess before you run\nNext: Lab 4, the graph clinic: look at sick graphs and find the cause",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lab 3 — Change one hyperparameter at a time</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html",
+    "title": "Lab 4 — Graph clinic: diagnose a broken training run",
+    "section": "",
+    "text": "Part 1: two new instruments\nEP09 · Actor-critic and PPO · Previous video: Lab 3, changing one hyperparameter at a time\nToday we’re the doctors. Our five patients are five training runs, and all we get is their graphs. Nobody tells us what was changed\nCheckpoint: say what is wrong with each patient, from the graphs\nUsed together with the four graphs from the theory video: return · policy loss · value loss · entropy",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — Graph clinic: diagnose a broken training run</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-1-two-new-instruments",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-1-two-new-instruments",
+    "title": "Lab 4 — Graph clinic: diagnose a broken training run",
+    "section": "",
+    "text": "reading\nthe question\nhealthy\n\n\n\n\nclip fraction\nwhat share of the data has its ratio outside 0.8–1.2 after a round of learning\nabout 0.1\n\n\nexplained variance\nhow much of the target’s ups and downs the critic can explain\nclimbs close to 1\n\n\n\n\n# ✏️ TODO 1 (▶ video 1:05): The ratio from the log P · then the share of ratios more than clip away from 1\ndef clip_fraction(new_logp, old_logp, clip=0.2):\n    ratio = ___\n    return (___).float().mean().item()\n\n# ✏️ TODO 2 (▶ video 1:15): 1 − (variance of the error ÷ variance of the target)\n\ndef explained_variance(guess, target):\n    return 1 - (___).item()\n\nold = torch.tensor([0.4, 0.4, 0.4, 0.4]).log()\nnew = torch.tensor([0.44, 0.6, 0.8, 0.3]).log()\nprint(\"clip fraction:\", clip_fraction(new, old))\n\ntarget = torch.tensor([10.0, 20.0, 30.0])\nfor guess in [[12.0, 18.0, 33.0], [20.0, 20.0, 20.0]]:\n    print(\"guess\", guess, \"-&gt; explained variance\", round(explained_variance(torch.tensor(guess), target), 2))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef clip_fraction(new_logp, old_logp, clip=0.2):\n    ratio = (new_logp - old_logp).exp()\n    return ((ratio - 1).abs() &gt; clip).float().mean().item()\n\ndef explained_variance(guess, target):\n    return 1 - ((target - guess).var() / target.var()).item()\n\nold = torch.tensor([0.4, 0.4, 0.4, 0.4]).log()\nnew = torch.tensor([0.44, 0.6, 0.8, 0.3]).log()\nprint(\"clip fraction:\", clip_fraction(new, old))\n\ntarget = torch.tensor([10.0, 20.0, 30.0])\nfor guess in [[12.0, 18.0, 33.0], [20.0, 20.0, 20.0]]:\n    print(\"guess\", guess, \"-&gt; explained variance\", round(explained_variance(torch.tensor(guess), target), 2))\n\n\n\nclip fraction: 0.75\nguess [12.0, 18.0, 33.0] -&gt; explained variance 0.93\nguess [20.0, 20.0, 20.0] -&gt; explained variance 0.0",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — Graph clinic: diagnose a broken training run</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-2-what-does-healthy-look-like",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-2-what-does-healthy-look-like",
+    "title": "Lab 4 — Graph clinic: diagnose a broken training run",
+    "section": "Part 2: what does healthy look like?",
+    "text": "Part 2: what does healthy look like?\nThe same PPO as Lab 3, now noting 6 readings every round\nBefore we say who is sick, we need to know what normal looks like\ndef make_net(outputs):\n    return nn.Sequential(nn.Linear(8, 64), nn.Tanh(), nn.Linear(64, 64), nn.Tanh(), nn.Linear(64, outputs))\n\ndef collect(envs, actor, critic, obs, T=512):\n    rows = []\n    with torch.no_grad():\n        for t in range(T):\n            dist = Categorical(logits=actor(obs))\n            a = dist.sample()\n            next_obs, reward, terminated, truncated, info = envs.step(a.numpy())\n            done = terminated | truncated\n            rows.append((obs, a, dist.log_prob(a), critic(obs).squeeze(-1),\n                         torch.tensor(reward).float(), torch.tensor(done).float()))\n            obs = torch.tensor(next_obs)\n        last_val = critic(obs).squeeze(-1)\n    return [torch.stack(x) for x in zip(*rows)], last_val, obs\n\ndef gae(rew, done, val, last_val, gamma=0.99, lam=0.95):\n    adv = torch.zeros_like(rew)\n    next_val, running = last_val, 0.0\n    for t in reversed(range(len(rew))):\n        delta = rew[t] + gamma * next_val * (1 - done[t]) - val[t]\n        running = delta + gamma * lam * (1 - done[t]) * running\n        adv[t] = running\n        next_val = val[t]\n    return adv\n\ndef clipped_score(new_logp, old_logp, adv, clip=0.2):\n    ratio = (new_logp - old_logp).exp()\n    return torch.min(ratio * adv, ratio.clamp(1 - clip, 1 + clip) * adv)\n\ndef learn(actor, critic, opt, obs, act, old_logp, adv, target, clip, ent_coef, epochs=4, batch=256):\n    log = []\n    for epoch in range(epochs):\n        for idx in torch.randperm(len(obs)).split(batch):\n            dist = Categorical(logits=actor(obs[idx]))\n            a = adv[idx]\n            a = (a - a.mean()) / (a.std() + 1e-8)\n            policy_loss = -clipped_score(dist.log_prob(act[idx]), old_logp[idx], a, clip).mean()\n            value_loss = ((critic(obs[idx]).squeeze(-1) - target[idx]) ** 2).mean()\n            entropy = dist.entropy().mean()\n            loss = policy_loss + 0.5 * value_loss - ent_coef * entropy\n            opt.zero_grad()\n            loss.backward()\n            for net in (actor, critic):\n                nn.utils.clip_grad_norm_(net.parameters(), 0.5)\n            opt.step()\n            log.append([policy_loss.item(), value_loss.item(), entropy.item()])\n    return np.mean(log, axis=0)\ndef train(seed, lr=0.003, gamma=0.99, clip=0.2, ent_coef=0.01, rounds=60, n=16):\n    torch.manual_seed(seed)\n    envs = gym.make_vec(\"LunarLander-v3\", num_envs=n, vector_kwargs={\"autoreset_mode\": AutoresetMode.SAME_STEP})\n    actor, critic = make_net(4), make_net(1)\n    opt = torch.optim.Adam([*actor.parameters(), *critic.parameters()], lr=lr, eps=1e-5)\n    obs = torch.tensor(envs.reset(seed=seed * 1000)[0])\n    score, finished, readings = np.zeros(n), [], []\n    for r in range(rounds):\n        (o, act, logp, val, rew, done), last_val, obs = collect(envs, actor, critic, obs)\n        adv = gae(rew, done, val, last_val, gamma)\n        target = adv + val\n        data = [x.flatten(0, 1) for x in (o, act, logp, adv, target)]\n        policy_loss, value_loss, entropy = learn(actor, critic, opt, *data, clip, ent_coef)\n        for step_rew, step_done in zip(rew.numpy(), done.numpy()):\n            score += step_rew\n            finished.extend(score[step_done == 1])\n            score[step_done == 1] = 0\n        with torch.no_grad():\n            new_logp = Categorical(logits=actor(o)).log_prob(act)\n        readings.append([np.mean(finished[-50:]), policy_loss, value_loss,\n                         explained_variance(val, target), entropy, clip_fraction(new_logp, logp)])\n    return np.array(readings)\n\nhealthy = train(seed=0)\nprint(\"rounds x readings:\", healthy.shape, \"· final return\", round(healthy[-1, 0]))\nrounds x readings: (60, 6) · final return 242\nNAMES = [\"return\", \"policy loss\", \"value loss\", \"explained variance\", \"entropy\", \"clip fraction\"]\n\ndef chart(run, title, compare=healthy, label=\"healthy\"):\n    fig, axes = plt.subplots(2, 3, figsize=(13, 6))\n    for i, ax in enumerate(axes.flat):\n        ax.plot(range(1, 61), compare[:, i], color=\"silver\", lw=4, label=label)\n        ax.plot(range(1, 61), run[:, i], color=\"crimson\", label=title)\n        ax.set_title(NAMES[i])\n    axes[0, 2].set_yscale(\"log\")\n    axes[1, 0].set_ylim(-0.5, 1.05); axes[1, 1].set_ylim(0, 1.45); axes[1, 2].set_ylim(0, 1.05)\n    axes[0, 0].legend()\n    plt.tight_layout(); plt.show()\n\nchart(healthy, \"healthy\")",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — Graph clinic: diagnose a broken training run</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-3-the-clinic-is-open",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-3-the-clinic-is-open",
+    "title": "Lab 4 — Graph clinic: diagnose a broken training run",
+    "section": "Part 3: the clinic is open",
+    "text": "Part 3: the clinic is open\n5 files = 5 real training runs of this PPO · the answers are in a sealed envelope\nOne cause per patient, none used twice:\n\nhealthy not sick at all\nlr too high the learning rate is too high\nno clip the clip is missing\ncritic not trained the critic never learns\nentropy sign flipped the entropy bonus has the wrong sign\n\nfiles = {\n    \"A\": \"qdnnnPJkQRKDPTAtYNi/nvFgVJx2PXkws9glnrZe2DBUPQw1CtgUoy5bBDcRPZ8za9Vio+dZNTjOPF422NOJnkxZCzmAPBA21dKFm11YZTkuPDw02NN4ls1ULTqAO4g0vNTiGqRXWjlbOzY0Edckn0tR5joOPJ8xeNjjnTVQPzv2O1o0UNmOnkROiTvRO8gyMNmGmFhSSzo6O/A0qtjPEQdRFTtDOmUyVNjRGflQWzsAOjE1xNf6F7pOQTsROjI11tbnHdpMhTvYOSIz8taTG8lHsjuaOZo0s9btIoRMWDs4OaI1ItZjHgtNtDqmOPExdNWiIxZMOzt9OII1kdVVHTxDITsHOBkzRNX9IJlInzt8N3wxK9VWIWVFlzuwNlAyJNUCIeZHrzu6NWs0kNVQIZ1FvDt2NfAz79UzH2pJnTvjNCovhtZaIFhLaztgNIYtI9fzIH1LaTsRNPkzh9diIXxLpTuWM+4uidfLH/RDyTviMkoynte7IURF0TuEMqIw4NdQIN1FyTs+MjUzWtfFIE5JwTvVMeEwaNenIAhFyjsvMQQux9esHyNGojsXMbwtqdfRH5NOyzqiMEQvsNdYIJ1FxDtdMEswp9cwI+JIzTtvMNIuCdiiIu5IsDstMBQuLNhEI0lG5zsBMIwtPdjkIBBI1DvDL9QtVdgMIQ9G2DtdL9QsPthxItVJtDtAL6IuH9hvIT5GxTsVLywsD9icJGpGtTuNLnExKdjYIRRF4DtOLgQvHtgOI0pJdzuaLkYvHdiZIwJIjDv/LQAseNjfIcpHwjvaLb4sc9iyIZVE3TuvLZYvdNhAJA5F3zu3LSIvYtiiJPdD0jtyLWkyedgOIbROmDo6LTcyNNgEI3ZGljs2LXQqCdgcIIBItDsKLagvqtcbIzpE5DsBLY4vy9d6HllGrzuuLOgsmddmIxZHvTvILEQvTdf/JwZHazuOLIgu\",\n    \"B\": \"KNnvm/ljNIqAPZwvStiWnoxhRJF6PfQsI9jlnw1eTjBrPdguPdgToetbMzVdPXovVNYLok1alTY5PVgqNtVroV5aUjYbPcA0GNR1ocBZ6zfhPOQxztCOoadYWDiyPKwyRM90nThXyTl/PLIu0c+DnfVWpjpgPA0x29ANn+dVszqsPNU0MtD5nW9V6DqmPHYxlc6jmyVT5jqtPLcxh8qnnX1PfDvKPK4vwLxwnT1QajusPCAssk5BnDVNhjubPNQuwlGOl65OaTtnPJgvzFNdmy9OVDtPPNAvYFRKmRJOXzsnPJgpVVVNnBFR9ToGPLUxaVViiLlNRDuLOwwsxFUZmnNNaztVO1As+VU5l39PozpuO6UwxlaQlShPPjs8O5ouDFdkEldNAzt5O0YzN1cbkLJKijuXO+QvU1fIlSJQqjq8O6ExNFe0ABNKdjuLO8gtaVYik39RdDqHO94wAFaHEVNP9jpFO2YusFX+kcBQ2jqyOnUw7FXGmRRNUjsfOzE07FUGm3RSvTquOhg0u1bhmvVUdDrDOUsweVawlHhUiDr8OfYvV1cWn2dXtjkEOuI0XlhDlJtYlzl2OoEwxlgSjThXPjmQOkAufVmYEJdV8Dn2OVguxlmRjC9WwDljOiIt11k+Al9VuTnBOvovyFltk11X7zlUOkItelmqAd1Wyzk3OjwsPlmUCK5W4DlAOusxillICCpWWDoXOrwxrVnOkZ1WOzpDOngvVlpsgkRUkjpXOiYweVrnDNVTfzr4OfwsB1pfGXRVETpYOkEwvFlakr1UTjrFOdEx81mamDJSwzpbOgUw3lmMkw5YpzltOvAtm1nxAttXHzooOlgsC1oHgAxUezoJOggqblo2jUFUhDr3OYgvGVqND8ZVHDr6OeoxI1rYjuZTwjq5OYIuJlowmBVU7TpDOjcw81o7nGZRTDuwORAvr1q5lZNUnjpHOkYz\",\n    \"C\": \"9dmRn+FmAxiDPRwwr9iXnPBlIRd3PfAqm9l9nxZm8RdvPaQtg9eonHFkABhgPVQoJNgvn8hkxxdDPaQvqtUVn95h1hgVPRAlx9LYn7lgZxj2PGsxUNO0oGBgRRfEPIkzl9PNmUZgzBagPJAq09V6muRgcRKpPAEwNdR/nN9dxBRmPJoulc84nd1aCRNpPGQvW8zvnXdZMBdePAQtn8ZWnV9VpBVbPOExgUTxnQtVJg0gPL0xCUe7k5pU4AIjPCYujki1mWhRGJIePMwvdUqalqFOlob2OyMwzUm1m21QVg8QPAQvp8BYDDFTW44LPNAmY8odk5RQyJT8O5Qzd86ViC1NaJe1O4wrWM+HFYhMABCmO+ApGNGkmHlNQJenO54xGNIniDVMw5mEO2AxENPbkWJMJpSEOxsyu9JrFaBLtBVSO54tptIMksJL7pJYO7ItgdPZFRFNNJNTO/Yt89OOkDxMNg80O14sMtS8FilMZRUJOwYtNtSaF5ZLVJL5OtUyYNT+F3VMXQLdOswpU9RYGOJLQpTpOhYvadS+E2lN7IH7OrIufdSfFKRKLhDmOhwol9RMGFBM75S2OnAltNRRHF9KvhKyOjosw9RcF6pMpxOgOtww3NRKGjJMNROyOggn09S7GbVLABSnOkQqKtWzGY1OkI+8Oh4sT9XpFwhMygOiOkgndNWXGlJLJhSKOhguZ9V9FApQpJW1OlYsadV9FIBKcxJyOkgsfNXTFzNL6RVwOsAhktX0ETtKkhSVOjAhZtVRG6dNdA11Ok4wZ9UFHF5MYguEOvs1RtVGG6VNdRByOpQv+9T3F+tJ3BWJOuwor9Q5FTFM4JV1OkAnZNS2FrdKw4hpOmgkT9TIF/JLKIx0OuAtJdR8FXNMXphoOuIvHtSmGMRKbxIlOo4tNtTOGvBLnJcwOkQuR9S/EyVLDRU4OvwoRdSTGkpMFhEROqUw\",\n    \"D\": \"9dkirpJkAxjXOaU7Xs8WrChdm5wKMAA81uGXs4FtbCupNWM7xuLqoiFaazD9NIQ7TuAAqL5YDDh3N9E6y9sfoZ9ZLCuZN8I6CdaYqxVUdzhkNZw6hdTXptRUUTceN/46u9FGq4RajjiOMs46x9LPqDBZTzcBNXk6dsl1mC1aWjlyNc43WEWXpv1ZoDnLM7Q3elInpcdY8DlVMBI5G1TaqsJSUzj+M946O0xYoxJPjTrdLKQ6i8SbspFMBzqlK+E7+9o/r0pX0jn+LD47CdnkplNV9TnHNXE60NTTrtNYcjhAMqM5ldJeqwxSQrErNak7J9CcJFNRRDpvMaw7qsmpqxpUJjlFNI468UxHrXJXijBjMyI6Gk6XqQVP+zlKM7w6GksIEXBIeDswLuw5f05+sbhHSDv6LLQ7LFJSIR5QsDrxNbU4ZlBppi5UBDo8NAA6tlMImFhUBjmLNAU6TVYPq7lRUjnZNLU58VdnqjFRbThgNHc6JVZknYRZ0zXtM6I4IFbZpdBWUThtNeE6plYfIr9TCjgHMwg7yVUYpVJY2DbcMcI5g9AzsdZWwjmXMK05e9TfGYBU8zojNL44ONULqkJWATtJMeI4btezrDdUwjqlMv45GtgNrKdNuTsVLrw4NNi1Lx9OsTu/MZo5Ndhfpr1OgzqKMXg5QtnMKFdQkDtRKio7J9lBpaNL/DrRMDQ5mNjjr9pHVzv4Lro6a9h/pERJ1TqiMQI5d9YKpI5GHTtzNTA6D9b6tKFFETtZMB86DNTBH5BFZTuNNXw4qtOYqdFIHTsLKLY45NRPpBhORzogNG47BNU4IP5Eyjo8KfE67NSKmrNEsDvcMZ84+9QhsAlEijtAKgY7JdZ8o/ZR6Tq/NJg6HNYMsN5I4jqOMFU6BtQXmupV6zklKko43tLtqW1TWzqqLBs6TdS8p3xUXjtAMbQ5LtU4r8BUTjsMMhs6\",\n    \"E\": \"KNlkH05iNIp0PYYwtNcgIbZgUoBrPQg09tidHR1fBwBuPVo1nth6IahdAQBNPfw0WtfeHx5acTVRPVo1dtbjmsZVwDg7Pe41GNaMoYRWCjkKPcY1HtWOoJxVMTrMPHA0TtHUoWlUVzqPPBs4S9DvlmdUnzpMPFA2ddIRoN9RLjqEPMAyOdT9nAdR/TmDPPY0nNRAnDFQsTpqPBQzTdXDGJZQqTpTPMYub9UiDlJO8jprPDgmZtWynqNMLDuBPO4uJdToIfpM7DpJPCw1ctJVKV5TnzknOo43c9KzKiROtzryOlo4cNKnKilQLzpGOig5sdrTL+JZ/zaTOC84HNz+KxdaQjr6OIs5sN1zLbVdtTkkOcY2DeDOLcthlzlmOd45Td1yKcRZezrTODk5Ed16KN1XIjvvOJk0l92AKFZX5zoHOUc45tw6KfFWGTvPOCE3PNw4LkVb1zoLOUw44NsSI6VbszrUONM0oty3JO5b4zqlOJI3ad2tFXVZTjuWONg4ttp1JxlaIDqmOLQ1m9lCKRpYITntOFA3YdolKD9Xgzr0OFc2ktpnJbNUbDobOVQ1Ztp0I2tWlDpDOS01etmpKBtZEDrrOIU4A924oTFZuTnKOJE4EtxWKYFX8TnHOCg0K9yHpLBYzDmzOHw3KNpxJQxXjTrrOPI2ldh+JuJWXjnVOAw3wtd/JopXQTqfOKA1VNhjJTBZIDisOG84UtfBJ9VW4DlNOA04otZ2J4tVYjkwOIY41tWLJ2lV6TmLOMU3UNZYKfVVlDmGOBo3PNwxKANbUzlsOGE0kN1lJVla1zobOKA0vtydJEZZVztFOOcy9NzLJT9agztTOKI4K95lJydkqDrLNWozDdykJNpckTvPN7Y4F9wWJu9dDTtcON4zVNvwJXZaZjs3OCAz/dq5JMxZeDs1OOA4zNulJbNZdjuROFY18dv2JLFcEzuIODM4\",\n}\nenvelope = \"eyJBIjogeyJjYXVzZSI6ICJlbnRyb3B5IHNpZ24gZmxpcHBlZCIsICJ3aGF0IHdlIGRpZCI6ICJlbnRfY29lZiA9IC0wLjEgKHB1bmlzaGVzIHRyeWluZyBuZXcgdGhpbmdzKSJ9LCAiQiI6IHsiY2F1c2UiOiAiaGVhbHRoeSIsICJ3aGF0IHdlIGRpZCI6ICJub3RoaW5nLCBvbmx5IGFub3RoZXIgc2VlZCJ9LCAiQyI6IHsiY2F1c2UiOiAiY3JpdGljIG5vdCB0cmFpbmVkIiwgIndoYXQgd2UgZGlkIjogInRoZSBvcHRpbWl6ZXIgbmV2ZXIgZ290IHRoZSBjcml0aWMncyBwYXJhbWV0ZXJzIn0sICJEIjogeyJjYXVzZSI6ICJubyBjbGlwIiwgIndoYXQgd2UgZGlkIjogImNsaXAgPSBpbmZpbml0eSJ9LCAiRSI6IHsiY2F1c2UiOiAibHIgdG9vIGhpZ2giLCAid2hhdCB3ZSBkaWQiOiAibHIgPSAwLjAzICgxMHgpIn19\"\npatients = {name: np.frombuffer(base64.b64decode(text), np.float16).reshape(60, 6) for name, text in files.items()}\nprint({name: run.shape for name, run in patients.items()})\n{'A': (60, 6), 'B': (60, 6), 'C': (60, 6), 'D': (60, 6), 'E': (60, 6)}\nchart(patients[\"A\"], \"patient A\")\n\nchart(patients[\"B\"], \"patient B\")\n\nchart(patients[\"C\"], \"patient C\")\n\nchart(patients[\"D\"], \"patient D\")\n\nchart(patients[\"E\"], \"patient E\")\nfor name in [\"D\", \"E\"]:\n    print(name, \"clip fraction, first 5 rounds:\", patients[name][:5, 5].round(2))\nD clip fraction, first 5 rounds: [0.96 1.   0.92 0.94 0.85]\nE clip fraction, first 5 rounds: [0.14 0.25 0.33 0.31 0.33]",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — Graph clinic: diagnose a broken training run</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-4-write-the-diagnosis-then-open-the-envelope",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-4-write-the-diagnosis-then-open-the-envelope",
+    "title": "Lab 4 — Graph clinic: diagnose a broken training run",
+    "section": "Part 4: write the diagnosis, then open the envelope",
+    "text": "Part 4: write the diagnosis, then open the envelope\n# ✏️ TODO 3 (▶ video 7:34): Diagnose all 5 patients: healthy · lr too high · no clip · critic not trained · entropy sign flipped\ndiagnosis = {\n    \"A\": \"___\",\n    \"B\": \"___\",\n    \"C\": \"___\",\n    \"D\": \"___\",\n    \"E\": \"___\",\n}\n\nanswers = json.loads(base64.b64decode(envelope))\nfor name, truth in answers.items():\n    mark = \"correct\" if diagnosis[name] == truth[\"cause\"] else \"look again\"\n    print(f\"{name}: {diagnosis[name]:22} {mark:10} | {truth['what we did']}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndiagnosis = {\n    \"A\": \"entropy sign flipped\",\n    \"B\": \"healthy\",\n    \"C\": \"critic not trained\",\n    \"D\": \"no clip\",\n    \"E\": \"lr too high\",\n}\n\nanswers = json.loads(base64.b64decode(envelope))\nfor name, truth in answers.items():\n    mark = \"correct\" if diagnosis[name] == truth[\"cause\"] else \"look again\"\n    print(f\"{name}: {diagnosis[name]:22} {mark:10} | {truth['what we did']}\")\n\n\n\nA: entropy sign flipped   correct    | ent_coef = -0.1 (punishes trying new things)\nB: healthy                correct    | nothing, only another seed\nC: critic not trained     correct    | the optimizer never got the critic's parameters\nD: no clip                correct    | clip = infinity\nE: lr too high            correct    | lr = 0.03 (10x)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — Graph clinic: diagnose a broken training run</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-5-confirm-it-make-it-sick-again",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#part-5-confirm-it-make-it-sick-again",
+    "title": "Lab 4 — Graph clinic: diagnose a broken training run",
+    "section": "Part 5: confirm it — make it sick again",
+    "text": "Part 5: confirm it — make it sick again\nA diagnosis from graphs is a guess to be tested · if we put the suspected cause in and get the same graphs, we can be confident\n# ✏️ TODO 4 (▶ video 8:12): Train with seed 1 and the suspected cause (entropy −0.1)\nagain = train(1, ___)\nchart(again, \"our test\", compare=patients[\"A\"], label=\"patient A\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nagain = train(1, ent_coef=-0.1)\nchart(again, \"our test\", compare=patients[\"A\"], label=\"patient A\")",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — Graph clinic: diagnose a broken training run</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#summary-try-it",
+    "href": "ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html#summary-try-it",
+    "title": "Lab 4 — Graph clinic: diagnose a broken training run",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n\n\n\n\nwhat you see\nwhat to suspect\n\n\n\n\nentropy sinks almost to zero while the return is still low\nthe entropy bonus (sign or weight)\n\n\nexplained variance stuck at 0, even as the value loss falls\nthe critic isn’t learning\n\n\nclip fraction high from round 1 + the return swings\nno clip\n\n\nclip fraction starts normal, then shoots up + the return falls and stays down\nthe learning rate is too high\n\n\npolicy loss won’t go down, but the return climbs\nnot sick\n\n\n\nAlways look at the return first, then find what differs from a healthy run · this table comes from this PPO on LunarLander; the numbers will differ for other tasks\nTry it: chart(train(seed=0, gamma=0.9), \"gamma 0.9\"): can the graphs tell you why it’s sick, or do you have to watch the lander fly?\nNext: Lab 5, the same PPO with Stable-Baselines3",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>Lab 4 — Graph clinic: diagnose a broken training run</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html",
+    "title": "Lab 5 — The same PPO with Stable-Baselines3",
+    "section": "",
+    "text": "Part 1: match the arguments\nEP09 · Actor-critic and PPO · Previous video: Lab 4, the graph clinic\nStable-Baselines3 (SB3) is a library with PPO already written · we use it on the same lander with the same settings, and find which line of our own code each argument matches\nCheckpoint: match the arguments of PPO(...) with the code from Lab 2",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-1-match-the-arguments",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-1-match-the-arguments",
+    "title": "Lab 5 — The same PPO with Stable-Baselines3",
+    "section": "",
+    "text": "SB3\nour code in Lab 2\nvalue\n\n\n\n\nn_steps\ncollect(..., T=512)\n512 per lander\n\n\ngamma, gae_lambda\ngae(..., gamma, lam)\n0.99, 0.95\n\n\nclip_range\nclipped_score(..., clip)\n0.2\n\n\nn_epochs, batch_size\nlearn(..., epochs, batch)\n4, 256\n\n\nent_coef, vf_coef\npolicy_loss + 0.5 * value_loss - 0.01 * entropy\n0.01, 0.5\n\n\nmax_grad_norm\nclip_grad_norm_(..., 0.5)\n0.5\n\n\nlearning_rate\nAdam(..., lr=0.003)\n0.003\n\n\n\n# ✏️ TODO 1 (▶ video 1:18): Put the values from Lab 2 under SB3's argument names\nsettings = dict(\n    n_steps=___, gamma=___, gae_lambda=___,\n    clip_range=___, n_epochs=___, batch_size=___,\n    ent_coef=0.01, vf_coef=0.5, max_grad_norm=0.5, learning_rate=0.003,\n)\n\nenvs = make_vec_env(\"LunarLander-v3\", n_envs=16, seed=0, env_kwargs={\"render_mode\": None})\n\nmodel = PPO(\"MlpPolicy\", envs, seed=0, device=\"cpu\", **settings)\nprint(model.policy.mlp_extractor, model.policy.action_net, model.policy.value_net, sep=\"\\n\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nsettings = dict(\n    n_steps=512, gamma=0.99, gae_lambda=0.95,\n    clip_range=0.2, n_epochs=4, batch_size=256,\n    ent_coef=0.01, vf_coef=0.5, max_grad_norm=0.5, learning_rate=0.003,\n)\n\nenvs = make_vec_env(\"LunarLander-v3\", n_envs=16, seed=0, env_kwargs={\"render_mode\": None})\n\nmodel = PPO(\"MlpPolicy\", envs, seed=0, device=\"cpu\", **settings)\nprint(model.policy.mlp_extractor, model.policy.action_net, model.policy.value_net, sep=\"\\n\")\n\n\n\nMlpExtractor(\n  (policy_net): Sequential(\n    (0): Linear(in_features=8, out_features=64, bias=True)\n    (1): Tanh()\n    (2): Linear(in_features=64, out_features=64, bias=True)\n    (3): Tanh()\n  )\n  (value_net): Sequential(\n    (0): Linear(in_features=8, out_features=64, bias=True)\n    (1): Tanh()\n    (2): Linear(in_features=64, out_features=64, bias=True)\n    (3): Tanh()\n  )\n)\nLinear(in_features=64, out_features=4, bias=True)\nLinear(in_features=64, out_features=1, bias=True)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-2-train",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-2-train",
+    "title": "Lab 5 — The same PPO with Stable-Baselines3",
+    "section": "Part 2: train",
+    "text": "Part 2: train\nThe same as Lab 2: 60 rounds × 16 landers × 512 steps = 491,520 steps · SB3 counts total steps, not rounds\n# ✏️ TODO 2 (▶ video 2:25): Train as much as in Lab 2: rounds × landers × steps\nmodel.set_logger(configure(\"ppo_log\", [\"csv\"]))\nstart = time.time()\nmodel.learn(total_timesteps=___)\nprint(\"trained\", model.num_timesteps, \"steps in\", round(time.time() - start), \"seconds\")\n\nrows = list(csv.DictReader(open(\"ppo_log/progress.csv\")))\nnames = [\"rollout/ep_rew_mean\", \"train/explained_variance\", \"train/entropy_loss\", \"train/clip_fraction\"]\nfig, axes = plt.subplots(1, 4, figsize=(15, 3))\nfor ax, name in zip(axes, names):\n    ax.plot([float(row[name] or \"nan\") for row in rows])\n    ax.set_title(name)\nplt.tight_layout(); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmodel.set_logger(configure(\"ppo_log\", [\"csv\"]))\nstart = time.time()\nmodel.learn(total_timesteps=60 * 16 * 512)\nprint(\"trained\", model.num_timesteps, \"steps in\", round(time.time() - start), \"seconds\")\n\nrows = list(csv.DictReader(open(\"ppo_log/progress.csv\")))\nnames = [\"rollout/ep_rew_mean\", \"train/explained_variance\", \"train/entropy_loss\", \"train/clip_fraction\"]\nfig, axes = plt.subplots(1, 4, figsize=(15, 3))\nfor ax, name in zip(axes, names):\n    ax.plot([float(row[name] or \"nan\") for row in rows])\n    ax.set_title(name)\nplt.tight_layout(); plt.show()\n\n\n\ntrained 491520 steps in 20 seconds",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-3-does-it-land",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-3-does-it-land",
+    "title": "Lab 5 — The same PPO with Stable-Baselines3",
+    "section": "Part 3: does it land?",
+    "text": "Part 3: does it land?\nThe same exam as Lab 2: 100 new episodes, seeds 10000–10099\n# ✏️ TODO 3 (▶ video 3:20): Ask the model for an action: pass obs and the deterministic option\ndef exam(model, deterministic):\n    torch.manual_seed(0)\n    env, scores, landings = gym.make(\"LunarLander-v3\"), [], 0\n    for seed in range(10000, 10100):\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        while not done:\n            action, _ = ___\n            obs, reward, terminated, truncated, info = env.step(int(action))\n            total, done = total + reward, terminated or truncated\n        scores.append(total)\n        landings += int(reward == 100)\n    return landings, round(np.mean(scores))\n\nprint(\"our PPO, Lab 2          (94, 258)\")\nprint(\"SB3, sampling          \", exam(model, deterministic=False))\nprint(\"SB3, most likely action\", exam(model, deterministic=True))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef exam(model, deterministic):\n    torch.manual_seed(0)\n    env, scores, landings = gym.make(\"LunarLander-v3\"), [], 0\n    for seed in range(10000, 10100):\n        obs, info = env.reset(seed=seed)\n        total, done = 0.0, False\n        while not done:\n            action, _ = model.predict(obs, deterministic=deterministic)\n            obs, reward, terminated, truncated, info = env.step(int(action))\n            total, done = total + reward, terminated or truncated\n        scores.append(total)\n        landings += int(reward == 100)\n    return landings, round(np.mean(scores))\n\nprint(\"our PPO, Lab 2          (94, 258)\")\nprint(\"SB3, sampling          \", exam(model, deterministic=False))\nprint(\"SB3, most likely action\", exam(model, deterministic=True))\n\n\n\nour PPO, Lab 2          (94, 258)\nSB3, sampling           (92, 258)\nSB3, most likely action (94, 251)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-4-the-same-name-but-not-the-same-numbers",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-4-the-same-name-but-not-the-same-numbers",
+    "title": "Lab 5 — The same PPO with Stable-Baselines3",
+    "section": "Part 4: the same name, but not the same numbers",
+    "text": "Part 4: the same name, but not the same numbers\nWith just PPO(\"MlpPolicy\", envs), the library uses its own default values\ndefaults = inspect.signature(PPO).parameters\nfor name, ours in settings.items():\n    default = defaults[name].default\n    print(f\"{name:14} ours {ours:&lt;6} default {default:&lt;7} {'' if ours == default else '&lt;- different'}\")\nn_steps        ours 512    default 2048    &lt;- different\ngamma          ours 0.99   default 0.99    \ngae_lambda     ours 0.95   default 0.95    \nclip_range     ours 0.2    default 0.2     \nn_epochs       ours 4      default 10      &lt;- different\nbatch_size     ours 256    default 64      &lt;- different\nent_coef       ours 0.01   default 0.0     &lt;- different\nvf_coef        ours 0.5    default 0.5     \nmax_grad_norm  ours 0.5    default 0.5     \nlearning_rate  ours 0.003  default 0.0003  &lt;- different",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-5-what-the-library-adds",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-5-what-the-library-adds",
+    "title": "Lab 5 — The same PPO with Stable-Baselines3",
+    "section": "Part 5: what the library adds",
+    "text": "Part 5: what the library adds\n\nSaving a model, and loading it back\nA detail ours doesn’t have: when an episode is cut off at 1,000 steps, SB3 has the critic guess the value of the rest, instead of treating it as a real ending\n\n# ✏️ TODO 4 (▶ video 5:19): Load the model back from the file lander\nmodel.save(\"lander\")\nloaded = ___\nprint(\"loaded model:\", exam(loaded, deterministic=True))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nmodel.save(\"lander\")\nloaded = PPO.load(\"lander\", device=\"cpu\")\nprint(\"loaded model:\", exam(loaded, deterministic=True))\n\n\n\nloaded model: (94, 251)",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-6-the-same-dials-on-microduck",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#part-6-the-same-dials-on-microduck",
+    "title": "Lab 5 — The same PPO with Stable-Baselines3",
+    "section": "Part 6: the same dials on Microduck",
+    "text": "Part 6: the same dials on Microduck\nThe code that teaches Microduck to walk (microduck_rl) uses another library, rsl_rl · some argument names differ, but they’re the same dials\n\n\n\nSB3\nrsl_rl\nour lander\nMicroduck walking\n\n\n\n\nn_steps\nnum_steps_per_env\n512\n24\n\n\ngamma\ngamma\n0.99\n0.99\n\n\ngae_lambda\nlam\n0.95\n0.95\n\n\nclip_range\nclip_param\n0.2\n0.2\n\n\nent_coef\nentropy_coef\n0.01\n0.01\n\n\nn_epochs\nnum_learning_epochs\n4\n5",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#summary-try-it",
+    "href": "ep09-actor-critic-ppo/ep09-lab5-sb3.html#summary-try-it",
+    "title": "Lab 5 — The same PPO with Stable-Baselines3",
+    "section": "Summary + try it",
+    "text": "Summary + try it\n\n\n\n100 new episodes · seed 0\nlanded\nmean return\n\n\n\n\nour PPO (Lab 2)\n94\n258\n\n\nSB3, same settings\n92\n258\n\n\n\n\nEvery argument of PPO(...) we used is code we have already written ourselves\nDefaults don’t suit every task: read them from the library, and always report your numbers\nOther SB3 seeds landed 51–92 (ours 79–92) · several details inside differ; we didn’t test which one is the cause\n\nTry it: set seed to 2 and compare the two deterministic options · or use PPO(\"MlpPolicy\", \"CartPole-v1\") on the task from Lab 1\nNext: the EP09 recap",
+    "crumbs": [
+      "Season 2 · Learning (EP06–EP09)",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
     ]
   }
 ]
