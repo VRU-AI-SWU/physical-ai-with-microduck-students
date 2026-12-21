@@ -1,0 +1,1806 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>EP10 Train Microduck to walk – Physical AI: From Zero to Microduck</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../ep10-train-microduck-walk/ep10-lab1-read-config.html" rel="next">
+<link href="../ep09-actor-critic-ppo/ep09-lab5-sb3.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-163ef9275c2a66b11cebe983e0e85afc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-72698f2fab84f53d1e3ec34f5bc9abb6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-163ef9275c2a66b11cebe983e0e85afc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../assets/home.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep10-train-microduck-walk/index.html">Season 3 · Microduck (EP10–EP14)</a></li><li class="breadcrumb-item"><a href="../ep10-train-microduck-walk/index.html"><span class="chapter-title">EP10 Train Microduck to walk</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Physical AI: From Zero to Microduck</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Season 1 · The Body (EP01–EP05)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep01-what-is-physical-ai/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP01 What is Physical AI?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP02 Coordinates and Rotation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab1-rotation-numpy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Rotation matrices with NumPy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab2-forward-kinematics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Forward kinematics of a two-joint leg</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab3-workspace.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Workspace: where can the foot reach?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep02-coordinates-rotation/ep02-lab4-imu-quaternion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — Read Microduck’s IMU quaternion with SciPy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep03-robot-body-mujoco/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP03 The Robot’s Body and MuJoCo</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep03-robot-body-mujoco/ep03-lab1-mujoco-basics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — MuJoCo basics: MjModel, MjData and stepping</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep03-robot-body-mujoco/ep03-lab2-joint-plot.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Read joint angles and plot them: does the servo keep up?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep03-robot-body-mujoco/ep03-lab3-timestep.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — What happens when the timestep grows?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep04-build-robot-mjcf/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP04 Building a Robot with MJCF</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep04-build-robot-mjcf/ep04-lab1-two-joint-leg.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Write a two-joint leg on the floor in MJCF</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep04-build-robot-mjcf/ep04-lab2-mass-friction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Change mass and friction and watch what happens</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep04-build-robot-mjcf/ep04-lab3-read-microduck.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Read Microduck’s model in <code>microduck_rl</code></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep04-build-robot-mjcf/ep04-lab4-mjspec.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — Build the same leg with <code>MjSpec</code> in Python</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep05-pd-control/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP05 PD Control</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep05-pd-control/ep05-lab1-pd-pendulum.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — PD control on a pendulum</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep05-pd-control/ep05-lab2-pd-leg-gains.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — PD on the EP04 leg: comparing sets of gains</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep05-pd-control/ep05-lab3-push-leg.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Pushing the leg: how far can PD pull it back?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep05-pd-control/ep05-lab4-mujoco-position.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — Letting MuJoCo do the PD: the position actuator and Microduck’s servo</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Season 2 · Learning (EP06–EP09)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep06-rl-mdp/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP06 RL and MDP</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep06-rl-mdp/ep06-lab1-gym-reset-step.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Gymnasium: reset and step</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep06-rl-mdp/ep06-lab2-hand-policy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Writing a policy by hand</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep06-rl-mdp/ep06-lab3-change-reward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Change the reward, see what counts as good</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep06-rl-mdp/ep06-lab4-own-env.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — Our own Gymnasium environment: a leg that has to stand up</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep07-value-q-learning/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP07 Value and Q-learning</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep07-value-q-learning/ep07-lab1-q-learning-frozenlake.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Writing Q-learning on FrozenLake</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep07-value-q-learning/ep07-lab2-sweep-params.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Sweeping the learning rate, discount and epsilon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep07-value-q-learning/ep07-lab3-cartpole-bins.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — A Q-table for the cart-pole</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep08-neural-policy-gradient/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP08 Neural networks and policy gradient</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep08-neural-policy-gradient/ep08-lab1-pytorch-policy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — PyTorch for a policy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep08-neural-policy-gradient/ep08-lab2-reinforce-cartpole.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — REINFORCE on CartPole</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep08-neural-policy-gradient/ep08-lab3-seeds.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — REINFORCE across seeds</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep09-actor-critic-ppo/index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EP09 Actor-critic and PPO</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep09-actor-critic-ppo/ep09-lab1-critic-cartpole.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Add a critic to REINFORCE</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep09-actor-critic-ppo/ep09-lab2-ppo-lunarlander.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Write PPO on LunarLander</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep09-actor-critic-ppo/ep09-lab3-hyperparameters.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Change one hyperparameter at a time</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep09-actor-critic-ppo/ep09-lab4-plot-clinic.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — Graph clinic: diagnose a broken training run</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep09-actor-critic-ppo/ep09-lab5-sb3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 5 — The same PPO with Stable-Baselines3</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Season 3 · Microduck (EP10–EP14)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep10-train-microduck-walk/index.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">EP10 Train Microduck to walk</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep10-train-microduck-walk/ep10-lab1-read-config.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 1 — Read the recipe that teaches Microduck to walk</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep10-train-microduck-walk/ep10-lab2-smoke-test.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 2 — Smoke test: taste before you cook</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 3 — Tell it to walk, then measure it</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lab 4 — Watch it learn to walk</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#from-four-buttons-to-fourteen-joints" id="toc-from-four-buttons-to-fourteen-joints" class="nav-link" data-scroll-target="#from-four-buttons-to-fourteen-joints">From four buttons to fourteen joints</a></li>
+  <li><a href="#thousands-of-robots-practicing-together" id="toc-thousands-of-robots-practicing-together" class="nav-link" data-scroll-target="#thousands-of-robots-practicing-together">Thousands of robots practicing together</a></li>
+  <li><a href="#why-a-gpu-mujoco-warp" id="toc-why-a-gpu-mujoco-warp" class="nav-link" data-scroll-target="#why-a-gpu-mujoco-warp">Why a GPU: MuJoCo Warp</a></li>
+  <li><a href="#mjlab-an-environment-written-as-a-recipe" id="toc-mjlab-an-environment-written-as-a-recipe" class="nav-link" data-scroll-target="#mjlab-an-environment-written-as-a-recipe">mjlab: an environment written as a recipe</a></li>
+  <li><a href="#what-the-robot-sees-and-what-it-commands" id="toc-what-the-robot-sees-and-what-it-commands" class="nav-link" data-scroll-target="#what-the-robot-sees-and-what-it-commands">What the robot sees, and what it commands</a></li>
+  <li><a href="#the-reward-for-walking" id="toc-the-reward-for-walking" class="nav-link" data-scroll-target="#the-reward-for-walking">The reward for walking</a></li>
+  <li><a href="#center-of-mass-and-the-support-area" id="toc-center-of-mass-and-the-support-area" class="nav-link" data-scroll-target="#center-of-mass-and-the-support-area">Center of mass and the support area</a></li>
+  <li><a href="#one-step-fall-and-catch-yourself-in-time" id="toc-one-step-fall-and-catch-yourself-in-time" class="nav-link" data-scroll-target="#one-step-fall-and-catch-yourself-in-time">One step: fall, and catch yourself in time</a></li>
+  <li><a href="#easy-first-harder-later" id="toc-easy-first-harder-later" class="nav-link" data-scroll-target="#easy-first-harder-later">Easy first, harder later</a></li>
+  <li><a href="#terms" id="toc-terms" class="nav-link" data-scroll-target="#terms">Terms</a></li>
+  <li><a href="#what-the-labs-showed" id="toc-what-the-labs-showed" class="nav-link" data-scroll-target="#what-the-labs-showed">What the labs showed</a></li>
+  <li><a href="#lab" id="toc-lab" class="nav-link" data-scroll-target="#lab">Labs</a></li>
+  <li><a href="#review-questions" id="toc-review-questions" class="nav-link" data-scroll-target="#review-questions">Review questions</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading">Further reading</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../ep10-train-microduck-walk/index.html">Season 3 · Microduck (EP10–EP14)</a></li><li class="breadcrumb-item"><a href="../ep10-train-microduck-walk/index.html"><span class="chapter-title">EP10 Train Microduck to walk</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">EP10 Train Microduck to walk</span></h1>
+<p class="subtitle lead">Class 10 · Parallel environments · MuJoCo Warp · mjlab and the env config · Observations, actions, commands · The walking reward · Center of mass · Curriculum · Smoke test · Measuring a policy</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>🎬 Videos and notebooks
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Videos:</strong> theory (≈10 min) → Labs 1–4 (5–9 min) → recap (≈5 min) in the playlist <em>Physical AI with Microduck</em> on the <a href="https://www.youtube.com/@cogito-space">Cogito-Space channel</a>, in English with English and Thai subtitles (switch in ⚙️); the Thai audio track is coming</li>
+<li><strong>Notebooks:</strong> English notebooks for every lab in the <a href="#lab">Labs</a> table, each with a ✏️ starter (fill in the TODOs) and a ✅ solution</li>
+<li><strong>You need:</strong> Google Colab (or Python 3.10+). Labs 1, 3 and 4 need no GPU; Lab 2 runs best on a Colab T4 GPU, and its smoke test also runs on a CPU. Full training takes about five hours on a T4, so Labs 3 and 4 download a trained policy and its checkpoints instead</li>
+</ul>
+</div>
+</div>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<p>By the end of this EP, you will be able to</p>
+<ol type="1">
+<li>explain why training thousands of simulated robots at once speeds up PPO, and why that needs a GPU</li>
+<li>name the seven parts of an mjlab env config and say what each one decides</li>
+<li>list what goes into Microduck’s policy (61 numbers) and what comes out (14 joint targets), and say what only the critic sees</li>
+<li>compute the speed-following reward, and explain why standing still still earns points</li>
+<li>explain with the center of mass and the support area why walking on two legs is hard</li>
+<li>run a smoke test, read its log, and catch a penalty with the wrong sign</li>
+<li>measure a trained policy: speed against the command, footsteps, and pushes</li>
+<li>explain why a flat reward curve can hide big changes in behavior</li>
+</ol>
+</section>
+<section id="from-four-buttons-to-fourteen-joints" class="level2">
+<h2 class="anchored" data-anchor-id="from-four-buttons-to-fourteen-joints">From four buttons to fourteen joints</h2>
+<p>In EP09, PPO taught a spacecraft to land with four buttons to choose from. Microduck has <strong>14 joints</strong>, has to command all of them <strong>50 times a second</strong>, and one mistake can make it fall. We don’t need a new algorithm: the code that trains Microduck uses the same PPO. What we need is far more practice. This EP answers three questions: how do we give the robot enough practice, how do we say what walking we want, and why is walking on two legs so hard?</p>
+</section>
+<section id="thousands-of-robots-practicing-together" class="level2">
+<h2 class="anchored" data-anchor-id="thousands-of-robots-practicing-together">Thousands of robots practicing together</h2>
+<p>Picture a school for bicycle riding. One student takes a long time to fall in every possible way; four thousand students sharing one brain learn from every fall at once. Microduck trains with <strong>4,096 simulated robots</strong> that share one policy. Each takes 24 steps, so one round (an <strong>iteration</strong>) collects 4,096 × 24 = <strong>98,304 steps</strong>, then PPO updates the policy once. A single robot would need about 33 minutes to collect that much, and almost 23 days of nonstop walking for a thousand rounds.</p>
+<p>This matters because PPO throws its data away after each update: the data must come from the current policy. Rudin et al.&nbsp;trained a four-legged robot to walk on flat ground in under four minutes on one GPU this way <span class="citation" data-cites="rudin2022learning">(<a href="../index.html#ref-rudin2022learning" role="doc-biblioref">Rudin et al. 2022</a>)</span>. A two-legged robot like Microduck takes longer.</p>
+</section>
+<section id="why-a-gpu-mujoco-warp" class="level2">
+<h2 class="anchored" data-anchor-id="why-a-gpu-mujoco-warp">Why a GPU: MuJoCo Warp</h2>
+<p>A CPU is like a skilled chef cooking a few pancakes at a time; a GPU is a giant griddle that cooks thousands, as long as each one gets the same treatment. Every Microduck has the same body and the same physics equations, only the numbers differ, so the work fits a GPU well. <strong>MuJoCo Warp</strong> is MuJoCo’s physics rewritten to run many worlds at once on an NVIDIA GPU, and since the networks already live on the GPU, the data never has to travel back and forth. Without an NVIDIA GPU, training like this is too slow, which is why the labs use a Colab GPU and a policy we trained for you.</p>
+</section>
+<section id="mjlab-an-environment-written-as-a-recipe" class="level2">
+<h2 class="anchored" data-anchor-id="mjlab-an-environment-written-as-a-recipe">mjlab: an environment written as a recipe</h2>
+<p>In EP06 we wrote an environment ourselves, with <code>reset</code>, <code>step</code> and the reward inside. <strong>mjlab</strong> runs the whole simulation loop for us, and we only write the <strong>env config</strong>: a recipe instead of a kitchen <span class="citation" data-cites="mjlab2026">(<a href="../index.html#ref-mjlab2026" role="doc-biblioref"><span class="nocase">Zakka et al.</span> 2026</a>)</span>.</p>
+<div id="tbl-recipe" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-recipe-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;40.1: The seven parts of the env config
+</figcaption>
+<div aria-describedby="tbl-recipe-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Part</th>
+<th>What it decides</th>
+<th>Example</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>observations</td>
+<td>what the robot sees</td>
+<td>61 numbers for the actor</td>
+<td>from EP06</td>
+</tr>
+<tr class="even">
+<td>actions</td>
+<td>what it can move</td>
+<td>14 joint targets</td>
+<td>from EP06</td>
+</tr>
+<tr class="odd">
+<td>rewards</td>
+<td>what earns points</td>
+<td>16 weighted items</td>
+<td>from EP06</td>
+</tr>
+<tr class="even">
+<td>terminations</td>
+<td>when an episode ends</td>
+<td>body tilted more than 70° = a fall</td>
+<td>from EP06</td>
+</tr>
+<tr class="odd">
+<td>commands</td>
+<td>what we ask it to do</td>
+<td>walk forward at 0.3 m/s</td>
+<td><strong>new</strong></td>
+</tr>
+<tr class="even">
+<td>events</td>
+<td>random things that happen</td>
+<td>a push every 3–6 s</td>
+<td><strong>new</strong></td>
+</tr>
+<tr class="odd">
+<td>curriculum</td>
+<td>harder little by little</td>
+<td>the jerky-move penalty grows</td>
+<td><strong>new</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Microduck’s walking task is <code>Mjlab-Velocity-Flat-MicroDuck</code>, defined in <code>microduck_velocity_env_cfg.py</code> of Pollen Robotics’ <a href="https://github.com/pollen-robotics/microduck_rl">microduck_rl</a> at commit bae39f5 (Apache-2.0). The reward lines start with <code>cfg.rewards</code>.</p>
+</section>
+<section id="what-the-robot-sees-and-what-it-commands" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-robot-sees-and-what-it-commands">What the robot sees, and what it commands</h2>
+<div id="tbl-obs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-obs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;40.2: The policy’s 61 inputs (counted in Lab 1)
+</figcaption>
+<div aria-describedby="tbl-obs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Into the actor</th>
+<th style="text-align: right;">Numbers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>how fast the body rotates (gyro)</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>which way gravity points (is it tilting?)</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="odd">
+<td>joint angles</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="even">
+<td>joint speeds</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="odd">
+<td>the last action</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="even">
+<td>commands: walking speed (3), head (4), body pose (6)</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="odd">
+<td><strong>total</strong></td>
+<td style="text-align: right;"><strong>61</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Out come <strong>14 target angles</strong>, one per joint. Each servo then moves its joint toward its target, like the PD control in EP05: the policy says <em>where</em> each joint should be, not which force to use.</p>
+<p>The real robot has no sensor that measures its body speed directly, so the actor never sees it. The simulator knows it, though, so during training the <strong>critic</strong> gets this <strong>privileged information</strong> too (body speed, foot heights, air time, foot contacts and forces), like a coach checking the answer key. That works because only the actor goes onto the robot.</p>
+</section>
+<section id="the-reward-for-walking" class="level2">
+<h2 class="anchored" data-anchor-id="the-reward-for-walking">The reward for walking</h2>
+<p>We never say how to move the legs; we give points for the result. The main points come from <strong>velocity tracking</strong>:</p>
+<p><span class="math display">\[r = w \cdot \exp\!\left(-\frac{(\text{asked} - \text{walked})^2}{\sigma^2}\right), \qquad w = 2,\ \sigma^2 = 0.1\]</span></p>
+<div id="tbl-track" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-track-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;40.3: Speed-following points (Lab 1)
+</figcaption>
+<div aria-describedby="tbl-track-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Asked</th>
+<th style="text-align: right;">Walked</th>
+<th style="text-align: right;">Points (of 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0.3 m/s</td>
+<td style="text-align: right;">0.3 m/s</td>
+<td style="text-align: right;"><strong>2.00</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0.3 m/s</td>
+<td style="text-align: right;">0.2 m/s</td>
+<td style="text-align: right;"><strong>1.81</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">0.3 m/s</td>
+<td style="text-align: right;">0 (stands still)</td>
+<td style="text-align: right;"><strong>0.81</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Standing still earns 0.81 with less risk of falling than a step, so a beginner may just stand there. That’s why <strong>air time</strong> gives points to a foot that stays in the air between 0.125 and 0.3 s; faster shuffling earns none. More items reward an upright body and punish jerky moves, sliding feet and legs hitting each other: <strong>16 items</strong> in all, each multiplied by its weight and added up. The robot maximizes that total, which may not be the walk we had in mind; EP11 is about exactly that.</p>
+</section>
+<section id="center-of-mass-and-the-support-area" class="level2">
+<h2 class="anchored" data-anchor-id="center-of-mass-and-the-support-area">Center of mass and the support area</h2>
+<p>Stand sideways against a wall, left shoulder and left foot touching it, and lift your right foot: you can’t. Your <strong>center of mass</strong> (the average position of all your mass) must be above your <strong>support area</strong> (the area enclosed by everything touching the floor), and the wall stops you from leaning left.</p>
+<p>Microduck standing has its center of mass about <strong>14 cm</strong> above the floor, midway between its feet. Each foot is only 5.4 × 4.1 cm. Lift one foot without moving, and the center of mass lands about 2 cm outside the other foot: it falls toward the lifted side. So it has to shift its weight first.</p>
+</section>
+<section id="one-step-fall-and-catch-yourself-in-time" class="level2">
+<h2 class="anchored" data-anchor-id="one-step-fall-and-catch-yourself-in-time">One step: fall, and catch yourself in time</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TB
+  D["1 · both feet down&lt;br/&gt;(double support)"] --&gt; S["2 · shift the weight&lt;br/&gt;to one foot"]
+  S --&gt; W["3 · the other foot swings&lt;br/&gt;(single support: riskiest)"]
+  W --&gt; L["4 · it lands and&lt;br/&gt;takes the weight"]
+  L --&gt; D
+</pre>
+</div>
+<p></p><figcaption> The four phases of a step</figcaption> </figure><p></p>
+</div>
+</div>
+</div>
+<p>While walking, the center of mass may leave the foot for a moment: you let yourself fall forward a little and catch yourself with the next foot. A foot in the air for 0.2 s gives a 50 Hz policy only <strong>10 chances</strong> to decide. None of these phases is written in the code: the robot finds them by falling countless times. Lab 3 plots its footsteps to check.</p>
+</section>
+<section id="easy-first-harder-later" class="level2">
+<h2 class="anchored" data-anchor-id="easy-first-harder-later">Easy first, harder later</h2>
+<ul>
+<li><strong>Curriculum:</strong> at first the jerky-move penalty is light (−0.1), so the robot dares to lift its feet. Once it walks, the penalty grows step by step to <strong>−1.0 by round 1,500</strong>. Punish hard from the start, and standing still would pay better than trying.</li>
+<li><strong>Domain randomization:</strong> the 4,096 robots differ a little: mass, center of mass, floor grip (0.7–1.3), and a push every 3–6 s. The policy has to walk in many worlds instead of memorizing one. EP12 goes deeper, when the robot leaves the simulator.</li>
+</ul>
+<p>On a GPU, the same seed may not give the same numbers to the last digit. If yours differ a little from the video, you didn’t do anything wrong.</p>
+</section>
+<section id="terms" class="level2">
+<h2 class="anchored" data-anchor-id="terms">Terms</h2>
+<div id="tbl-terms" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-terms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;40.4: EP10 terms
+</figcaption>
+<div aria-describedby="tbl-terms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>What it is</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>parallel environments</td>
+<td>many copies of the same world running at once with one shared policy</td>
+<td>4,096 Microducks</td>
+</tr>
+<tr class="even">
+<td>iteration</td>
+<td>one round of PPO: collect data, then update the policy</td>
+<td>98,304 steps, then one update</td>
+</tr>
+<tr class="odd">
+<td>MuJoCo Warp</td>
+<td>MuJoCo’s physics rewritten to run many worlds at once on an NVIDIA GPU</td>
+<td>4,096 robots, one step</td>
+</tr>
+<tr class="even">
+<td>GPU</td>
+<td>a chip with thousands of small workers doing the same operation on different data</td>
+<td>the same step for every robot</td>
+</tr>
+<tr class="odd">
+<td>mjlab</td>
+<td>an open-source framework for training robots on MuJoCo Warp</td>
+<td>microduck_rl is built on it</td>
+</tr>
+<tr class="even">
+<td>env config</td>
+<td>a file that lists the parts of the environment instead of coding the loop</td>
+<td><code>cfg.rewards["air_time"].weight = 3.0</code></td>
+</tr>
+<tr class="odd">
+<td>command</td>
+<td>numbers that tell the policy what we want right now</td>
+<td>forward 0.3 m/s, turn 0</td>
+</tr>
+<tr class="even">
+<td>privileged information</td>
+<td>facts only the simulator knows, shown to the critic during training</td>
+<td>the true body speed</td>
+</tr>
+<tr class="odd">
+<td>velocity tracking</td>
+<td>points for moving at the commanded speed; full points when the error is zero</td>
+<td>asked 0.3, walked 0.2 → 1.81 of 2</td>
+</tr>
+<tr class="even">
+<td>air time</td>
+<td>how long a foot stays off the ground in one step</td>
+<td>0.2 s earns points, 0.05 s doesn’t</td>
+</tr>
+<tr class="odd">
+<td>center of mass (CoM)</td>
+<td>the average position of all the robot’s mass</td>
+<td>about 14 cm above the floor</td>
+</tr>
+<tr class="even">
+<td>support area</td>
+<td>the area enclosed by everything touching the floor</td>
+<td>both soles and the gap between them</td>
+</tr>
+<tr class="odd">
+<td>double / single support</td>
+<td>both feet down (safer) / one foot down while the other swings (riskiest)</td>
+<td>single support ≈ 0.2 s</td>
+</tr>
+<tr class="even">
+<td>curriculum</td>
+<td>a schedule that makes training harder over time</td>
+<td>jerky-move penalty −0.1 → −1.0</td>
+</tr>
+<tr class="odd">
+<td>domain randomization</td>
+<td>giving each simulated robot slightly different physics</td>
+<td>floor grip 0.7–1.3</td>
+</tr>
+<tr class="even">
+<td>smoke test</td>
+<td>a tiny run that checks everything works before the long one</td>
+<td>64 robots, 5 iterations</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="what-the-labs-showed" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-labs-showed">What the labs showed</h2>
+<blockquote class="blockquote">
+<p><strong>Lab 1 — Read the recipe:</strong> the real config has 2 observation groups, <strong>16 rewards</strong>, 4 terminations, 3 commands, 13 events and 7 curriculum items. The actor sees <strong>61</strong> numbers, and only the critic sees the body speed and the foot contacts. Air time has the highest weight (3.0), foot clearance the lowest (−2.0). With no policy, sending all-zero actions to hold the standing pose, the robot <strong>fell after 1.48 s</strong>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 2 — Smoke test:</strong> 64 robots, 5 rounds, exit code 0, no positive penalty, and the files are there. Then we left out one minus sign on the body-wobble penalty: still <strong>no error</strong>, and the mean reward went <strong>up, from 0.03 to 1.12</strong>. The Pollen team’s rule, <em>every penalty must be zero or negative</em>, caught it at once. Full training is 393,216,000 steps: at the smoke test’s 507 steps/s on a CPU that is about <strong>215 hours</strong> (nine days); on Colab’s T4 with 4,096 robots it ran at 19,900 steps/s, about <strong>5.5 hours</strong>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Lab 3 — Tell it to walk, then measure it:</strong> the trained policy is one ONNX file under 1 MB (61 in, 14 out). Driven by our own 50 Hz loop, it walks forward at 0.3 m/s without falling. But sweeping the command shows a <strong>dead zone</strong> (<a href="#tbl-sweep">table</a>). The formula from Lab 1 explains it: asked for 0.1, standing still already earns <strong>1.81 of 2</strong>, against 2.00 for walking perfectly. It switches feet about <strong>4 times a second</strong>, with both feet down only <strong>6%</strong> of the time. Pushed sideways five times at each strength: 0.3 m/s (as in training) → <strong>0</strong> falls, 0.6 → 1, 0.9 → 4.</p>
+</blockquote>
+<div id="tbl-sweep" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sweep-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;40.5: Asked against walked, forward speed (Lab 3)
+</figcaption>
+<div aria-describedby="tbl-sweep-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Asked (m/s)</th>
+<th style="text-align: right;">−0.4</th>
+<th style="text-align: right;">−0.3</th>
+<th style="text-align: right;">−0.2</th>
+<th style="text-align: right;">−0.1</th>
+<th style="text-align: right;">0</th>
+<th style="text-align: right;">0.1</th>
+<th style="text-align: right;">0.2</th>
+<th style="text-align: right;">0.3</th>
+<th style="text-align: right;">0.4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Walked (m/s)</td>
+<td style="text-align: right;">−0.21</td>
+<td style="text-align: right;">−0.18</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.12</td>
+<td style="text-align: right;">0.19</td>
+<td style="text-align: right;">0.25</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<blockquote class="blockquote">
+<p><strong>Lab 4 — Watch it learn to walk:</strong> the same measurements on the checkpoints (<a href="#tbl-rounds">table</a>). After round 1,000 the mean reward barely moves, yet the behavior changes a lot: up to round 1,000 it walks slowly too, but marches in place when told to stand; from round 1,500, with the jerky-move penalty at its heaviest and more robots told to stand, it learns to stand still, and slow commands become standing still too.</p>
+</blockquote>
+<div id="tbl-rounds" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-rounds-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;40.6: Mean forward speed (m/s) per checkpoint and command (Lab 4)
+</figcaption>
+<div aria-describedby="tbl-rounds-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Round</th>
+<th style="text-align: right;">forward 0.3</th>
+<th style="text-align: right;">slow 0.1</th>
+<th style="text-align: right;">stand 0</th>
+<th style="text-align: right;">backward −0.2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">fell at 1.0 s</td>
+<td style="text-align: right;">fell at 1.0 s</td>
+<td style="text-align: right;">fell at 1.0 s</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">0.10</td>
+<td style="text-align: right;">0.05</td>
+<td style="text-align: right;">0.01</td>
+<td style="text-align: right;">−0.02</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">0.23</td>
+<td style="text-align: right;">0.08</td>
+<td style="text-align: right;">0.01 (marching)</td>
+<td style="text-align: right;">−0.14</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">0.18</td>
+<td style="text-align: right;">0.05</td>
+<td style="text-align: right;">0.01 (marching)</td>
+<td style="text-align: right;">−0.14</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">0.16</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3,999</td>
+<td style="text-align: right;">0.18</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="lab" class="level2">
+<h2 class="anchored" data-anchor-id="lab">Labs</h2>
+<div id="tbl-labs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;40.7: EP10 notebooks (each lab has its own setup and pinned versions)
+</figcaption>
+<div aria-describedby="tbl-labs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Lab</th>
+<th>📖 On this site</th>
+<th>✏️ Starter</th>
+<th>✅ Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lab 1 — Read the recipe that teaches Microduck to walk</td>
+<td><a href="../ep10-train-microduck-walk/ep10-lab1-read-config.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep10-train-microduck-walk/ep10-lab1-read-config.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep10-train-microduck-walk/ep10-lab1-read-config.en.ipynb">Colab</a></td>
+</tr>
+<tr class="even">
+<td>Lab 2 — Smoke test: taste before you cook</td>
+<td><a href="../ep10-train-microduck-walk/ep10-lab2-smoke-test.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep10-train-microduck-walk/ep10-lab2-smoke-test.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep10-train-microduck-walk/ep10-lab2-smoke-test.en.ipynb">Colab</a></td>
+</tr>
+<tr class="odd">
+<td>Lab 3 — Tell it to walk, then measure it</td>
+<td><a href="../ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep10-train-microduck-walk/ep10-lab3-evaluate-policy.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep10-train-microduck-walk/ep10-lab3-evaluate-policy.en.ipynb">Colab</a></td>
+</tr>
+<tr class="even">
+<td>Lab 4 — Watch it learn to walk</td>
+<td><a href="../ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html">answers + outputs</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep10-train-microduck-walk/ep10-lab4-learning-to-walk.en.student.ipynb">Colab</a></td>
+<td><a href="https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep10-train-microduck-walk/ep10-lab4-learning-to-walk.en.ipynb">Colab</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>On Colab’s free CPU, Lab 3 takes about 15–20 minutes and Lab 4 about 35–40 minutes: they haven’t frozen. A GPU helps little there, because they simulate one robot at a time. The trained policy and checkpoints come from one training run on a Colab T4 (4,096 robots, 4,000 rounds, about five hours); all results above come from real runs.</p>
+<p><strong>Class 10 checkpoints:</strong> why train over four thousand robots at once (theory · Lab 2); what the smoke test catches (Lab 2); why the policy stands still when asked for 0.1 m/s (Labs 1 and 3); and why the reward curve isn’t enough (Lab 4).</p>
+<p><strong>Open question:</strong> the robot walks, but does it walk the way we want? If we want it to walk slowly when asked, and reach the speed we ask for, which part of the recipe do we change? In EP11, we design the reward.</p>
+</section>
+<section id="review-questions" class="level2">
+<h2 class="anchored" data-anchor-id="review-questions">Review questions</h2>
+<ol type="1">
+<li>One round collects 4,096 × 24 steps. Why does PPO need this much fresh data every round instead of reusing old data?</li>
+<li>Why does a GPU suit simulating thousands of identical robots, and what does MuJoCo Warp change compared with the MuJoCo we used since EP03?</li>
+<li>Name the seven parts of an env config. Which three are new compared with EP06?</li>
+<li>The real robot has no sensor for its body speed. Who sees that number during training, and why is that allowed?</li>
+<li>Asked for 0.3 m/s, the robot walks at 0.1. Compute its speed-following points (<span class="math inline">\(w = 2\)</span>, <span class="math inline">\(\sigma^2 = 0.1\)</span>).</li>
+<li>Why can’t Microduck simply lift one foot while standing still?</li>
+<li>A smoke test finishes with exit code 0. What else must you check before starting a five-hour run?</li>
+<li>Asked for 0.1 m/s, the trained policy stands still. Explain with the reward why.</li>
+<li>Between round 1,000 and round 3,999 the mean reward barely moves. What changed in the robot’s behavior, and how did we find out?</li>
+</ol>
+</section>
+<section id="further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="further-reading">Further reading</h2>
+<ul>
+<li><strong>Rudin et al.:</strong> <a href="https://arxiv.org/abs/2109.11978">Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning</a> <span class="citation" data-cites="rudin2022learning">(<a href="../index.html#ref-rudin2022learning" role="doc-biblioref">Rudin et al. 2022</a>)</span></li>
+<li><strong>mjlab:</strong> <a href="https://github.com/mujocolab/mjlab">documentation and code</a> · <a href="https://arxiv.org/abs/2601.22074">paper</a></li>
+<li><strong>MuJoCo Warp:</strong> <a href="https://github.com/google-deepmind/mujoco_warp">google-deepmind/mujoco_warp</a></li>
+<li><strong>Pollen Robotics:</strong> <a href="https://github.com/pollen-robotics/microduck_rl">microduck_rl</a> (README and AGENTS.md)</li>
+</ul>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-rudin2022learning" class="csl-entry" role="listitem">
+Rudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022. <span>“Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning.”</span> <em>Proceedings of the 5th Conference on Robot Learning</em>, Proceedings of machine learning research, vol. 164: 91–100. <a href="https://arxiv.org/abs/2109.11978">https://arxiv.org/abs/2109.11978</a>.
+</div>
+<div id="ref-mjlab2026" class="csl-entry" role="listitem">
+<span class="nocase">Zakka, Kevin et al.</span> 2026. <em>Mjlab</em>. <a href="https://arxiv.org/abs/2601.22074">https://arxiv.org/abs/2601.22074</a>.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<!-- Language switch: the Thai book is at the site root, the English book at /en/ with the same page paths. -->
+<style>
+  .lang-switch { display: inline-block; margin: .4rem 0 .2rem; padding: .15rem .6rem; border: 1px solid var(--bs-border-color, #dee2e6);
+                 border-radius: 999px; font-size: .85rem; text-decoration: none; }
+  .lang-switch:hover { background: var(--bs-tertiary-bg, #f1f3f5); }
+</style>
+<script>
+(function () {
+  var lib = document.querySelector('script[src*="site_libs/"], link[href*="site_libs/"]');
+  if (!lib) return;
+  var root = (lib.src || lib.href).split('site_libs/')[0];          // …/physical-ai-with-microduck-students/  or  …/en/
+  var isEn = /\/en\/$/.test(root);
+  var page = location.href.split('#')[0].slice(root.length);        // ch19/19-1-workflow-patterns/index.html
+  var other = isEn ? root.replace(/en\/$/, '') + page : root + 'en/' + page;
+  var a = document.createElement('a');
+  a.className = 'lang-switch';
+  a.href = other;
+  a.lang = isEn ? 'th' : 'en';
+  a.textContent = isEn ? '🇹🇭 ภาษาไทย' : '🇬🇧 English';
+  var spot = document.querySelector('.sidebar-header') || document.querySelector('#title-block-header') || document.body;
+  spot.appendChild(a);
+  // A page that exists in one language only (e.g. the Thai coding demo) → link to the other book's home.
+  fetch(other, { method: 'HEAD' }).then(function (r) {
+    if (!r.ok) a.href = isEn ? root.replace(/en\/$/, '') : root + 'en/';
+  }).catch(function () {});
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../ep09-actor-critic-ppo/ep09-lab5-sb3.html" class="pagination-link" aria-label="Lab 5 — The same PPO with Stable-Baselines3">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Lab 5 — The same PPO with Stable-Baselines3</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../ep10-train-microduck-walk/ep10-lab1-read-config.html" class="pagination-link" aria-label="Lab 1 — Read the recipe that teaches Microduck to walk">
+        <span class="nav-page-text"><span class="chapter-title">Lab 1 — Read the recipe that teaches Microduck to walk</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP09: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP10: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk coming soon parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk ready ▶ parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nReward design coming soon shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -54,7 +54,7 @@
     "href": "index.html#references",
     "title": "Physical AI: From Zero to Microduck",
     "section": "References",
-    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022.\n“Learning to Walk in Minutes Using Massively Parallel Deep\nReinforcement Learning.” Proceedings of the 5th Conference on\nRobot Learning, Proceedings of machine learning research, vol. 164:\n91–100. https://arxiv.org/abs/2109.11978.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
     "crumbs": [
       "Home"
     ]
@@ -4215,6 +4215,578 @@
     "crumbs": [
       "Season 2 · Learning (EP06–EP09)",
       "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — The same PPO with Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html",
+    "href": "ep10-train-microduck-walk/index.html",
+    "title": "EP10 Train Microduck to walk",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP, you will be able to",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#learning-objectives",
+    "href": "ep10-train-microduck-walk/index.html#learning-objectives",
+    "title": "EP10 Train Microduck to walk",
+    "section": "",
+    "text": "explain why training thousands of simulated robots at once speeds up PPO, and why that needs a GPU\nname the seven parts of an mjlab env config and say what each one decides\nlist what goes into Microduck’s policy (61 numbers) and what comes out (14 joint targets), and say what only the critic sees\ncompute the speed-following reward, and explain why standing still still earns points\nexplain with the center of mass and the support area why walking on two legs is hard\nrun a smoke test, read its log, and catch a penalty with the wrong sign\nmeasure a trained policy: speed against the command, footsteps, and pushes\nexplain why a flat reward curve can hide big changes in behavior",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#from-four-buttons-to-fourteen-joints",
+    "href": "ep10-train-microduck-walk/index.html#from-four-buttons-to-fourteen-joints",
+    "title": "EP10 Train Microduck to walk",
+    "section": "From four buttons to fourteen joints",
+    "text": "From four buttons to fourteen joints\nIn EP09, PPO taught a spacecraft to land with four buttons to choose from. Microduck has 14 joints, has to command all of them 50 times a second, and one mistake can make it fall. We don’t need a new algorithm: the code that trains Microduck uses the same PPO. What we need is far more practice. This EP answers three questions: how do we give the robot enough practice, how do we say what walking we want, and why is walking on two legs so hard?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#thousands-of-robots-practicing-together",
+    "href": "ep10-train-microduck-walk/index.html#thousands-of-robots-practicing-together",
+    "title": "EP10 Train Microduck to walk",
+    "section": "Thousands of robots practicing together",
+    "text": "Thousands of robots practicing together\nPicture a school for bicycle riding. One student takes a long time to fall in every possible way; four thousand students sharing one brain learn from every fall at once. Microduck trains with 4,096 simulated robots that share one policy. Each takes 24 steps, so one round (an iteration) collects 4,096 × 24 = 98,304 steps, then PPO updates the policy once. A single robot would need about 33 minutes to collect that much, and almost 23 days of nonstop walking for a thousand rounds.\nThis matters because PPO throws its data away after each update: the data must come from the current policy. Rudin et al. trained a four-legged robot to walk on flat ground in under four minutes on one GPU this way (Rudin et al. 2022). A two-legged robot like Microduck takes longer.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#why-a-gpu-mujoco-warp",
+    "href": "ep10-train-microduck-walk/index.html#why-a-gpu-mujoco-warp",
+    "title": "EP10 Train Microduck to walk",
+    "section": "Why a GPU: MuJoCo Warp",
+    "text": "Why a GPU: MuJoCo Warp\nA CPU is like a skilled chef cooking a few pancakes at a time; a GPU is a giant griddle that cooks thousands, as long as each one gets the same treatment. Every Microduck has the same body and the same physics equations, only the numbers differ, so the work fits a GPU well. MuJoCo Warp is MuJoCo’s physics rewritten to run many worlds at once on an NVIDIA GPU, and since the networks already live on the GPU, the data never has to travel back and forth. Without an NVIDIA GPU, training like this is too slow, which is why the labs use a Colab GPU and a policy we trained for you.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#mjlab-an-environment-written-as-a-recipe",
+    "href": "ep10-train-microduck-walk/index.html#mjlab-an-environment-written-as-a-recipe",
+    "title": "EP10 Train Microduck to walk",
+    "section": "mjlab: an environment written as a recipe",
+    "text": "mjlab: an environment written as a recipe\nIn EP06 we wrote an environment ourselves, with reset, step and the reward inside. mjlab runs the whole simulation loop for us, and we only write the env config: a recipe instead of a kitchen (Zakka et al. 2026).\n\n\n\nTable 40.1: The seven parts of the env config\n\n\n\n\n\n\n\n\n\n\n\nPart\nWhat it decides\nExample\n\n\n\n\n\nobservations\nwhat the robot sees\n61 numbers for the actor\nfrom EP06\n\n\nactions\nwhat it can move\n14 joint targets\nfrom EP06\n\n\nrewards\nwhat earns points\n16 weighted items\nfrom EP06\n\n\nterminations\nwhen an episode ends\nbody tilted more than 70° = a fall\nfrom EP06\n\n\ncommands\nwhat we ask it to do\nwalk forward at 0.3 m/s\nnew\n\n\nevents\nrandom things that happen\na push every 3–6 s\nnew\n\n\ncurriculum\nharder little by little\nthe jerky-move penalty grows\nnew\n\n\n\n\n\n\nMicroduck’s walking task is Mjlab-Velocity-Flat-MicroDuck, defined in microduck_velocity_env_cfg.py of Pollen Robotics’ microduck_rl at commit bae39f5 (Apache-2.0). The reward lines start with cfg.rewards.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#what-the-robot-sees-and-what-it-commands",
+    "href": "ep10-train-microduck-walk/index.html#what-the-robot-sees-and-what-it-commands",
+    "title": "EP10 Train Microduck to walk",
+    "section": "What the robot sees, and what it commands",
+    "text": "What the robot sees, and what it commands\n\n\n\nTable 40.2: The policy’s 61 inputs (counted in Lab 1)\n\n\n\n\n\nInto the actor\nNumbers\n\n\n\n\nhow fast the body rotates (gyro)\n3\n\n\nwhich way gravity points (is it tilting?)\n3\n\n\njoint angles\n14\n\n\njoint speeds\n14\n\n\nthe last action\n14\n\n\ncommands: walking speed (3), head (4), body pose (6)\n13\n\n\ntotal\n61\n\n\n\n\n\n\nOut come 14 target angles, one per joint. Each servo then moves its joint toward its target, like the PD control in EP05: the policy says where each joint should be, not which force to use.\nThe real robot has no sensor that measures its body speed directly, so the actor never sees it. The simulator knows it, though, so during training the critic gets this privileged information too (body speed, foot heights, air time, foot contacts and forces), like a coach checking the answer key. That works because only the actor goes onto the robot.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#the-reward-for-walking",
+    "href": "ep10-train-microduck-walk/index.html#the-reward-for-walking",
+    "title": "EP10 Train Microduck to walk",
+    "section": "The reward for walking",
+    "text": "The reward for walking\nWe never say how to move the legs; we give points for the result. The main points come from velocity tracking:\n\\[r = w \\cdot \\exp\\!\\left(-\\frac{(\\text{asked} - \\text{walked})^2}{\\sigma^2}\\right), \\qquad w = 2,\\ \\sigma^2 = 0.1\\]\n\n\n\nTable 40.3: Speed-following points (Lab 1)\n\n\n\n\n\nAsked\nWalked\nPoints (of 2)\n\n\n\n\n0.3 m/s\n0.3 m/s\n2.00\n\n\n0.3 m/s\n0.2 m/s\n1.81\n\n\n0.3 m/s\n0 (stands still)\n0.81\n\n\n\n\n\n\nStanding still earns 0.81 with less risk of falling than a step, so a beginner may just stand there. That’s why air time gives points to a foot that stays in the air between 0.125 and 0.3 s; faster shuffling earns none. More items reward an upright body and punish jerky moves, sliding feet and legs hitting each other: 16 items in all, each multiplied by its weight and added up. The robot maximizes that total, which may not be the walk we had in mind; EP11 is about exactly that.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#center-of-mass-and-the-support-area",
+    "href": "ep10-train-microduck-walk/index.html#center-of-mass-and-the-support-area",
+    "title": "EP10 Train Microduck to walk",
+    "section": "Center of mass and the support area",
+    "text": "Center of mass and the support area\nStand sideways against a wall, left shoulder and left foot touching it, and lift your right foot: you can’t. Your center of mass (the average position of all your mass) must be above your support area (the area enclosed by everything touching the floor), and the wall stops you from leaning left.\nMicroduck standing has its center of mass about 14 cm above the floor, midway between its feet. Each foot is only 5.4 × 4.1 cm. Lift one foot without moving, and the center of mass lands about 2 cm outside the other foot: it falls toward the lifted side. So it has to shift its weight first.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#one-step-fall-and-catch-yourself-in-time",
+    "href": "ep10-train-microduck-walk/index.html#one-step-fall-and-catch-yourself-in-time",
+    "title": "EP10 Train Microduck to walk",
+    "section": "One step: fall, and catch yourself in time",
+    "text": "One step: fall, and catch yourself in time\n\n\n\n\n\n\nflowchart TB\n  D[\"1 · both feet down&lt;br/&gt;(double support)\"] --&gt; S[\"2 · shift the weight&lt;br/&gt;to one foot\"]\n  S --&gt; W[\"3 · the other foot swings&lt;br/&gt;(single support: riskiest)\"]\n  W --&gt; L[\"4 · it lands and&lt;br/&gt;takes the weight\"]\n  L --&gt; D\n\n\n The four phases of a step \n\n\n\nWhile walking, the center of mass may leave the foot for a moment: you let yourself fall forward a little and catch yourself with the next foot. A foot in the air for 0.2 s gives a 50 Hz policy only 10 chances to decide. None of these phases is written in the code: the robot finds them by falling countless times. Lab 3 plots its footsteps to check.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#easy-first-harder-later",
+    "href": "ep10-train-microduck-walk/index.html#easy-first-harder-later",
+    "title": "EP10 Train Microduck to walk",
+    "section": "Easy first, harder later",
+    "text": "Easy first, harder later\n\nCurriculum: at first the jerky-move penalty is light (−0.1), so the robot dares to lift its feet. Once it walks, the penalty grows step by step to −1.0 by round 1,500. Punish hard from the start, and standing still would pay better than trying.\nDomain randomization: the 4,096 robots differ a little: mass, center of mass, floor grip (0.7–1.3), and a push every 3–6 s. The policy has to walk in many worlds instead of memorizing one. EP12 goes deeper, when the robot leaves the simulator.\n\nOn a GPU, the same seed may not give the same numbers to the last digit. If yours differ a little from the video, you didn’t do anything wrong.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#terms",
+    "href": "ep10-train-microduck-walk/index.html#terms",
+    "title": "EP10 Train Microduck to walk",
+    "section": "Terms",
+    "text": "Terms\n\n\n\nTable 40.4: EP10 terms\n\n\n\n\n\n\n\n\n\n\nTerm\nWhat it is\nExample\n\n\n\n\nparallel environments\nmany copies of the same world running at once with one shared policy\n4,096 Microducks\n\n\niteration\none round of PPO: collect data, then update the policy\n98,304 steps, then one update\n\n\nMuJoCo Warp\nMuJoCo’s physics rewritten to run many worlds at once on an NVIDIA GPU\n4,096 robots, one step\n\n\nGPU\na chip with thousands of small workers doing the same operation on different data\nthe same step for every robot\n\n\nmjlab\nan open-source framework for training robots on MuJoCo Warp\nmicroduck_rl is built on it\n\n\nenv config\na file that lists the parts of the environment instead of coding the loop\ncfg.rewards[\"air_time\"].weight = 3.0\n\n\ncommand\nnumbers that tell the policy what we want right now\nforward 0.3 m/s, turn 0\n\n\nprivileged information\nfacts only the simulator knows, shown to the critic during training\nthe true body speed\n\n\nvelocity tracking\npoints for moving at the commanded speed; full points when the error is zero\nasked 0.3, walked 0.2 → 1.81 of 2\n\n\nair time\nhow long a foot stays off the ground in one step\n0.2 s earns points, 0.05 s doesn’t\n\n\ncenter of mass (CoM)\nthe average position of all the robot’s mass\nabout 14 cm above the floor\n\n\nsupport area\nthe area enclosed by everything touching the floor\nboth soles and the gap between them\n\n\ndouble / single support\nboth feet down (safer) / one foot down while the other swings (riskiest)\nsingle support ≈ 0.2 s\n\n\ncurriculum\na schedule that makes training harder over time\njerky-move penalty −0.1 → −1.0\n\n\ndomain randomization\ngiving each simulated robot slightly different physics\nfloor grip 0.7–1.3\n\n\nsmoke test\na tiny run that checks everything works before the long one\n64 robots, 5 iterations",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#what-the-labs-showed",
+    "href": "ep10-train-microduck-walk/index.html#what-the-labs-showed",
+    "title": "EP10 Train Microduck to walk",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — Read the recipe: the real config has 2 observation groups, 16 rewards, 4 terminations, 3 commands, 13 events and 7 curriculum items. The actor sees 61 numbers, and only the critic sees the body speed and the foot contacts. Air time has the highest weight (3.0), foot clearance the lowest (−2.0). With no policy, sending all-zero actions to hold the standing pose, the robot fell after 1.48 s.\n\n\nLab 2 — Smoke test: 64 robots, 5 rounds, exit code 0, no positive penalty, and the files are there. Then we left out one minus sign on the body-wobble penalty: still no error, and the mean reward went up, from 0.03 to 1.12. The Pollen team’s rule, every penalty must be zero or negative, caught it at once. Full training is 393,216,000 steps: at the smoke test’s 507 steps/s on a CPU that is about 215 hours (nine days); on Colab’s T4 with 4,096 robots it ran at 19,900 steps/s, about 5.5 hours.\n\n\nLab 3 — Tell it to walk, then measure it: the trained policy is one ONNX file under 1 MB (61 in, 14 out). Driven by our own 50 Hz loop, it walks forward at 0.3 m/s without falling. But sweeping the command shows a dead zone (table). The formula from Lab 1 explains it: asked for 0.1, standing still already earns 1.81 of 2, against 2.00 for walking perfectly. It switches feet about 4 times a second, with both feet down only 6% of the time. Pushed sideways five times at each strength: 0.3 m/s (as in training) → 0 falls, 0.6 → 1, 0.9 → 4.\n\n\n\n\nTable 40.5: Asked against walked, forward speed (Lab 3)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAsked (m/s)\n−0.4\n−0.3\n−0.2\n−0.1\n0\n0.1\n0.2\n0.3\n0.4\n\n\n\n\nWalked (m/s)\n−0.21\n−0.18\n0.00\n0.00\n0.00\n0.00\n0.12\n0.19\n0.25\n\n\n\n\n\n\n\nLab 4 — Watch it learn to walk: the same measurements on the checkpoints (table). After round 1,000 the mean reward barely moves, yet the behavior changes a lot: up to round 1,000 it walks slowly too, but marches in place when told to stand; from round 1,500, with the jerky-move penalty at its heaviest and more robots told to stand, it learns to stand still, and slow commands become standing still too.\n\n\n\n\nTable 40.6: Mean forward speed (m/s) per checkpoint and command (Lab 4)\n\n\n\n\n\nRound\nforward 0.3\nslow 0.1\nstand 0\nbackward −0.2\n\n\n\n\n0\nfell at 1.0 s\nfell at 1.0 s\nfell at 1.0 s\n0.00\n\n\n50\n0.00\n0.00\n0.00\n0.00\n\n\n100\n0.10\n0.05\n0.01\n−0.02\n\n\n500\n0.23\n0.08\n0.01 (marching)\n−0.14\n\n\n1,000\n0.18\n0.05\n0.01 (marching)\n−0.14\n\n\n1,500\n0.16\n0.00\n0.00\n0.00\n\n\n3,999\n0.18\n0.00\n0.00\n0.00",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#lab",
+    "href": "ep10-train-microduck-walk/index.html#lab",
+    "title": "EP10 Train Microduck to walk",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 40.7: EP10 notebooks (each lab has its own setup and pinned versions)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Read the recipe that teaches Microduck to walk\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Smoke test: taste before you cook\nanswers + outputs\nColab\nColab\n\n\nLab 3 — Tell it to walk, then measure it\nanswers + outputs\nColab\nColab\n\n\nLab 4 — Watch it learn to walk\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nOn Colab’s free CPU, Lab 3 takes about 15–20 minutes and Lab 4 about 35–40 minutes: they haven’t frozen. A GPU helps little there, because they simulate one robot at a time. The trained policy and checkpoints come from one training run on a Colab T4 (4,096 robots, 4,000 rounds, about five hours); all results above come from real runs.\nClass 10 checkpoints: why train over four thousand robots at once (theory · Lab 2); what the smoke test catches (Lab 2); why the policy stands still when asked for 0.1 m/s (Labs 1 and 3); and why the reward curve isn’t enough (Lab 4).\nOpen question: the robot walks, but does it walk the way we want? If we want it to walk slowly when asked, and reach the speed we ask for, which part of the recipe do we change? In EP11, we design the reward.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#review-questions",
+    "href": "ep10-train-microduck-walk/index.html#review-questions",
+    "title": "EP10 Train Microduck to walk",
+    "section": "Review questions",
+    "text": "Review questions\n\nOne round collects 4,096 × 24 steps. Why does PPO need this much fresh data every round instead of reusing old data?\nWhy does a GPU suit simulating thousands of identical robots, and what does MuJoCo Warp change compared with the MuJoCo we used since EP03?\nName the seven parts of an env config. Which three are new compared with EP06?\nThe real robot has no sensor for its body speed. Who sees that number during training, and why is that allowed?\nAsked for 0.3 m/s, the robot walks at 0.1. Compute its speed-following points (\\(w = 2\\), \\(\\sigma^2 = 0.1\\)).\nWhy can’t Microduck simply lift one foot while standing still?\nA smoke test finishes with exit code 0. What else must you check before starting a five-hour run?\nAsked for 0.1 m/s, the trained policy stands still. Explain with the reward why.\nBetween round 1,000 and round 3,999 the mean reward barely moves. What changed in the robot’s behavior, and how did we find out?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#further-reading",
+    "href": "ep10-train-microduck-walk/index.html#further-reading",
+    "title": "EP10 Train Microduck to walk",
+    "section": "Further reading",
+    "text": "Further reading\n\nRudin et al.: Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning (Rudin et al. 2022)\nmjlab: documentation and code · paper\nMuJoCo Warp: google-deepmind/mujoco_warp\nPollen Robotics: microduck_rl (README and AGENTS.md)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#references",
+    "href": "ep10-train-microduck-walk/index.html#references",
+    "title": "EP10 Train Microduck to walk",
+    "section": "References",
+    "text": "References\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022. “Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning.” Proceedings of the 5th Conference on Robot Learning, Proceedings of machine learning research, vol. 164: 91–100. https://arxiv.org/abs/2109.11978.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "",
+    "text": "Setup\nEP10 · Train Microduck to walk · Previous video: the theory\nOpen the real config of the Mjlab-Velocity-Flat-MicroDuck task, then build an environment with one robot and look at it\nCheckpoint: point to the observations, actions, rewards, and domain randomization in the config",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#setup",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#setup",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "",
+    "text": "Pollen Robotics’ microduck_rl, pinned at commit bae39f5 · built on mjlab 1.3.0\nMuJoCo 3.10.0 and Warp 1.12.0, the versions microduck_rl really trains with\nNo GPU needed here · we’ll use Colab’s GPU in Lab 2\nMicroduck 3D models: CC BY-NC-SA 4.0 © Pollen Robotics\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n\nimport os, sys, math, warnings\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport torch, matplotlib.pyplot as plt\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.tasks.registry import load_env_cfg, load_rl_cfg\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-1-the-seven-parts-of-the-recipe",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-1-the-seven-parts-of-the-recipe",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "Part 1: the seven parts of the recipe",
+    "text": "Part 1: the seven parts of the recipe\nThe full file: microduck_rl/src/mjlab_microduck/tasks/microduck_velocity_env_cfg.py\ncfg = load_env_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\n\nparts = [\"observations\", \"actions\", \"rewards\", \"terminations\", \"commands\", \"events\", \"curriculum\"]\nfor part in parts:\n    terms = getattr(cfg, part)\n    print(f\"{part:13}{len(terms):3}  {', '.join(terms)}\", \"\\n\")\nobservations   2  actor, critic \n\nactions        1  joint_pos \n\nrewards       16  track_linear_velocity, track_angular_velocity, upright, pose, body_ang_vel, angular_momentum, dof_pos_limits, action_rate_l2, air_time, foot_clearance, foot_swing_height, foot_slip, self_collisions, head_pose_tracking, body_pose_tracking, head_pose_bias \n\nterminations   4  time_out, fell_over, out_of_terrain_bounds, nan_state \n\ncommands       3  twist, head_pose, body_pose \n\nevents        13  reset_base, reset_robot_joints, push_robot, foot_friction, encoder_bias, base_com, expand_bam_friction_fields, reset_action_history, randomize_com, randomize_head_com, randomize_mass_inertia, randomize_joint_friction, randomize_armature \n\ncurriculum     7  action_rate_weight, standing_envs, head_pose_range, body_pose_range, com_range, head_com_range, head_pose_bias_weight",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-2-what-the-robot-sees",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-2-what-the-robot-sees",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "Part 2: what the robot sees",
+    "text": "Part 2: what the robot sees\nBuild the real world from the config, with a single robot, and count the numbers in its observation\n%%capture\nfrom mjlab.envs import ManagerBasedRlEnv\ncfg.scene.num_envs = 1\ncfg.seed = 0\ncfg.viewer.distance, cfg.viewer.elevation = 0.7, -10\ncfg.viewer.width, cfg.viewer.height = 400, 400\nenv = ManagerBasedRlEnv(cfg, device=\"cpu\", render_mode=\"rgb_array\")\nobs, info = env.reset()\n# ✏️ TODO 1 (▶ video 2:35): Add each item's count of numbers to the total\nom = env.observation_manager\ntotal = 0\nfor name, shape in zip(om.active_terms[\"actor\"], om.group_obs_term_dim[\"actor\"]):\n    print(f\"{name:20}{shape[0]:3}\")\n    total += ___\nprint(\"actor sees\", total, \"numbers, and obs really has\", obs[\"actor\"].shape[1])\n\nextra = [name for name in om.active_terms[\"critic\"] if name not in om.active_terms[\"actor\"]]\nprint(\"only the critic sees:\", \", \".join(extra))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nom = env.observation_manager\ntotal = 0\nfor name, shape in zip(om.active_terms[\"actor\"], om.group_obs_term_dim[\"actor\"]):\n    print(f\"{name:20}{shape[0]:3}\")\n    total += shape[0]\nprint(\"actor sees\", total, \"numbers, and obs really has\", obs[\"actor\"].shape[1])\n\nextra = [name for name in om.active_terms[\"critic\"] if name not in om.active_terms[\"actor\"]]\nprint(\"only the critic sees:\", \", \".join(extra))\n\n\n\nbase_ang_vel          3\nprojected_gravity     3\njoint_pos            14\njoint_vel            14\nactions              14\ncommand               3\nhead_command          4\nbody_command          6\nactor sees 61 numbers, and obs really has 61\nonly the critic sees: base_lin_vel, foot_height, foot_air_time, foot_contact, foot_contact_forces",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-3-what-we-ask-and-what-it-commands",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-3-what-we-ask-and-what-it-commands",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "Part 3: what we ask, and what it commands",
+    "text": "Part 3: what we ask, and what it commands\n\ncommand = from us to the robot\naction = from the policy to the servos\n\ntwist = cfg.commands[\"twist\"]\nprint(\"forward m/s:\", twist.ranges.lin_vel_x, \"| sideways m/s:\", twist.ranges.lin_vel_y, \"| turn rad/s:\", twist.ranges.ang_vel_z)\nprint(\"a new command every\", twist.resampling_time_range, \"seconds\")\n\nact = cfg.actions[\"joint_pos\"]\nprint(\"action size:\", env.action_manager.total_action_dim, \"| scale:\", act.scale, \"| added to the home pose:\", act.use_default_offset)\nforward m/s: (-0.4, 0.4) | sideways m/s: (-0.3, 0.3) | turn rad/s: (-1.0, 1.0)\na new command every (3.0, 8.0) seconds\naction size: 14 | scale: 1.0 | added to the home pose: True",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-4-where-the-reward-is",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-4-where-the-reward-is",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "Part 4: where the reward is",
+    "text": "Part 4: where the reward is\nEvery item is weight × score · a positive weight is a reward, a negative one is a penalty\n# ✏️ TODO 2 (▶ video 4:14): Take each reward's weight from cfg.rewards\nweights = {name: ___ for name, term in cfg.rewards.items()}\nfor name, weight in sorted(weights.items(), key=lambda item: -item[1]):\n    print(f\"{weight:6.2f}  {name}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nweights = {name: term.weight for name, term in cfg.rewards.items()}\nfor name, weight in sorted(weights.items(), key=lambda item: -item[1]):\n    print(f\"{weight:6.2f}  {name}\")\n\n\n\n  3.00  air_time\n  2.00  track_linear_velocity\n  2.00  track_angular_velocity\n  2.00  upright\n  2.00  head_pose_tracking\n  1.00  pose\n  0.00  body_pose_tracking\n  0.00  head_pose_bias\n -0.02  angular_momentum\n -0.05  body_ang_vel\n -0.10  action_rate_l2\n -0.10  foot_slip\n -0.25  foot_swing_height\n -1.00  dof_pos_limits\n -1.00  self_collisions\n -2.00  foot_clearance\n# ✏️ TODO 3 (▶ video 4:42): score = weight × exp(−error² / std²)\nterm = cfg.rewards[\"track_linear_velocity\"]\ndef speed_score(asked, walked):\n    return term.weight * math.exp(___)\n\nfor walked in [0.3, 0.2, 0.0]:\n    print(f\"asked 0.3, walked {walked}: {speed_score(0.3, walked):.2f} of {term.weight}\")\n\nspeeds = [i / 100 for i in range(-40, 81)]\nplt.figure(figsize=(7, 3))\nplt.plot(speeds, [speed_score(0.3, s) for s in speeds])\nplt.scatter([0.3, 0.2, 0.0], [speed_score(0.3, s) for s in [0.3, 0.2, 0.0]], color=\"red\")\nplt.xlabel(\"walked speed (m/s)\"); plt.ylabel(\"points\"); plt.title(\"asked for 0.3 m/s\"); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nterm = cfg.rewards[\"track_linear_velocity\"]\ndef speed_score(asked, walked):\n    return term.weight * math.exp(-(asked - walked) ** 2 / term.params[\"std\"] ** 2)\n\nfor walked in [0.3, 0.2, 0.0]:\n    print(f\"asked 0.3, walked {walked}: {speed_score(0.3, walked):.2f} of {term.weight}\")\n\nspeeds = [i / 100 for i in range(-40, 81)]\nplt.figure(figsize=(7, 3))\nplt.plot(speeds, [speed_score(0.3, s) for s in speeds])\nplt.scatter([0.3, 0.2, 0.0], [speed_score(0.3, s) for s in [0.3, 0.2, 0.0]], color=\"red\")\nplt.xlabel(\"walked speed (m/s)\"); plt.ylabel(\"points\"); plt.title(\"asked for 0.3 m/s\"); plt.show()\n\n\n\nasked 0.3, walked 0.3: 2.00 of 2.0\nasked 0.3, walked 0.2: 1.81 of 2.0\nasked 0.3, walked 0.0: 0.81 of 2.0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-5-a-robot-that-cant-walk-yet",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-5-a-robot-that-cant-walk-yet",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "Part 5: a robot that can’t walk yet",
+    "text": "Part 5: a robot that can’t walk yet\nAsk for 0.3 m/s forward, but send an action of all zeros (hold the standing pose), and watch each score\nnames = env.reward_manager.active_terms\ncommand = env.command_manager.get_term(\"twist\").vel_command_b\nhistory, frames, fell = [], [], False\nobs, info = env.reset()\n# ✏️ TODO 4 (▶ video 5:46): Send the action that means 'hold the standing pose': 1 robot, 14 joints\nwhile not fell:\n    command[:] = torch.tensor([0.3, 0.0, 0.0])\n    if len(history) % 15 == 0:\n        frames.append(env.render())\n    obs, reward, fell, timeout, info = env.step(___)\n    history.append(env.reward_manager._step_reward[0].tolist())\nprint(\"fell after\", len(history) * env.step_dt, \"seconds\")\n\nfig, axes = plt.subplots(1, len(frames), figsize=(15, 3))\nfor i, (ax, frame) in enumerate(zip(axes, frames)):\n    ax.imshow(frame); ax.axis(\"off\"); ax.set_title(f\"{i * 15 * env.step_dt:.1f} s\")\nplt.show()\nseconds = [i * env.step_dt for i in range(len(history))]\nfor name in [\"track_linear_velocity\", \"upright\", \"air_time\"]:\n    plt.plot(seconds, [row[names.index(name)] for row in history], label=name)\nplt.xlabel(\"seconds\"); plt.ylabel(\"points\"); plt.legend(); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nnames = env.reward_manager.active_terms\ncommand = env.command_manager.get_term(\"twist\").vel_command_b\nhistory, frames, fell = [], [], False\nobs, info = env.reset()\nwhile not fell:\n    command[:] = torch.tensor([0.3, 0.0, 0.0])\n    if len(history) % 15 == 0:\n        frames.append(env.render())\n    obs, reward, fell, timeout, info = env.step(torch.zeros(1, 14))\n    history.append(env.reward_manager._step_reward[0].tolist())\nprint(\"fell after\", len(history) * env.step_dt, \"seconds\")\n\nfig, axes = plt.subplots(1, len(frames), figsize=(15, 3))\nfor i, (ax, frame) in enumerate(zip(axes, frames)):\n    ax.imshow(frame); ax.axis(\"off\"); ax.set_title(f\"{i * 15 * env.step_dt:.1f} s\")\nplt.show()\nseconds = [i * env.step_dt for i in range(len(history))]\nfor name in [\"track_linear_velocity\", \"upright\", \"air_time\"]:\n    plt.plot(seconds, [row[names.index(name)] for row in history], label=name)\nplt.xlabel(\"seconds\"); plt.ylabel(\"points\"); plt.legend(); plt.show()\n\n\n\nfell after 1.48 seconds",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-6-randomness-and-getting-harder",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-6-randomness-and-getting-harder",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "Part 6: randomness, and getting harder",
+    "text": "Part 6: randomness, and getting harder\n\ndomain randomization lives in cfg.events\nthe curriculum counts steps of one robot · 1 iteration = 24 steps\n\npush, grip = cfg.events[\"push_robot\"], cfg.events[\"foot_friction\"]\nprint(\"push   :\", push.mode, push.interval_range_s, \"s, speed change\", push.params[\"velocity_range\"][\"x\"], \"m/s\")\nprint(\"grip   :\", grip.mode, grip.params[\"ranges\"])\nprint(\"balance:\", cfg.events[\"randomize_com\"].mode, cfg.events[\"randomize_com\"].params[\"ranges\"], \"m\")\n\n# ✏️ TODO 5 (▶ video 7:05): Turn steps into iterations: divide by the steps per round\n\nrl = load_rl_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\nfor stage in cfg.curriculum[\"action_rate_weight\"].params[\"weight_stages\"]:\n    print(\"iteration\", ___, \"-&gt; jerky-move weight\", stage[\"weight\"])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\npush, grip = cfg.events[\"push_robot\"], cfg.events[\"foot_friction\"]\nprint(\"push   :\", push.mode, push.interval_range_s, \"s, speed change\", push.params[\"velocity_range\"][\"x\"], \"m/s\")\nprint(\"grip   :\", grip.mode, grip.params[\"ranges\"])\nprint(\"balance:\", cfg.events[\"randomize_com\"].mode, cfg.events[\"randomize_com\"].params[\"ranges\"], \"m\")\n\nrl = load_rl_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\nfor stage in cfg.curriculum[\"action_rate_weight\"].params[\"weight_stages\"]:\n    print(\"iteration\", stage[\"step\"] // rl.num_steps_per_env, \"-&gt; jerky-move weight\", stage[\"weight\"])\n\n\n\npush   : interval (3.0, 6.0) s, speed change (-0.3, 0.3) m/s\ngrip   : startup (0.7, 1.3)\nbalance: reset (-0.003, 0.003) m\niteration 0 -&gt; jerky-move weight -0.1\niteration 500 -&gt; jerky-move weight -0.2\niteration 750 -&gt; jerky-move weight -0.4\niteration 1000 -&gt; jerky-move weight -0.6\niteration 1250 -&gt; jerky-move weight -0.8\niteration 1500 -&gt; jerky-move weight -1.0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-7-the-same-ppo-new-numbers",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#part-7-the-same-ppo-new-numbers",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "Part 7: the same PPO, new numbers",
+    "text": "Part 7: the same PPO, new numbers\nppo = rl.algorithm\nprint(\"clip\", ppo.clip_param, \"| gamma\", ppo.gamma, \"| lambda\", ppo.lam, \"| entropy\", ppo.entropy_coef)\nprint(\"epochs\", ppo.num_learning_epochs, \"| piles\", ppo.num_mini_batches, \"| learning rate\", ppo.learning_rate, ppo.schedule)\nprint(\"actor layers\", rl.actor.hidden_dims)\nprint(\"steps per round:\", 4096 * rl.num_steps_per_env)\nclip 0.2 | gamma 0.99 | lambda 0.95 | entropy 0.01\nepochs 5 | piles 4 | learning rate 0.001 adaptive\nactor layers (512, 256, 128)\nsteps per round: 98304",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#summary",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#summary",
+    "title": "Lab 1 — Read the recipe that teaches Microduck to walk",
+    "section": "Summary",
+    "text": "Summary\n\n\n\nTo find out\nLook at\n\n\n\n\nwhat it sees\ncfg.observations\n\n\nwhat it commands\ncfg.actions\n\n\nwhat earns points\ncfg.rewards\n\n\nwhat is random\ncfg.events\n\n\nwhen it gets harder\ncfg.curriculum\n\n\n\nTry it: change the command in Part 5 to 0 m/s. How does the speed score change, and does the robot still fall?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — Read the recipe that teaches Microduck to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html",
+    "title": "Lab 2 — Smoke test: taste before you cook",
+    "section": "",
+    "text": "Setup\nEP10 · Train Microduck to walk · Previous video: Lab 1, reading the recipe\nOur first and smallest training run: 64 robots, 5 rounds · then check whether the config is ready for real training\nCheckpoint: the smoke test runs, and you can tell from the log what’s normal and what’s wrong",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: taste before you cook</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#setup",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#setup",
+    "title": "Lab 2 — Smoke test: taste before you cook",
+    "section": "",
+    "text": "Colab: Runtime → Change runtime type → T4 GPU · no GPU? This lab still works, only slower\nuv installs microduck_rl (commit bae39f5) in a room of its own: Python 3.12, and every package at the version the Pollen team locked\n\n%pip install -q uv\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n!cd microduck_rl && uv sync -q --frozen --python 3.12\n\nimport re, subprocess, time\nfrom pathlib import Path\nimport matplotlib.pyplot as plt\nPYTHON = \".venv/bin/python\"\nask = \"import torch; print(torch.cuda.get_device_name() if torch.cuda.is_available() else '')\"\ngpu = subprocess.run([PYTHON, \"-c\", ask], cwd=\"microduck_rl\", capture_output=True, text=True).stdout.strip()\nprint(\"GPU:\", gpu or \"none, using the CPU\")",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: taste before you cook</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-1-the-train-command",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-1-the-train-command",
+    "title": "Lab 2 — Smoke test: taste before you cook",
+    "section": "Part 1: the train command",
+    "text": "Part 1: the train command\ntrain  Mjlab-Velocity-Flat-MicroDuck   --env.scene.num-envs 64   --agent.max-iterations 5\n       the task                        how many robots           how many rounds\nAny value in the config can be changed from the command: cfg.scene.num_envs → --env.scene.num-envs\ndef train(name, *options):\n    command = [\".venv/bin/train\", \"Mjlab-Velocity-Flat-MicroDuck\", \"--agent.run-name\", name,\n               \"--agent.logger\", \"tensorboard\", \"--agent.seed\", \"0\", *options]\n    if not gpu:\n        command += [\"--gpu-ids\", \"None\"]\n    start = time.time()\n    run = subprocess.run(command, cwd=\"microduck_rl\", capture_output=True, text=True)\n    print(name, \"| exit code\", run.returncode, \"|\", round(time.time() - start), \"seconds\")\n    return run.stdout + run.stderr\n\n# ✏️ TODO 1 (▶ video 1:53): Set up the smoke test: 64 robots, 5 rounds\n\nSMALL = [\"--env.scene.num-envs\", ___, \"--agent.max-iterations\", ___]   # both as strings, e.g. \"10\"\nlog = train(\"smoke\", *SMALL)\nprint(log[log.rfind(\"Run name\"):].split(\"-----\")[0])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef train(name, *options):\n    command = [\".venv/bin/train\", \"Mjlab-Velocity-Flat-MicroDuck\", \"--agent.run-name\", name,\n               \"--agent.logger\", \"tensorboard\", \"--agent.seed\", \"0\", *options]\n    if not gpu:\n        command += [\"--gpu-ids\", \"None\"]\n    start = time.time()\n    run = subprocess.run(command, cwd=\"microduck_rl\", capture_output=True, text=True)\n    print(name, \"| exit code\", run.returncode, \"|\", round(time.time() - start), \"seconds\")\n    return run.stdout + run.stderr\n\nSMALL = [\"--env.scene.num-envs\", \"64\", \"--agent.max-iterations\", \"5\"]\nlog = train(\"smoke\", *SMALL)\nprint(log[log.rfind(\"Run name\"):].split(\"-----\")[0])\n\n\n\n\n\n\n\n\n\nNoteOutput (46 lines)\n\n\n\n\n\nsmoke | exit code 0 | 28 seconds\nRun name: smoke\n                            Total steps: 7680 \n                       Steps per second: 507 \n                        Collection time: 2.932s \n                          Learning time: 0.097s \n                        Mean value loss: 0.0517\n                    Mean surrogate loss: -0.0426\n                      Mean entropy loss: 19.8212\n                            Mean reward: 0.03\n                    Mean episode length: 32.73\n                        Mean action std: 1.00\n   Episode_Reward/track_linear_velocity: 0.0242\n  Episode_Reward/track_angular_velocity: 0.0018\n                 Episode_Reward/upright: 0.0273\n                    Episode_Reward/pose: 0.0071\n            Episode_Reward/body_ang_vel: -0.0252\n        Episode_Reward/angular_momentum: -0.0000\n          Episode_Reward/dof_pos_limits: -0.0009\n          Episode_Reward/action_rate_l2: -0.0916\n                Episode_Reward/air_time: 0.0109\n          Episode_Reward/foot_clearance: -0.0003\n       Episode_Reward/foot_swing_height: -0.0020\n               Episode_Reward/foot_slip: -0.0001\n         Episode_Reward/self_collisions: -0.0018\n      Episode_Reward/head_pose_tracking: 0.0526\n      Episode_Reward/body_pose_tracking: 0.0000\n          Episode_Reward/head_pose_bias: 0.0000\n        Episode_Metrics/mean_action_acc: 1.8983\n          Curriculum/action_rate_weight: -0.1000\n               Curriculum/standing_envs: 0.0200\n             Curriculum/head_pose_range: 0.0700\n             Curriculum/body_pose_range: 0.0500\n                   Curriculum/com_range: 0.0030\n              Curriculum/head_com_range: 0.0030\n       Curriculum/head_pose_bias_weight: 0.0000\n             Metrics/twist/error_vel_xy: 0.0294\n            Metrics/twist/error_vel_yaw: 0.1794\n           Episode_Termination/time_out: 0.0000\n          Episode_Termination/fell_over: 2.3333\nEpisode_Termination/out_of_terrain_bounds: 0.0000\n          Episode_Termination/nan_state: 0.0000\n          Metrics/angular_momentum_mean: 0.0113\n                  Metrics/air_time_mean: 0.0599\n               Metrics/peak_height_mean: 0.0107\n             Metrics/slip_velocity_mean: 0.1006",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: taste before you cook</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-2-did-it-really-pass",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-2-did-it-really-pass",
+    "title": "Lab 2 — Smoke test: taste before you cook",
+    "section": "Part 2: did it really pass?",
+    "text": "Part 2: did it really pass?\n“No error” isn’t enough · the Pollen team has one rule that works on every run: no penalty may ever be positive\ndef last_report(log):\n    block = log[log.rfind(\"Learning iteration\"):]\n    return {name.strip(): float(value) for name, value in re.findall(r\"^ *([\\w/ ]+): +(-?[\\d.]+)\", block, re.M)}\n\n# ✏️ TODO 2 (▶ video 2:55): The condition for a penalty gone wrong: its score is positive\n\nPENALTIES = [\"body_ang_vel\", \"angular_momentum\", \"dof_pos_limits\", \"action_rate_l2\",\n             \"foot_clearance\", \"foot_swing_height\", \"foot_slip\", \"self_collisions\"]\ndef wrong_signs(report):\n    return [name for name in PENALTIES if ___]\n\ngood = last_report(log)\nfiles = sorted(path.name for path in max(Path(\"microduck_rl/logs/rsl_rl/velocity\").glob(\"*_smoke\")).iterdir() if path.suffix in (\".pt\", \".onnx\"))\nprint(\"penalties above zero:\", wrong_signs(good))\nprint(\"mean reward:\", good[\"Mean reward\"], \"| episode length:\", good[\"Mean episode length\"])\nprint(\"files:\", files)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef last_report(log):\n    block = log[log.rfind(\"Learning iteration\"):]\n    return {name.strip(): float(value) for name, value in re.findall(r\"^ *([\\w/ ]+): +(-?[\\d.]+)\", block, re.M)}\n\nPENALTIES = [\"body_ang_vel\", \"angular_momentum\", \"dof_pos_limits\", \"action_rate_l2\",\n             \"foot_clearance\", \"foot_swing_height\", \"foot_slip\", \"self_collisions\"]\ndef wrong_signs(report):\n    return [name for name in PENALTIES if report[\"Episode_Reward/\" + name] &gt; 0]\n\ngood = last_report(log)\nfiles = sorted(path.name for path in max(Path(\"microduck_rl/logs/rsl_rl/velocity\").glob(\"*_smoke\")).iterdir() if path.suffix in (\".pt\", \".onnx\"))\nprint(\"penalties above zero:\", wrong_signs(good))\nprint(\"mean reward:\", good[\"Mean reward\"], \"| episode length:\", good[\"Mean episode length\"])\nprint(\"files:\", files)\n\n\n\npenalties above zero: []\nmean reward: 0.03 | episode length: 32.73\nfiles: ['2026-12-21_10-33-49_smoke.onnx', 'model_0.pt', 'model_4.pt']",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: taste before you cook</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-3-make-a-mistake-on-purpose",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-3-make-a-mistake-on-purpose",
+    "title": "Lab 2 — Smoke test: taste before you cook",
+    "section": "Part 3: make a mistake on purpose",
+    "text": "Part 3: make a mistake on purpose\nbody_ang_vel is the penalty for a wobbling body; its normal weight is −0.05 · let’s forget the minus sign\n# ✏️ TODO 3 (▶ video 3:46): From the command, change body_ang_vel's weight to 0.05 (the forgotten minus)\nbad = last_report(train(\"wrong-sign\", *SMALL, ___, ___))\nprint(\"penalties above zero:\", wrong_signs(bad))\nprint(\"mean reward:\", good[\"Mean reward\"], \"-&gt;\", bad[\"Mean reward\"])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nbad = last_report(train(\"wrong-sign\", *SMALL, \"--env.rewards.body-ang-vel.weight\", \"0.05\"))\nprint(\"penalties above zero:\", wrong_signs(bad))\nprint(\"mean reward:\", good[\"Mean reward\"], \"-&gt;\", bad[\"Mean reward\"])\n\n\n\nwrong-sign | exit code 0 | 26 seconds\npenalties above zero: ['body_ang_vel']\nmean reward: 0.03 -&gt; 1.12",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: taste before you cook</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-4-how-long-will-real-training-take",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-4-how-long-will-real-training-take",
+    "title": "Lab 2 — Smoke test: taste before you cook",
+    "section": "Part 4: how long will real training take?",
+    "text": "Part 4: how long will real training take?\n4,096 robots × 24 steps × 4,000 rounds\n# ✏️ TODO 4 (▶ video 4:30): Time in hours = total steps ÷ speed ÷ 3600\ntotal_steps = 4096 * 24 * 4000\ndef hours(steps_per_second):\n    return ___\nprint(f\"{total_steps:,} steps\")\nprint(f\"at this machine's speed: {good['Steps per second']:.0f} steps/s -&gt; {hours(good['Steps per second']):.0f} hours\")\nprint(f\"my Colab T4, 4,096 robots: 19,900 steps/s -&gt; {hours(19900):.1f} hours\")\n\n# measured by the instructor, 2026-12-21\nplt.figure(figsize=(7, 3.2))\nplt.loglog([16, 64, 256, 1024], [335, 560, 707, 740], \"o-\", label=\"MacBook Air M3, CPU\")\nplt.loglog([64, 4096], [860, 19900], \"o-\", label=\"Colab T4, GPU\")\nplt.xlabel(\"robots at once\"); plt.ylabel(\"steps per second\"); plt.legend(); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ntotal_steps = 4096 * 24 * 4000\ndef hours(steps_per_second):\n    return total_steps / steps_per_second / 3600\nprint(f\"{total_steps:,} steps\")\nprint(f\"at this machine's speed: {good['Steps per second']:.0f} steps/s -&gt; {hours(good['Steps per second']):.0f} hours\")\nprint(f\"my Colab T4, 4,096 robots: 19,900 steps/s -&gt; {hours(19900):.1f} hours\")\n\n# measured by the instructor, 2026-12-21\nplt.figure(figsize=(7, 3.2))\nplt.loglog([16, 64, 256, 1024], [335, 560, 707, 740], \"o-\", label=\"MacBook Air M3, CPU\")\nplt.loglog([64, 4096], [860, 19900], \"o-\", label=\"Colab T4, GPU\")\nplt.xlabel(\"robots at once\"); plt.ylabel(\"steps per second\"); plt.legend(); plt.show()\n\n\n\n393,216,000 steps\nat this machine's speed: 507 steps/s -&gt; 215 hours\nmy Colab T4, 4,096 robots: 19,900 steps/s -&gt; 5.5 hours",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: taste before you cook</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-5-optional-train-for-real",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#part-5-optional-train-for-real",
+    "title": "Lab 2 — Smoke test: taste before you cook",
+    "section": "Part 5 (optional): train for real",
+    "text": "Part 5 (optional): train for real\nYou don’t need this for Lab 3: we’ve prepared a trained policy for you · to train your own: use a T4 GPU, change it to True, and keep the tab open for several hours · results are saved to Google Drive every 2 minutes\nTRAIN_FOR_REAL = False   # True: needs a Colab T4 GPU and several hours\n\nif TRAIN_FOR_REAL:\n    from google.colab import drive\n    drive.mount(\"/content/drive\")\n    command = [\".venv/bin/train\", \"Mjlab-Velocity-Flat-MicroDuck\", \"--agent.run-name\", \"mywalk\",\n               \"--agent.logger\", \"tensorboard\", \"--agent.seed\", \"0\", \"--env.scene.num-envs\", \"4096\",\n               \"--agent.max-iterations\", \"4000\", \"--agent.save-interval\", \"50\"]\n    save = [\"rsync\", \"-a\", \"microduck_rl/logs/\", \"/content/drive/MyDrive/microduck-walk/\"]\n    with open(\"train.log\", \"w\") as out:\n        run = subprocess.Popen(command, cwd=\"microduck_rl\", stdout=out, stderr=subprocess.STDOUT)\n    while run.poll() is None:\n        time.sleep(120)\n        subprocess.run(save)\n        report = last_report(Path(\"train.log\").read_text()[-9000:])\n        print(time.strftime(\"%H:%M\"), report.get(\"Mean reward\"), report.get(\"Mean episode length\"))\n    subprocess.run(save)\n    print(\"exit code\", run.returncode)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: taste before you cook</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#summary",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#summary",
+    "title": "Lab 2 — Smoke test: taste before you cook",
+    "section": "Summary",
+    "text": "Summary\nA smoke test passes when all of these hold:\n\nthe exit code is 0\nthe checkpoints and the .onnx file are there\nevery penalty is ≤ 0\nthe real training time is one you can accept\n\nTry it: forget the minus sign on self_collisions instead (weight 1.0). Does our rule still catch it, and does the mean reward change as much?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: taste before you cook</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "",
+    "text": "Setup\nEP10 · Train Microduck to walk · Previous video: Lab 2, the smoke test\nTake the fully trained policy (4,096 robots · 4,000 rounds · about five hours on a T4), write our own control loop, and measure how well it follows our commands\nCheckpoint: measure how well the policy follows commands: its speed, its footsteps, and how it handles a push\nThe same install as Lab 1 (no GPU needed), then download the prepared policy: ep10-walk.onnx, under 1 MB\n⏱ On Colab (free CPU) the whole lab takes about 15–20 minutes · Parts 4 and 6 take the longest: let them run, they haven’t frozen · on your own computer it is usually much faster (about 2 minutes on a MacBook M3) · a GPU helps little, because we simulate one robot at a time",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#setup",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#setup",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-walk.onnx\n\nimport os, sys, contextlib, io, warnings\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport numpy as np, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.tasks.registry import load_env_cfg\nfrom mjlab.envs import ManagerBasedRlEnv\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-1-a-policy-is-one-small-file",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-1-a-policy-is-one-small-file",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "Part 1: a policy is one small file",
+    "text": "Part 1: a policy is one small file\nONNX = a common file format for neural networks · runs without PyTorch · the same file runs on the real robot\npolicy = ort.InferenceSession(\"ep10-walk.onnx\")\nprint(\"in :\", policy.get_inputs()[0].name, policy.get_inputs()[0].shape)\nprint(\"out:\", policy.get_outputs()[0].name, policy.get_outputs()[0].shape)\nprint(\"trained for\", policy.get_modelmeta().custom_metadata_map[\"checkpoint\"], \"iterations\")\nin : obs [1, 61]\nout: actions [1, 14]\ntrained for 3999 iterations",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-2-our-own-control-loop",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-2-our-own-control-loop",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "Part 2: our own control loop",
+    "text": "Part 2: our own control loop\nEvery 0.02 seconds (50 times a second): observation → policy → action → step\ncfg = load_env_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\ncfg.scene.num_envs = 1\ncfg.seed = 0\ncfg.events.pop(\"push_robot\")\ncfg.viewer.distance, cfg.viewer.elevation = 0.6, -15\ncfg.viewer.width, cfg.viewer.height = 400, 400\nwith contextlib.redirect_stdout(io.StringIO()):\n    env = ManagerBasedRlEnv(cfg, device=\"cpu\", render_mode=\"rgb_array\")\n\nnames = env.observation_manager.active_terms[\"critic\"]\nsizes = [dims[0] for dims in env.observation_manager.group_obs_term_dim[\"critic\"]]\nfeet = sum(sizes[:names.index(\"foot_contact\")])\nrobot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\ndef walk(command, seconds=8, push=None):\n    obs, info = env.reset()\n    speed, contact, frames = [], [], []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor(command)\n        if push is not None and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, :2] += torch.tensor(push)\n            robot.write_root_link_velocity_to_sim(velocity)\n        # ✏️ TODO 1 (▶ video 2:44): Have the policy compute the action from the actor's observation\n        action = policy.run(None, {\"obs\": ___})[0]\n        obs, reward, fell, timeout, info = env.step(torch.tensor(action))\n        speed.append(robot.data.root_link_lin_vel_b[0, :2].tolist() + [robot.data.root_link_ang_vel_b[0, 2].item()])\n        contact.append(obs[\"critic\"][0, feet:feet + 2].tolist())\n        if step % 25 == 0:\n            frames.append(env.render())\n        if fell:\n            return np.array(speed), np.array(contact), frames, True\n    return np.array(speed), np.array(contact), frames, False\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef walk(command, seconds=8, push=None):\n    obs, info = env.reset()\n    speed, contact, frames = [], [], []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor(command)\n        if push is not None and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, :2] += torch.tensor(push)\n            robot.write_root_link_velocity_to_sim(velocity)\n        action = policy.run(None, {\"obs\": obs[\"actor\"].numpy()})[0]\n        obs, reward, fell, timeout, info = env.step(torch.tensor(action))\n        speed.append(robot.data.root_link_lin_vel_b[0, :2].tolist() + [robot.data.root_link_ang_vel_b[0, 2].item()])\n        contact.append(obs[\"critic\"][0, feet:feet + 2].tolist())\n        if step % 25 == 0:\n            frames.append(env.render())\n        if fell:\n            return np.array(speed), np.array(contact), frames, True\n    return np.array(speed), np.array(contact), frames, False",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-3-walk-forward-at-0.3-ms",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-3-walk-forward-at-0.3-ms",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "Part 3: walk forward at 0.3 m/s",
+    "text": "Part 3: walk forward at 0.3 m/s\nspeed, contact, frames, fell = walk([0.3, 0.0, 0.0])\nprint(\"fell:\", fell)\nfig, axes = plt.subplots(1, 8, figsize=(16, 2.4))\nfor i, ax in enumerate(axes):\n    ax.imshow(frames[i * 2]); ax.axis(\"off\"); ax.set_title(f\"{i:.0f} s\")\nplt.show()\n\nseconds = np.arange(len(speed)) * env.step_dt\nplt.figure(figsize=(8, 3))\nplt.plot(seconds, speed[:, 0], label=\"walked\")\nplt.axhline(0.3, color=\"red\", linestyle=\"--\", label=\"asked\")\nplt.xlabel(\"seconds\"); plt.ylabel(\"forward speed (m/s)\"); plt.legend(); plt.show()\nfell: False",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-4-slow-and-fast-how-well-does-it-follow",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-4-slow-and-fast-how-well-does-it-follow",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "Part 4: slow and fast, how well does it follow?",
+    "text": "Part 4: slow and fast, how well does it follow?\nAsk for forward and backward speeds from −0.4 to 0.4 m/s · skip the first 2 seconds (getting started), then take the average\n# ✏️ TODO 2 (▶ video 4:06): The average forward speed (column 0) from step 100 onward\nasked = np.round(np.arange(-0.4, 0.41, 0.1), 1)\nwalked = []\nfor vx in asked:\n    speed, contact, frames, fell = walk([vx, 0.0, 0.0])\n    walked.append(___)\n    print(f\"asked {vx:+.1f}  walked {walked[-1]:+.2f} m/s  fell: {fell}\")\n\nplt.figure(figsize=(5, 4))\nplt.plot(asked, asked, \"r--\", label=\"perfect\")\nplt.plot(asked, walked, \"o-\", label=\"walked\")\nplt.xlabel(\"asked (m/s)\"); plt.ylabel(\"walked (m/s)\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nasked = np.round(np.arange(-0.4, 0.41, 0.1), 1)\nwalked = []\nfor vx in asked:\n    speed, contact, frames, fell = walk([vx, 0.0, 0.0])\n    walked.append(speed[100:, 0].mean())\n    print(f\"asked {vx:+.1f}  walked {walked[-1]:+.2f} m/s  fell: {fell}\")\n\nplt.figure(figsize=(5, 4))\nplt.plot(asked, asked, \"r--\", label=\"perfect\")\nplt.plot(asked, walked, \"o-\", label=\"walked\")\nplt.xlabel(\"asked (m/s)\"); plt.ylabel(\"walked (m/s)\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\n\n\n\nasked -0.4  walked -0.21 m/s  fell: False\nasked -0.3  walked -0.18 m/s  fell: False\nasked -0.2  walked -0.00 m/s  fell: False\nasked -0.1  walked -0.00 m/s  fell: False\nasked -0.0  walked +0.00 m/s  fell: False\nasked +0.1  walked -0.00 m/s  fell: False\nasked +0.2  walked +0.12 m/s  fell: False\nasked +0.3  walked +0.19 m/s  fell: False\nasked +0.4  walked +0.25 m/s  fell: False\n\ndef track_score(asked, walked, std2=0.1, weight=2.0):\n    return weight * np.exp(-(asked - walked) ** 2 / std2)\n\nfor vx in [0.1, 0.3]:\n    print(f\"asked {vx}: stand still -&gt; {track_score(vx, 0.0):.2f}   walk perfectly -&gt; {track_score(vx, vx):.2f}\")\nasked 0.1: stand still -&gt; 1.81   walk perfectly -&gt; 2.00\nasked 0.3: stand still -&gt; 0.81   walk perfectly -&gt; 2.00",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-5-the-footsteps",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-5-the-footsteps",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "Part 5: the footsteps",
+    "text": "Part 5: the footsteps\nspeed, contact, frames, fell = walk([0.3, 0.0, 0.0], seconds=4)\nseconds = np.arange(len(contact)) * env.step_dt\nplt.figure(figsize=(10, 1.8))\nfor row, side in enumerate([\"left\", \"right\"]):\n    plt.fill_between(seconds, row, row + 0.8 * contact[:, row], step=\"post\", label=side)\nplt.yticks([0.4, 1.4], [\"left foot\", \"right foot\"]); plt.xlabel(\"seconds\"); plt.show()\n\n# ✏️ TODO 3 (▶ video 6:01): A step = the foot is down now, but was in the air one step before\n\nlandings = ((contact[1:] &gt; 0.5) & (___)).sum(axis=0)\nboth_down = (contact.sum(axis=1) == 2).mean()\nprint(\"steps per second:\", landings.sum() / seconds[-1])\nprint(f\"both feet on the ground {both_down:.0%} of the time\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nspeed, contact, frames, fell = walk([0.3, 0.0, 0.0], seconds=4)\nseconds = np.arange(len(contact)) * env.step_dt\nplt.figure(figsize=(10, 1.8))\nfor row, side in enumerate([\"left\", \"right\"]):\n    plt.fill_between(seconds, row, row + 0.8 * contact[:, row], step=\"post\", label=side)\nplt.yticks([0.4, 1.4], [\"left foot\", \"right foot\"]); plt.xlabel(\"seconds\"); plt.show()\n\nlandings = ((contact[1:] &gt; 0.5) & (contact[:-1] &lt; 0.5)).sum(axis=0)\nboth_down = (contact.sum(axis=1) == 2).mean()\nprint(\"steps per second:\", landings.sum() / seconds[-1])\nprint(f\"both feet on the ground {both_down:.0%} of the time\")\n\n\n\nsteps per second: 4.0201005025125625\nboth feet on the ground 6% of the time",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-6-give-it-a-push",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-6-give-it-a-push",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "Part 6: give it a push",
+    "text": "Part 6: give it a push\nDuring training, the robots were pushed by ±0.3 m/s every 3–6 seconds · push it sideways, as hard as in training, and harder\nfor push in [0.3, 0.6, 0.9]:\n    falls = sum(walk([0.3, 0.0, 0.0], seconds=6, push=[0.0, push])[3] for _ in range(5))\n    print(f\"sideways push {push} m/s -&gt; fell {falls} of 5 times\")\nsideways push 0.3 m/s -&gt; fell 0 of 5 times\nsideways push 0.6 m/s -&gt; fell 1 of 5 times\nsideways push 0.9 m/s -&gt; fell 4 of 5 times",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-7-the-pollen-teams-real-tool",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#part-7-the-pollen-teams-real-tool",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "Part 7: the Pollen team’s real tool",
+    "text": "Part 7: the Pollen team’s real tool\ncd microduck_rl\nuv run scripts/infer_policy.py --walking ../ep10-walk.onnx\n\nruns on a computer with a screen (not Colab) · steer with the arrow keys\nuses plain MuJoCo on the CPU, not MuJoCo Warp · with the same BAM servo model as in training\na rehearsal before the policy goes onto the real robot",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#summary",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#summary",
+    "title": "Lab 3 — Tell it to walk, then measure it",
+    "section": "Summary",
+    "text": "Summary\n\n\n\nMeasure\nHow\n\n\n\n\nspeed\ncompare what we asked with root_link_lin_vel_b\n\n\nfootsteps\nthe critic’s foot_contact · count the steps\n\n\ntoughness\npush as hard as in training, and harder\n\n\n\nTry it: make the Part 4 plot for turning: ask for [0, 0, wz] with wz from −1.0 to 1.0 rad/s, and look at column 2",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — Tell it to walk, then measure it</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html",
+    "title": "Lab 4 — Watch it learn to walk",
+    "section": "",
+    "text": "Setup\nEP10 · Train Microduck to walk · Previous video: Lab 3, tell it to walk and measure it\nOpen the training curves, then measure the checkpoints from round 0 to the last round (3,999) the same way as in Lab 3\nCheckpoint: tell what the robot learned first and what came later, and explain why a higher reward doesn’t always mean better walking\nThe same install as Lab 1, then download ep10-checkpoints.zip: policies from several rounds (ONNX) and the training log (CSV)\n⏱ On Colab (free CPU) the whole lab takes about 35–40 minutes · the table that measures ten checkpoints takes the longest: let it run, it hasn’t frozen · on your own computer it is usually much faster (about 4 minutes on a MacBook M3) · a GPU helps little, because we simulate one robot at a time",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — Watch it learn to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#setup",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#setup",
+    "title": "Lab 4 — Watch it learn to walk",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama pandas\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-checkpoints.zip\n!unzip -q -o ep10-checkpoints.zip\n\nimport os, sys, contextlib, io, warnings\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport numpy as np, pandas as pd, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.tasks.registry import load_env_cfg\nfrom mjlab.envs import ManagerBasedRlEnv\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — Watch it learn to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#part-1-the-training-curves",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#part-1-the-training-curves",
+    "title": "Lab 4 — Watch it learn to walk",
+    "section": "Part 1: the training curves",
+    "text": "Part 1: the training curves\n# ✏️ TODO 1 (▶ video 1:03): Pick the four columns to draw: the mean reward, the episode length, the jerky-move weight, and the share told to stand\nlog = pd.read_csv(\"ep10-training-log.csv\")\nfig, axes = plt.subplots(1, 4, figsize=(16, 3))\nfor ax, column in zip(axes, [___, ___, ___, ___]):\n    ax.plot(log[\"iteration\"], log[column]); ax.set_title(column); ax.set_xlabel(\"iteration\")\nplt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nlog = pd.read_csv(\"ep10-training-log.csv\")\nfig, axes = plt.subplots(1, 4, figsize=(16, 3))\nfor ax, column in zip(axes, [\"mean_reward\", \"episode_length\", \"action_rate_weight\", \"standing_share\"]):\n    ax.plot(log[\"iteration\"], log[column]); ax.set_title(column); ax.set_xlabel(\"iteration\")\nplt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — Watch it learn to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#part-2-the-measuring-tool-from-lab-3",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#part-2-the-measuring-tool-from-lab-3",
+    "title": "Lab 4 — Watch it learn to walk",
+    "section": "Part 2: the measuring tool from Lab 3",
+    "text": "Part 2: the measuring tool from Lab 3\nThe same walk() function · it only adds a choice of which policy to use\ncfg = load_env_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\ncfg.scene.num_envs = 1\ncfg.seed = 0\ncfg.events.pop(\"push_robot\")\ncfg.viewer.distance, cfg.viewer.elevation = 0.6, -15\ncfg.viewer.width, cfg.viewer.height = 400, 400\nwith contextlib.redirect_stdout(io.StringIO()):\n    env = ManagerBasedRlEnv(cfg, device=\"cpu\", render_mode=\"rgb_array\")\nnames = env.observation_manager.active_terms[\"critic\"]\nsizes = [dims[0] for dims in env.observation_manager.group_obs_term_dim[\"critic\"]]\nfeet = sum(sizes[:names.index(\"foot_contact\")])\nrobot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\n\ndef walk(policy, command, seconds=8):\n    obs, info = env.reset()\n    speed, contact, frames = [], [], []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor(command)\n        action = policy.run(None, {\"obs\": obs[\"actor\"].numpy()})[0]\n        obs, reward, fell, timeout, info = env.step(torch.tensor(action))\n        speed.append(robot.data.root_link_lin_vel_b[0, :2].tolist() + [robot.data.root_link_ang_vel_b[0, 2].item()])\n        contact.append(obs[\"critic\"][0, feet:feet + 2].tolist())\n        if step % 25 == 0:\n            frames.append(env.render())\n        if fell:\n            return np.array(speed), np.array(contact), frames, True\n    return np.array(speed), np.array(contact), frames, False",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — Watch it learn to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#part-3-how-does-each-round-walk",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#part-3-how-does-each-round-walk",
+    "title": "Lab 4 — Watch it learn to walk",
+    "section": "Part 3: how does each round walk?",
+    "text": "Part 3: how does each round walk?\nEvery checkpoint: ask for forward 0.3 · slow 0.1 · stand still · backward 0.2, and measure the average speed after the first 2 seconds\n# ✏️ TODO 2 (▶ video 2:34): Open that round's policy from the file walk_&lt;round&gt;.onnx\nCHECKPOINTS = [0, 50, 100, 200, 500, 1000, 1500, 2000, 3000, 3999]\nCOMMANDS = {\"forward\": [0.3, 0.0, 0.0], \"slow\": [0.1, 0.0, 0.0], \"stand\": [0.0, 0.0, 0.0], \"backward\": [-0.2, 0.0, 0.0]}\ntable = {}\nfor iteration in CHECKPOINTS:\n    policy = ort.InferenceSession(___)\n    row = {}\n    for name, command in COMMANDS.items():\n        speed, contact, frames, fell = walk(policy, command)\n        row[name] = f\"fell at {len(speed) * env.step_dt:.1f} s\" if fell else round(speed[100:, 0].mean(), 2)\n    table[iteration] = row\npd.DataFrame(table).T\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nCHECKPOINTS = [0, 50, 100, 200, 500, 1000, 1500, 2000, 3000, 3999]\nCOMMANDS = {\"forward\": [0.3, 0.0, 0.0], \"slow\": [0.1, 0.0, 0.0], \"stand\": [0.0, 0.0, 0.0], \"backward\": [-0.2, 0.0, 0.0]}\ntable = {}\nfor iteration in CHECKPOINTS:\n    policy = ort.InferenceSession(f\"walk_{iteration}.onnx\")\n    row = {}\n    for name, command in COMMANDS.items():\n        speed, contact, frames, fell = walk(policy, command)\n        row[name] = f\"fell at {len(speed) * env.step_dt:.1f} s\" if fell else round(speed[100:, 0].mean(), 2)\n    table[iteration] = row\npd.DataFrame(table).T\n\n\n\n[4]:\n    forward slow    stand   backward\n0   fell at 1.0 s   fell at 1.0 s   fell at 1.0 s   0.0\n50  0.0 -0.0    -0.0    0.0\n100 0.1 0.05    0.01    -0.02\n200 0.17    0.06    -0.01   -0.02\n500 0.23    0.08    0.01    -0.14\n1000    0.18    0.05    0.01    -0.14\n1500    0.16    -0.0    -0.0    -0.0\n2000    0.19    0.0 0.0 -0.0\n3000    0.18    -0.0    -0.0    0.0\n3999    0.18    0.0 0.0 0.0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — Watch it learn to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#part-4-each-rounds-footsteps",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#part-4-each-rounds-footsteps",
+    "title": "Lab 4 — Watch it learn to walk",
+    "section": "Part 4: each round’s footsteps",
+    "text": "Part 4: each round’s footsteps\n# ✏️ TODO 3 (▶ video 3:46): Draw each foot's strip: its height comes from that foot's column in contact\nfig, axes = plt.subplots(len(CHECKPOINTS), 1, figsize=(10, 0.8 * len(CHECKPOINTS)), sharex=True)\nfor ax, iteration in zip(axes, CHECKPOINTS):\n    speed, contact, frames, fell = walk(ort.InferenceSession(f\"walk_{iteration}.onnx\"), [0.0, 0.0, 0.0], seconds=4)\n    seconds = np.arange(len(contact)) * env.step_dt\n    for row in range(2):\n        ax.fill_between(seconds, row, row + 0.8 * ___, step=\"post\")\n    ax.set_yticks([]); ax.set_ylabel(iteration, rotation=0, labelpad=20); ax.set_xlim(0, 4)\naxes[-1].set_xlabel(\"seconds  (asked to stand still)\"); plt.show()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfig, axes = plt.subplots(len(CHECKPOINTS), 1, figsize=(10, 0.8 * len(CHECKPOINTS)), sharex=True)\nfor ax, iteration in zip(axes, CHECKPOINTS):\n    speed, contact, frames, fell = walk(ort.InferenceSession(f\"walk_{iteration}.onnx\"), [0.0, 0.0, 0.0], seconds=4)\n    seconds = np.arange(len(contact)) * env.step_dt\n    for row in range(2):\n        ax.fill_between(seconds, row, row + 0.8 * contact[:, row], step=\"post\")\n    ax.set_yticks([]); ax.set_ylabel(iteration, rotation=0, labelpad=20); ax.set_xlim(0, 4)\naxes[-1].set_xlabel(\"seconds  (asked to stand still)\"); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — Watch it learn to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#summary",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#summary",
+    "title": "Lab 4 — Watch it learn to walk",
+    "section": "Summary",
+    "text": "Summary\nA higher reward ≠ always following commands better · measure the real behavior of each checkpoint\nTry it: add the sideways command [0.0, 0.2, 0.0] to COMMANDS and find the round where the robot learns to walk sideways (remember to measure the speed along y)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — Watch it learn to walk</span>"
     ]
   }
 ]

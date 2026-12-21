@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP09 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP10 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO พร้อมเรียน ▶ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน เร็วๆ นี้ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO พร้อมเรียน ▶ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน พร้อมเรียน ▶ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward เร็วๆ นี้ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -54,7 +54,7 @@
     "href": "index.html#เอกสารอางอง",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เอกสารอ้างอิง",
-    "text": "เอกสารอ้างอิง\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "text": "เอกสารอ้างอิง\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022.\n“Learning to Walk in Minutes Using Massively Parallel Deep\nReinforcement Learning.” Proceedings of the 5th Conference on\nRobot Learning, Proceedings of machine learning research, vol. 164:\n91–100. https://arxiv.org/abs/2109.11978.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -4215,6 +4215,578 @@
     "crumbs": [
       "Season 2 · การเรียนรู้ (EP06–EP09)",
       "<span class='chapter-number'>39</span>  <span class='chapter-title'>Lab 5 — PPO ตัวเดิมด้วย Stable-Baselines3</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html",
+    "href": "ep10-train-microduck-walk/index.html",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#จดประสงคการเรยนร",
+    "href": "ep10-train-microduck-walk/index.html#จดประสงคการเรยนร",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "",
+    "text": "อธิบายได้ว่าทำไมการ train หุ่นจำลองหลายพันตัวพร้อมกันจึงทำให้ PPO เร็วขึ้น และทำไมจึงต้องใช้ GPU\nบอกเจ็ดส่วนของ env config ใน mjlab และบอกว่าแต่ละส่วนกำหนดอะไร\nบอกได้ว่าอะไรเข้า policy ของ Microduck (61 ค่า) อะไรออกมา (มุมเป้าหมายของข้อต่อ 14 ค่า) และอะไรที่มีแต่ critic เห็น\nคำนวณ reward ของการเดินตามความเร็ว และอธิบายว่าทำไมยืนนิ่งก็ยังได้คะแนน\nใช้จุดศูนย์กลางมวลและพื้นที่รองรับอธิบายว่าทำไมเดินสองขาจึงยาก\nรัน smoke test อ่าน log และจับค่าโทษที่เครื่องหมายผิดได้\nวัดผล policy ที่ train แล้ว: ความเร็วเทียบคำสั่ง จังหวะเท้า และการรับแรงผลัก\nอธิบายได้ว่าทำไมกราฟ reward ที่แบนอาจซ่อนการเปลี่ยนแปลงของพฤติกรรมไว้มาก",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#จากปม-4-ปม-ส-14-ขอตอ",
+    "href": "ep10-train-microduck-walk/index.html#จากปม-4-ปม-ส-14-ขอตอ",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "จากปุ่ม 4 ปุ่ม สู่ 14 ข้อต่อ",
+    "text": "จากปุ่ม 4 ปุ่ม สู่ 14 ข้อต่อ\nใน EP09 PPO สอนยานให้ลงจอดโดยเลือกได้แค่สี่ปุ่ม แต่ Microduck มี 14 ข้อต่อ ต้องสั่งทุกข้อพร้อมกัน 50 ครั้งต่อวินาที และพลาดครั้งเดียวก็อาจล้ม เราไม่ต้องใช้ algorithm ใหม่ code ที่ train Microduck ใช้ PPO ตัวเดิม สิ่งที่ต้องเพิ่มคือการฝึกที่มากกว่าเดิมมาก EP นี้ตอบสามคำถาม: จะให้หุ่นฝึกให้พอได้อย่างไร จะบอกได้อย่างไรว่าอยากให้เดินแบบไหน และทำไมเดินสองขาจึงยาก",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#ฝกพรอมกนหลายพนตว",
+    "href": "ep10-train-microduck-walk/index.html#ฝกพรอมกนหลายพนตว",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "ฝึกพร้อมกันหลายพันตัว",
+    "text": "ฝึกพร้อมกันหลายพันตัว\nลองนึกถึงโรงเรียนสอนขี่จักรยาน นักเรียนคนเดียวกว่าจะล้มครบทุกแบบก็ใช้เวลานาน แต่ถ้ามีสี่พันคนที่ใช้สมองก้อนเดียวกัน ใครล้มแบบไหนทุกคนก็ได้เรียนรู้ไปด้วย Microduck train ด้วย หุ่นจำลอง 4,096 ตัว ที่ใช้ policy เดียวกัน แต่ละตัวเดิน 24 step หนึ่งรอบ (หนึ่ง iteration) จึงได้ 4,096 × 24 = 98,304 step แล้ว PPO ปรับ policy หนึ่งครั้ง หุ่นตัวเดียวต้องเดินราว 33 นาทีจึงได้ข้อมูลเท่านี้ และถ้าทำพันรอบ ต้องเดินไม่หยุดเกือบ 23 วัน\nเรื่องนี้สำคัญเพราะ PPO ใช้ข้อมูลแล้วต้องทิ้ง ข้อมูลต้องมาจาก policy ปัจจุบันเสมอ Rudin และคณะใช้แนวคิดนี้ train หุ่นสี่ขาให้เดินบนพื้นเรียบได้ในเวลาไม่ถึงสี่นาทีด้วย GPU ตัวเดียว (Rudin และคณะ 2022) ส่วนหุ่นสองขาอย่าง Microduck ใช้เวลานานกว่านั้น",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#ทำไมตองใช-gpu-mujoco-warp",
+    "href": "ep10-train-microduck-walk/index.html#ทำไมตองใช-gpu-mujoco-warp",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "ทำไมต้องใช้ GPU: MuJoCo Warp",
+    "text": "ทำไมต้องใช้ GPU: MuJoCo Warp\nCPU เหมือนเชฟฝีมือดีที่ทอดแพนเค้กได้ทีละไม่กี่ชิ้น ส่วน GPU เหมือนกระทะยักษ์ที่ทอดได้หลายพันชิ้น ขอแค่ทุกชิ้นทำแบบเดียวกัน หุ่นทุกตัวมีร่างกายเหมือนกันและใช้สมการฟิสิกส์ชุดเดียวกัน ต่างกันแค่ตัวเลข งานนี้จึงเหมาะกับ GPU มาก MuJoCo Warp คือฟิสิกส์ของ MuJoCo ที่เขียนใหม่ให้จำลองหลายโลกพร้อมกันบน NVIDIA GPU และเพราะ network อยู่บน GPU อยู่แล้ว ข้อมูลจึงไม่ต้องวิ่งไปมาระหว่าง CPU กับ GPU ทุก step ถ้าไม่มี NVIDIA GPU การ train แบบนี้ช้าเกินไป lab จึงใช้ GPU บน Colab และมี policy ที่ train ไว้ให้",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#mjlab-env-ทเขยนเปนสตรอาหาร",
+    "href": "ep10-train-microduck-walk/index.html#mjlab-env-ทเขยนเปนสตรอาหาร",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "mjlab: env ที่เขียนเป็นสูตรอาหาร",
+    "text": "mjlab: env ที่เขียนเป็นสูตรอาหาร\nใน EP06 เราเขียน environment เอง มี reset, step และ reward อยู่ข้างใน mjlab ดูแลลูปการจำลองทั้งหมดให้ เราเขียนแค่ env config เหมือนเขียนสูตรอาหารโดยไม่ต้องสร้างครัวเอง (Zakka และคณะ 2026)\n\n\n\nตารางที่ 40.1: เจ็ดส่วนของ env config\n\n\n\n\n\nส่วน\nกำหนดอะไร\nตัวอย่าง\n\n\n\n\n\nobservations\nหุ่นเห็นอะไร\n61 ค่าสำหรับ actor\nจาก EP06\n\n\nactions\nขยับอะไรได้\nมุมเป้าหมายของข้อต่อ 14 ค่า\nจาก EP06\n\n\nrewards\nอะไรได้คะแนน\n16 รายการ แต่ละรายการมีน้ำหนัก\nจาก EP06\n\n\nterminations\nepisode จบเมื่อไร\nลำตัวเอียงเกิน 70° นับว่าล้ม\nจาก EP06\n\n\ncommands\nเราสั่งให้ทำอะไร\nเดินหน้า 0.3 m/s\nใหม่\n\n\nevents\nเหตุสุ่มที่เกิดขึ้น\nถูกผลักทุก 3–6 วินาที\nใหม่\n\n\ncurriculum\nค่อยๆ ยากขึ้น\nโทษการขยับกระตุกเพิ่มขึ้นเรื่อยๆ\nใหม่\n\n\n\n\n\n\ntask การเดินของ Microduck ชื่อ Mjlab-Velocity-Flat-MicroDuck เขียนไว้ใน microduck_velocity_env_cfg.py ของ microduck_rl จาก Pollen Robotics ที่ commit bae39f5 (Apache-2.0) บรรทัดของ reward ขึ้นต้นด้วย cfg.rewards",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#หนเหนอะไร-และสงอะไร",
+    "href": "ep10-train-microduck-walk/index.html#หนเหนอะไร-และสงอะไร",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "หุ่นเห็นอะไร และสั่งอะไร",
+    "text": "หุ่นเห็นอะไร และสั่งอะไร\n\n\n\nตารางที่ 40.2: 61 ค่าที่เข้า policy (นับจริงใน Lab 1)\n\n\n\n\n\nสิ่งที่เข้า actor\nจำนวน\n\n\n\n\nลำตัวหมุนเร็วแค่ไหน (gyro)\n3\n\n\nแรงโน้มถ่วงชี้ไปทางไหน (เอียงอยู่ไหม)\n3\n\n\nมุมของข้อต่อ\n14\n\n\nความเร็วของข้อต่อ\n14\n\n\naction ครั้งล่าสุด\n14\n\n\nคำสั่ง: ความเร็วการเดิน (3) หัว (4) ท่าลำตัว (6)\n13\n\n\nรวม\n61\n\n\n\n\n\n\nที่ออกมาคือ มุมเป้าหมาย 14 ค่า ข้อละหนึ่งค่า แล้ว servo แต่ละตัวพาข้อต่อไปหามุมนั้นเหมือน PD control ใน EP05 policy จึงบอกว่าอยากให้แต่ละข้ออยู่ ตรงไหน ไม่ได้สั่งแรงตรงๆ\nหุ่นจริงไม่มี sensor ที่วัดความเร็วของลำตัวได้ตรงๆ actor จึงไม่เคยเห็นค่านี้ แต่ตัวจำลองรู้ ระหว่าง train จึงให้ critic เห็น privileged information เหล่านี้ด้วย (ความเร็วลำตัว ความสูงของเท้า เวลาที่เท้าลอย การแตะพื้นและแรงที่เท้า) เหมือนโค้ชที่ดูเฉลยได้ตอนซ้อม ทำได้เพราะตอนใช้งานจริงมีแค่ actor ที่ขึ้นไปอยู่บนหุ่น",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#reward-ของการเดน",
+    "href": "ep10-train-microduck-walk/index.html#reward-ของการเดน",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "Reward ของการเดิน",
+    "text": "Reward ของการเดิน\nเราไม่เคยบอกว่าต้องขยับขาอย่างไร แต่ให้คะแนนที่ผลลัพธ์ คะแนนหลักมาจาก velocity tracking:\n\\[r = w \\cdot \\exp\\!\\left(-\\frac{(\\text{สั่ง} - \\text{เดินได้})^2}{\\sigma^2}\\right), \\qquad w = 2,\\ \\sigma^2 = 0.1\\]\n\n\n\nตารางที่ 40.3: คะแนนการเดินตามความเร็ว (Lab 1)\n\n\n\n\n\nสั่ง\nเดินได้\nคะแนน (เต็ม 2)\n\n\n\n\n0.3 m/s\n0.3 m/s\n2.00\n\n\n0.3 m/s\n0.2 m/s\n1.81\n\n\n0.3 m/s\n0 (ยืนนิ่ง)\n0.81\n\n\n\n\n\n\nยืนนิ่งได้ 0.81 โดยเสี่ยงล้มน้อยกว่าการก้าว หุ่นที่เพิ่งเริ่มเรียนจึงอาจเลือกยืนเฉยๆ เราจึงเพิ่ม air time ที่ให้คะแนนเท้าที่ลอยอยู่ระหว่าง 0.125 ถึง 0.3 วินาที ส่วนการซอยเท้าถี่ๆ ไม่ได้คะแนนส่วนนี้ ยังมีคะแนนให้ลำตัวตั้งตรง และโทษสำหรับการขยับกระตุก เท้าไถล หรือขาชนกัน รวมทั้งหมด 16 รายการ แต่ละรายการคูณน้ำหนักแล้วรวมเป็น reward เดียว หุ่นจะทำทุกอย่างให้ผลรวมนี้สูงที่สุด ซึ่งอาจไม่ใช่ท่าเดินที่เราตั้งใจ EP11 จะว่ากันเรื่องนี้โดยตรง",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#center-of-mass-และพนทรองรบ",
+    "href": "ep10-train-microduck-walk/index.html#center-of-mass-และพนทรองรบ",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "Center of mass และพื้นที่รองรับ",
+    "text": "Center of mass และพื้นที่รองรับ\nยืนหันข้างชิดผนัง ให้ไหล่ซ้ายและเท้าซ้ายแตะผนัง แล้วยกเท้าขวาขึ้น จะพบว่าทำไม่ได้ เพราะ จุดศูนย์กลางมวล (ตำแหน่งเฉลี่ยของมวลทั้งตัว) ต้องอยู่เหนือ พื้นที่รองรับ (พื้นที่ที่ล้อมด้วยทุกส่วนที่แตะพื้น) แต่ผนังกันไม่ให้เราเอียงไปทางซ้าย\nตอน Microduck ยืน จุดศูนย์กลางมวลอยู่สูงจากพื้นราว 14 cm ตรงกลางระหว่างเท้าสองข้าง เท้าแต่ละข้างยาวแค่ 5.4 cm กว้าง 4.1 cm ถ้ายกเท้าข้างหนึ่งขึ้นเฉยๆ จุดนี้จะอยู่นอกเท้าอีกข้างราว 2 cm และหุ่นเริ่มล้มไปทางข้างที่ยก จึงต้องถ่ายน้ำหนักก่อน",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#หนงกาว-ลมแลวรบใหทน",
+    "href": "ep10-train-microduck-walk/index.html#หนงกาว-ลมแลวรบใหทน",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "หนึ่งก้าว: ล้มแล้วรับให้ทัน",
+    "text": "หนึ่งก้าว: ล้มแล้วรับให้ทัน\n\n\n\n\n\n\nflowchart TB\n  D[\"1 · สองเท้าแตะพื้น&lt;br/&gt;(double support)\"] --&gt; S[\"2 · ถ่ายน้ำหนัก&lt;br/&gt;ไปเท้าเดียว\"]\n  S --&gt; W[\"3 · อีกเท้าเหวี่ยงไปข้างหน้า&lt;br/&gt;(single support: เสี่ยงที่สุด)\"]\n  W --&gt; L[\"4 · เท้าลงพื้น&lt;br/&gt;รับน้ำหนัก\"]\n  L --&gt; D\n\n\n สี่ช่วงของหนึ่งก้าว \n\n\n\nระหว่างเดิน จุดศูนย์กลางมวลออกนอกเท้าได้ชั่วขณะ เหมือนปล่อยให้ตัวล้มไปข้างหน้านิดหนึ่ง แล้วเอาเท้าถัดไปรับไว้ เท้าที่ลอย 0.2 วินาที ทำให้ policy ที่ทำงาน 50 Hz มีโอกาสตัดสินใจแค่ 10 ครั้ง ไม่มีช่วงไหนเลยที่เขียนไว้ใน code หุ่นต้องหาเองจากการล้มนับครั้งไม่ถ้วน Lab 3 จะ plot จังหวะเท้าเพื่อตรวจดู",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#เรมจากงาย-แลวคอยยาก",
+    "href": "ep10-train-microduck-walk/index.html#เรมจากงาย-แลวคอยยาก",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "เริ่มจากง่าย แล้วค่อยยาก",
+    "text": "เริ่มจากง่าย แล้วค่อยยาก\n\nCurriculum: ช่วงแรกโทษการขยับกระตุกเบามาก (−0.1) หุ่นจึงกล้าลองยกเท้า พอเดินได้ โทษค่อยๆ เพิ่มจนเป็น −1.0 ที่รอบ 1,500 ถ้าลงโทษหนักตั้งแต่แรก การยืนนิ่งจะคุ้มกว่าการลองเดิน\nDomain randomization: หุ่น 4,096 ตัวไม่เหมือนกันเสียทีเดียว ทั้งมวล จุดศูนย์กลางมวล ความหนืดของพื้น (0.7–1.3) และถูกผลักทุก 3–6 วินาที policy จึงต้องเดินได้ในหลายโลก ไม่ใช่จำโลกเดียว EP12 จะลงลึกเรื่องนี้ ตอนพาหุ่นออกจากตัวจำลอง\n\nบน GPU แม้ใช้ seed เดิม ผลก็อาจไม่ตรงกันทุกหลัก ถ้าตัวเลขของเราต่างจากในวิดีโอเล็กน้อย ไม่ได้แปลว่าทำผิด",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#คำศพท",
+    "href": "ep10-train-microduck-walk/index.html#คำศพท",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "คำศัพท์",
+    "text": "คำศัพท์\n\n\n\nตารางที่ 40.4: คำศัพท์ของ EP10\n\n\n\n\n\n\n\n\n\n\nคำ\nคืออะไร\nตัวอย่าง\n\n\n\n\nparallel environments\nสำเนาของโลกเดียวกันหลายชุด ทำงานพร้อมกัน ใช้ policy ร่วมกัน\nMicroduck 4,096 ตัว\n\n\niteration\nPPO หนึ่งรอบ: เก็บข้อมูล แล้วปรับ policy\n98,304 step แล้วปรับหนึ่งครั้ง\n\n\nMuJoCo Warp\nฟิสิกส์ของ MuJoCo ที่เขียนใหม่ให้จำลองหลายโลกพร้อมกันบน NVIDIA GPU\nหุ่น 4,096 ตัว ก้าวพร้อมกันหนึ่ง step\n\n\nGPU\nชิปที่มีคนงานเล็กๆ หลายพันคน ทำงานแบบเดียวกันกับข้อมูลต่างกัน\nstep เดียวกันสำหรับหุ่นทุกตัว\n\n\nmjlab\nframework open source สำหรับ train หุ่นบน MuJoCo Warp\nmicroduck_rl สร้างบน mjlab\n\n\nenv config\nไฟล์ที่ระบุส่วนต่างๆ ของ environment แทนการเขียนลูปเอง\ncfg.rewards[\"air_time\"].weight = 3.0\n\n\ncommand\nตัวเลขที่บอก policy ว่าตอนนี้เราต้องการอะไร\nเดินหน้า 0.3 m/s ไม่เลี้ยว\n\n\nprivileged information\nข้อมูลที่มีแต่ตัวจำลองรู้ ให้ critic เห็นตอน train\nความเร็วจริงของลำตัว\n\n\nvelocity tracking\nคะแนนการเดินตามความเร็วที่สั่ง คลาดเคลื่อนเป็นศูนย์ได้เต็ม\nสั่ง 0.3 เดินได้ 0.2 → 1.81 จาก 2\n\n\nair time\nเวลาที่เท้าลอยจากพื้นในหนึ่งก้าว\n0.2 วินาทีได้คะแนน 0.05 วินาทีไม่ได้\n\n\ncenter of mass (CoM)\nตำแหน่งเฉลี่ยของมวลทั้งตัวหุ่น\nสูงจากพื้นราว 14 cm\n\n\nพื้นที่รองรับ (support area)\nพื้นที่ที่ล้อมด้วยทุกส่วนที่แตะพื้น\nฝ่าเท้าสองข้างและช่องว่างระหว่างกัน\n\n\ndouble / single support\nสองเท้าแตะพื้น (ปลอดภัยกว่า) / เท้าเดียวแตะพื้นขณะอีกเท้าเหวี่ยง (เสี่ยงที่สุด)\nsingle support ราว 0.2 วินาที\n\n\ncurriculum\nตารางที่ทำให้การ train ยากขึ้นตามเวลา\nโทษการขยับกระตุก −0.1 → −1.0\n\n\ndomain randomization\nให้หุ่นจำลองแต่ละตัวมีฟิสิกส์ต่างกันเล็กน้อย\nความหนืดของพื้น 0.7–1.3\n\n\nsmoke test\nการรันเล็กๆ เพื่อเช็กว่าทุกอย่างใช้ได้ ก่อนรันยาว\nหุ่น 64 ตัว 5 iteration",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#สงท-lab-แสดงใหเหน",
+    "href": "ep10-train-microduck-walk/index.html#สงท-lab-แสดงใหเหน",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "สิ่งที่ lab แสดงให้เห็น",
+    "text": "สิ่งที่ lab แสดงให้เห็น\n\nLab 1 — อ่านสูตร: config จริงมี observation 2 กลุ่ม reward 16 รายการ termination 4 command 3 event 13 และ curriculum 7 actor เห็น 61 ค่า ส่วนความเร็วลำตัวและการแตะพื้นของเท้า มีแต่ critic ที่เห็น air time มีน้ำหนักสูงสุด (3.0) foot clearance ต่ำสุด (−2.0) และเมื่อยังไม่มี policy ส่ง action เป็นศูนย์ทั้งหมดเพื่อคงท่ายืน หุ่น ล้มใน 1.48 วินาที\n\n\nLab 2 — Smoke test: หุ่น 64 ตัว 5 รอบ exit code 0 ไม่มีโทษที่เป็นบวก และมีไฟล์ครบ จากนั้นลืมเครื่องหมายลบของโทษที่ลำตัวส่ายไปตัวเดียว ก็ยัง ไม่มี error และ mean reward กลับขึ้นจาก 0.03 เป็น 1.12 กฎของทีม Pollen ที่ว่า ค่าโทษทุกตัวต้องเป็นศูนย์หรือติดลบ จับได้ทันที การ train เต็มคือ 393,216,000 step ที่ความเร็ว 507 step/s ของ smoke test บน CPU คือราว 215 ชั่วโมง (เก้าวัน) ส่วนบน T4 ของ Colab ด้วยหุ่น 4,096 ตัว ได้ 19,900 step/s ราว 5.5 ชั่วโมง\n\n\nLab 3 — สั่งให้เดิน แล้ววัดผล: policy ที่ train แล้วคือไฟล์ ONNX ไฟล์เดียว เล็กกว่า 1 MB (เข้า 61 ออก 14) ขับด้วยลูป 50 Hz ที่เขียนเอง มันเดินหน้า 0.3 m/s ได้โดยไม่ล้ม แต่พอไล่คำสั่งก็เจอ ช่วงตาย (dead zone) (ตาราง) สูตรจาก Lab 1 อธิบายได้: สั่ง 0.1 แค่ยืนนิ่งก็ได้ 1.81 จาก 2 เทียบกับ 2.00 ถ้าเดินได้เป๊ะ เท้าสลับกันราว 4 ครั้งต่อวินาที และสองเท้าแตะพื้นพร้อมกันแค่ 6% ของเวลา ผลักด้านข้างแรงละห้าครั้ง: 0.3 m/s (เท่าตอน train) → ล้ม 0 ครั้ง 0.6 → 1 ครั้ง 0.9 → 4 ครั้ง\n\n\n\n\nตารางที่ 40.5: ความเร็วที่สั่งเทียบกับที่เดินได้จริง (Lab 3)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nสั่ง (m/s)\n−0.4\n−0.3\n−0.2\n−0.1\n0\n0.1\n0.2\n0.3\n0.4\n\n\n\n\nเดินได้ (m/s)\n−0.21\n−0.18\n0.00\n0.00\n0.00\n0.00\n0.12\n0.19\n0.25\n\n\n\n\n\n\n\nLab 4 — ย้อนดูการหัดเดิน: วัดแบบเดียวกันกับ checkpoint แต่ละรอบ (ตาราง) หลังรอบ 1,000 mean reward แทบไม่ขยับ แต่พฤติกรรมเปลี่ยนไปมาก ถึงรอบ 1,000 มันเดินช้าได้ แต่พอสั่งให้ยืนกลับย่ำเท้าอยู่กับที่ ตั้งแต่รอบ 1,500 เมื่อโทษการขยับกระตุกหนักที่สุดและมีหุ่นถูกสั่งให้ยืนมากขึ้น มันเรียนที่จะยืนนิ่งได้ แต่คำสั่งช้าก็กลายเป็นยืนนิ่งไปด้วย\n\n\n\n\nตารางที่ 40.6: ความเร็วเดินหน้าเฉลี่ย (m/s) ของแต่ละ checkpoint และคำสั่ง (Lab 4)\n\n\n\n\n\nรอบ\nเดินหน้า 0.3\nช้า 0.1\nยืน 0\nถอยหลัง −0.2\n\n\n\n\n0\nล้มที่ 1.0 วินาที\nล้มที่ 1.0 วินาที\nล้มที่ 1.0 วินาที\n0.00\n\n\n50\n0.00\n0.00\n0.00\n0.00\n\n\n100\n0.10\n0.05\n0.01\n−0.02\n\n\n500\n0.23\n0.08\n0.01 (ย่ำเท้า)\n−0.14\n\n\n1,000\n0.18\n0.05\n0.01 (ย่ำเท้า)\n−0.14\n\n\n1,500\n0.16\n0.00\n0.00\n0.00\n\n\n3,999\n0.18\n0.00\n0.00\n0.00",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#lab",
+    "href": "ep10-train-microduck-walk/index.html#lab",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 40.7: Notebook ของ EP10 (แต่ละ lab มีส่วนติดตั้งและเวอร์ชันของตัวเอง)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — อ่านสูตรที่สอน Microduck เดิน\nเฉลย + output\nColab\nColab\n\n\nLab 2 — Smoke test ชิมก่อนต้ม\nเฉลย + output\nColab\nColab\n\n\nLab 3 — สั่งให้เดิน แล้ววัดผล\nเฉลย + output\nColab\nColab\n\n\nLab 4 — ย้อนดูการหัดเดิน\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nบน CPU ฟรีของ Colab Lab 3 ใช้เวลาราว 15–20 นาที และ Lab 4 ราว 35–40 นาที ไม่ได้ค้าง GPU ช่วยได้น้อยเพราะจำลองหุ่นทีละตัว policy และ checkpoint มาจากการ train ครั้งเดียวบน T4 ของ Colab (หุ่น 4,096 ตัว 4,000 รอบ ราวห้าชั่วโมง) ผลทั้งหมดข้างบนมาจากการรันจริง\nCheckpoint ของ Class 10: ทำไมต้อง train หุ่นกว่าสี่พันตัวพร้อมกัน (ทฤษฎี · Lab 2) smoke test จับอะไรได้ (Lab 2) ทำไม policy ยืนนิ่งเมื่อสั่ง 0.1 m/s (Lab 1 และ 3) และทำไมกราฟ reward อย่างเดียวไม่พอ (Lab 4)\nคำถามค้าง: หุ่นเดินได้แล้ว แต่เดินอย่างที่เราต้องการหรือยัง? ถ้าอยากให้เดินช้าได้เมื่อสั่ง และเดินได้เร็วเท่าที่สั่ง ต้องแก้สูตรส่วนไหน? EP11 เราจะออกแบบ reward กัน",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#คำถามทบทวน",
+    "href": "ep10-train-microduck-walk/index.html#คำถามทบทวน",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nหนึ่งรอบเก็บได้ 4,096 × 24 step ทำไม PPO ต้องใช้ข้อมูลใหม่มากขนาดนี้ทุกรอบ แทนที่จะใช้ข้อมูลเก่าซ้ำ?\nทำไม GPU จึงเหมาะกับการจำลองหุ่นที่เหมือนกันหลายพันตัว และ MuJoCo Warp ต่างจาก MuJoCo ที่ใช้มาตั้งแต่ EP03 อย่างไร?\nบอกเจ็ดส่วนของ env config ส่วนไหนบ้างที่ใหม่เมื่อเทียบกับ EP06?\nหุ่นจริงไม่มี sensor วัดความเร็วลำตัว ระหว่าง train ใครเห็นค่านี้ และทำไมจึงทำแบบนั้นได้?\nสั่ง 0.3 m/s แต่หุ่นเดินได้ 0.1 คำนวณคะแนนการเดินตามความเร็ว (\\(w = 2\\), \\(\\sigma^2 = 0.1\\))\nทำไม Microduck จึงยกเท้าข้างหนึ่งขึ้นเฉยๆ ขณะยืนนิ่งไม่ได้?\nsmoke test จบด้วย exit code 0 ต้องตรวจอะไรอีกก่อนเริ่มรันห้าชั่วโมง?\nสั่ง 0.1 m/s แล้ว policy ที่ train เสร็จกลับยืนนิ่ง ใช้ reward อธิบายว่าทำไม\nระหว่างรอบ 1,000 ถึง 3,999 mean reward แทบไม่ขยับ พฤติกรรมของหุ่นเปลี่ยนไปอย่างไร และเรารู้ได้อย่างไร?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#อานเพมเตม",
+    "href": "ep10-train-microduck-walk/index.html#อานเพมเตม",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "อ่านเพิ่มเติม",
+    "text": "อ่านเพิ่มเติม\n\nRudin และคณะ: Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning (Rudin และคณะ 2022)\nmjlab: เอกสารและ code · paper\nMuJoCo Warp: google-deepmind/mujoco_warp\nPollen Robotics: microduck_rl (README และ AGENTS.md)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/index.html#เอกสารอางอง",
+    "href": "ep10-train-microduck-walk/index.html#เอกสารอางอง",
+    "title": "EP10 Train ให้ Microduck เดิน",
+    "section": "เอกสารอ้างอิง",
+    "text": "เอกสารอ้างอิง\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, และ Marco Hutter. 2022. “Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning”. Proceedings of the 5th Conference on Robot Learning, Proceedings of Machine Learning Research, ปี 164: 91–100. https://arxiv.org/abs/2109.11978.\n\n\nZakka, Kevin และคณะ. 2026. mjlab. https://arxiv.org/abs/2601.22074.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>EP10 Train ให้ Microduck เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "",
+    "text": "เตรียมตัว\nEP10 · Train Microduck ให้เดิน · คลิปก่อนหน้า: ทฤษฎี\nเปิด config จริงของงาน Mjlab-Velocity-Flat-MicroDuck แล้วสร้าง environment ที่มีหุ่นหนึ่งตัวขึ้นมาดู\nCheckpoint: ชี้ได้ว่า observation, action, reward และ domain randomization อยู่ตรงไหนใน config",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#เตรยมตว",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#เตรยมตว",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "",
+    "text": "microduck_rl ของ Pollen Robotics ตรึงไว้ที่ commit bae39f5 · สร้างบน mjlab 1.3.0\nMuJoCo 3.10.0 และ Warp 1.12.0 เป็น version ที่ microduck_rl ใช้ train จริง\nLab นี้ไม่ต้องใช้ GPU · Lab 2 จึงจะใช้ GPU ของ Colab\n3D model ของ Microduck: CC BY-NC-SA 4.0 © Pollen Robotics\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n\nimport os, sys, math, warnings\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport torch, matplotlib.pyplot as plt\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.tasks.registry import load_env_cfg, load_rl_cfg\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-1-เจดหวขอของสตร",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-1-เจดหวขอของสตร",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "ส่วนที่ 1: เจ็ดหัวข้อของสูตร",
+    "text": "ส่วนที่ 1: เจ็ดหัวข้อของสูตร\nเปิดไฟล์เต็มได้ที่ microduck_rl/src/mjlab_microduck/tasks/microduck_velocity_env_cfg.py\ncfg = load_env_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\n\nparts = [\"observations\", \"actions\", \"rewards\", \"terminations\", \"commands\", \"events\", \"curriculum\"]\nfor part in parts:\n    terms = getattr(cfg, part)\n    print(f\"{part:13}{len(terms):3}  {', '.join(terms)}\", \"\\n\")\nobservations   2  actor, critic \n\nactions        1  joint_pos \n\nrewards       16  track_linear_velocity, track_angular_velocity, upright, pose, body_ang_vel, angular_momentum, dof_pos_limits, action_rate_l2, air_time, foot_clearance, foot_swing_height, foot_slip, self_collisions, head_pose_tracking, body_pose_tracking, head_pose_bias \n\nterminations   4  time_out, fell_over, out_of_terrain_bounds, nan_state \n\ncommands       3  twist, head_pose, body_pose \n\nevents        13  reset_base, reset_robot_joints, push_robot, foot_friction, encoder_bias, base_com, expand_bam_friction_fields, reset_action_history, randomize_com, randomize_head_com, randomize_mass_inertia, randomize_joint_friction, randomize_armature \n\ncurriculum     7  action_rate_weight, standing_envs, head_pose_range, body_pose_range, com_range, head_com_range, head_pose_bias_weight",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-2-หนเหนอะไร",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-2-หนเหนอะไร",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "ส่วนที่ 2: หุ่นเห็นอะไร",
+    "text": "ส่วนที่ 2: หุ่นเห็นอะไร\nสร้างโลกจริงจาก config โดยใช้หุ่นตัวเดียว แล้วนับว่า observation มีกี่ตัวเลข\n%%capture\nfrom mjlab.envs import ManagerBasedRlEnv\ncfg.scene.num_envs = 1\ncfg.seed = 0\ncfg.viewer.distance, cfg.viewer.elevation = 0.7, -10\ncfg.viewer.width, cfg.viewer.height = 400, 400\nenv = ManagerBasedRlEnv(cfg, device=\"cpu\", render_mode=\"rgb_array\")\nobs, info = env.reset()\n# ✏️ TODO 1 (▶ วิดีโอ 2:35): บวกจำนวนตัวเลขของแต่ละรายการเข้ากับ total\nom = env.observation_manager\ntotal = 0\nfor name, shape in zip(om.active_terms[\"actor\"], om.group_obs_term_dim[\"actor\"]):\n    print(f\"{name:20}{shape[0]:3}\")\n    total += ___\nprint(\"actor sees\", total, \"numbers, and obs really has\", obs[\"actor\"].shape[1])\n\nextra = [name for name in om.active_terms[\"critic\"] if name not in om.active_terms[\"actor\"]]\nprint(\"only the critic sees:\", \", \".join(extra))\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nom = env.observation_manager\ntotal = 0\nfor name, shape in zip(om.active_terms[\"actor\"], om.group_obs_term_dim[\"actor\"]):\n    print(f\"{name:20}{shape[0]:3}\")\n    total += shape[0]\nprint(\"actor sees\", total, \"numbers, and obs really has\", obs[\"actor\"].shape[1])\n\nextra = [name for name in om.active_terms[\"critic\"] if name not in om.active_terms[\"actor\"]]\nprint(\"only the critic sees:\", \", \".join(extra))\n\n\n\nbase_ang_vel          3\nprojected_gravity     3\njoint_pos            14\njoint_vel            14\nactions              14\ncommand               3\nhead_command          4\nbody_command          6\nactor sees 61 numbers, and obs really has 61\nonly the critic sees: base_lin_vel, foot_height, foot_air_time, foot_contact, foot_contact_forces",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-3-เราสงอะไร-และหนสงอะไร",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-3-เราสงอะไร-และหนสงอะไร",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "ส่วนที่ 3: เราสั่งอะไร และหุ่นสั่งอะไร",
+    "text": "ส่วนที่ 3: เราสั่งอะไร และหุ่นสั่งอะไร\n\ncommand = คำสั่งจากเราถึงหุ่น\naction = คำสั่งจาก policy ถึง servo\n\ntwist = cfg.commands[\"twist\"]\nprint(\"forward m/s:\", twist.ranges.lin_vel_x, \"| sideways m/s:\", twist.ranges.lin_vel_y, \"| turn rad/s:\", twist.ranges.ang_vel_z)\nprint(\"a new command every\", twist.resampling_time_range, \"seconds\")\n\nact = cfg.actions[\"joint_pos\"]\nprint(\"action size:\", env.action_manager.total_action_dim, \"| scale:\", act.scale, \"| added to the home pose:\", act.use_default_offset)\nforward m/s: (-0.4, 0.4) | sideways m/s: (-0.3, 0.3) | turn rad/s: (-1.0, 1.0)\na new command every (3.0, 8.0) seconds\naction size: 14 | scale: 1.0 | added to the home pose: True",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-4-reward-อยตรงไหน",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-4-reward-อยตรงไหน",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "ส่วนที่ 4: reward อยู่ตรงไหน",
+    "text": "ส่วนที่ 4: reward อยู่ตรงไหน\nทุกข้อคือ น้ำหนัก × คะแนน · น้ำหนักบวกคือรางวัล น้ำหนักลบคือโทษ\n# ✏️ TODO 2 (▶ วิดีโอ 4:14): ดึงน้ำหนักของ reward แต่ละข้อจาก cfg.rewards\nweights = {name: ___ for name, term in cfg.rewards.items()}\nfor name, weight in sorted(weights.items(), key=lambda item: -item[1]):\n    print(f\"{weight:6.2f}  {name}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nweights = {name: term.weight for name, term in cfg.rewards.items()}\nfor name, weight in sorted(weights.items(), key=lambda item: -item[1]):\n    print(f\"{weight:6.2f}  {name}\")\n\n\n\n  3.00  air_time\n  2.00  track_linear_velocity\n  2.00  track_angular_velocity\n  2.00  upright\n  2.00  head_pose_tracking\n  1.00  pose\n  0.00  body_pose_tracking\n  0.00  head_pose_bias\n -0.02  angular_momentum\n -0.05  body_ang_vel\n -0.10  action_rate_l2\n -0.10  foot_slip\n -0.25  foot_swing_height\n -1.00  dof_pos_limits\n -1.00  self_collisions\n -2.00  foot_clearance\n# ✏️ TODO 3 (▶ วิดีโอ 4:42): คะแนน = น้ำหนัก × exp(−ความผิดพลาด² / std²)\nterm = cfg.rewards[\"track_linear_velocity\"]\ndef speed_score(asked, walked):\n    return term.weight * math.exp(___)\n\nfor walked in [0.3, 0.2, 0.0]:\n    print(f\"asked 0.3, walked {walked}: {speed_score(0.3, walked):.2f} of {term.weight}\")\n\nspeeds = [i / 100 for i in range(-40, 81)]\nplt.figure(figsize=(7, 3))\nplt.plot(speeds, [speed_score(0.3, s) for s in speeds])\nplt.scatter([0.3, 0.2, 0.0], [speed_score(0.3, s) for s in [0.3, 0.2, 0.0]], color=\"red\")\nplt.xlabel(\"walked speed (m/s)\"); plt.ylabel(\"points\"); plt.title(\"asked for 0.3 m/s\"); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nterm = cfg.rewards[\"track_linear_velocity\"]\ndef speed_score(asked, walked):\n    return term.weight * math.exp(-(asked - walked) ** 2 / term.params[\"std\"] ** 2)\n\nfor walked in [0.3, 0.2, 0.0]:\n    print(f\"asked 0.3, walked {walked}: {speed_score(0.3, walked):.2f} of {term.weight}\")\n\nspeeds = [i / 100 for i in range(-40, 81)]\nplt.figure(figsize=(7, 3))\nplt.plot(speeds, [speed_score(0.3, s) for s in speeds])\nplt.scatter([0.3, 0.2, 0.0], [speed_score(0.3, s) for s in [0.3, 0.2, 0.0]], color=\"red\")\nplt.xlabel(\"walked speed (m/s)\"); plt.ylabel(\"points\"); plt.title(\"asked for 0.3 m/s\"); plt.show()\n\n\n\nasked 0.3, walked 0.3: 2.00 of 2.0\nasked 0.3, walked 0.2: 1.81 of 2.0\nasked 0.3, walked 0.0: 0.81 of 2.0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-5-หนทยงเดนไมเปน",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-5-หนทยงเดนไมเปน",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "ส่วนที่ 5: หุ่นที่ยังเดินไม่เป็น",
+    "text": "ส่วนที่ 5: หุ่นที่ยังเดินไม่เป็น\nสั่งให้เดินหน้า 0.3 m/s แต่ส่ง action เป็นศูนย์ทุกตัว (ค้างท่ายืน) แล้วดูคะแนนทีละข้อ\nnames = env.reward_manager.active_terms\ncommand = env.command_manager.get_term(\"twist\").vel_command_b\nhistory, frames, fell = [], [], False\nobs, info = env.reset()\n# ✏️ TODO 4 (▶ วิดีโอ 5:46): ส่ง action ที่แปลว่า 'ค้างท่ายืน' ให้หุ่น 1 ตัว 14 ข้อต่อ\nwhile not fell:\n    command[:] = torch.tensor([0.3, 0.0, 0.0])\n    if len(history) % 15 == 0:\n        frames.append(env.render())\n    obs, reward, fell, timeout, info = env.step(___)\n    history.append(env.reward_manager._step_reward[0].tolist())\nprint(\"fell after\", len(history) * env.step_dt, \"seconds\")\n\nfig, axes = plt.subplots(1, len(frames), figsize=(15, 3))\nfor i, (ax, frame) in enumerate(zip(axes, frames)):\n    ax.imshow(frame); ax.axis(\"off\"); ax.set_title(f\"{i * 15 * env.step_dt:.1f} s\")\nplt.show()\nseconds = [i * env.step_dt for i in range(len(history))]\nfor name in [\"track_linear_velocity\", \"upright\", \"air_time\"]:\n    plt.plot(seconds, [row[names.index(name)] for row in history], label=name)\nplt.xlabel(\"seconds\"); plt.ylabel(\"points\"); plt.legend(); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nnames = env.reward_manager.active_terms\ncommand = env.command_manager.get_term(\"twist\").vel_command_b\nhistory, frames, fell = [], [], False\nobs, info = env.reset()\nwhile not fell:\n    command[:] = torch.tensor([0.3, 0.0, 0.0])\n    if len(history) % 15 == 0:\n        frames.append(env.render())\n    obs, reward, fell, timeout, info = env.step(torch.zeros(1, 14))\n    history.append(env.reward_manager._step_reward[0].tolist())\nprint(\"fell after\", len(history) * env.step_dt, \"seconds\")\n\nfig, axes = plt.subplots(1, len(frames), figsize=(15, 3))\nfor i, (ax, frame) in enumerate(zip(axes, frames)):\n    ax.imshow(frame); ax.axis(\"off\"); ax.set_title(f\"{i * 15 * env.step_dt:.1f} s\")\nplt.show()\nseconds = [i * env.step_dt for i in range(len(history))]\nfor name in [\"track_linear_velocity\", \"upright\", \"air_time\"]:\n    plt.plot(seconds, [row[names.index(name)] for row in history], label=name)\nplt.xlabel(\"seconds\"); plt.ylabel(\"points\"); plt.legend(); plt.show()\n\n\n\nfell after 1.48 seconds",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-6-ความสม-และความยากทเพมขน",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-6-ความสม-และความยากทเพมขน",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "ส่วนที่ 6: ความสุ่ม และความยากที่เพิ่มขึ้น",
+    "text": "ส่วนที่ 6: ความสุ่ม และความยากที่เพิ่มขึ้น\n\ndomain randomization อยู่ใน cfg.events\ncurriculum นับเป็น step ของหุ่นหนึ่งตัว · 1 iteration = 24 step\n\npush, grip = cfg.events[\"push_robot\"], cfg.events[\"foot_friction\"]\nprint(\"push   :\", push.mode, push.interval_range_s, \"s, speed change\", push.params[\"velocity_range\"][\"x\"], \"m/s\")\nprint(\"grip   :\", grip.mode, grip.params[\"ranges\"])\nprint(\"balance:\", cfg.events[\"randomize_com\"].mode, cfg.events[\"randomize_com\"].params[\"ranges\"], \"m\")\n\n# ✏️ TODO 5 (▶ วิดีโอ 7:05): แปลง step เป็น iteration: หารด้วยจำนวน step ต่อรอบ\n\nrl = load_rl_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\nfor stage in cfg.curriculum[\"action_rate_weight\"].params[\"weight_stages\"]:\n    print(\"iteration\", ___, \"-&gt; jerky-move weight\", stage[\"weight\"])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\npush, grip = cfg.events[\"push_robot\"], cfg.events[\"foot_friction\"]\nprint(\"push   :\", push.mode, push.interval_range_s, \"s, speed change\", push.params[\"velocity_range\"][\"x\"], \"m/s\")\nprint(\"grip   :\", grip.mode, grip.params[\"ranges\"])\nprint(\"balance:\", cfg.events[\"randomize_com\"].mode, cfg.events[\"randomize_com\"].params[\"ranges\"], \"m\")\n\nrl = load_rl_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\nfor stage in cfg.curriculum[\"action_rate_weight\"].params[\"weight_stages\"]:\n    print(\"iteration\", stage[\"step\"] // rl.num_steps_per_env, \"-&gt; jerky-move weight\", stage[\"weight\"])\n\n\n\npush   : interval (3.0, 6.0) s, speed change (-0.3, 0.3) m/s\ngrip   : startup (0.7, 1.3)\nbalance: reset (-0.003, 0.003) m\niteration 0 -&gt; jerky-move weight -0.1\niteration 500 -&gt; jerky-move weight -0.2\niteration 750 -&gt; jerky-move weight -0.4\niteration 1000 -&gt; jerky-move weight -0.6\niteration 1250 -&gt; jerky-move weight -0.8\niteration 1500 -&gt; jerky-move weight -1.0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-7-ppo-ตวเดม-ตวเลขใหม",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สวนท-7-ppo-ตวเดม-ตวเลขใหม",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "ส่วนที่ 7: PPO ตัวเดิม ตัวเลขใหม่",
+    "text": "ส่วนที่ 7: PPO ตัวเดิม ตัวเลขใหม่\nppo = rl.algorithm\nprint(\"clip\", ppo.clip_param, \"| gamma\", ppo.gamma, \"| lambda\", ppo.lam, \"| entropy\", ppo.entropy_coef)\nprint(\"epochs\", ppo.num_learning_epochs, \"| piles\", ppo.num_mini_batches, \"| learning rate\", ppo.learning_rate, ppo.schedule)\nprint(\"actor layers\", rl.actor.hidden_dims)\nprint(\"steps per round:\", 4096 * rl.num_steps_per_env)\nclip 0.2 | gamma 0.99 | lambda 0.95 | entropy 0.01\nepochs 5 | piles 4 | learning rate 0.001 adaptive\nactor layers (512, 256, 128)\nsteps per round: 98304",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สรป",
+    "href": "ep10-train-microduck-walk/ep10-lab1-read-config.html#สรป",
+    "title": "Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน",
+    "section": "สรุป",
+    "text": "สรุป\n\n\n\nอยากรู้\nดูที่\n\n\n\n\nหุ่นเห็นอะไร\ncfg.observations\n\n\nหุ่นสั่งอะไร\ncfg.actions\n\n\nอะไรได้คะแนน\ncfg.rewards\n\n\nสุ่มอะไรบ้าง\ncfg.events\n\n\nยากขึ้นเมื่อไร\ncfg.curriculum\n\n\n\nลองต่อ: เปลี่ยนคำสั่งในส่วนที่ 5 เป็น 0 m/s แล้วดูว่าคะแนนเดินตามความเร็วเปลี่ยนไปอย่างไร หุ่นยังล้มอยู่ไหม",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lab 1 — อ่านสูตรที่สอน Microduck ให้เดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html",
+    "title": "Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ",
+    "section": "",
+    "text": "เตรียมตัว\nEP10 · Train Microduck ให้เดิน · คลิปก่อนหน้า: Lab 1 อ่านสูตร\nTrain ครั้งแรกแบบเล็กที่สุด: หุ่น 64 ตัว 5 รอบ · แล้วตรวจว่า config พร้อมสำหรับการ train จริงหรือยัง\nCheckpoint: smoke test รันผ่าน และอ่าน log ได้ว่าอะไรปกติ อะไรผิด",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#เตรยมตว",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#เตรยมตว",
+    "title": "Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ",
+    "section": "",
+    "text": "Colab: Runtime → Change runtime type → T4 GPU · ถ้าไม่มี GPU ก็ยังทำ Lab นี้ได้ แค่ช้ากว่า\nใช้ uv ติดตั้ง microduck_rl (commit bae39f5) ในห้องของมันเอง: Python 3.12 และทุก package ตาม version ที่ทีม Pollen ล็อกไว้\n\n%pip install -q uv\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n!cd microduck_rl && uv sync -q --frozen --python 3.12\n\nimport re, subprocess, time\nfrom pathlib import Path\nimport matplotlib.pyplot as plt\nPYTHON = \".venv/bin/python\"\nask = \"import torch; print(torch.cuda.get_device_name() if torch.cuda.is_available() else '')\"\ngpu = subprocess.run([PYTHON, \"-c\", ask], cwd=\"microduck_rl\", capture_output=True, text=True).stdout.strip()\nprint(\"GPU:\", gpu or \"none, using the CPU\")",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-1-คำสง-train",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-1-คำสง-train",
+    "title": "Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ",
+    "section": "ส่วนที่ 1: คำสั่ง train",
+    "text": "ส่วนที่ 1: คำสั่ง train\ntrain  Mjlab-Velocity-Flat-MicroDuck   --env.scene.num-envs 64   --agent.max-iterations 5\n       ชื่องาน                           หุ่นกี่ตัว                   กี่รอบ\nทุกค่าใน config แก้ได้จากคำสั่ง: cfg.scene.num_envs → --env.scene.num-envs\ndef train(name, *options):\n    command = [\".venv/bin/train\", \"Mjlab-Velocity-Flat-MicroDuck\", \"--agent.run-name\", name,\n               \"--agent.logger\", \"tensorboard\", \"--agent.seed\", \"0\", *options]\n    if not gpu:\n        command += [\"--gpu-ids\", \"None\"]\n    start = time.time()\n    run = subprocess.run(command, cwd=\"microduck_rl\", capture_output=True, text=True)\n    print(name, \"| exit code\", run.returncode, \"|\", round(time.time() - start), \"seconds\")\n    return run.stdout + run.stderr\n\n# ✏️ TODO 1 (▶ วิดีโอ 1:53): ตั้งค่า smoke test: หุ่น 64 ตัว 5 รอบ\n\nSMALL = [\"--env.scene.num-envs\", ___, \"--agent.max-iterations\", ___]   # both as strings, e.g. \"10\"\nlog = train(\"smoke\", *SMALL)\nprint(log[log.rfind(\"Run name\"):].split(\"-----\")[0])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef train(name, *options):\n    command = [\".venv/bin/train\", \"Mjlab-Velocity-Flat-MicroDuck\", \"--agent.run-name\", name,\n               \"--agent.logger\", \"tensorboard\", \"--agent.seed\", \"0\", *options]\n    if not gpu:\n        command += [\"--gpu-ids\", \"None\"]\n    start = time.time()\n    run = subprocess.run(command, cwd=\"microduck_rl\", capture_output=True, text=True)\n    print(name, \"| exit code\", run.returncode, \"|\", round(time.time() - start), \"seconds\")\n    return run.stdout + run.stderr\n\nSMALL = [\"--env.scene.num-envs\", \"64\", \"--agent.max-iterations\", \"5\"]\nlog = train(\"smoke\", *SMALL)\nprint(log[log.rfind(\"Run name\"):].split(\"-----\")[0])\n\n\n\n\n\n\n\n\n\nหมายเหตุOutput (46 บรรทัด)\n\n\n\n\n\nsmoke | exit code 0 | 28 seconds\nRun name: smoke\n                            Total steps: 7680 \n                       Steps per second: 507 \n                        Collection time: 2.932s \n                          Learning time: 0.097s \n                        Mean value loss: 0.0517\n                    Mean surrogate loss: -0.0426\n                      Mean entropy loss: 19.8212\n                            Mean reward: 0.03\n                    Mean episode length: 32.73\n                        Mean action std: 1.00\n   Episode_Reward/track_linear_velocity: 0.0242\n  Episode_Reward/track_angular_velocity: 0.0018\n                 Episode_Reward/upright: 0.0273\n                    Episode_Reward/pose: 0.0071\n            Episode_Reward/body_ang_vel: -0.0252\n        Episode_Reward/angular_momentum: -0.0000\n          Episode_Reward/dof_pos_limits: -0.0009\n          Episode_Reward/action_rate_l2: -0.0916\n                Episode_Reward/air_time: 0.0109\n          Episode_Reward/foot_clearance: -0.0003\n       Episode_Reward/foot_swing_height: -0.0020\n               Episode_Reward/foot_slip: -0.0001\n         Episode_Reward/self_collisions: -0.0018\n      Episode_Reward/head_pose_tracking: 0.0526\n      Episode_Reward/body_pose_tracking: 0.0000\n          Episode_Reward/head_pose_bias: 0.0000\n        Episode_Metrics/mean_action_acc: 1.8983\n          Curriculum/action_rate_weight: -0.1000\n               Curriculum/standing_envs: 0.0200\n             Curriculum/head_pose_range: 0.0700\n             Curriculum/body_pose_range: 0.0500\n                   Curriculum/com_range: 0.0030\n              Curriculum/head_com_range: 0.0030\n       Curriculum/head_pose_bias_weight: 0.0000\n             Metrics/twist/error_vel_xy: 0.0294\n            Metrics/twist/error_vel_yaw: 0.1794\n           Episode_Termination/time_out: 0.0000\n          Episode_Termination/fell_over: 2.3333\nEpisode_Termination/out_of_terrain_bounds: 0.0000\n          Episode_Termination/nan_state: 0.0000\n          Metrics/angular_momentum_mean: 0.0113\n                  Metrics/air_time_mean: 0.0599\n               Metrics/peak_height_mean: 0.0107\n             Metrics/slip_velocity_mean: 0.1006",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-2-ผานจรงหรอเปลา",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-2-ผานจรงหรอเปลา",
+    "title": "Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ",
+    "section": "ส่วนที่ 2: ผ่านจริงหรือเปล่า",
+    "text": "ส่วนที่ 2: ผ่านจริงหรือเปล่า\n“ไม่มี error” ยังไม่พอ · ทีม Pollen มีกฎหนึ่งข้อที่ตรวจได้ทุกครั้ง: โทษทุกข้อต้องไม่เป็นบวก\ndef last_report(log):\n    block = log[log.rfind(\"Learning iteration\"):]\n    return {name.strip(): float(value) for name, value in re.findall(r\"^ *([\\w/ ]+): +(-?[\\d.]+)\", block, re.M)}\n\n# ✏️ TODO 2 (▶ วิดีโอ 2:55): เงื่อนไขของโทษที่ผิดปกติ: คะแนนเป็นบวก\n\nPENALTIES = [\"body_ang_vel\", \"angular_momentum\", \"dof_pos_limits\", \"action_rate_l2\",\n             \"foot_clearance\", \"foot_swing_height\", \"foot_slip\", \"self_collisions\"]\ndef wrong_signs(report):\n    return [name for name in PENALTIES if ___]\n\ngood = last_report(log)\nfiles = sorted(path.name for path in max(Path(\"microduck_rl/logs/rsl_rl/velocity\").glob(\"*_smoke\")).iterdir() if path.suffix in (\".pt\", \".onnx\"))\nprint(\"penalties above zero:\", wrong_signs(good))\nprint(\"mean reward:\", good[\"Mean reward\"], \"| episode length:\", good[\"Mean episode length\"])\nprint(\"files:\", files)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef last_report(log):\n    block = log[log.rfind(\"Learning iteration\"):]\n    return {name.strip(): float(value) for name, value in re.findall(r\"^ *([\\w/ ]+): +(-?[\\d.]+)\", block, re.M)}\n\nPENALTIES = [\"body_ang_vel\", \"angular_momentum\", \"dof_pos_limits\", \"action_rate_l2\",\n             \"foot_clearance\", \"foot_swing_height\", \"foot_slip\", \"self_collisions\"]\ndef wrong_signs(report):\n    return [name for name in PENALTIES if report[\"Episode_Reward/\" + name] &gt; 0]\n\ngood = last_report(log)\nfiles = sorted(path.name for path in max(Path(\"microduck_rl/logs/rsl_rl/velocity\").glob(\"*_smoke\")).iterdir() if path.suffix in (\".pt\", \".onnx\"))\nprint(\"penalties above zero:\", wrong_signs(good))\nprint(\"mean reward:\", good[\"Mean reward\"], \"| episode length:\", good[\"Mean episode length\"])\nprint(\"files:\", files)\n\n\n\npenalties above zero: []\nmean reward: 0.03 | episode length: 32.73\nfiles: ['2026-12-21_10-33-49_smoke.onnx', 'model_0.pt', 'model_4.pt']",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-3-ทำผดโดยตงใจ",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-3-ทำผดโดยตงใจ",
+    "title": "Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ",
+    "section": "ส่วนที่ 3: ทำผิดโดยตั้งใจ",
+    "text": "ส่วนที่ 3: ทำผิดโดยตั้งใจ\nbody_ang_vel คือโทษเมื่อลำตัวแกว่ง น้ำหนักปกติ −0.05 · ลองลืมเครื่องหมายลบ\n# ✏️ TODO 3 (▶ วิดีโอ 3:46): แก้น้ำหนักของ body_ang_vel จากคำสั่ง ให้เป็น 0.05 (ลืมเครื่องหมายลบ)\nbad = last_report(train(\"wrong-sign\", *SMALL, ___, ___))\nprint(\"penalties above zero:\", wrong_signs(bad))\nprint(\"mean reward:\", good[\"Mean reward\"], \"-&gt;\", bad[\"Mean reward\"])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nbad = last_report(train(\"wrong-sign\", *SMALL, \"--env.rewards.body-ang-vel.weight\", \"0.05\"))\nprint(\"penalties above zero:\", wrong_signs(bad))\nprint(\"mean reward:\", good[\"Mean reward\"], \"-&gt;\", bad[\"Mean reward\"])\n\n\n\nwrong-sign | exit code 0 | 26 seconds\npenalties above zero: ['body_ang_vel']\nmean reward: 0.03 -&gt; 1.12",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-4-train-จรงตองใชเวลาเทาไร",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-4-train-จรงตองใชเวลาเทาไร",
+    "title": "Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ",
+    "section": "ส่วนที่ 4: train จริงต้องใช้เวลาเท่าไร",
+    "text": "ส่วนที่ 4: train จริงต้องใช้เวลาเท่าไร\nหุ่น 4,096 ตัว × 24 step × 4,000 รอบ\n# ✏️ TODO 4 (▶ วิดีโอ 4:30): เวลาเป็นชั่วโมง = step ทั้งหมด ÷ ความเร็ว ÷ 3600\ntotal_steps = 4096 * 24 * 4000\ndef hours(steps_per_second):\n    return ___\nprint(f\"{total_steps:,} steps\")\nprint(f\"at this machine's speed: {good['Steps per second']:.0f} steps/s -&gt; {hours(good['Steps per second']):.0f} hours\")\nprint(f\"my Colab T4, 4,096 robots: 19,900 steps/s -&gt; {hours(19900):.1f} hours\")\n\n# measured by the instructor, 2026-12-21\nplt.figure(figsize=(7, 3.2))\nplt.loglog([16, 64, 256, 1024], [335, 560, 707, 740], \"o-\", label=\"MacBook Air M3, CPU\")\nplt.loglog([64, 4096], [860, 19900], \"o-\", label=\"Colab T4, GPU\")\nplt.xlabel(\"robots at once\"); plt.ylabel(\"steps per second\"); plt.legend(); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ntotal_steps = 4096 * 24 * 4000\ndef hours(steps_per_second):\n    return total_steps / steps_per_second / 3600\nprint(f\"{total_steps:,} steps\")\nprint(f\"at this machine's speed: {good['Steps per second']:.0f} steps/s -&gt; {hours(good['Steps per second']):.0f} hours\")\nprint(f\"my Colab T4, 4,096 robots: 19,900 steps/s -&gt; {hours(19900):.1f} hours\")\n\n# measured by the instructor, 2026-12-21\nplt.figure(figsize=(7, 3.2))\nplt.loglog([16, 64, 256, 1024], [335, 560, 707, 740], \"o-\", label=\"MacBook Air M3, CPU\")\nplt.loglog([64, 4096], [860, 19900], \"o-\", label=\"Colab T4, GPU\")\nplt.xlabel(\"robots at once\"); plt.ylabel(\"steps per second\"); plt.legend(); plt.show()\n\n\n\n393,216,000 steps\nat this machine's speed: 507 steps/s -&gt; 215 hours\nmy Colab T4, 4,096 robots: 19,900 steps/s -&gt; 5.5 hours",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-5-ทางเลอก-train-จรง",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สวนท-5-ทางเลอก-train-จรง",
+    "title": "Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ",
+    "section": "ส่วนที่ 5 (ทางเลือก): train จริง",
+    "text": "ส่วนที่ 5 (ทางเลือก): train จริง\nไม่ต้องรันก็ทำ Lab 3 ได้ เราเตรียม policy ที่ train แล้วไว้ให้ · ถ้าอยาก train เอง: ใช้ T4 GPU เปลี่ยนเป็น True แล้วเปิดแท็บทิ้งไว้หลายชั่วโมง · ผลบันทึกลง Google Drive ทุก 2 นาที\nTRAIN_FOR_REAL = False   # True: needs a Colab T4 GPU and several hours\n\nif TRAIN_FOR_REAL:\n    from google.colab import drive\n    drive.mount(\"/content/drive\")\n    command = [\".venv/bin/train\", \"Mjlab-Velocity-Flat-MicroDuck\", \"--agent.run-name\", \"mywalk\",\n               \"--agent.logger\", \"tensorboard\", \"--agent.seed\", \"0\", \"--env.scene.num-envs\", \"4096\",\n               \"--agent.max-iterations\", \"4000\", \"--agent.save-interval\", \"50\"]\n    save = [\"rsync\", \"-a\", \"microduck_rl/logs/\", \"/content/drive/MyDrive/microduck-walk/\"]\n    with open(\"train.log\", \"w\") as out:\n        run = subprocess.Popen(command, cwd=\"microduck_rl\", stdout=out, stderr=subprocess.STDOUT)\n    while run.poll() is None:\n        time.sleep(120)\n        subprocess.run(save)\n        report = last_report(Path(\"train.log\").read_text()[-9000:])\n        print(time.strftime(\"%H:%M\"), report.get(\"Mean reward\"), report.get(\"Mean episode length\"))\n    subprocess.run(save)\n    print(\"exit code\", run.returncode)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สรป",
+    "href": "ep10-train-microduck-walk/ep10-lab2-smoke-test.html#สรป",
+    "title": "Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ",
+    "section": "สรุป",
+    "text": "สรุป\nSmoke test ผ่าน เมื่อครบทุกข้อ:\n\nexit code เป็น 0\nมีไฟล์ checkpoint และ .onnx\nโทษทุกข้อ ≤ 0\nคำนวณเวลา train จริงแล้วรับได้\n\nลองต่อ: ลืมเครื่องหมายลบของ self_collisions แทน (น้ำหนัก 1.0) กฎของเรายังจับได้ไหม และ mean reward เปลี่ยนไปมากเท่าเดิมหรือเปล่า",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lab 2 — Smoke test: ชิมก่อนต้มทั้งหม้อ</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "",
+    "text": "เตรียมตัว\nEP10 · Train Microduck ให้เดิน · คลิปก่อนหน้า: Lab 2 smoke test\nเอา policy ที่ train เสร็จแล้ว (หุ่น 4,096 ตัว · 4,000 รอบ · T4 ราว 5 ชั่วโมง) มาเขียน loop สั่งงานเอง แล้ววัดว่าเดินตามคำสั่งได้แค่ไหน\nCheckpoint: วัดได้ว่า policy ทำตามคำสั่งได้ดีแค่ไหน ทั้งความเร็ว จังหวะเท้า และการทนแรงผลัก\nติดตั้งเหมือน Lab 1 (ไม่ต้องใช้ GPU) แล้วดาวน์โหลด policy ที่เตรียมไว้: ep10-walk.onnx ขนาดไม่ถึง 1 MB\n⏱ บน Colab (CPU ฟรี) ทั้ง Lab ใช้เวลาราว 15–20 นาที · ส่วนที่ 4 และ 6 นานที่สุด ปล่อยรันไว้ได้ ไม่ได้ค้าง · บนเครื่องตัวเองมักเร็วกว่ามาก (MacBook M3 ราว 2 นาที) · เปลี่ยนเป็น GPU ก็ช่วยได้ไม่มาก เพราะเราจำลองหุ่นทีละตัว",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#เตรยมตว",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#เตรยมตว",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-walk.onnx\n\nimport os, sys, contextlib, io, warnings\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport numpy as np, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.tasks.registry import load_env_cfg\nfrom mjlab.envs import ManagerBasedRlEnv\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-1-policy-คอไฟลเลก-ๆ-ไฟลเดยว",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-1-policy-คอไฟลเลก-ๆ-ไฟลเดยว",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "ส่วนที่ 1: policy คือไฟล์เล็ก ๆ ไฟล์เดียว",
+    "text": "ส่วนที่ 1: policy คือไฟล์เล็ก ๆ ไฟล์เดียว\nONNX = รูปแบบไฟล์กลางของ neural network · รันได้โดยไม่ต้องมี PyTorch · ไฟล์เดียวกันนี้ใช้กับหุ่นจริง\npolicy = ort.InferenceSession(\"ep10-walk.onnx\")\nprint(\"in :\", policy.get_inputs()[0].name, policy.get_inputs()[0].shape)\nprint(\"out:\", policy.get_outputs()[0].name, policy.get_outputs()[0].shape)\nprint(\"trained for\", policy.get_modelmeta().custom_metadata_map[\"checkpoint\"], \"iterations\")\nin : obs [1, 61]\nout: actions [1, 14]\ntrained for 3999 iterations",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-2-loop-สงงานของเราเอง",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-2-loop-สงงานของเราเอง",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "ส่วนที่ 2: loop สั่งงานของเราเอง",
+    "text": "ส่วนที่ 2: loop สั่งงานของเราเอง\nทุก 0.02 วินาที (50 ครั้งต่อวินาที): observation → policy → action → step\ncfg = load_env_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\ncfg.scene.num_envs = 1\ncfg.seed = 0\ncfg.events.pop(\"push_robot\")\ncfg.viewer.distance, cfg.viewer.elevation = 0.6, -15\ncfg.viewer.width, cfg.viewer.height = 400, 400\nwith contextlib.redirect_stdout(io.StringIO()):\n    env = ManagerBasedRlEnv(cfg, device=\"cpu\", render_mode=\"rgb_array\")\n\nnames = env.observation_manager.active_terms[\"critic\"]\nsizes = [dims[0] for dims in env.observation_manager.group_obs_term_dim[\"critic\"]]\nfeet = sum(sizes[:names.index(\"foot_contact\")])\nrobot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\ndef walk(command, seconds=8, push=None):\n    obs, info = env.reset()\n    speed, contact, frames = [], [], []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor(command)\n        if push is not None and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, :2] += torch.tensor(push)\n            robot.write_root_link_velocity_to_sim(velocity)\n        # ✏️ TODO 1 (▶ วิดีโอ 2:44): ให้ policy คำนวณ action จาก observation ของ actor\n        action = policy.run(None, {\"obs\": ___})[0]\n        obs, reward, fell, timeout, info = env.step(torch.tensor(action))\n        speed.append(robot.data.root_link_lin_vel_b[0, :2].tolist() + [robot.data.root_link_ang_vel_b[0, 2].item()])\n        contact.append(obs[\"critic\"][0, feet:feet + 2].tolist())\n        if step % 25 == 0:\n            frames.append(env.render())\n        if fell:\n            return np.array(speed), np.array(contact), frames, True\n    return np.array(speed), np.array(contact), frames, False\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef walk(command, seconds=8, push=None):\n    obs, info = env.reset()\n    speed, contact, frames = [], [], []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor(command)\n        if push is not None and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, :2] += torch.tensor(push)\n            robot.write_root_link_velocity_to_sim(velocity)\n        action = policy.run(None, {\"obs\": obs[\"actor\"].numpy()})[0]\n        obs, reward, fell, timeout, info = env.step(torch.tensor(action))\n        speed.append(robot.data.root_link_lin_vel_b[0, :2].tolist() + [robot.data.root_link_ang_vel_b[0, 2].item()])\n        contact.append(obs[\"critic\"][0, feet:feet + 2].tolist())\n        if step % 25 == 0:\n            frames.append(env.render())\n        if fell:\n            return np.array(speed), np.array(contact), frames, True\n    return np.array(speed), np.array(contact), frames, False",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-3-เดนหนา-0.3-ms",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-3-เดนหนา-0.3-ms",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "ส่วนที่ 3: เดินหน้า 0.3 m/s",
+    "text": "ส่วนที่ 3: เดินหน้า 0.3 m/s\nspeed, contact, frames, fell = walk([0.3, 0.0, 0.0])\nprint(\"fell:\", fell)\nfig, axes = plt.subplots(1, 8, figsize=(16, 2.4))\nfor i, ax in enumerate(axes):\n    ax.imshow(frames[i * 2]); ax.axis(\"off\"); ax.set_title(f\"{i:.0f} s\")\nplt.show()\n\nseconds = np.arange(len(speed)) * env.step_dt\nplt.figure(figsize=(8, 3))\nplt.plot(seconds, speed[:, 0], label=\"walked\")\nplt.axhline(0.3, color=\"red\", linestyle=\"--\", label=\"asked\")\nplt.xlabel(\"seconds\"); plt.ylabel(\"forward speed (m/s)\"); plt.legend(); plt.show()\nfell: False",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-4-สงชา-สงเรว-ไดแคไหน",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-4-สงชา-สงเรว-ไดแคไหน",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "ส่วนที่ 4: สั่งช้า สั่งเร็ว ได้แค่ไหน",
+    "text": "ส่วนที่ 4: สั่งช้า สั่งเร็ว ได้แค่ไหน\nสั่งเดินหน้าและถอยหลัง ตั้งแต่ −0.4 ถึง 0.4 m/s · ข้าม 2 วินาทีแรก (ช่วงออกตัว) แล้วหาค่าเฉลี่ย\n# ✏️ TODO 2 (▶ วิดีโอ 4:06): ค่าเฉลี่ยของความเร็วเดินหน้า (คอลัมน์ 0) ตั้งแต่ step ที่ 100 เป็นต้นไป\nasked = np.round(np.arange(-0.4, 0.41, 0.1), 1)\nwalked = []\nfor vx in asked:\n    speed, contact, frames, fell = walk([vx, 0.0, 0.0])\n    walked.append(___)\n    print(f\"asked {vx:+.1f}  walked {walked[-1]:+.2f} m/s  fell: {fell}\")\n\nplt.figure(figsize=(5, 4))\nplt.plot(asked, asked, \"r--\", label=\"perfect\")\nplt.plot(asked, walked, \"o-\", label=\"walked\")\nplt.xlabel(\"asked (m/s)\"); plt.ylabel(\"walked (m/s)\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nasked = np.round(np.arange(-0.4, 0.41, 0.1), 1)\nwalked = []\nfor vx in asked:\n    speed, contact, frames, fell = walk([vx, 0.0, 0.0])\n    walked.append(speed[100:, 0].mean())\n    print(f\"asked {vx:+.1f}  walked {walked[-1]:+.2f} m/s  fell: {fell}\")\n\nplt.figure(figsize=(5, 4))\nplt.plot(asked, asked, \"r--\", label=\"perfect\")\nplt.plot(asked, walked, \"o-\", label=\"walked\")\nplt.xlabel(\"asked (m/s)\"); plt.ylabel(\"walked (m/s)\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\n\n\n\nasked -0.4  walked -0.21 m/s  fell: False\nasked -0.3  walked -0.18 m/s  fell: False\nasked -0.2  walked -0.00 m/s  fell: False\nasked -0.1  walked -0.00 m/s  fell: False\nasked -0.0  walked +0.00 m/s  fell: False\nasked +0.1  walked -0.00 m/s  fell: False\nasked +0.2  walked +0.12 m/s  fell: False\nasked +0.3  walked +0.19 m/s  fell: False\nasked +0.4  walked +0.25 m/s  fell: False\n\ndef track_score(asked, walked, std2=0.1, weight=2.0):\n    return weight * np.exp(-(asked - walked) ** 2 / std2)\n\nfor vx in [0.1, 0.3]:\n    print(f\"asked {vx}: stand still -&gt; {track_score(vx, 0.0):.2f}   walk perfectly -&gt; {track_score(vx, vx):.2f}\")\nasked 0.1: stand still -&gt; 1.81   walk perfectly -&gt; 2.00\nasked 0.3: stand still -&gt; 0.81   walk perfectly -&gt; 2.00",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-5-จงหวะเทา",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-5-จงหวะเทา",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "ส่วนที่ 5: จังหวะเท้า",
+    "text": "ส่วนที่ 5: จังหวะเท้า\nspeed, contact, frames, fell = walk([0.3, 0.0, 0.0], seconds=4)\nseconds = np.arange(len(contact)) * env.step_dt\nplt.figure(figsize=(10, 1.8))\nfor row, side in enumerate([\"left\", \"right\"]):\n    plt.fill_between(seconds, row, row + 0.8 * contact[:, row], step=\"post\", label=side)\nplt.yticks([0.4, 1.4], [\"left foot\", \"right foot\"]); plt.xlabel(\"seconds\"); plt.show()\n\n# ✏️ TODO 3 (▶ วิดีโอ 6:01): ก้าว = เท้าแตะพื้นตอนนี้ แต่รอบก่อนยังลอยอยู่\n\nlandings = ((contact[1:] &gt; 0.5) & (___)).sum(axis=0)\nboth_down = (contact.sum(axis=1) == 2).mean()\nprint(\"steps per second:\", landings.sum() / seconds[-1])\nprint(f\"both feet on the ground {both_down:.0%} of the time\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nspeed, contact, frames, fell = walk([0.3, 0.0, 0.0], seconds=4)\nseconds = np.arange(len(contact)) * env.step_dt\nplt.figure(figsize=(10, 1.8))\nfor row, side in enumerate([\"left\", \"right\"]):\n    plt.fill_between(seconds, row, row + 0.8 * contact[:, row], step=\"post\", label=side)\nplt.yticks([0.4, 1.4], [\"left foot\", \"right foot\"]); plt.xlabel(\"seconds\"); plt.show()\n\nlandings = ((contact[1:] &gt; 0.5) & (contact[:-1] &lt; 0.5)).sum(axis=0)\nboth_down = (contact.sum(axis=1) == 2).mean()\nprint(\"steps per second:\", landings.sum() / seconds[-1])\nprint(f\"both feet on the ground {both_down:.0%} of the time\")\n\n\n\nsteps per second: 4.0201005025125625\nboth feet on the ground 6% of the time",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-6-ผลกด",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-6-ผลกด",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "ส่วนที่ 6: ผลักดู",
+    "text": "ส่วนที่ 6: ผลักดู\nตอน train หุ่นโดนผลัก ±0.3 m/s ทุก 3–6 วินาที · ลองผลักไปทางข้าง ทั้งแรงที่เคยเจอ และแรงกว่านั้น\nfor push in [0.3, 0.6, 0.9]:\n    falls = sum(walk([0.3, 0.0, 0.0], seconds=6, push=[0.0, push])[3] for _ in range(5))\n    print(f\"sideways push {push} m/s -&gt; fell {falls} of 5 times\")\nsideways push 0.3 m/s -&gt; fell 0 of 5 times\nsideways push 0.6 m/s -&gt; fell 1 of 5 times\nsideways push 0.9 m/s -&gt; fell 4 of 5 times",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-7-เครองมอจรงของทม-pollen",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สวนท-7-เครองมอจรงของทม-pollen",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "ส่วนที่ 7: เครื่องมือจริงของทีม Pollen",
+    "text": "ส่วนที่ 7: เครื่องมือจริงของทีม Pollen\ncd microduck_rl\nuv run scripts/infer_policy.py --walking ../ep10-walk.onnx\n\nรันบนคอมพิวเตอร์ที่มีจอ (ไม่ใช่ Colab) · ใช้ปุ่มลูกศรสั่งเดิน\nใช้ MuJoCo ธรรมดาบน CPU ไม่ใช่ MuJoCo Warp · และใช้แบบจำลอง servo BAM แบบเดียวกับตอน train\nเป็นการซ้อมก่อนส่ง policy ขึ้นหุ่นจริง",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สรป",
+    "href": "ep10-train-microduck-walk/ep10-lab3-evaluate-policy.html#สรป",
+    "title": "Lab 3 — สั่งให้เดิน แล้ววัดผล",
+    "section": "สรุป",
+    "text": "สรุป\n\n\n\nวัด\nวิธี\n\n\n\n\nความเร็ว\nเทียบที่สั่ง กับ root_link_lin_vel_b\n\n\nจังหวะเท้า\nfoot_contact ของ critic · นับก้าว\n\n\nความทน\nผลักด้วยแรงที่เคยเจอ และแรงกว่านั้น\n\n\n\nลองต่อ: ทำกราฟแบบส่วนที่ 4 กับการหมุนตัว: สั่ง [0, 0, wz] โดย wz ตั้งแต่ −1.0 ถึง 1.0 rad/s แล้วดูคอลัมน์ 2",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lab 3 — สั่งให้เดิน แล้ววัดผล</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html",
+    "title": "Lab 4 — ย้อนดูหุ่นหัดเดิน",
+    "section": "",
+    "text": "เตรียมตัว\nEP10 · Train Microduck ให้เดิน · คลิปก่อนหน้า: Lab 3 สั่งให้เดิน แล้ววัดผล\nเปิดกราฟของการ train แล้วเอา checkpoint ตั้งแต่รอบ 0 จนถึงรอบสุดท้าย (3,999) มาวัดด้วยวิธีเดียวกับ Lab 3\nCheckpoint: เล่าได้ว่าหุ่นเรียนอะไรก่อนหลัง และชี้ได้ว่าทำไม reward ที่สูงขึ้นยังไม่ได้แปลว่าเดินได้ดีขึ้นเสมอ\nติดตั้งเหมือน Lab 1 แล้วดาวน์โหลด ep10-checkpoints.zip: policy หลายรอบ (ONNX) และ log ของการ train (CSV)\n⏱ บน Colab (CPU ฟรี) ทั้ง Lab ใช้เวลาราว 35–40 นาที · ตารางที่วัด checkpoint สิบตัว นานที่สุด ปล่อยรันไว้ได้ ไม่ได้ค้าง · บนเครื่องตัวเองมักเร็วกว่ามาก (MacBook M3 ราว 4 นาที) · เปลี่ยนเป็น GPU ก็ช่วยได้ไม่มาก เพราะเราจำลองหุ่นทีละตัว",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — ย้อนดูหุ่นหัดเดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#เตรยมตว",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#เตรยมตว",
+    "title": "Lab 4 — ย้อนดูหุ่นหัดเดิน",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama pandas\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-checkpoints.zip\n!unzip -q -o ep10-checkpoints.zip\n\nimport os, sys, contextlib, io, warnings\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport numpy as np, pandas as pd, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.tasks.registry import load_env_cfg\nfrom mjlab.envs import ManagerBasedRlEnv\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — ย้อนดูหุ่นหัดเดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สวนท-1-กราฟของการ-train",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สวนท-1-กราฟของการ-train",
+    "title": "Lab 4 — ย้อนดูหุ่นหัดเดิน",
+    "section": "ส่วนที่ 1: กราฟของการ train",
+    "text": "ส่วนที่ 1: กราฟของการ train\n# ✏️ TODO 1 (▶ วิดีโอ 1:03): เลือกสี่คอลัมน์ที่จะวาด: reward เฉลี่ย ความยาว episode น้ำหนักโทษขยับกระตุก และสัดส่วนหุ่นที่ถูกสั่งให้ยืน\nlog = pd.read_csv(\"ep10-training-log.csv\")\nfig, axes = plt.subplots(1, 4, figsize=(16, 3))\nfor ax, column in zip(axes, [___, ___, ___, ___]):\n    ax.plot(log[\"iteration\"], log[column]); ax.set_title(column); ax.set_xlabel(\"iteration\")\nplt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nlog = pd.read_csv(\"ep10-training-log.csv\")\nfig, axes = plt.subplots(1, 4, figsize=(16, 3))\nfor ax, column in zip(axes, [\"mean_reward\", \"episode_length\", \"action_rate_weight\", \"standing_share\"]):\n    ax.plot(log[\"iteration\"], log[column]); ax.set_title(column); ax.set_xlabel(\"iteration\")\nplt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — ย้อนดูหุ่นหัดเดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สวนท-2-เครองวดจาก-lab-3",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สวนท-2-เครองวดจาก-lab-3",
+    "title": "Lab 4 — ย้อนดูหุ่นหัดเดิน",
+    "section": "ส่วนที่ 2: เครื่องวัดจาก Lab 3",
+    "text": "ส่วนที่ 2: เครื่องวัดจาก Lab 3\nฟังก์ชัน walk() ตัวเดิม · เพิ่มแค่ตัวเลือกว่าจะใช้ policy ไหน\ncfg = load_env_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\ncfg.scene.num_envs = 1\ncfg.seed = 0\ncfg.events.pop(\"push_robot\")\ncfg.viewer.distance, cfg.viewer.elevation = 0.6, -15\ncfg.viewer.width, cfg.viewer.height = 400, 400\nwith contextlib.redirect_stdout(io.StringIO()):\n    env = ManagerBasedRlEnv(cfg, device=\"cpu\", render_mode=\"rgb_array\")\nnames = env.observation_manager.active_terms[\"critic\"]\nsizes = [dims[0] for dims in env.observation_manager.group_obs_term_dim[\"critic\"]]\nfeet = sum(sizes[:names.index(\"foot_contact\")])\nrobot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\n\ndef walk(policy, command, seconds=8):\n    obs, info = env.reset()\n    speed, contact, frames = [], [], []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor(command)\n        action = policy.run(None, {\"obs\": obs[\"actor\"].numpy()})[0]\n        obs, reward, fell, timeout, info = env.step(torch.tensor(action))\n        speed.append(robot.data.root_link_lin_vel_b[0, :2].tolist() + [robot.data.root_link_ang_vel_b[0, 2].item()])\n        contact.append(obs[\"critic\"][0, feet:feet + 2].tolist())\n        if step % 25 == 0:\n            frames.append(env.render())\n        if fell:\n            return np.array(speed), np.array(contact), frames, True\n    return np.array(speed), np.array(contact), frames, False",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — ย้อนดูหุ่นหัดเดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สวนท-3-แตละรอบเดนเปนอยางไร",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สวนท-3-แตละรอบเดนเปนอยางไร",
+    "title": "Lab 4 — ย้อนดูหุ่นหัดเดิน",
+    "section": "ส่วนที่ 3: แต่ละรอบเดินเป็นอย่างไร",
+    "text": "ส่วนที่ 3: แต่ละรอบเดินเป็นอย่างไร\nทุก checkpoint: สั่ง เดินหน้า 0.3 · เดินช้า 0.1 · หยุดนิ่ง · ถอยหลัง 0.2 แล้ววัดความเร็วเฉลี่ยหลัง 2 วินาทีแรก\n# ✏️ TODO 2 (▶ วิดีโอ 2:34): เปิด policy ของ checkpoint รอบนั้นจากไฟล์ walk_&lt;รอบ&gt;.onnx\nCHECKPOINTS = [0, 50, 100, 200, 500, 1000, 1500, 2000, 3000, 3999]\nCOMMANDS = {\"forward\": [0.3, 0.0, 0.0], \"slow\": [0.1, 0.0, 0.0], \"stand\": [0.0, 0.0, 0.0], \"backward\": [-0.2, 0.0, 0.0]}\ntable = {}\nfor iteration in CHECKPOINTS:\n    policy = ort.InferenceSession(___)\n    row = {}\n    for name, command in COMMANDS.items():\n        speed, contact, frames, fell = walk(policy, command)\n        row[name] = f\"fell at {len(speed) * env.step_dt:.1f} s\" if fell else round(speed[100:, 0].mean(), 2)\n    table[iteration] = row\npd.DataFrame(table).T\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nCHECKPOINTS = [0, 50, 100, 200, 500, 1000, 1500, 2000, 3000, 3999]\nCOMMANDS = {\"forward\": [0.3, 0.0, 0.0], \"slow\": [0.1, 0.0, 0.0], \"stand\": [0.0, 0.0, 0.0], \"backward\": [-0.2, 0.0, 0.0]}\ntable = {}\nfor iteration in CHECKPOINTS:\n    policy = ort.InferenceSession(f\"walk_{iteration}.onnx\")\n    row = {}\n    for name, command in COMMANDS.items():\n        speed, contact, frames, fell = walk(policy, command)\n        row[name] = f\"fell at {len(speed) * env.step_dt:.1f} s\" if fell else round(speed[100:, 0].mean(), 2)\n    table[iteration] = row\npd.DataFrame(table).T\n\n\n\n[4]:\n    forward slow    stand   backward\n0   fell at 1.0 s   fell at 1.0 s   fell at 1.0 s   0.0\n50  0.0 -0.0    -0.0    0.0\n100 0.1 0.05    0.01    -0.02\n200 0.17    0.06    -0.01   -0.02\n500 0.23    0.08    0.01    -0.14\n1000    0.18    0.05    0.01    -0.14\n1500    0.16    -0.0    -0.0    -0.0\n2000    0.19    0.0 0.0 -0.0\n3000    0.18    -0.0    -0.0    0.0\n3999    0.18    0.0 0.0 0.0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — ย้อนดูหุ่นหัดเดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สวนท-4-จงหวะเทาของแตละรอบ",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สวนท-4-จงหวะเทาของแตละรอบ",
+    "title": "Lab 4 — ย้อนดูหุ่นหัดเดิน",
+    "section": "ส่วนที่ 4: จังหวะเท้าของแต่ละรอบ",
+    "text": "ส่วนที่ 4: จังหวะเท้าของแต่ละรอบ\n# ✏️ TODO 3 (▶ วิดีโอ 3:46): วาดแถบของเท้าแต่ละข้าง: ความสูงของแถบมาจากคอลัมน์ของเท้าข้างนั้นใน contact\nfig, axes = plt.subplots(len(CHECKPOINTS), 1, figsize=(10, 0.8 * len(CHECKPOINTS)), sharex=True)\nfor ax, iteration in zip(axes, CHECKPOINTS):\n    speed, contact, frames, fell = walk(ort.InferenceSession(f\"walk_{iteration}.onnx\"), [0.0, 0.0, 0.0], seconds=4)\n    seconds = np.arange(len(contact)) * env.step_dt\n    for row in range(2):\n        ax.fill_between(seconds, row, row + 0.8 * ___, step=\"post\")\n    ax.set_yticks([]); ax.set_ylabel(iteration, rotation=0, labelpad=20); ax.set_xlim(0, 4)\naxes[-1].set_xlabel(\"seconds  (asked to stand still)\"); plt.show()\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nfig, axes = plt.subplots(len(CHECKPOINTS), 1, figsize=(10, 0.8 * len(CHECKPOINTS)), sharex=True)\nfor ax, iteration in zip(axes, CHECKPOINTS):\n    speed, contact, frames, fell = walk(ort.InferenceSession(f\"walk_{iteration}.onnx\"), [0.0, 0.0, 0.0], seconds=4)\n    seconds = np.arange(len(contact)) * env.step_dt\n    for row in range(2):\n        ax.fill_between(seconds, row, row + 0.8 * contact[:, row], step=\"post\")\n    ax.set_yticks([]); ax.set_ylabel(iteration, rotation=0, labelpad=20); ax.set_xlim(0, 4)\naxes[-1].set_xlabel(\"seconds  (asked to stand still)\"); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — ย้อนดูหุ่นหัดเดิน</span>"
+    ]
+  },
+  {
+    "objectID": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สรป",
+    "href": "ep10-train-microduck-walk/ep10-lab4-learning-to-walk.html#สรป",
+    "title": "Lab 4 — ย้อนดูหุ่นหัดเดิน",
+    "section": "สรุป",
+    "text": "สรุป\nreward สูงขึ้น ≠ ทำตามคำสั่งได้ดีขึ้นเสมอ · ต้องวัดพฤติกรรมจริงของแต่ละ checkpoint\nลองต่อ: เพิ่มคำสั่งเดินข้าง [0.0, 0.2, 0.0] ลงใน COMMANDS แล้วดูว่าหุ่นเรียนเดินข้างได้ตอนรอบไหน (อย่าลืมเปลี่ยนไปวัดความเร็วในแกน y)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — ย้อนดูหุ่นหัดเดิน</span>"
     ]
   }
 ]
