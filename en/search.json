@@ -54,7 +54,7 @@
     "href": "index.html#references",
     "title": "Physical AI: From Zero to Microduck",
     "section": "References",
-    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022.\n“Learning to Walk in Minutes Using Massively Parallel Deep\nReinforcement Learning.” Proceedings of the 5th Conference on\nRobot Learning, Proceedings of machine learning research, vol. 164:\n91–100. https://arxiv.org/abs/2109.11978.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
+    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nNg, Andrew Y., Daishi Harada, and Stuart Russell. 1999. “Policy\nInvariance Under Reward Transformations: Theory and Application to\nReward Shaping.” Proceedings of the Sixteenth International\nConference on Machine Learning (ICML), 278–87.\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022.\n“Learning to Walk in Minutes Using Massively Parallel Deep\nReinforcement Learning.” Proceedings of the 5th Conference on\nRobot Learning, Proceedings of machine learning research, vol. 164:\n91–100. https://arxiv.org/abs/2109.11978.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
     "crumbs": [
       "Home"
     ]
@@ -4787,6 +4787,369 @@
     "crumbs": [
       "Season 3 · Microduck (EP10–EP14)",
       "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lab 4 — Watch it learn to walk</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html",
+    "href": "ep11-reward-design/index.html",
+    "title": "EP11 Designing the reward",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP, you will be able to",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#learning-objectives",
+    "href": "ep11-reward-design/index.html#learning-objectives",
+    "title": "EP11 Designing the reward",
+    "section": "",
+    "text": "explain why a sparse reward makes learning slow, and how reward shaping helps\nsort the terms of Microduck’s reward into task terms and regularization terms, and say why some penalties are very light\nsay why a smoothness penalty should be added only after the robot can do the skill\ngive an example of reward hacking, and check the signs of the penalties in a log\nexplain why there should be no jackpots, and how paying for progress avoids them\nuse the Pollen team’s rules before training: start from a template, check the physics, test the config\ncompute how the tracking std changes the score of standing still versus walking, and write a prediction before running\ncompare two runs by measuring their behavior, not their mean reward, and tell which results the runs can’t settle",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#the-robot-did-nothing-wrong",
+    "href": "ep11-reward-design/index.html#the-robot-did-nothing-wrong",
+    "title": "EP11 Designing the reward",
+    "section": "The robot did nothing wrong",
+    "text": "The robot did nothing wrong\nEP10 ended on a dead zone: ask Microduck to walk at 0.1 m/s, and it stands still. By the formula we wrote, the robot did nothing wrong: asked for 0.1, standing still already earns 1.81 out of 2. So the problem isn’t the robot. It’s the reward we wrote. This EP looks at three things: what a real robot’s reward is made of, how it goes wrong, and what rules the team that trains Microduck follows. Then we use all of it to try to fix the dead zone.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#sparse-reward-and-reward-shaping",
+    "href": "ep11-reward-design/index.html#sparse-reward-and-reward-shaping",
+    "title": "EP11 Designing the reward",
+    "section": "Sparse reward, and reward shaping",
+    "text": "Sparse reward, and reward shaping\nThink of the hot and cold game. A friend hides something. If they only speak up when you find it, you could wander all day. But if they tell you at every step, warmer or colder, you find it fast.\nReward works the same way. If we only score Microduck when it reaches the end of the hallway, a robot that still falls at every step never scores at all, and never learns what to change. This is a sparse reward. The fix is reward shaping: give points along the way, so the robot can tell it’s getting closer. Sutton and Barto’s RL textbook (Sutton and Barto 2018, sec. 17.4) also describes another way: start with a task where points come easily, then make it harder bit by bit. That’s the curriculum we saw in EP10.\nSo Microduck’s reward isn’t a single number. It’s the sum of more than a dozen reward terms, each a function times a weight, computed again every 0.02 seconds. The textbook also warns that rewards added with good intentions can lead the robot somewhere else, so it never reaches the real goal at all.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#task-terms-and-regularization",
+    "href": "ep11-reward-design/index.html#task-terms-and-regularization",
+    "title": "EP11 Designing the reward",
+    "section": "Task terms and regularization",
+    "text": "Task terms and regularization\nThink of a driving test. The main score is getting to the address. But along the way, you lose points for harsh braking, or turning without signaling.\n\n\n\nTable 45.1: Examples of reward terms in Microduck’s walking config (microduck_rl @ bae39f5, Lab 1)\n\n\n\n\n\n\n\n\n\n\n\nGroup\nSays\nExample in Microduck\nWeight\n\n\n\n\ntask term\nwhat the job is\nwalk at the asked speed\n+2.0\n\n\ntask term\n\nturn as asked\n+2.0\n\n\ntask term\n\nstay upright\n+2.0\n\n\ntask term\n\nkeep each foot in the air long enough (air time)\n+3.0\n\n\nregularization\nhow to do it\naction rate (a command very different from the last)\n−0.1 → −1.0\n\n\nregularization\n\nfoot slip\n−0.1\n\n\nregularization\n\na leg hitting the body (self collision)\n−1.0\n\n\n\n\n\n\nThe most important one is action rate. Without it, the policy tends to twitch its legs back and forth quickly. In the simulator it might still walk, but real servos get hot, and shake so much it can’t walk straight. Foot slip is very light: the Pollen team wrote in the config that they once set it to −1, and it was too strict, because Microduck has to pivot on its feet to turn. Every weight is a trade-off between what we want, and what we have to allow.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#two-kinds-of-penalty-and-when-to-add-them",
+    "href": "ep11-reward-design/index.html#two-kinds-of-penalty-and-when-to-add-them",
+    "title": "EP11 Designing the reward",
+    "section": "Two kinds of penalty, and when to add them",
+    "text": "Two kinds of penalty, and when to add them\nThe AGENTS.md file of microduck_rl splits regularizers into two kinds.\n\nMotion blocker: a penalty on motion the task itself needs, such as a penalty on the body spinning. Walking needs some sway; if the penalty is heavy, the robot won’t dare to move. So the Pollen team set it very low, only −0.05.\nSmoothness: a penalty on jitter, such as action rate. It still allows slow, big moves, so it can take a large weight. But add it only after the robot has learned the skill.\n\nA driving instructor who takes a point every time the student moves the steering wheel, from day one, teaches very quickly that staying parked is best. That’s why action rate in EP10 started at −0.1 and grew step by step to −1.0 by round 1,500.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#reward-hacking-the-robot-reads-the-letter",
+    "href": "ep11-reward-design/index.html#reward-hacking-the-robot-reads-the-letter",
+    "title": "EP11 Designing the reward",
+    "section": "Reward hacking: the robot reads the letter",
+    "text": "Reward hacking: the robot reads the letter\nIn EP06 we met reward hacking: score an essay by the number of pages, and you get a long essay with nothing in it. AGENTS.md puts it briefly: RL optimizes the letter of the reward. Every gap we didn’t write down, the robot will find a way to use. The Pollen team once saw a robot meant to stand prop its head on the floor as a third leg. And if we paid only air time, the robot could march in place and score full marks without going anywhere.\nThe most common trap is the penalty sign. Some penalty functions return a positive number, so they need a negative weight; others are already negative, so they need a positive weight. Get it wrong, and minus times minus becomes plus: the penalty becomes a reward. AGENTS.md says this trap has broken four environments. We saw it in EP10 Lab 2: flip the sign of the body-spin penalty, and the log jumps to +0.0259 right away. The Pollen team’s check is simple: on every run, every penalty in the log must not be positive.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#no-jackpots-pay-for-progress",
+    "href": "ep11-reward-design/index.html#no-jackpots-pay-for-progress",
+    "title": "EP11 Designing the reward",
+    "section": "No jackpots: pay for progress",
+    "text": "No jackpots: pay for progress\nImagine a parking lot that pays one point for every second you’re parked in the bay. Whoever wants the most points has to get in as fast as possible: floor it, and never mind what you hit. Robots are the same. If we pay every step the robot is in the goal pose, reaching it one second sooner earns fifty more steps of points, and the robot will swing itself as violently as it takes. The Pollen team’s rules:\n\nNo jackpots: rewards like this move the target a little at a time, and arriving early earns nothing extra.\nNever pay a positive reward for a bad state: pay for being low, to help the robot learn to get up, and it lies in the cheapest pose that still scores, and keeps collecting.\nPay for progress: the reward is the progress now minus the progress a moment ago. Rising pays plus, falling pays minus, holding still pays zero, so there’s nothing to farm.\n\nThis idea is called potential-based shaping. Ng and colleagues (Ng et al. 1999) showed that shaping like this guides learning without changing which policy is best.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#rules-before-training",
+    "href": "ep11-reward-design/index.html#rules-before-training",
+    "title": "EP11 Designing the reward",
+    "section": "Rules before training",
+    "text": "Rules before training\nThe last part of AGENTS.md we read is the workflow for building a new environment, in five points.\n\n\n\n\n\n\nflowchart TB\n  T[\"1 · start from the closest template\"] --&gt; P[\"2 · check the physics: is the target pose possible?\"]\n  P --&gt; C[\"3 · config tests: are the weight signs right?\"]\n  C --&gt; S[\"4 · smoke test: 64 robots, 5 rounds\"]\n\n\n Five points before a long training run \n\n\n\nPoint 5 is to be ready: two to five rounds of fixing reward hacks is normal, and when a run looks broken, measure the real checkpoint before guessing why.\nPoint 2 is what the Pollen team calls the single biggest time-saver. The target pose must really hold: command it for three seconds from random starting poses, and check whether the body tilts. Target heights must be measured on the robot in the simulator; once, a standing height off by only five millimeters made the goal impossible, and cost days. It’s like ordering a tailored suit: measure the real body first, not last year’s size. If the goal is impossible, PPO has no way to tell us. It just finds the nearest way to collect points.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#back-to-the-dead-zone-predict-first",
+    "href": "ep11-reward-design/index.html#back-to-the-dead-zone-predict-first",
+    "title": "EP11 Designing the reward",
+    "section": "Back to the dead zone: predict first",
+    "text": "Back to the dead zone: predict first\nThe reward for walking at the asked speed is a bell: spot on earns the full 2, and the further off, the fewer points. The width of the bell is the std.\n\\[r = 2 \\cdot \\exp\\!\\left(-\\frac{(\\text{asked} - \\text{walked})^2}{\\text{std}^2}\\right)\\]\nAGENTS.md says the std should be about the error we still care about. If it’s too wide, a small error costs almost nothing, like a teacher who gives nearly full marks to every answer that’s close: the students never need to get it exactly right.\n\n\n\nTable 45.2: The speed-tracking score (out of 2) before and after tightening the std (Lab 1)\n\n\n\n\n\n\nstd² 0.1 (EP10)\nstd² 0.02 (EP11)\n\n\n\n\nasked 0.1, stands still\n1.81\n1.21\n\n\nasked 0.3, walks 0.2\n1.81\n1.21\n\n\nasked 0.3, stands still\n0.81\n0.02\n\n\n\n\n\n\nThat sounds like it fixes both problems. But AGENTS.md has one more warning: before tightening, ask whether that error is one the robot can actually escape. The Pollen team once tightened the std for tracking the head, even though the head has to bob while walking; the robot stopped walking and just stood still. Is walking slowly an error the robot can escape? We won’t know until we try. So the labs of this EP start by writing a prediction first, and only then running. The new run uses std² 0.02; everything else is the same as EP10, one line apart.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#terms",
+    "href": "ep11-reward-design/index.html#terms",
+    "title": "EP11 Designing the reward",
+    "section": "Terms",
+    "text": "Terms\n\n\n\nTable 45.3: EP11 terms\n\n\n\n\n\n\n\n\n\n\nTerm\nWhat it is\nExample\n\n\n\n\nsparse reward\nreward that arrives only rarely, such as only at the goal\n+100 only at the end of the hallway\n\n\nreward shaping\nadding rewards along the way, so the agent can tell it’s getting closer\na point for every step at the right speed\n\n\nreward term\none piece of the reward: one function times one weight; the reward is their sum\ntrack_linear_velocity × 2.0\n\n\ntask term\na reward term that says what the job is\ntrack the asked speed: +2.0\n\n\nregularization term\na small penalty that says how to do the job: smoothly, without waste\naction rate: −1.0 for jerky changes\n\n\nmotion blocker\na penalty on motion the task itself needs\nbody spin: walking needs some sway\n\n\nsmoothness penalty\na penalty on jitter that still allows slow, big moves\naction rate\n\n\npenalty sign\nwhether a penalty’s weight must be negative or positive, depending on whether its function returns ≥ 0 or ≤ 0\nbody_ang_vel returns ≥ 0, so its weight is −0.05\n\n\njackpot\na reward paid every step once a goal is reached, so getting there early pays most\n+1 per second in the parking bay\n\n\npotential-based shaping\npay for the change in progress, not for being somewhere: rising pays, holding pays zero\ntilt 60° → 40°: plus\n\n\ntemplate\nan existing env config you copy and change, instead of starting from zero\nnew walking task → start from the velocity config\n\n\nphysics check\ntrying a target pose in the simulator before training, to see it’s possible\nhold the pose 3 s, check the tilt\n\n\ntracking std\nthe width of the bell in a tracking reward: the error that still earns most of the points\nstd² 0.1: off by 0.1 m/s still earns 90%",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#what-the-labs-showed",
+    "href": "ep11-reward-design/index.html#what-the-labs-showed",
+    "title": "EP11 Designing the reward",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — Predict before you run: read all 16 reward terms from the real config, then write the speed-tracking score ourselves. At every asked speed, how much more does walking earn than standing still (table)? At 0.1, tightening the std raises the gain from 0.19 to 0.79, four times more. EP10’s real policy, scored with the new formula, drops from 1.70 to 1.02 (always standing still: 1.19 → 0.56). Change one line of the config, read it back to check that only track_linear_velocity changed, and write the prediction: it starts walking at 0.1, asked for 0.3 it walks about 0.25, and told to stand it still stands.\n\n\n\n\nTable 45.4: How much more walking exactly earns than standing still, at each speed (Lab 1)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nasked (m/s)\n−0.4\n−0.3\n−0.2\n−0.1\n0\n0.1\n0.2\n0.3\n0.4\n\n\n\n\nstd² 0.1\n1.60\n1.19\n0.66\n0.19\n0.00\n0.19\n0.66\n1.19\n1.60\n\n\nstd² 0.02\n2.00\n1.98\n1.73\n0.79\n0.00\n0.79\n1.73\n1.98\n2.00\n\n\n\n\n\n\n\nLab 2 — Was the prediction right? The two runs’ mean rewards can’t be compared, because their formulas differ: a different ruler. So we measure what we really want: 9 robots, each asked a different speed, all at once (table). The dead zone got wider. EP11 starts walking forward at 0.3 (predicted 0.1), and asked for 0.3 it walks about 0.1 (predicted 0.25): 2 of 3 wrong. Told to stand, it still stands: that one was right.\n\n\n\n\nTable 45.5: The speed each run’s round-3,999 policy really walked (m/s) (Lab 2)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nasked (m/s)\n−0.4\n−0.3\n−0.2\n−0.1\n0\n0.1\n0.2\n0.3\n0.4\n\n\n\n\nEP10 (std² 0.1)\n−0.21\n−0.19\n−0.08\n0.00\n0.00\n0.00\n0.13\n0.19\n0.25\n\n\nEP11 (std² 0.02)\n−0.07\n−0.11\n−0.10\n0.00\n0.00\n0.00\n0.00\n0.10\n0.09\n\n\n\n\n\n\n\nThe control group, and when the dead zone appears: if the std caused the dead zone, EP10’s policy should have had one from the start. At rounds 500 and 1,000 it doesn’t, but it marches 4–5 steps a second when told to stand. In both runs, the dead zone comes when the robot learns to stand still (table); in EP11 between rounds 1,050 and 1,100, right after the round-1,000 curriculum stage raised two things at once: the share of robots told to stand (10% → 15%) and the action-rate penalty (−0.4 → −0.6). These runs can’t tell which, but the std wasn’t the main cause, and the best policy isn’t necessarily the last round.\n\n\n\n\nTable 45.6: The slowest forward speed each checkpoint still walks, and its marching when told to stand (Lab 2)\n\n\n\n\n\nRun\nRound\nSlowest forward walk (m/s)\nTold to stand: steps/s\n\n\n\n\nEP10\n500\n0.1\n4.2 (marches)\n\n\nEP10\n1,000\n0.1\n4.7 (marches)\n\n\nEP10\n1,500\n0.2\n0.0\n\n\nEP10\n3,999\n0.2\n0.0\n\n\nEP11\n1,000\n0.1\n4.8 (marches)\n\n\nEP11\n1,050\n0.1\n6.0 (marches)\n\n\nEP11\n1,100\n0.2\n0.0\n\n\nEP11\n1,500\n0.2\n0.0\n\n\nEP11\n3,999\n0.3\n0.0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#lab",
+    "href": "ep11-reward-design/index.html#lab",
+    "title": "EP11 Designing the reward",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 45.7: EP11 notebooks (each lab has its own setup and pinned versions)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Predict before you run: tighten one reward’s std\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Was the prediction right? Compare the checkpoints of two runs\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nBoth labs run on a CPU; no GPU needed. The checkpoints of both runs come from training on a Colab T4 (4,096 robots, 4,000 rounds); all results above come from real runs.\nClass 11 checkpoints: which reward term stops the robot’s legs from jittering (theory); a reward the robot could score high on without walking (theory); why check that a target pose is possible before training (theory); and why the mean rewards of two formulas can’t be compared directly (Lab 2).\nOpen question: so far, Microduck only walks in the simulator. A real floor and real motors aren’t quite like the sim. How can a policy learned in sim walk in the real world? EP12, sim-to-real.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#review-questions",
+    "href": "ep11-reward-design/index.html#review-questions",
+    "title": "EP11 Designing the reward",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhy can’t a robot that still falls at every step learn from a sparse reward, and how does reward shaping help?\nSort these reward terms into task or regularization: speed tracking, action rate, air time, foot slip.\nWhy is Microduck’s foot-slip weight only −0.1?\nWhy does action rate start at −0.1 and grow, instead of −1.0 from the first round?\nA penalty function already returns negative values. What happens with a weight of −0.5, and how would the log show it?\nDesign a reward for getting up that has no jackpot.\nCompute the score for standing still when asked for 0.2 m/s, at std² 0.1 and 0.02.\nWhy can’t we compare the mean rewards of runs with different formulas, and what should we measure instead?\nTo find out whether the dead zone comes from the share of robots told to stand or from the action-rate penalty, how would you design the experiment?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#further-reading",
+    "href": "ep11-reward-design/index.html#further-reading",
+    "title": "EP11 Designing the reward",
+    "section": "Further reading",
+    "text": "Further reading\n\nSutton and Barto: Reinforcement Learning: An Introduction, §17.4 Designing Reward Signals (Sutton and Barto 2018) (free online)\nNg, Harada and Russell: Policy Invariance under Reward Transformations (Ng et al. 1999)\nPollen Robotics: microduck_rl (AGENTS.md: Building a new env, and Reward design)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/index.html#references",
+    "href": "ep11-reward-design/index.html#references",
+    "title": "EP11 Designing the reward",
+    "section": "References",
+    "text": "References\n\n\nNg, Andrew Y., Daishi Harada, and Stuart Russell. 1999. “Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping.” Proceedings of the Sixteenth International Conference on Machine Learning (ICML), 278–87.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement Learning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>EP11 Designing the reward</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "",
+    "text": "Setup\nEP11 · Designing the reward · Previous video: the theory\nCompute what standing still and walking score at every speed, for std² 0.1 (EP10) and 0.02 · change one line of the config · then write down a prediction before we see the real result in Lab 2\nCheckpoint: a prediction written before the run, with a reason from the numbers",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html#setup",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html#setup",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "",
+    "text": "Pollen Robotics’ microduck_rl, pinned at commit bae39f5 as in EP10 · installed with uv in a room of its own (Python 3.12, every package from uv.lock)\nThe notebook itself needs only numpy and matplotlib · no GPU for this lab or Lab 2\nThe trained run (4,096 robots, 4,000 rounds on a Colab T4) is prepared for you in Lab 2\n\n%pip install -q uv\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n!cd microduck_rl && uv sync -q --frozen --python 3.12\n\nimport re, subprocess\nimport numpy as np\nimport matplotlib.pyplot as plt\n\ndef in_microduck(code):\n    run = subprocess.run([\".venv/bin/python\", \"-c\", code], cwd=\"microduck_rl\", capture_output=True, text=True)\n    return run.stdout if run.returncode == 0 else run.stderr[-2000:]",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html#part-1-the-reward-in-ep10s-recipe",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html#part-1-the-reward-in-ep10s-recipe",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "Part 1: the reward in EP10’s recipe",
+    "text": "Part 1: the reward in EP10’s recipe\nREAD = '''\nfrom mjlab_microduck.tasks.microduck_velocity_env_cfg import make_microduck_velocity_env_cfg\ncfg = make_microduck_velocity_env_cfg()\nfor name, term in cfg.rewards.items():\n    std = term.params.get(\"std\")\n    print(name, term.weight, round(std ** 2, 3) if isinstance(std, float) else \"-\")\n'''\n\ndef read_rewards():\n    rows = [line.split() for line in in_microduck(READ).splitlines() if not line.startswith(\"[\")]\n    return {name: (float(weight), std2) for name, weight, std2 in rows}\n\nbefore = read_rewards()\nfor name, (weight, std2) in before.items():\n    print(f\"{name:24s} {weight:+6.2f}   std² {std2}\")\ntrack_linear_velocity     +2.00   std² 0.1\ntrack_angular_velocity    +2.00   std² 0.5\nupright                   +2.00   std² 0.05\npose                      +1.00   std² -\nbody_ang_vel              -0.05   std² -\nangular_momentum          -0.02   std² -\ndof_pos_limits            -1.00   std² -\naction_rate_l2            -0.10   std² -\nair_time                  +3.00   std² -\nfoot_clearance            -2.00   std² -\nfoot_swing_height         -0.25   std² -\nfoot_slip                 -0.10   std² -\nself_collisions           -1.00   std² -\nhead_pose_tracking        +2.00   std² 0.25\nbody_pose_tracking        +0.00   std² -\nhead_pose_bias            +0.00   std² -",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html#part-2-the-formula-for-tracking-the-speed",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html#part-2-the-formula-for-tracking-the-speed",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "Part 2: the formula for tracking the speed",
+    "text": "Part 2: the formula for tracking the speed\nscore = 2 · exp(−(asked − walked)² / std²)\n# ✏️ TODO 1 (▶ video 2:08): Write the score: 2 × exp(−(asked − walked)² / std²)\ndef track_score(asked, walked, std2):\n    return ___\n\nfor std2 in [0.1, 0.02]:\n    print(f\"std² {std2}:  asked 0.1, stands {track_score(0.1, 0, std2):.2f}\"\n          f\"  ·  asked 0.3, walks 0.2 {track_score(0.3, 0.2, std2):.2f}\"\n          f\"  ·  asked 0.3, stands {track_score(0.3, 0, std2):.2f}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef track_score(asked, walked, std2):\n    return 2 * np.exp(-(asked - walked) ** 2 / std2)\n\nfor std2 in [0.1, 0.02]:\n    print(f\"std² {std2}:  asked 0.1, stands {track_score(0.1, 0, std2):.2f}\"\n          f\"  ·  asked 0.3, walks 0.2 {track_score(0.3, 0.2, std2):.2f}\"\n          f\"  ·  asked 0.3, stands {track_score(0.3, 0, std2):.2f}\")\n\n\n\nstd² 0.1:  asked 0.1, stands 1.81  ·  asked 0.3, walks 0.2 1.81  ·  asked 0.3, stands 0.81\nstd² 0.02:  asked 0.1, stands 1.21  ·  asked 0.3, walks 0.2 1.21  ·  asked 0.3, stands 0.02",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html#part-3-how-much-more-walking-earns-at-every-speed",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html#part-3-how-much-more-walking-earns-at-every-speed",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "Part 3: how much more walking earns, at every speed",
+    "text": "Part 3: how much more walking earns, at every speed\nTraining commands are drawn from −0.4 to 0.4 m/s · gain = walking exactly (2) − standing still\n# ✏️ TODO 2 (▶ video 2:58): gain = the full 2 − the score for standing still (walked = 0)\nasked = np.round(np.arange(-0.4, 0.41, 0.1), 1) + 0.0   # + 0.0 turns -0.0 into 0.0\ngain = {}\nfor std2 in [0.1, 0.02]:\n    gain[std2] = ___\n\nprint(\"asked   \" + \" \".join(f\"{a:+5.1f}\" for a in asked))\nfor std2, g in gain.items():\n    print(f\"{std2:&lt;7} \" + \" \".join(f\"{x:5.2f}\" for x in g))\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nasked = np.round(np.arange(-0.4, 0.41, 0.1), 1) + 0.0   # + 0.0 turns -0.0 into 0.0\ngain = {}\nfor std2 in [0.1, 0.02]:\n    gain[std2] = 2 - track_score(asked, 0, std2)\n\nprint(\"asked   \" + \" \".join(f\"{a:+5.1f}\" for a in asked))\nfor std2, g in gain.items():\n    print(f\"{std2:&lt;7} \" + \" \".join(f\"{x:5.2f}\" for x in g))\n\n\n\nasked    -0.4  -0.3  -0.2  -0.1  +0.0  +0.1  +0.2  +0.3  +0.4\n0.1      1.60  1.19  0.66  0.19  0.00  0.19  0.66  1.19  1.60\n0.02     2.00  1.98  1.73  0.79  0.00  0.79  1.73  1.98  2.00\nplt.figure(figsize=(8, 3.6))\nplt.axvspan(-0.2, 0.1, color=\"red\", alpha=0.12, label=\"EP10 dead zone\")\nfor std2, g in gain.items():\n    plt.plot(asked, g, \"o-\", label=f\"std² {std2}\")\nplt.xlabel(\"asked speed (m/s)\"); plt.ylabel(\"gain from walking\"); plt.ylim(0, 2.1)\nplt.legend(); plt.grid(alpha=0.3); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html#part-4-score-ep10s-policy-with-the-new-formula",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html#part-4-score-ep10s-policy-with-the-new-formula",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "Part 4: score EP10’s policy with the new formula",
+    "text": "Part 4: score EP10’s policy with the new formula\nThe speeds it really walked, from EP10 Lab 3 (policy at round 3,999)\n# ✏️ TODO 3 (▶ video 4:14): EP10 policy's average = the mean of track_score(asked, walked, std2)\nwalked = np.array([-0.21, -0.18, 0, 0, 0, 0, 0.12, 0.19, 0.25])   # EP10 Lab 3, asked -0.4 ... 0.4\n\nfor std2 in [0.1, 0.02]:\n    policy = ___\n    stand = track_score(asked, 0, std2).mean()\n    print(f\"std² {std2}:  EP10 policy {policy:.2f}  ·  always stand still {stand:.2f}  ·  perfect 2.00\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nwalked = np.array([-0.21, -0.18, 0, 0, 0, 0, 0.12, 0.19, 0.25])   # EP10 Lab 3, asked -0.4 ... 0.4\n\nfor std2 in [0.1, 0.02]:\n    policy = track_score(asked, walked, std2).mean()\n    stand = track_score(asked, 0, std2).mean()\n    print(f\"std² {std2}:  EP10 policy {policy:.2f}  ·  always stand still {stand:.2f}  ·  perfect 2.00\")\n\n\n\nstd² 0.1:  EP10 policy 1.70  ·  always stand still 1.19  ·  perfect 2.00\nstd² 0.02:  EP10 policy 1.02  ·  always stand still 0.56  ·  perfect 2.00",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html#part-5-change-one-line-of-the-config",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html#part-5-change-one-line-of-the-config",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "Part 5: change one line of the config",
+    "text": "Part 5: change one line of the config\ncfg.rewards[\"track_linear_velocity\"].params[\"std\"] = math.sqrt(0.1) → math.sqrt(0.02)\n# ✏️ TODO 4 (▶ video 5:14): Change the number inside the brackets to 0.02\ncfg_file = \"microduck_rl/src/mjlab_microduck/tasks/microduck_velocity_env_cfg.py\"\nline = r'(cfg\\.rewards\\[\"track_linear_velocity\"\\]\\.params\\[\"std\"\\] = math\\.sqrt\\()[\\d.]+(\\))'\ntext = open(cfg_file).read()\ntext, n = re.subn(line, r\"\\g&lt;1&gt;___\\g&lt;2&gt;\", text)\nassert n == 1, \"expected exactly one line to change\"\nopen(cfg_file, \"w\").write(text)\n\nafter = read_rewards()\nchanged = {k: (before[k], after[k]) for k in before if before[k] != after[k]}\nprint(changed)\nprint(subprocess.run([\"git\", \"-C\", \"microduck_rl\", \"diff\", \"--stat\"], capture_output=True, text=True).stdout)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ncfg_file = \"microduck_rl/src/mjlab_microduck/tasks/microduck_velocity_env_cfg.py\"\nline = r'(cfg\\.rewards\\[\"track_linear_velocity\"\\]\\.params\\[\"std\"\\] = math\\.sqrt\\()[\\d.]+(\\))'\ntext = open(cfg_file).read()\ntext, n = re.subn(line, r\"\\g&lt;1&gt;0.02\\g&lt;2&gt;\", text)\nassert n == 1, \"expected exactly one line to change\"\nopen(cfg_file, \"w\").write(text)\n\nafter = read_rewards()\nchanged = {k: (before[k], after[k]) for k in before if before[k] != after[k]}\nprint(changed)\nprint(subprocess.run([\"git\", \"-C\", \"microduck_rl\", \"diff\", \"--stat\"], capture_output=True, text=True).stdout)\n\n\n\n{'track_linear_velocity': ((2.0, '0.1'), (2.0, '0.02'))}\n src/mjlab_microduck/tasks/microduck_velocity_env_cfg.py | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html#part-6-write-your-prediction",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html#part-6-write-your-prediction",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "Part 6: write your prediction",
+    "text": "Part 6: write your prediction\nLab 2 measures the new run’s policy (std² 0.02) the same way as EP10 Lab 3, and compares it with this prediction · write it now, and don’t change it later\n# ✏️ TODO 5 (▶ video 6:10): Write your own prediction, with a reason (don't copy mine)\nPREDICTION = {\n    \"slowest forward speed it walks (m/s)\": ___,    # EP10: 0.2\n    \"walked when asked 0.3 (m/s)\": ___,             # EP10: 0.19\n    \"still stands when told to stand?\": ___,        # EP10: yes\n    \"why\": ___,\n}\nfor k, v in PREDICTION.items():\n    print(f\"{k:38s} {v}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPREDICTION = {\n    \"slowest forward speed it walks (m/s)\": 0.1,    # EP10: 0.2\n    \"walked when asked 0.3 (m/s)\": 0.25,             # EP10: 0.19\n    \"still stands when told to stand?\": \"yes\",      # EP10: yes\n    \"why\": \"standing at 0.1 now loses 0.79, four times more than before\",\n}\nfor k, v in PREDICTION.items():\n    print(f\"{k:38s} {v}\")\n\n\n\nslowest forward speed it walks (m/s)   0.1\nwalked when asked 0.3 (m/s)            0.25\nstill stands when told to stand?       yes\nwhy                                    standing at 0.1 now loses 0.79, four times more than before",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab1-predict-reward.html#summary",
+    "href": "ep11-reward-design/ep11-lab1-predict-reward.html#summary",
+    "title": "Lab 1 — Predict before you run: tighten one reward’s std",
+    "section": "Summary",
+    "text": "Summary\n\nA tracking reward’s std is the width of the bell: with std² 0.1, standing when asked for 0.1 m/s earns 1.81 of 2 · with std² 0.02, only 1.21\nInside EP10’s dead zone, walking earned only 0.19 more than standing · the new formula pays 0.79 more\nEP10’s policy scores 1.70 of 2 under the old formula, but only 1.02 under the new one · so the jerky-move penalty weighs more too\nWe changed one line of the config, then read it back from the real config: only one term changed\n\nExercise: what std² makes standing when asked for 0.1 m/s earn only half (1 of 2)? Find it with track_score, then compare with 0.01 / ln 2",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lab 1 — Predict before you run: tighten one reward's std</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab2-compare-checkpoint.html",
+    "href": "ep11-reward-design/ep11-lab2-compare-checkpoint.html",
+    "title": "Lab 2 — Was the prediction right? Compare the checkpoints of two runs",
+    "section": "",
+    "text": "Setup\nEP11 · Designing the reward · Previous video: Lab 1, predict before you run\nThe new run (std² 0.02) has finished training · we measure it the same way as EP10 Lab 3, then compare it with EP10’s run (std² 0.1) and with the prediction from Lab 1\nCheckpoint: judge the prediction with measured numbers, and find when in training the dead zone appears\nThe same install as EP10 Lab 3 (no GPU needed), then download the checkpoints of both runs (ONNX files and the training log)\n⏱ On Colab (free CPU) the whole lab takes about 10 minutes · we measure 9 robots at once in one world, so it’s much faster than EP10 Lab 3",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#setup",
+    "href": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#setup",
+    "title": "Lab 2 — Was the prediction right? Compare the checkpoints of two runs",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-checkpoints.zip\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep11-reward-design/ep11-checkpoints.zip\n!unzip -q -o ep10-checkpoints.zip -d ep10 && unzip -q -o ep11-checkpoints.zip -d ep11\n\nimport os, sys, contextlib, io, warnings\nimport numpy as np, pandas as pd, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.tasks.registry import load_env_cfg\nfrom mjlab.envs import ManagerBasedRlEnv\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-1-the-two-runs-rewards-cant-be-compared-directly",
+    "href": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-1-the-two-runs-rewards-cant-be-compared-directly",
+    "title": "Lab 2 — Was the prediction right? Compare the checkpoints of two runs",
+    "section": "Part 1: the two runs’ rewards can’t be compared directly",
+    "text": "Part 1: the two runs’ rewards can’t be compared directly\nlog10 = pd.read_csv(\"ep10/ep10-training-log.csv\")\nlog11 = pd.read_csv(\"ep11/ep11-training-log.csv\")\nfig, axes = plt.subplots(1, 2, figsize=(11, 3))\naxes[0].plot(log10.iteration, log10.mean_reward, label=\"EP10 (std² 0.1)\")\naxes[0].plot(log11.iteration, log11.mean_reward, label=\"EP11 (std² 0.02)\")\naxes[0].set_xlabel(\"iteration\"); axes[0].set_title(\"mean reward\"); axes[0].legend()\naxes[1].plot(log11.iteration, log11.standing_share, label=\"standing share\")\naxes[1].plot(log11.iteration, -log11.action_rate_weight, label=\"action-rate weight (−)\")\naxes[1].set_xlabel(\"iteration\"); axes[1].set_title(\"curricula (same in both runs)\"); axes[1].legend()\nplt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-2-9-robots-each-asked-a-different-speed-all-at-once",
+    "href": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-2-9-robots-each-asked-a-different-speed-all-at-once",
+    "title": "Lab 2 — Was the prediction right? Compare the checkpoints of two runs",
+    "section": "Part 2: 9 robots, each asked a different speed, all at once",
+    "text": "Part 2: 9 robots, each asked a different speed, all at once\nLike EP10 Lab 3, but with 9 robots in one world: robot i is asked for speed asked[i] · the ONNX file takes one robot at a time, so on each step we hand them over one by one\nasked = np.round(np.arange(-0.4, 0.41, 0.1), 1) + 0.0\ncfg = load_env_cfg(\"Mjlab-Velocity-Flat-MicroDuck\")\ncfg.scene.num_envs = len(asked)\ncfg.seed = 0\ncfg.events.pop(\"push_robot\")\nwith contextlib.redirect_stdout(io.StringIO()):\n    env = ManagerBasedRlEnv(cfg, device=\"cpu\")\n\nrobot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\nnames = env.observation_manager.active_terms[\"critic\"]\nsizes = [dims[0] for dims in env.observation_manager.group_obs_term_dim[\"critic\"]]\nfeet = sum(sizes[:names.index(\"foot_contact\")])\ncommand = torch.zeros(len(asked), 3)\ncommand[:, 0] = torch.tensor(asked, dtype=torch.float32)\ndef sweep(path, seconds=8):\n    policy = ort.InferenceSession(path)\n    with contextlib.redirect_stdout(io.StringIO()):\n        obs, info = env.reset(seed=0)\n    speed, contact = [], []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = command\n        # ✏️ TODO 1 (▶ video 3:21): Give robot i's observation (one row) to the policy\n        actor = obs[\"actor\"].numpy()\n        action = np.concatenate([policy.run(None, {\"obs\": ___})[0] for i in range(len(asked))])\n        obs, reward, fell, timeout, info = env.step(torch.tensor(action))\n        # ✏️ TODO 2 (▶ video 3:37): Count the landings: touching now (&gt; 0.5) and in the air on the step before (&lt; 0.5)\n        speed.append(robot.data.root_link_lin_vel_b[:, 0].clone().numpy())\n        contact.append(obs[\"critic\"][:, feet:feet + 2].clone().numpy())\n    speed, contact = np.array(speed[100:]), np.array(contact[100:])\n    landings = ((contact[1:] &gt; 0.5) & (___)).sum(axis=(0, 2))\n    return speed.mean(axis=0), landings / (len(contact) * env.step_dt)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef sweep(path, seconds=8):\n    policy = ort.InferenceSession(path)\n    with contextlib.redirect_stdout(io.StringIO()):\n        obs, info = env.reset(seed=0)\n    speed, contact = [], []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = command\n        actor = obs[\"actor\"].numpy()\n        action = np.concatenate([policy.run(None, {\"obs\": actor[i:i + 1]})[0] for i in range(len(asked))])\n        obs, reward, fell, timeout, info = env.step(torch.tensor(action))\n        speed.append(robot.data.root_link_lin_vel_b[:, 0].clone().numpy())\n        contact.append(obs[\"critic\"][:, feet:feet + 2].clone().numpy())\n    speed, contact = np.array(speed[100:]), np.array(contact[100:])\n    landings = ((contact[1:] &gt; 0.5) & (contact[:-1] &lt; 0.5)).sum(axis=(0, 2))\n    return speed.mean(axis=0), landings / (len(contact) * env.step_dt)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-3-judge-the-prediction",
+    "href": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-3-judge-the-prediction",
+    "title": "Lab 2 — Was the prediction right? Compare the checkpoints of two runs",
+    "section": "Part 3: judge the prediction",
+    "text": "Part 3: judge the prediction\nThe final policy of each run (round 3,999) · “walking” = more than 1 step per second\nruns = {}\nfor name, path in [(\"EP10\", \"ep10/walk_3999.onnx\"), (\"EP11\", \"ep11/walk_3999.onnx\")]:\n    runs[name] = sweep(path)\n    walked, steps = runs[name]\n    print(name, \"walked:\", np.round(walked, 2) + 0.0, \"\\n     steps/s:\", np.round(steps, 1))\n\nplt.figure(figsize=(5, 4))\nplt.plot(asked, asked, \"r--\", label=\"perfect\")\nfor name, (walked, steps) in runs.items():\n    plt.plot(asked, walked, \"o-\", label=name)\nplt.xlabel(\"asked (m/s)\"); plt.ylabel(\"walked (m/s)\"); plt.legend(); plt.grid(alpha=0.3); plt.show()\nEP10 walked: [-0.21 -0.19 -0.08  0.    0.    0.    0.13  0.19  0.25] \n     steps/s: [4.  4.2 2.8 0.  0.  0.  4.2 3.8 4. ]\nEP11 walked: [-0.07 -0.11 -0.1   0.    0.    0.    0.    0.1   0.09] \n     steps/s: [3.7 3.8 3.8 0.  0.  0.  0.  3.7 3.7]\n\n# ✏️ TODO 3 (▶ video 4:50): Keep only forward speeds (a &gt; 0) where the robot takes more than 1 step per second\nPREDICTION = {\"slowest forward speed it walks (m/s)\": 0.1, \"walked when asked 0.3 (m/s)\": 0.25, \"still stands when told to stand?\": \"yes\"}\n\ndef slowest_walk(steps):\n    moving = [a for a, s in zip(asked, steps) if ___]\n    return min(moving) if moving else None\n\nwalked, steps = runs[\"EP11\"]\nmeasured = [slowest_walk(steps), round(float(walked[asked == 0.3][0]), 2), \"yes\" if steps[asked == 0.0][0] &lt; 1 else \"no\"]\nfor (question, guess), real in zip(PREDICTION.items(), measured):\n    print(f\"{question:38s} predicted {guess!s:5s} measured {real}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPREDICTION = {\"slowest forward speed it walks (m/s)\": 0.1, \"walked when asked 0.3 (m/s)\": 0.25, \"still stands when told to stand?\": \"yes\"}\n\ndef slowest_walk(steps):\n    moving = [a for a, s in zip(asked, steps) if a &gt; 0 and s &gt; 1]\n    return min(moving) if moving else None\n\nwalked, steps = runs[\"EP11\"]\nmeasured = [slowest_walk(steps), round(float(walked[asked == 0.3][0]), 2), \"yes\" if steps[asked == 0.0][0] &lt; 1 else \"no\"]\nfor (question, guess), real in zip(PREDICTION.items(), measured):\n    print(f\"{question:38s} predicted {guess!s:5s} measured {real}\")\n\n\n\nslowest forward speed it walks (m/s)   predicted 0.1   measured 0.3\nwalked when asked 0.3 (m/s)            predicted 0.25  measured 0.1\nstill stands when told to stand?       predicted yes   measured yes",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-4-the-control-group-look-back-at-ep10s-checkpoints",
+    "href": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-4-the-control-group-look-back-at-ep10s-checkpoints",
+    "title": "Lab 2 — Was the prediction right? Compare the checkpoints of two runs",
+    "section": "Part 4: the control group — look back at EP10’s checkpoints",
+    "text": "Part 4: the control group — look back at EP10’s checkpoints\nIf the std caused the dead zone · EP10’s policy should have had one from the start\nfor n in [500, 1000, 1500, 3999]:\n    walked, steps = sweep(f\"ep10/walk_{n}.onnx\")\n    print(f\"EP10 round {n:4d}  slowest walk {slowest_walk(steps)}  steps/s when told to stand {steps[asked == 0.0][0]:.1f}\")\nEP10 round  500  slowest walk 0.1  steps/s when told to stand 4.2\nEP10 round 1000  slowest walk 0.1  steps/s when told to stand 4.7\nEP10 round 1500  slowest walk 0.2  steps/s when told to stand 0.0\nEP10 round 3999  slowest walk 0.2  steps/s when told to stand 0.0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-5-when-does-the-dead-zone-appear",
+    "href": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#part-5-when-does-the-dead-zone-appear",
+    "title": "Lab 2 — Was the prediction right? Compare the checkpoints of two runs",
+    "section": "Part 5: when does the dead zone appear?",
+    "text": "Part 5: when does the dead zone appear?\nEP11’s run has a checkpoint every 50 rounds · zoom in on rounds 1,000 to 1,100\nfor n in [1000, 1050, 1100, 1500, 3999]:\n    walked, steps = sweep(f\"ep11/walk_{n}.onnx\")\n    print(f\"EP11 round {n:4d}  slowest walk {slowest_walk(steps)}  steps/s when told to stand {steps[asked == 0.0][0]:.1f}\")\nEP11 round 1000  slowest walk 0.1  steps/s when told to stand 4.8\nEP11 round 1050  slowest walk 0.1  steps/s when told to stand 6.0\nEP11 round 1100  slowest walk 0.2  steps/s when told to stand 0.0\nEP11 round 1500  slowest walk 0.2  steps/s when told to stand 0.0\nEP11 round 3999  slowest walk 0.3  steps/s when told to stand 0.0\nplt.figure(figsize=(8, 3))\nplt.plot(log11.iteration, log11.standing_share, label=\"standing share\")\nplt.plot(log11.iteration, -log11.action_rate_weight, label=\"action-rate weight (−)\")\nplt.axvspan(1050, 1100, color=\"red\", alpha=0.3, label=\"dead zone appears\")\nplt.xlabel(\"iteration\"); plt.legend(); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
+    ]
+  },
+  {
+    "objectID": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#summary",
+    "href": "ep11-reward-design/ep11-lab2-compare-checkpoint.html#summary",
+    "title": "Lab 2 — Was the prediction right? Compare the checkpoints of two runs",
+    "section": "Summary",
+    "text": "Summary\n\nThe rewards of runs with different formulas can’t be compared directly · measure with the same ruler: make the robots really walk\nThe Lab 1 prediction got 2 of 3 wrong: EP11 starts walking at 0.3 m/s (guessed 0.1), and asked for 0.3 it walks only about 0.1 (guessed 0.25)\nControl group: EP10 at rounds 500 and 1,000 has no dead zone despite the wide std, but marches when told to stand\nIn both runs, the dead zone appears when the robot learns to stand still · in EP11 between rounds 1,050 and 1,100, after two curricula moved at once\nThe best policy isn’t necessarily the last round · choose it by measuring what you really want\n\nExercise: to test which is the cause, the standing share or the action-rate penalty · which config line would you change, and what do you predict you’ll see? · write it as a PREDICTION, like Lab 1",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
     ]
   }
 ]
