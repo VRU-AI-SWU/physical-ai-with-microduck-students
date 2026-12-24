@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP11: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP12: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk ready ▶ parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nDesigning the reward ready ▶ shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real coming soon domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk ready ▶ parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nDesigning the reward ready ▶ shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real ready ▶ domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -54,7 +54,7 @@
     "href": "index.html#references",
     "title": "Physical AI: From Zero to Microduck",
     "section": "References",
-    "text": "References\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nNg, Andrew Y., Daishi Harada, and Stuart Russell. 1999. “Policy\nInvariance Under Reward Transformations: Theory and Application to\nReward Shaping.” Proceedings of the Sixteenth International\nConference on Machine Learning (ICML), 278–87.\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022.\n“Learning to Walk in Minutes Using Massively Parallel Deep\nReinforcement Learning.” Proceedings of the 5th Conference on\nRobot Learning, Proceedings of machine learning research, vol. 164:\n91–100. https://arxiv.org/abs/2109.11978.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
+    "text": "References\n\n\nDuclusaud, Marc, Grégoire Passault, Vincent Padois, and Olivier Ly.\n2024. Extended Friction Models for the Physics Simulation of Servo\nActuators. https://arxiv.org/abs/2410.08650.\n\n\nGrandia, Ruben, Espen Knoop, Michael A. Hopkins, et al. 2024.\n“Design and Control of a Bipedal Robotic Character.”\nRobotics: Science and Systems (RSS). https://arxiv.org/abs/2501.05204.\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nNg, Andrew Y., Daishi Harada, and Stuart Russell. 1999. “Policy\nInvariance Under Reward Transformations: Theory and Application to\nReward Shaping.” Proceedings of the Sixteenth International\nConference on Machine Learning (ICML), 278–87.\n\n\nPeng, Xue Bin, Marcin Andrychowicz, Wojciech Zaremba, and Pieter Abbeel.\n2018. “Sim-to-Real Transfer of Robotic Control with Dynamics\nRandomization.” 2018 IEEE International Conference on\nRobotics and Automation (ICRA). https://arxiv.org/abs/1710.06537.\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022.\n“Learning to Walk in Minutes Using Massively Parallel Deep\nReinforcement Learning.” Proceedings of the 5th Conference on\nRobot Learning, Proceedings of machine learning research, vol. 164:\n91–100. https://arxiv.org/abs/2109.11978.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
     "crumbs": [
       "Home"
     ]
@@ -5150,6 +5150,391 @@
     "crumbs": [
       "Season 3 · Microduck (EP10–EP14)",
       "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — Was the prediction right? Compare the checkpoints of two runs</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html",
+    "href": "ep12-sim-to-real/index.html",
+    "title": "EP12 Sim-to-real",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP, you will be able to",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#learning-objectives",
+    "href": "ep12-sim-to-real/index.html#learning-objectives",
+    "title": "EP12 Sim-to-real",
+    "section": "",
+    "text": "name at least three sources of the sim-to-real gap\nexplain why a few milliseconds of delay can cost a robot its balance\ncompare how system identification and domain randomization attack the problem from different sides\nexplain why an ideal motor isn’t enough for a small robot, and what BAM adds\nfind a policy’s edge in a simulator by changing the world one thing at a time, and compare it with the range it practiced in\nmeasure what domain randomization gives, and what it costs",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#the-same-robot-another-world",
+    "href": "ep12-sim-to-real/index.html#the-same-robot-another-world",
+    "title": "EP12 Sim-to-real",
+    "section": "The same robot, another world",
+    "text": "The same robot, another world\nIn EP10 and EP11, Microduck learned to walk, but only in the simulator. Put the same policy file on a real robot, and it might fall on the first step, even though every number in the network is the same. What changed is the world. The difference between the world in the sim and the real one is called the sim-to-real gap.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#where-the-gap-comes-from",
+    "href": "ep12-sim-to-real/index.html#where-the-gap-comes-from",
+    "title": "EP12 Sim-to-real",
+    "section": "Where the gap comes from",
+    "text": "Where the gap comes from\nImagine someone who practices ping-pong in an air-conditioned room every day, until they never miss. Then one day the match is by the sea. There’s wind, and the table bounces differently. Their skill is the same, but they miss. Our policy, too, is only good in the world it practiced in.\n\n\n\nTable 48.1: Four sources of the sim-to-real gap for a walking robot\n\n\n\n\n\n\n\n\n\n\nSource\nIn the simulator\nIn the real world\n\n\n\n\nmotors\nnumbers we typed in\nfriction inside, and gears can be loose\n\n\nfloor\none friction value\nno two floors are equally slippery\n\n\ndelay\nwhatever we set\na command takes several milliseconds to reach the motor\n\n\nbattery\na constant voltage\nthe voltage drops with use, and the motors get weaker",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#why-a-few-milliseconds-matter",
+    "href": "ep12-sim-to-real/index.html#why-a-few-milliseconds-matter",
+    "title": "EP12 Sim-to-real",
+    "section": "Why a few milliseconds matter",
+    "text": "Why a few milliseconds matter\nOf these four, delay is the hardest to see. Think of adjusting a warm shower. You turn the tap, but the water is still cold, so you turn it more. By the time the hot water arrives, it’s too hot; you turn it back, and it’s too cold. You didn’t turn it the wrong way. You were reacting to the past.\nMicroduck’s policy decides every 20 ms. If the command reaches the motor another 20 ms late, then by the time the leg starts to move, the body has already tilted a little more. This delay is called latency. So the Pollen team puts it into training too: commands arrive 15–30 ms late, and the robot learns to walk with late commands.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#two-ways-to-shrink-the-gap",
+    "href": "ep12-sim-to-real/index.html#two-ways-to-shrink-the-gap",
+    "title": "EP12 Sim-to-real",
+    "section": "Two ways to shrink the gap",
+    "text": "Two ways to shrink the gap\n\n\n\n\n\n\nflowchart TB\n  G[\"sim-to-real gap\"] --&gt; S[\"measure: system identification\"]\n  G --&gt; D[\"many worlds: domain randomization\"]\n  S --&gt; B[\"measure first, then randomize around it\"]\n  D --&gt; B\n\n\n Two ways from two sides; real projects often use both \n\n\n\nSystem identification makes the sim more like the real thing. It’s like getting a suit made: the tailor measures you first, then cuts. For a motor, fix a real servo to a stand, let it swing a known weight, record how it moves, then adjust the numbers in the sim until the two curves line up. The numbers come from measurements, not guesses. The limit: we measured one servo, on one day. Once the gears wear, or we swap in a new servo, they no longer fit.\nDomain randomization goes the other way. If we don’t know the real value, let’s not pick just one: practice in many worlds. Learn to drive on ten cars, and you can adapt to the eleventh. The 4,096 robots of EP10 weren’t all in the same world either.\n\n\n\nTable 48.2: Some of what Microduck’s walking config randomizes (microduck_rl @ bae39f5)\n\n\n\n\n\nRandomized\nTraining range\n\n\n\n\nbattery voltage\n6.5–8.2 V\n\n\ncommand delay\n15–30 ms\n\n\nfoot friction\n0.7–1.3\n\n\nbody mass\n±5%\n\n\n\n\n\n\nWe hope the real world will be just one more world inside that range. But it has a price: randomize too widely and the task gets harder. The robot may walk so carefully that it’s slow, or not learn at all.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#evidence-from-a-real-robot",
+    "href": "ep12-sim-to-real/index.html#evidence-from-a-real-robot",
+    "title": "EP12 Sim-to-real",
+    "section": "Evidence from a real robot",
+    "text": "Evidence from a real robot\nPeng and colleagues (Peng et al. 2018) trained a robot arm in MuJoCo to push a puck to a target, then tried it on the real arm with no extra training.\n\nResults on the real arm, Peng et al. {#tbl-peng}\n\n\nTrained in\nSuccess on the real arm\n\n\n\n\none world\n0% (10 tries)\n\n\nmany worlds\n67% (12 tries)\n\n\nmany worlds + a network with memory\n89% (28 tries)\n\n\nmany worlds + memory, but timing not randomized\n29%\n\n\n\nMemory helps because the policy can notice what its last commands did, and work out what kind of world it’s in. And timing, the thing we can’t see, turned out to matter a lot. There weren’t many tries, so the numbers aren’t very precise, but 0 and 89 are clearly different.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#bam-a-motor-like-the-real-one",
+    "href": "ep12-sim-to-real/index.html#bam-a-motor-like-the-real-one",
+    "title": "EP12 Sim-to-real",
+    "section": "BAM: a motor like the real one",
+    "text": "BAM: a motor like the real one\nIn EP05 we wrote an ideal PD controller: ask for a force, and the motor gives it right away. Real servos aren’t like that. Think of an electric bike with a nearly empty battery: twist the throttle just as far, and it can’t make it up the hill.\nMicroduck uses an actuator model called BAM (Better Actuator Models), from the Rhoban team (Duclusaud et al. 2024). It starts from the battery voltage, goes through the motor, takes away the friction inside, and what’s left is the force at the joint. Its numbers come from measuring real servos on a stand. In this model, the servo’s highest torque is about 0.96 N·m at 7.4 V and 0.85 N·m at 6.5 V (computed from the model’s parameters, not from a datasheet).\nThe Pollen team writes that for a robot of about 800 grams with tiny servos, getting the motors right is most of the sim-to-real gap.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#backlash-in-a-simulator",
+    "href": "ep12-sim-to-real/index.html#backlash-in-a-simulator",
+    "title": "EP12 Sim-to-real",
+    "section": "Backlash in a simulator",
+    "text": "Backlash in a simulator\nBacklash is the play between gear teeth, like an old doorknob that turns freely a little before the latch moves. The Pollen team puts it into the sim by adding a small extra joint after every servo. It has no motor and moves freely, but only by ±1°. Lab 1 measures whether that makes the robot fall.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#measure-or-randomize-both",
+    "href": "ep12-sim-to-real/index.html#measure-or-randomize-both",
+    "title": "EP12 Sim-to-real",
+    "section": "Measure, or randomize? Both",
+    "text": "Measure, or randomize? Both\nThe two-legged character robot from Disney Research (Grandia et al. 2024) weighs about 15 kilograms and stands 66 centimeters tall. Its policy decides 50 times a second, like Microduck’s. The team first measured the actuators one by one, then randomized the model’s numbers only within the range they had really measured, and on top of that randomized mass, friction and pushes. Measuring tells us which value to randomize around; randomizing covers what we couldn’t measure. Microduck follows the same recipe.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#terms",
+    "href": "ep12-sim-to-real/index.html#terms",
+    "title": "EP12 Sim-to-real",
+    "section": "Terms",
+    "text": "Terms\n\n\n\nTable 48.3: EP12 terms\n\n\n\n\n\n\n\n\n\n\nTerm\nWhat it is\nExample\n\n\n\n\nsim-to-real gap\nthe difference between the simulated world and the real one\nwalks in the sim, falls on a real floor\n\n\nlatency\nthe time between a decision and its effect\nMicroduck’s commands arrive 15–30 ms late in training\n\n\nsystem identification\nmeasuring the real robot, then setting the simulator’s numbers to match\nswing a known weight with a servo, and fit its friction\n\n\ndomain randomization\ntraining in many slightly different worlds, so the policy doesn’t depend on one\n4,096 Microducks, each with its own battery voltage and floor grip\n\n\nactuator model\na formula for how much force a real motor gives\n6.5 V → at most about 0.85 N·m\n\n\nBAM\nBetter Actuator Models: servo models fitted to bench measurements, by the Rhoban team\nthe XL330 model inside Microduck’s training\n\n\nbacklash\nthe play between gear teeth\nthe Backlash version: ±1° loose at every joint",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#what-the-labs-showed",
+    "href": "ep12-sim-to-real/index.html#what-the-labs-showed",
+    "title": "EP12 Sim-to-real",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — Find the edge: take EP10’s policy and change its world one thing at a time, 16 robots per condition, asked to walk at 0.3 m/s. We say it “starts to fall” when at least 2 of 16 fall. In the training worlds, 0 of 32 fall, at 0.17 m/s. Every edge was further out than we guessed (table): all five predictions were wrong.\n\n\n\n\nTable 48.4: The edges of EP10’s policy in the simulator (Lab 1)\n\n\n\n\n\nChange\nPracticed in\nPredicted\nStarts to fall at\n\n\n\n\nbattery\n6.5–8.2 V\n6.0 V\n4.0 V (3 of 16)\n\n\ndelay\n15–30 ms\n40 ms\n60 ms (7 of 16)\n\n\nfoot friction\n0.7–1.3\n0.4\n0.1 (8 of 16)\n\n\nideal motors\n—\nfalls\ndoesn’t fall\n\n\nloose gears ±1°\n—\nfalls\ndoesn’t fall\n\n\n\n\n\n\n\nNot falling doesn’t mean nothing changed: push the robots sideways at 0.6 m/s, and the hidden difference shows (table). At 5 V and at 40 ms nobody fell before the push; after it, about twice as many fall as in the normal world.\n\n\n\n\nTable 48.5: The effect of a 0.6 m/s push (Lab 1)\n\n\n\n\n\nWorld\nFell after the push (of 32)\n\n\n\n\nnormal\n12\n\n\n5 V\n26\n\n\n40 ms late\n25\n\n\nfriction 0.4\n16\n\n\nloose gears\n10\n\n\n\n\n\n\n\nLab 2 — Many worlds or one? Compare EP10’s policy with a new one, trained the same way but with domain randomization turned off (table). In the training worlds, the one-world policy walks faster and doesn’t fall. But at 4.5 V, 15 of 16 of its robots fall, against 0 for the many-worlds policy. The exception is delay: both start to fall at 60 ms.\n\n\n\n\nTable 48.6: Two policies, the same exam (Lab 2)\n\n\n\n\n\n\n\n\n\n\n\nmany worlds (EP10)\none world\n\n\n\n\nspeed in the training worlds (asked for 0.3 m/s)\n0.17 m/s\n0.26 m/s\n\n\nbattery: starts to fall at\n4.0 V\n5.5 V\n\n\ndelay: starts to fall at\n60 ms\n60 ms (and 3 of 16 fall at 0 ms)\n\n\nfriction: starts to fall at\n0.1\n0.2\n\n\npushed by 0.6 m/s\n9 of 32\n17 of 32\n\n\npushed by 0.6 m/s, loose gears\n10 of 32\n16 of 32\n\n\n\n\n\n\nSo domain randomization gives up some speed to be tougher. Measure only in the training worlds, and you see the price but not what you bought.\n\n\n\n\n\n\nNoteLimits of these results\n\n\n\nEvery number was measured in a simulator; it’s not a promise about a real robot. Each policy comes from one training seed, and each condition has 16 or 32 robots, so the counts can change somewhat on another run. The numbers above come from the run in the videos (a Mac’s CPU). On a Colab T4, some edges moved by one step: the many-worlds policy’s battery edge went from 4.0 V to 3.5 V, for example. In Lab 2’s push test the two policies fell about equally often, so the summary table said “same”. We repeated that test with 512 robots per policy: 31% fell against 46%, so the conclusion in the videos holds.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#lab",
+    "href": "ep12-sim-to-real/index.html#lab",
+    "title": "EP12 Sim-to-real",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 48.7: EP12 notebooks (each lab has its own setup and pinned versions)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Find the edge: change the world one thing at a time, until it falls\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Many worlds or one? Compare two policies\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nOn a Colab T4, each lab takes about 8 minutes. A CPU works too, but is several times slower. Both policies come from training on a Colab T4 (4,096 robots, 4,000 rounds); all results above come from real runs.\nClass 12 checkpoints: three sources of the gap between sim and the real world (theory); how system identification and domain randomization attack it from different sides (theory); why an ideal motor isn’t enough for a small robot (theory); where the policy starts to fall (Lab 1); and what domain randomization trades for what (Lab 2).\nOpen question: the policy is tougher now, but it’s still just a file on our computer. How do we run it on a real robot, and what should we check first? EP13, deployment.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#review-questions",
+    "href": "ep12-sim-to-real/index.html#review-questions",
+    "title": "EP12 Sim-to-real",
+    "section": "Review questions",
+    "text": "Review questions\n\nGive three sources of the sim-to-real gap, and say how each one changes the way the robot walks.\nWhy can a correct command that arrives late make a robot fall?\nIf you swap in a new servo, do the numbers from system identification still hold? How does domain randomization help?\nWhy not randomize everything as widely as possible?\nIn Peng and colleagues’ work, what tells us that timing matters?\nHow does BAM compute force differently from an ideal PD controller?\nAt 5 V no robot fell in Lab 1. Why can’t we conclude it’s safe?\nLooking only at the training worlds, which policy would you pick, and what would you miss?\nDoes the one-world policy fall more easily just because it walks faster? Design an experiment that could tell.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#further-reading",
+    "href": "ep12-sim-to-real/index.html#further-reading",
+    "title": "EP12 Sim-to-real",
+    "section": "Further reading",
+    "text": "Further reading\n\nPeng et al.: Sim-to-Real Transfer of Robotic Control with Dynamics Randomization (Peng et al. 2018) (arXiv)\nGrandia et al.: Design and Control of a Bipedal Robotic Character (Grandia et al. 2024) (arXiv)\nDuclusaud et al.: Extended Friction Models for the Physics Simulation of Servo Actuators (Duclusaud et al. 2024) (arXiv), and the BAM code\nPollen Robotics: microduck_rl",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#references",
+    "href": "ep12-sim-to-real/index.html#references",
+    "title": "EP12 Sim-to-real",
+    "section": "References",
+    "text": "References\n\n\nDuclusaud, Marc, Grégoire Passault, Vincent Padois, and Olivier Ly. 2024. Extended Friction Models for the Physics Simulation of Servo Actuators. https://arxiv.org/abs/2410.08650.\n\n\nGrandia, Ruben, Espen Knoop, Michael A. Hopkins, et al. 2024. “Design and Control of a Bipedal Robotic Character.” Robotics: Science and Systems (RSS). https://arxiv.org/abs/2501.05204.\n\n\nPeng, Xue Bin, Marcin Andrychowicz, Wojciech Zaremba, and Pieter Abbeel. 2018. “Sim-to-Real Transfer of Robotic Control with Dynamics Randomization.” 2018 IEEE International Conference on Robotics and Automation (ICRA). https://arxiv.org/abs/1710.06537.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "",
+    "text": "Setup\nEP12 · Sim-to-real · Previous video: the theory\nWe put EP10’s policy in worlds that differ from training · one change at a time: battery, delay, floor, motors, gears · no real robot needed\nCheckpoint: say where this policy starts to fall, and how far that edge is from the range it practiced in\nThe same install as EP10 Lab 3, then download the policy ep10-walk.onnx\n⏱ On Colab, choose the T4 GPU (Runtime → Change runtime type), because we simulate almost a hundred robots at once · a CPU works too, but is much slower",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#setup",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#setup",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-walk.onnx\n\nimport os, sys, copy, contextlib, io, warnings\nimport numpy as np, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.actuator import XmlActuatorCfg\nfrom mjlab.envs import ManagerBasedRlEnv\nfrom mjlab.tasks.registry import load_env_cfg\ndevice = \"cuda:0\" if torch.cuda.is_available() else \"cpu\"\npolicy = ort.InferenceSession(\"ep10-walk.onnx\")\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-1-plan-the-test-then-guess",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-1-plan-the-test-then-guess",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Part 1: plan the test, then guess",
+    "text": "Part 1: plan the test, then guess\n\n\n\nChange\nRange it practiced in (EP10)\nWe’ll try\n\n\n\n\nbattery voltage\n6.5–8.2 V\n7.4 down to 3.5 V\n\n\ncommand delay\n15–30 ms\n0 to 70 ms\n\n\nfoot friction\n0.7–1.3\n1.0 down to 0.05\n\n\nmotors\nBAM\nideal motors\n\n\ngears\ntight\nloose, ±1°\n\n\n\nThe rule: 16 robots per condition, asked to walk forward at 0.3 m/s for 8 seconds · the edge = the first condition where at least 2 of 16 fall\n# ✏️ TODO 1 (▶ video 1:31): Write your own predictions before you see any results\nPREDICTION = {\n    \"battery: starts to fall at (V)\": ___,       # practiced in 6.5-8.2\n    \"delay: starts to fall at (ms)\": ___,        # practiced in 15-30\n    \"friction: starts to fall at\": ___,          # practiced in 0.7-1.3\n    \"ideal motors: does it fall?\": ___,          # \"yes\" or \"no\"\n    \"loose gears: does it fall?\": ___,           # \"yes\" or \"no\"\n}\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPREDICTION = {\n    \"battery: starts to fall at (V)\": 6.0,\n    \"delay: starts to fall at (ms)\": 40,\n    \"friction: starts to fall at\": 0.4,\n    \"ideal motors: does it fall?\": \"yes\",\n    \"loose gears: does it fall?\": \"yes\",\n}",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-2-a-world-we-can-change-and-groups-of-robots",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-2-a-world-we-can-change-and-groups-of-robots",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Part 2: a world we can change, and groups of robots",
+    "text": "Part 2: a world we can change, and groups of robots\nSeveral groups of robots in one world, 16 robots each, and every group gets its own value · one run gives the whole table\nWALK = \"Mjlab-Velocity-Flat-MicroDuck\"\n\ndef make_world(robots, task=WALK, delay=(3, 6), ideal_motors=False):\n    cfg = load_env_cfg(task)\n    cfg.scene.num_envs, cfg.seed = robots, 0\n    cfg.events.pop(\"push_robot\")\n    body = copy.deepcopy(cfg.scene.entities[\"robot\"])\n    cfg.scene.entities = {\"robot\": body}\n    motors = body.articulation.actuators[0]\n    motors.delay_min_lag, motors.delay_max_lag = delay\n    if ideal_motors:\n        body.articulation.actuators = (XmlActuatorCfg(target_names_expr=motors.target_names_expr, delay_min_lag=3, delay_max_lag=6),)\n        cfg.events.pop(\"expand_bam_friction_fields\")\n        cfg.events.pop(\"randomize_joint_friction\")\n    with contextlib.redirect_stdout(io.StringIO()):\n        return ManagerBasedRlEnv(cfg, device=device)\n\ndef each(values, env):\n    return torch.tensor(values, dtype=torch.float32, device=device).repeat_interleave(env.num_envs // len(values))\ndef test(env, labels, delay_steps=None, push=0.0, seconds=8):\n    robot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\n    with contextlib.redirect_stdout(io.StringIO()):\n        obs, info = env.reset(seed=0)\n    if delay_steps is not None:\n        buffer = robot.actuators[0]._delay_buffer\n        buffer.hold_prob = 1.0\n        buffer.set_lags(each(delay_steps, env).long())\n    fell, speed = torch.zeros(env.num_envs, dtype=torch.bool, device=device), []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor([0.3, 0.0, 0.0], device=device)\n        if push and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, 1] += push\n            robot.write_root_link_velocity_to_sim(velocity)\n        actor = obs[\"actor\"].cpu().numpy()\n        action = np.concatenate([policy.run(None, {\"obs\": row[None]})[0] for row in actor])\n        obs, reward, done, timeout, info = env.step(torch.tensor(action, device=device))\n        # ✏️ TODO 2 (▶ video 3:40): Remember every fall for good: fallen before, or falling on this step\n        fell = ___\n        if step &gt;= 100:\n            speed.append(robot.data.root_link_lin_vel_b[:, 0].clone())\n    speed = torch.where(fell, torch.nan, torch.stack(speed).mean(0)).reshape(len(labels), -1)\n    falls = fell.reshape(len(labels), -1).sum(1).tolist()\n    for label, n, v in zip(labels, falls, speed.nanmean(1).tolist()):\n        walked = f\"speed {v:.2f} m/s\" if n &lt; speed.shape[1] else \"nobody left walking\"\n        print(f\"{label:&gt;16}   fell {n:2d} of {speed.shape[1]}   {walked}\")\n    return falls\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef test(env, labels, delay_steps=None, push=0.0, seconds=8):\n    robot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\n    with contextlib.redirect_stdout(io.StringIO()):\n        obs, info = env.reset(seed=0)\n    if delay_steps is not None:\n        buffer = robot.actuators[0]._delay_buffer\n        buffer.hold_prob = 1.0\n        buffer.set_lags(each(delay_steps, env).long())\n    fell, speed = torch.zeros(env.num_envs, dtype=torch.bool, device=device), []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor([0.3, 0.0, 0.0], device=device)\n        if push and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, 1] += push\n            robot.write_root_link_velocity_to_sim(velocity)\n        actor = obs[\"actor\"].cpu().numpy()\n        action = np.concatenate([policy.run(None, {\"obs\": row[None]})[0] for row in actor])\n        obs, reward, done, timeout, info = env.step(torch.tensor(action, device=device))\n        fell |= done\n        if step &gt;= 100:\n            speed.append(robot.data.root_link_lin_vel_b[:, 0].clone())\n    speed = torch.where(fell, torch.nan, torch.stack(speed).mean(0)).reshape(len(labels), -1)\n    falls = fell.reshape(len(labels), -1).sum(1).tolist()\n    for label, n, v in zip(labels, falls, speed.nanmean(1).tolist()):\n        walked = f\"speed {v:.2f} m/s\" if n &lt; speed.shape[1] else \"nobody left walking\"\n        print(f\"{label:&gt;16}   fell {n:2d} of {speed.shape[1]}   {walked}\")\n    return falls\n\n\n\nfalls = test(make_world(32), [\"as in training\"])\n  as in training   fell  0 of 32   speed 0.17 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-3-the-battery",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-3-the-battery",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Part 3: the battery",
+    "text": "Part 3: the battery\nPracticed in 6.5–8.2 V · the model has a floor of 6.0 V (vin_min); we remove it to find the edge\n# ✏️ TODO 3 (▶ video 4:35): Give the 6 voltages to the 6 groups of robots\nvolts = [7.4, 6.5, 5.5, 4.5, 4.0, 3.5]\nenv = make_world(96)\nmotors = env.scene[\"robot\"].actuators[0]\nmotors.cfg.vin_min = 0.0\nmotors.vin_tensor[:, 0] = ___\nbattery = test(env, [f\"{v} V\" for v in volts])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nvolts = [7.4, 6.5, 5.5, 4.5, 4.0, 3.5]\nenv = make_world(96)\nmotors = env.scene[\"robot\"].actuators[0]\nmotors.cfg.vin_min = 0.0\nmotors.vin_tensor[:, 0] = each(volts, env)\nbattery = test(env, [f\"{v} V\" for v in volts])\n\n\n\n           7.4 V   fell  0 of 16   speed 0.19 m/s\n           6.5 V   fell  0 of 16   speed 0.18 m/s\n           5.5 V   fell  0 of 16   speed 0.16 m/s\n           4.5 V   fell  0 of 16   speed 0.14 m/s\n           4.0 V   fell  3 of 16   speed 0.13 m/s\n           3.5 V   fell 13 of 16   speed 0.09 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-4-the-delay",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-4-the-delay",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Part 4: the delay",
+    "text": "Part 4: the delay\nPracticed in 15–30 ms · 1 physics step = 5 ms\n# ✏️ TODO 4 (▶ video 5:19): Turn each delay from ms into physics steps (5 ms per step)\nms = [0, 20, 40, 50, 60, 70]\nsteps = [___ for t in ms]\ndelay = test(make_world(96, delay=(0, max(steps))), [f\"{t} ms\" for t in ms], delay_steps=steps)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nms = [0, 20, 40, 50, 60, 70]\nsteps = [t // 5 for t in ms]\ndelay = test(make_world(96, delay=(0, max(steps))), [f\"{t} ms\" for t in ms], delay_steps=steps)\n\n\n\n            0 ms   fell  0 of 16   speed 0.17 m/s\n           20 ms   fell  0 of 16   speed 0.18 m/s\n           40 ms   fell  0 of 16   speed 0.19 m/s\n           50 ms   fell  0 of 16   speed 0.18 m/s\n           60 ms   fell  7 of 16   speed 0.15 m/s\n           70 ms   fell 16 of 16   nobody left walking",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-5-the-floor",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-5-the-floor",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Part 5: the floor",
+    "text": "Part 5: the floor\nPracticed with foot friction 0.7–1.3\ngrips = [1.0, 0.4, 0.2, 0.15, 0.1, 0.05]\nenv = make_world(96)\nrobot = env.scene[\"robot\"]\nfeet, names = robot.find_geoms(\".*foot_collision\")\nfeet = robot.indexing.geom_ids[feet]\nenv.sim.model.geom_friction[:, feet, 0] = each(grips, env)[:, None]\nfloor = test(env, [f\"friction {g}\" for g in grips])\n    friction 1.0   fell  0 of 16   speed 0.19 m/s\n    friction 0.4   fell  0 of 16   speed 0.18 m/s\n    friction 0.2   fell  0 of 16   speed 0.12 m/s\n   friction 0.15   fell  1 of 16   speed 0.11 m/s\n    friction 0.1   fell  8 of 16   speed 0.08 m/s\n   friction 0.05   fell 12 of 16   speed 0.06 m/s\nfig, axes = plt.subplots(1, 3, figsize=(13, 3), sharey=True)\nfor ax, x, falls, practiced, name in [(axes[0], volts, battery, (6.5, 8.2), \"battery (V)\"),\n                                      (axes[1], ms, delay, (15, 30), \"delay (ms)\"),\n                                      (axes[2], grips, floor, (0.7, 1.3), \"foot friction\")]:\n    ax.axvspan(*practiced, color=\"green\", alpha=0.2, label=\"practiced\")\n    ax.plot(x, falls, \"o-\"); ax.axhline(2, color=\"red\", linestyle=\"--\", label=\"the edge: 2 of 16\")\n    ax.set_xlabel(name); ax.legend(fontsize=8)\naxes[0].set_ylabel(\"robots that fell (of 16)\"); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-6-ideal-motors-and-loose-gears",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-6-ideal-motors-and-loose-gears",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Part 6: ideal motors, and loose gears",
+    "text": "Part 6: ideal motors, and loose gears\n\nideal motors — take BAM out, use the PD motors from the XML file\nloose gears — the Backlash task: a free ±1° joint after each of the 14 servos\n\nBACKLASH = \"Mjlab-Velocity-Flat-Backlash-MicroDuck\"\nideal = test(make_world(32, ideal_motors=True), [\"ideal motors\"])\nloose = test(make_world(32, task=BACKLASH), [\"loose gears\"])\n    ideal motors   fell  0 of 32   speed 0.19 m/s\n     loose gears   fell  0 of 32   speed 0.19 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-7-not-falling-doesnt-mean-nothing-changed",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-7-not-falling-doesnt-mean-nothing-changed",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Part 7: not falling doesn’t mean nothing changed",
+    "text": "Part 7: not falling doesn’t mean nothing changed\nTake conditions where nobody fell, and push sideways by 0.6 m/s at second 3 (twice as hard as in training) · 32 robots per group\nenv = make_world(128, delay=(0, 8))\nrobot = env.scene[\"robot\"]\nrobot.actuators[0].cfg.vin_min = 0.0\nrobot.actuators[0].vin_tensor[:, 0] = each([7.4, 5.0, 7.4, 7.4], env)\nenv.sim.model.geom_friction[:, feet, 0] = each([1.0, 1.0, 1.0, 0.4], env)[:, None]\n# ✏️ TODO 5 (▶ video 8:10): Each group's delay in steps: 20 ms for all, except 40 ms for the third\npushed = test(env, [\"normal\", \"5 V\", \"40 ms\", \"friction 0.4\"], delay_steps=___, push=0.6, seconds=6)\nloose_pushed = test(make_world(32, task=BACKLASH), [\"loose gears\"], push=0.6, seconds=6)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nenv = make_world(128, delay=(0, 8))\nrobot = env.scene[\"robot\"]\nrobot.actuators[0].cfg.vin_min = 0.0\nrobot.actuators[0].vin_tensor[:, 0] = each([7.4, 5.0, 7.4, 7.4], env)\nenv.sim.model.geom_friction[:, feet, 0] = each([1.0, 1.0, 1.0, 0.4], env)[:, None]\npushed = test(env, [\"normal\", \"5 V\", \"40 ms\", \"friction 0.4\"], delay_steps=[4, 4, 8, 4], push=0.6, seconds=6)\nloose_pushed = test(make_world(32, task=BACKLASH), [\"loose gears\"], push=0.6, seconds=6)\n\n\n\n          normal   fell 12 of 32   speed 0.17 m/s\n             5 V   fell 26 of 32   speed 0.13 m/s\n           40 ms   fell 25 of 32   speed 0.17 m/s\n    friction 0.4   fell 16 of 32   speed 0.17 m/s\n     loose gears   fell 10 of 32   speed 0.16 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-8-check-the-predictions",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#part-8-check-the-predictions",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Part 8: check the predictions",
+    "text": "Part 8: check the predictions\n# ✏️ TODO 6 (▶ video 9:03): The first value that meets our rule: at least 2 falls\ndef edge(values, falls):\n    return next((v for v, n in zip(values, falls) if ___), \"no edge\")\n\nmeasured = [edge(volts, battery), edge(ms, delay), edge(grips, floor),\n            \"yes\" if ideal[0] &gt;= 2 else \"no\", \"yes\" if loose[0] &gt;= 2 else \"no\"]\nfor (question, guess), real in zip(PREDICTION.items(), measured):\n    print(f\"{question:34s} predicted {guess!s:5s} measured {real}\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef edge(values, falls):\n    return next((v for v, n in zip(values, falls) if n &gt;= 2), \"no edge\")\n\nmeasured = [edge(volts, battery), edge(ms, delay), edge(grips, floor),\n            \"yes\" if ideal[0] &gt;= 2 else \"no\", \"yes\" if loose[0] &gt;= 2 else \"no\"]\nfor (question, guess), real in zip(PREDICTION.items(), measured):\n    print(f\"{question:34s} predicted {guess!s:5s} measured {real}\")\n\n\n\nbattery: starts to fall at (V)     predicted 6.0   measured 4.0\ndelay: starts to fall at (ms)      predicted 40    measured 60\nfriction: starts to fall at        predicted 0.4   measured 0.1\nideal motors: does it fall?        predicted yes   measured no\nloose gears: does it fall?         predicted yes   measured no",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#summary",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#summary",
+    "title": "Lab 1 — Find the edge: change the world one thing at a time, until it falls",
+    "section": "Summary",
+    "text": "Summary\n\n\n\nChange\nPracticed in\nStarts to fall at\n\n\n\n\nbattery\n6.5–8.2 V\n4.0 V\n\n\ndelay\n15–30 ms\n60 ms\n\n\nfoot friction\n0.7–1.3\n0.1\n\n\nideal motors / loose gears ±1°\n—\ndoesn’t fall\n\n\n\n\nThese edges are edges in the simulator · not a promise about a real robot\n“Did it fall?” isn’t enough · look at the speed too, and try a push\n\nExercise: real worlds are often wrong in several ways at once · try a group with 5 V and 40 ms, push it by 0.6 m/s, and compare with changing one thing at a time",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — Find the edge: change the world one thing at a time, until it falls</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html",
+    "title": "Lab 2 — Many worlds or one? Compare two policies",
+    "section": "",
+    "text": "Setup\nEP12 · Sim-to-real · Previous video: Lab 1, find the edge\nEP10’s policy practiced in many worlds · the new policy practiced in one world · everything else was set the same · both take the tests from Lab 1\nCheckpoint: say what domain randomization gives us, and what we pay for it, backed by numbers you measured\nThe same install as Lab 1, then download two policies: ep10-walk.onnx and ep12-no-dr.onnx\n⏱ On Colab, choose the T4 GPU, as in Lab 1 · every test runs twice, once per policy",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#setup",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#setup",
+    "title": "Lab 2 — Many worlds or one? Compare two policies",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\nREPO = \"https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main\"\n!wget -q -nc {REPO}/ep10-train-microduck-walk/ep10-walk.onnx\n!wget -q -nc {REPO}/ep12-sim-to-real/ep12-no-dr.onnx\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\nimport os, sys, copy, contextlib, io, warnings\nimport numpy as np, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.envs import ManagerBasedRlEnv\nfrom mjlab.tasks.registry import load_env_cfg\ndevice = \"cuda:0\" if torch.cuda.is_available() else \"cpu\"\nWALK, BACKLASH = \"Mjlab-Velocity-Flat-MicroDuck\", \"Mjlab-Velocity-Flat-Backlash-MicroDuck\"\n\ndef make_world(robots, task=WALK, delay=(3, 6)):\n    cfg = load_env_cfg(task)\n    cfg.scene.num_envs, cfg.seed = robots, 0\n    cfg.events.pop(\"push_robot\")\n    body = copy.deepcopy(cfg.scene.entities[\"robot\"])\n    cfg.scene.entities = {\"robot\": body}\n    motors = body.articulation.actuators[0]\n    motors.delay_min_lag, motors.delay_max_lag = delay\n    with contextlib.redirect_stdout(io.StringIO()):\n        return ManagerBasedRlEnv(cfg, device=device)\n\ndef each(values, env):\n    return torch.tensor(values, dtype=torch.float32, device=device).repeat_interleave(env.num_envs // len(values))\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-1-two-policies-one-difference",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-1-two-policies-one-difference",
+    "title": "Lab 2 — Many worlds or one? Compare two policies",
+    "section": "Part 1: two policies, one difference",
+    "text": "Part 1: two policies, one difference\n\n\n\n\n\n\n\n\n\nEP10 (many worlds)\nthe new one (one world)\n\n\n\n\nbattery\n6.5–8.2 V\n7.4 V\n\n\ncommand delay\n15–30 ms\n20 ms\n\n\nfoot friction\n0.7–1.3\n1.0\n\n\nmass, center of mass, joint friction, sensor mounting angle\nrandomized\nnominal\n\n\n\nThe same: 4,096 robots, 4,000 rounds, seed 0 · rewards · random pushes · sensor noise · random speed commands\n# ✏️ TODO 1 (▶ video 1:40): Write your own hypothesis before you see any results\nPOLICIES = {\"many worlds\": ort.InferenceSession(\"ep10-walk.onnx\"),\n            \"one world\": ort.InferenceSession(\"ep12-no-dr.onnx\")}\n\nHYPOTHESIS = {\n    \"battery: one world falls at (V)\": ___,      # it practiced at 7.4 only\n    \"delay: one world falls at (ms)\": ___,       # it practiced at 20 only\n    \"friction: one world falls at\": ___,         # it practiced at 1.0 only\n    \"faster in the training world\": ___,         # \"many worlds\", \"one world\" or \"same\"\n    \"falls more when pushed\": ___,               # \"many worlds\", \"one world\" or \"same\"\n}\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPOLICIES = {\"many worlds\": ort.InferenceSession(\"ep10-walk.onnx\"),\n            \"one world\": ort.InferenceSession(\"ep12-no-dr.onnx\")}\n\nHYPOTHESIS = {\n    \"battery: one world falls at (V)\": 6.0,\n    \"delay: one world falls at (ms)\": 40,\n    \"friction: one world falls at\": 0.4,\n    \"faster in the training world\": \"same\",\n    \"falls more when pushed\": \"one world\",\n}",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-2-the-same-exam",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-2-the-same-exam",
+    "title": "Lab 2 — Many worlds or one? Compare two policies",
+    "section": "Part 2: the same exam",
+    "text": "Part 2: the same exam\nrun = Lab 1’s loop, but it takes the policy as an input · compare = both policies take the test in the same world, from the same seed\ndef run(env, policy, delay_steps=None, push=0.0, seconds=8):\n    robot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\n    with contextlib.redirect_stdout(io.StringIO()):\n        obs, info = env.reset(seed=0)\n    if delay_steps is not None:\n        buffer = robot.actuators[0]._delay_buffer\n        buffer.hold_prob = 1.0\n        buffer.set_lags(each(delay_steps, env).long())\n    fell, speed = torch.zeros(env.num_envs, dtype=torch.bool, device=device), []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor([0.3, 0.0, 0.0], device=device)\n        if push and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, 1] += push\n            robot.write_root_link_velocity_to_sim(velocity)\n        actor = obs[\"actor\"].cpu().numpy()\n        action = np.concatenate([policy.run(None, {\"obs\": row[None]})[0] for row in actor])\n        obs, reward, done, timeout, info = env.step(torch.tensor(action, device=device))\n        fell |= done\n        if step &gt;= 100:\n            speed.append(robot.data.root_link_lin_vel_b[:, 0].clone())\n    return fell, torch.where(fell, torch.nan, torch.stack(speed).mean(0))\n# ✏️ TODO 2 (▶ video 2:28): Let each policy take the test in the same env, with the same conditions\ndef compare(env, labels, **how):\n    falls, speeds = {}, {}\n    for name, policy in POLICIES.items():\n        fell, speed = ___\n        falls[name] = fell.reshape(len(labels), -1).sum(1).tolist()\n        speeds[name] = speed.reshape(len(labels), -1).nanmean(1).tolist()\n    print(f\"{'':&gt;13}\" + \"\".join(f\" | {name:^20}\" for name in POLICIES))\n    size = env.num_envs // len(labels)\n    for i, label in enumerate(labels):\n        row = f\"{label:&gt;13}\"\n        for name in POLICIES:\n            walked = \"  --    \" if falls[name][i] == size else f\"{speeds[name][i]:.2f} m/s\"\n            row += f\" | fell {falls[name][i]:2d}/{size}  {walked}\"\n        print(row)\n    return falls, speeds\n\nhome_falls, home_speeds = compare(make_world(32), [\"as in EP10\"])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef compare(env, labels, **how):\n    falls, speeds = {}, {}\n    for name, policy in POLICIES.items():\n        fell, speed = run(env, policy, **how)\n        falls[name] = fell.reshape(len(labels), -1).sum(1).tolist()\n        speeds[name] = speed.reshape(len(labels), -1).nanmean(1).tolist()\n    print(f\"{'':&gt;13}\" + \"\".join(f\" | {name:^20}\" for name in POLICIES))\n    size = env.num_envs // len(labels)\n    for i, label in enumerate(labels):\n        row = f\"{label:&gt;13}\"\n        for name in POLICIES:\n            walked = \"  --    \" if falls[name][i] == size else f\"{speeds[name][i]:.2f} m/s\"\n            row += f\" | fell {falls[name][i]:2d}/{size}  {walked}\"\n        print(row)\n    return falls, speeds\n\nhome_falls, home_speeds = compare(make_world(32), [\"as in EP10\"])\n\n\n\n              |     many worlds      |      one world      \n   as in EP10 | fell  0/32  0.17 m/s | fell  0/32  0.26 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-3-step-outside-the-familiar-world",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-3-step-outside-the-familiar-world",
+    "title": "Lab 2 — Many worlds or one? Compare two policies",
+    "section": "Part 3: step outside the familiar world",
+    "text": "Part 3: step outside the familiar world\nThe same three tests as Lab 1 · 16 robots per condition · the edge = at least 2 of 16 fall\nvolts = [7.4, 6.5, 5.5, 4.5, 4.0, 3.5]\nenv = make_world(96)\nmotors = env.scene[\"robot\"].actuators[0]\nmotors.cfg.vin_min = 0.0\nmotors.vin_tensor[:, 0] = each(volts, env)\nbattery, _ = compare(env, [f\"{v} V\" for v in volts])\n              |     many worlds      |      one world      \n        7.4 V | fell  0/16  0.19 m/s | fell  0/16  0.31 m/s\n        6.5 V | fell  0/16  0.18 m/s | fell  0/16  0.29 m/s\n        5.5 V | fell  0/16  0.16 m/s | fell  3/16  0.25 m/s\n        4.5 V | fell  0/16  0.14 m/s | fell 15/16  0.13 m/s\n        4.0 V | fell  3/16  0.13 m/s | fell 16/16    --    \n        3.5 V | fell 13/16  0.09 m/s | fell 16/16    --\n# ✏️ TODO 3 (▶ video 3:49): Pass each group's delay (in steps) to compare\nms = [0, 20, 40, 50, 60, 70]\nsteps = [t // 5 for t in ms]\nenv = make_world(96, delay=(0, max(steps)))\ndelay, _ = compare(env, [f\"{t} ms\" for t in ms], ___)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nms = [0, 20, 40, 50, 60, 70]\nsteps = [t // 5 for t in ms]\nenv = make_world(96, delay=(0, max(steps)))\ndelay, _ = compare(env, [f\"{t} ms\" for t in ms], delay_steps=steps)\n\n\n\n              |     many worlds      |      one world      \n         0 ms | fell  0/16  0.17 m/s | fell  3/16  0.28 m/s\n        20 ms | fell  0/16  0.18 m/s | fell  0/16  0.29 m/s\n        40 ms | fell  0/16  0.19 m/s | fell  0/16  0.23 m/s\n        50 ms | fell  0/16  0.18 m/s | fell  1/16  0.20 m/s\n        60 ms | fell  7/16  0.15 m/s | fell 12/16  0.19 m/s\n        70 ms | fell 16/16    --     | fell 16/16    --\ngrips = [1.0, 0.4, 0.2, 0.15, 0.1, 0.05]\nenv = make_world(96)\nrobot = env.scene[\"robot\"]\nfeet = robot.indexing.geom_ids[robot.find_geoms(\".*foot_collision\")[0]]\nenv.sim.model.geom_friction[:, feet, 0] = each(grips, env)[:, None]\nfloor, _ = compare(env, [f\"friction {g}\" for g in grips])\n              |     many worlds      |      one world      \n friction 1.0 | fell  0/16  0.19 m/s | fell  0/16  0.31 m/s\n friction 0.4 | fell  0/16  0.18 m/s | fell  0/16  0.29 m/s\n friction 0.2 | fell  0/16  0.12 m/s | fell  7/16  0.17 m/s\nfriction 0.15 | fell  1/16  0.11 m/s | fell  8/16  0.16 m/s\n friction 0.1 | fell  8/16  0.08 m/s | fell 15/16  0.14 m/s\nfriction 0.05 | fell 12/16  0.06 m/s | fell 16/16    --\nfig, axes = plt.subplots(1, 3, figsize=(13, 3), sharey=True)\nfor ax, x, falls, many, one, name in [(axes[0], volts, battery, (6.5, 8.2), 7.4, \"battery (V)\"),\n                                      (axes[1], ms, delay, (15, 30), 20, \"delay (ms)\"),\n                                      (axes[2], grips, floor, (0.7, 1.3), 1.0, \"foot friction\")]:\n    ax.axvspan(*many, color=\"tab:blue\", alpha=0.15); ax.axvline(one, color=\"tab:orange\", alpha=0.4, linewidth=4)\n    ax.plot(x, falls[\"many worlds\"], \"o-\", color=\"tab:blue\", label=\"many worlds\")\n    ax.plot(x, falls[\"one world\"], \"s-\", color=\"tab:orange\", label=\"one world\")\n    ax.axhline(2, color=\"red\", linestyle=\"--\"); ax.set_xlabel(name)\naxes[0].set_ylabel(\"robots that fell (of 16)\"); axes[0].legend(); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-4-a-push-and-loose-gears",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-4-a-push-and-loose-gears",
+    "title": "Lab 2 — Many worlds or one? Compare two policies",
+    "section": "Part 4: a push, and loose gears",
+    "text": "Part 4: a push, and loose gears\nA sideways push of 0.6 m/s at second 3 · 32 robots per group · both practiced with pushes of ±0.3 m/s · neither has ever met loose gears\n# ✏️ TODO 4 (▶ video 5:43): Build the loose-gears world, and give it the same push\nhow = dict(push=0.6, seconds=6)\ntight, _ = compare(make_world(32), [\"tight gears\"], **how)\nloose, _ = compare(___, [\"loose gears\"], **how)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nhow = dict(push=0.6, seconds=6)\ntight, _ = compare(make_world(32), [\"tight gears\"], **how)\nloose, _ = compare(make_world(32, task=BACKLASH), [\"loose gears\"], **how)\n\n\n\n              |     many worlds      |      one world      \n  tight gears | fell  9/32  0.17 m/s | fell 17/32  0.21 m/s\n              |     many worlds      |      one world      \n  loose gears | fell 10/32  0.16 m/s | fell 16/32  0.21 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-5-judge-the-hypothesis",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#part-5-judge-the-hypothesis",
+    "title": "Lab 2 — Many worlds or one? Compare two policies",
+    "section": "Part 5: judge the hypothesis",
+    "text": "Part 5: judge the hypothesis\n# ✏️ TODO 5 (▶ video 6:09): Starting from the familiar value, find the first one with at least 2 falls\ndef edge(values, falls, start):\n    i = values.index(start)\n    return next((v for v, n in ___ if n &gt;= 2), \"no edge\")\n\ndef more(a, b, margin):\n    return \"same\" if abs(a - b) &lt;= margin else (\"many worlds\" if a &gt; b else \"one world\")\n\ntests = [(volts, battery, 7.4), (ms, delay, 20), (grips, floor, 1.0)]\nmeasured = [edge(x, falls[\"one world\"], start) for x, falls, start in tests]\nmeasured += [more(*[home_speeds[n][0] for n in POLICIES], margin=0.03),\n             more(*[tight[n][0] + loose[n][0] for n in POLICIES], margin=6)]\nfor (question, guess), real in zip(HYPOTHESIS.items(), measured):\n    print(f\"{question:33s} hypothesis {guess!s:10s} measured {real}\")\nprint(\"\\nedges, many worlds:\", [edge(x, falls[\"many worlds\"], start) for x, falls, start in tests])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef edge(values, falls, start):\n    i = values.index(start)\n    return next((v for v, n in zip(values[i:], falls[i:]) if n &gt;= 2), \"no edge\")\n\ndef more(a, b, margin):\n    return \"same\" if abs(a - b) &lt;= margin else (\"many worlds\" if a &gt; b else \"one world\")\n\ntests = [(volts, battery, 7.4), (ms, delay, 20), (grips, floor, 1.0)]\nmeasured = [edge(x, falls[\"one world\"], start) for x, falls, start in tests]\nmeasured += [more(*[home_speeds[n][0] for n in POLICIES], margin=0.03),\n             more(*[tight[n][0] + loose[n][0] for n in POLICIES], margin=6)]\nfor (question, guess), real in zip(HYPOTHESIS.items(), measured):\n    print(f\"{question:33s} hypothesis {guess!s:10s} measured {real}\")\nprint(\"\\nedges, many worlds:\", [edge(x, falls[\"many worlds\"], start) for x, falls, start in tests])\n\n\n\nbattery: one world falls at (V)   hypothesis 6.0        measured 5.5\ndelay: one world falls at (ms)    hypothesis 40         measured 60\nfriction: one world falls at      hypothesis 0.4        measured 0.2\nfaster in the training world      hypothesis same       measured one world\nfalls more when pushed            hypothesis one world  measured one world\n\nedges, many worlds: [4.0, 60, 0.1]",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#summary",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#summary",
+    "title": "Lab 2 — Many worlds or one? Compare two policies",
+    "section": "Summary",
+    "text": "Summary\n\n\n\n\n\n\n\n\n\nmany worlds (EP10)\none world\n\n\n\n\nspeed in the training worlds (asked for 0.3 m/s)\n0.17 m/s\n0.26 m/s\n\n\nbattery: starts to fall at\n4.0 V\n5.5 V\n\n\ndelay: starts to fall at\n60 ms\n60 ms (and a few fall at 0 ms)\n\n\nfriction: starts to fall at\n0.1\n0.2\n\n\npushed by 0.6 m/s\nabout 1 in 3 fall\nabout half fall\n\n\n\n\nDomain randomization = give up some speed to be tougher · measure only in the training worlds, and you see the price but not what you bought\nOne training seed of each, and all of this was measured in a simulator\n\nExercise: does the one-world policy fall more easily just because it walks faster? · Let run take the commanded speed, and ask the one-world policy for only 0.15 m/s · run the battery test again. Does the edge move?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
     ]
   }
 ]

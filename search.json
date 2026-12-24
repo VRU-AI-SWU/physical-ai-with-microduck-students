@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP11 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP12 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO พร้อมเรียน ▶ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน พร้อมเรียน ▶ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward พร้อมเรียน ▶ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real เร็วๆ นี้ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO พร้อมเรียน ▶ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน พร้อมเรียน ▶ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward พร้อมเรียน ▶ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real พร้อมเรียน ▶ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment เร็วๆ นี้ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -54,7 +54,7 @@
     "href": "index.html#เอกสารอางอง",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เอกสารอ้างอิง",
-    "text": "เอกสารอ้างอิง\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nNg, Andrew Y., Daishi Harada, and Stuart Russell. 1999. “Policy\nInvariance Under Reward Transformations: Theory and Application to\nReward Shaping.” Proceedings of the Sixteenth International\nConference on Machine Learning (ICML), 278–87.\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022.\n“Learning to Walk in Minutes Using Massively Parallel Deep\nReinforcement Learning.” Proceedings of the 5th Conference on\nRobot Learning, Proceedings of machine learning research, vol. 164:\n91–100. https://arxiv.org/abs/2109.11978.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
+    "text": "เอกสารอ้างอิง\n\n\nDuclusaud, Marc, Grégoire Passault, Vincent Padois, and Olivier Ly.\n2024. Extended Friction Models for the Physics Simulation of Servo\nActuators. https://arxiv.org/abs/2410.08650.\n\n\nGrandia, Ruben, Espen Knoop, Michael A. Hopkins, et al. 2024.\n“Design and Control of a Bipedal Robotic Character.”\nRobotics: Science and Systems (RSS). https://arxiv.org/abs/2501.05204.\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A\nMultidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.\n\n\nNg, Andrew Y., Daishi Harada, and Stuart Russell. 1999. “Policy\nInvariance Under Reward Transformations: Theory and Application to\nReward Shaping.” Proceedings of the Sixteenth International\nConference on Machine Learning (ICML), 278–87.\n\n\nPeng, Xue Bin, Marcin Andrychowicz, Wojciech Zaremba, and Pieter Abbeel.\n2018. “Sim-to-Real Transfer of Robotic Control with Dynamics\nRandomization.” 2018 IEEE International Conference on\nRobotics and Automation (ICRA). https://arxiv.org/abs/1710.06537.\n\n\nRudin, Nikita, David Hoeller, Philipp Reist, and Marco Hutter. 2022.\n“Learning to Walk in Minutes Using Massively Parallel Deep\nReinforcement Learning.” Proceedings of the 5th Conference on\nRobot Learning, Proceedings of machine learning research, vol. 164:\n91–100. https://arxiv.org/abs/2109.11978.\n\n\nSutton, Richard S., and Andrew G. Barto. 2018. Reinforcement\nLearning: An Introduction. 2nd ed. MIT Press. http://incompleteideas.net/book/the-book-2nd.html.\n\n\nZakka, Kevin et al. 2026. Mjlab. https://arxiv.org/abs/2601.22074.",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -5150,6 +5150,391 @@
     "crumbs": [
       "Season 3 · Microduck (EP10–EP14)",
       "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lab 2 — คำทำนายถูกไหม: เทียบ checkpoint สอง run</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html",
+    "href": "ep12-sim-to-real/index.html",
+    "title": "EP12 Sim-to-real",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#จดประสงคการเรยนร",
+    "href": "ep12-sim-to-real/index.html#จดประสงคการเรยนร",
+    "title": "EP12 Sim-to-real",
+    "section": "",
+    "text": "บอกแหล่งของ sim-to-real gap ได้อย่างน้อยสามแหล่ง\nอธิบายได้ว่าทำไมความช้าไม่กี่มิลลิวินาทีจึงทำให้หุ่นเสียการทรงตัว\nเปรียบเทียบ system identification กับ domain randomization ได้ว่าแก้ปัญหาคนละด้านอย่างไร\nอธิบายได้ว่าทำไมมอเตอร์อุดมคติจึงไม่พอสำหรับหุ่นตัวเล็ก และ BAM เพิ่มอะไรเข้ามา\nหาขอบของ policy ใน simulator ด้วยการเปลี่ยนโลกทีละอย่าง แล้วเทียบกับช่วงที่เคยซ้อม\nวัดได้ว่า domain randomization ให้อะไร และต้องจ่ายอะไรแลก",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#หนตวเดม-โลกคนละใบ",
+    "href": "ep12-sim-to-real/index.html#หนตวเดม-โลกคนละใบ",
+    "title": "EP12 Sim-to-real",
+    "section": "หุ่นตัวเดิม โลกคนละใบ",
+    "text": "หุ่นตัวเดิม โลกคนละใบ\nEP10 และ EP11 เราสอน Microduck ให้เดินได้แล้ว แต่มันเดินได้แค่ใน simulator ถ้าเอา policy ไฟล์เดิมไปใส่หุ่นจริง มันอาจล้มตั้งแต่ก้าวแรก ทั้งที่ network เหมือนเดิมทุกตัวเลข สิ่งที่เปลี่ยนไปคือโลก ช่องว่างระหว่างโลกใน sim กับโลกจริงเรียกว่า sim-to-real gap",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#ชองวางมาจากไหน",
+    "href": "ep12-sim-to-real/index.html#ชองวางมาจากไหน",
+    "title": "EP12 Sim-to-real",
+    "section": "ช่องว่างมาจากไหน",
+    "text": "ช่องว่างมาจากไหน\nนึกถึงคนที่ซ้อมปิงปองในห้องแอร์ทุกวันจนไม่เคยพลาด วันหนึ่งต้องไปแข่งริมทะเล มีลม โต๊ะเด้งไม่เหมือนเดิม ฝีมือเท่าเดิมแต่ตีพลาด policy ของเราก็เก่งเฉพาะในโลกที่มันเคยซ้อม\n\n\n\nตารางที่ 48.1: สี่แหล่งของ sim-to-real gap ในหุ่นเดิน\n\n\n\n\n\nแหล่ง\nใน simulator\nในโลกจริง\n\n\n\n\nมอเตอร์\nตัวเลขที่เราพิมพ์\nมีแรงเสียดทานข้างใน เฟืองหลวมได้\n\n\nพื้น\nfriction ค่าเดียว\nลื่นไม่เท่ากันสักที่\n\n\nความช้า\nกำหนดเอง\nคำสั่งใช้เวลาหลายมิลลิวินาทีกว่าจะถึงมอเตอร์\n\n\nแบตเตอรี่\nแรงดันคงที่\nยิ่งใช้แรงดันยิ่งตก มอเตอร์ยิ่งอ่อนแรง",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#ทำไมความชาไมกมลลวนาทถงสำคญ",
+    "href": "ep12-sim-to-real/index.html#ทำไมความชาไมกมลลวนาทถงสำคญ",
+    "title": "EP12 Sim-to-real",
+    "section": "ทำไมความช้าไม่กี่มิลลิวินาทีถึงสำคัญ",
+    "text": "ทำไมความช้าไม่กี่มิลลิวินาทีถึงสำคัญ\nในสี่อย่างนี้ ความช้ามองเห็นยากที่สุด ลองนึกถึงการปรับน้ำอุ่น หมุนก๊อกแล้วน้ำยังเย็น เราจึงหมุนเพิ่ม พอน้ำร้อนมาถึงก็ร้อนเกินไป หมุนกลับก็เย็นเกินไป เราไม่ได้หมุนผิดทาง แต่เรากำลังตอบสนองต่ออดีต\npolicy ของ Microduck ตัดสินใจทุก 20 ms ถ้าคำสั่งไปถึงมอเตอร์ช้าไปอีก 20 ms ตอนที่ขาเริ่มขยับ ลำตัวก็เอียงไปอีกนิดหนึ่งแล้ว ความช้านี้เรียกว่า latency ทีม Pollen จึงใส่ไว้ในการ train ด้วย คำสั่งช้า 15–30 ms หุ่นจึงได้หัดเดินทั้งที่คำสั่งมาช้า",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#สองวธลดชองวาง",
+    "href": "ep12-sim-to-real/index.html#สองวธลดชองวาง",
+    "title": "EP12 Sim-to-real",
+    "section": "สองวิธีลดช่องว่าง",
+    "text": "สองวิธีลดช่องว่าง\n\n\n\n\n\n\nflowchart TB\n  G[\"sim-to-real gap\"] --&gt; S[\"วัดของจริง: system identification\"]\n  G --&gt; D[\"ซ้อมหลายโลก: domain randomization\"]\n  S --&gt; B[\"วัดก่อน แล้วสุ่มรอบค่าที่วัดได้\"]\n  D --&gt; B\n\n\n สองวิธีแก้คนละด้าน งานจริงมักใช้ทั้งคู่ \n\n\n\nSystem identification ทำให้ sim เหมือนของจริงมากขึ้น เหมือนตัดสูท ช่างวัดตัวก่อนแล้วจึงตัด กับมอเตอร์ก็ยึด servo จริงกับแท่น ให้แกว่งน้ำหนักที่รู้ค่า บันทึกว่ามันขยับอย่างไร แล้วปรับตัวเลขใน sim จนกราฟทับกัน ข้อดีคือตัวเลขมีที่มา ข้อจำกัดคือเราวัด servo ตัวหนึ่งในวันหนึ่ง พอเฟืองสึกหรือเปลี่ยนตัวใหม่ ค่าก็ไม่ตรงแล้ว\nDomain randomization คิดกลับกัน ถ้าไม่รู้ค่าจริง ก็อย่าเลือกค่าเดียว ให้หุ่นซ้อมในหลายโลก เหมือนหัดขับรถสิบคัน พอเจอคันที่สิบเอ็ดก็ปรับตัวได้ หุ่น 4,096 ตัวใน EP10 ก็ไม่ได้อยู่ในโลกเดียวกัน\n\n\n\nตารางที่ 48.2: ตัวอย่างค่าที่สุ่มใน config การเดินของ Microduck (microduck_rl @ bae39f5)\n\n\n\n\n\nสิ่งที่สุ่ม\nช่วงที่ใช้ train\n\n\n\n\nแรงดันแบตเตอรี่\n6.5–8.2 V\n\n\nความช้าของคำสั่ง\n15–30 ms\n\n\nfriction ของเท้า\n0.7–1.3\n\n\nมวลลำตัว\n±5%\n\n\n\n\n\n\nเราหวังว่าโลกจริงจะเป็นแค่อีกโลกหนึ่งในช่วงที่มันเคยซ้อม แต่มีราคาที่ต้องจ่าย ถ้าสุ่มกว้างเกินไป โจทย์จะยากขึ้น หุ่นอาจเดินระวังตัวจนช้า หรือเรียนไม่สำเร็จเลย",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#หลกฐานจากหนจรง",
+    "href": "ep12-sim-to-real/index.html#หลกฐานจากหนจรง",
+    "title": "EP12 Sim-to-real",
+    "section": "หลักฐานจากหุ่นจริง",
+    "text": "หลักฐานจากหุ่นจริง\nPeng และคณะ (Peng และคณะ 2018) train แขนหุ่นใน MuJoCo ให้ผลักลูก puck ไปที่เป้า แล้วลองกับแขนจริงโดยไม่ train เพิ่มเลย\n\n\n\nตารางที่ 48.3: ผลบนแขนหุ่นจริงของ Peng และคณะ\n\n\n\n\n\nวิธี train\nสำเร็จบนแขนจริง\n\n\n\n\nโลกเดียว\n0% (10 ครั้ง)\n\n\nหลายโลก\n67% (12 ครั้ง)\n\n\nหลายโลก + network ที่มีความจำ\n89% (28 ครั้ง)\n\n\nหลายโลก + ความจำ แต่ไม่สุ่มจังหวะเวลา\n29%\n\n\n\n\n\n\nความจำช่วยได้ เพราะ policy สังเกตได้ว่าสั่งไปแล้วเกิดอะไรขึ้น แล้วเดาว่าตัวเองอยู่ในโลกแบบไหน ส่วนจังหวะเวลาที่มองไม่เห็นกลับสำคัญมาก จำนวนครั้งที่ลองไม่มาก ตัวเลขจึงไม่ได้แม่นนัก แต่ 0 กับ 89 ต่างกันชัดเจน",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#bam-มอเตอรทเหมอนของจรง",
+    "href": "ep12-sim-to-real/index.html#bam-มอเตอรทเหมอนของจรง",
+    "title": "EP12 Sim-to-real",
+    "section": "BAM: มอเตอร์ที่เหมือนของจริง",
+    "text": "BAM: มอเตอร์ที่เหมือนของจริง\nEP05 เราเขียน PD controller แบบอุดมคติ ขอแรงเท่าไรก็ได้ทันที servo จริงไม่เป็นอย่างนั้น เหมือนจักรยานไฟฟ้าตอนแบตใกล้หมด บิดเท่าเดิมแต่ขึ้นเนินไม่ไหว\nMicroduck ใช้ actuator model ชื่อ BAM (Better Actuator Models) ของทีม Rhoban (Duclusaud และคณะ 2024) ซึ่งเริ่มจากแรงดันแบตเตอรี่ ผ่านตัวมอเตอร์ หักแรงเสียดทานข้างใน แล้วจึงเหลือแรงที่ข้อต่อ ค่าทั้งหมดได้จากการวัด servo จริงบนแท่น ตาม model นี้ แรงบิดสูงสุดของ servo คือราว 0.96 N·m ที่ 7.4 V และ 0.85 N·m ที่ 6.5 V (คำนวณจากค่าใน model ไม่ใช่จาก datasheet)\nทีม Pollen เขียนไว้ว่า สำหรับหุ่นหนักราว 800 กรัมที่ใช้ servo ตัวเล็ก ความแม่นของมอเตอร์คือส่วนใหญ่ของ sim-to-real gap",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#backlash-ใน-simulator",
+    "href": "ep12-sim-to-real/index.html#backlash-ใน-simulator",
+    "title": "EP12 Sim-to-real",
+    "section": "Backlash ใน simulator",
+    "text": "Backlash ใน simulator\nBacklash คือระยะคลอนระหว่างฟันเฟือง เหมือนลูกบิดประตูเก่าที่หมุนฟรีไปนิดหนึ่งก่อนกลอนจะขยับ ทีม Pollen ใส่ความหลวมลงใน sim ด้วยการเพิ่มข้อต่อเล็กๆ ต่อจาก servo ทุกตัว ข้อต่อนี้ไม่มีมอเตอร์ ขยับได้อิสระแค่ ±1° Lab 1 จะวัดว่าความหลวมนี้ทำให้หุ่นล้มหรือไม่",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#วดหรอสม-ทงสองอยาง",
+    "href": "ep12-sim-to-real/index.html#วดหรอสม-ทงสองอยาง",
+    "title": "EP12 Sim-to-real",
+    "section": "วัดหรือสุ่ม? ทั้งสองอย่าง",
+    "text": "วัดหรือสุ่ม? ทั้งสองอย่าง\nหุ่นตัวละครสองขาของ Disney Research (Grandia และคณะ 2024) หนักราว 15 กิโลกรัม สูง 66 เซนติเมตร policy ตัดสินใจ 50 ครั้งต่อวินาทีเท่ากับ Microduck ทีมนี้วัด actuator ทีละตัวก่อน แล้วสุ่มค่าของ model ภายในช่วงที่วัดได้จริง จากนั้นเพิ่มการสุ่มมวล แรงเสียดทาน และแรงผลัก การวัดบอกว่าควรสุ่มรอบค่าไหน การสุ่มรับมือกับสิ่งที่วัดไม่หมด Microduck ก็ใช้สูตรเดียวกัน",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#คำศพท",
+    "href": "ep12-sim-to-real/index.html#คำศพท",
+    "title": "EP12 Sim-to-real",
+    "section": "คำศัพท์",
+    "text": "คำศัพท์\n\n\n\nตารางที่ 48.4: คำศัพท์ของ EP12\n\n\n\n\n\n\n\n\n\n\nคำ\nคืออะไร\nตัวอย่าง\n\n\n\n\nsim-to-real gap\nความต่างระหว่างโลกจำลองกับโลกจริง\nเดินได้ใน sim แต่ล้มบนพื้นจริง\n\n\nlatency\nเวลาระหว่างการตัดสินใจกับผลที่เกิด\nคำสั่งของ Microduck ช้า 15–30 ms ตอน train\n\n\nsystem identification\nวัดหุ่นจริง แล้วตั้งตัวเลขใน simulator ให้ตรง\nให้ servo แกว่งน้ำหนักที่รู้ค่า แล้วหาแรงเสียดทาน\n\n\ndomain randomization\ntrain ในหลายโลกที่ต่างกันเล็กน้อย ไม่ให้ policy ยึดกับโลกเดียว\nหุ่น 4,096 ตัว แบตเตอรี่และพื้นไม่เท่ากัน\n\n\nactuator model\nสูตรที่บอกว่ามอเตอร์จริงให้แรงเท่าไร\n6.5 V → สูงสุดราว 0.85 N·m\n\n\nBAM\nBetter Actuator Models: model ของ servo ที่ได้จากการวัดบนแท่น โดยทีม Rhoban\nmodel ของ XL330 ในการ train Microduck\n\n\nbacklash\nระยะคลอนระหว่างฟันเฟือง\nรุ่น Backlash หลวม ±1° ทุกข้อ",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#สงท-lab-แสดงใหเหน",
+    "href": "ep12-sim-to-real/index.html#สงท-lab-แสดงใหเหน",
+    "title": "EP12 Sim-to-real",
+    "section": "สิ่งที่ lab แสดงให้เห็น",
+    "text": "สิ่งที่ lab แสดงให้เห็น\n\nLab 1 — หาขอบ: เอา policy ของ EP10 มาเปลี่ยนโลกทีละอย่าง เงื่อนไขละ 16 ตัว สั่งเดิน 0.3 m/s นับว่า “เริ่มล้ม” เมื่อล้มอย่างน้อย 2 จาก 16 ตัว ในโลกแบบตอน train ล้ม 0 จาก 32 ตัว เดินได้ 0.17 m/s ขอบอยู่ไกลกว่าที่ทายไว้ทุกข้อ (ตาราง) คำทายผิดทั้งห้าข้อ\n\n\n\n\nตารางที่ 48.5: ขอบของ policy EP10 ใน simulator (Lab 1)\n\n\n\n\n\nเปลี่ยน\nเคยซ้อม\nทายไว้\nเริ่มล้มจริง\n\n\n\n\nแบตเตอรี่\n6.5–8.2 V\n6.0 V\n4.0 V (3 จาก 16)\n\n\nความช้า\n15–30 ms\n40 ms\n60 ms (7 จาก 16)\n\n\nfriction ของเท้า\n0.7–1.3\n0.4\n0.1 (8 จาก 16)\n\n\nมอเตอร์อุดมคติ\n—\nล้ม\nไม่ล้ม\n\n\nเฟืองหลวม ±1°\n—\nล้ม\nไม่ล้ม\n\n\n\n\n\n\n\nไม่ล้ม ไม่ได้แปลว่าเหมือนเดิม: ผลักด้านข้าง 0.6 m/s แล้วความต่างที่ซ่อนอยู่ก็โผล่ออกมา (ตาราง) ที่ 5 V และที่ช้า 40 ms ก่อนผลักไม่มีใครล้ม แต่พอผลักล้มมากกว่าโลกปกติราวเท่าตัว\n\n\n\n\nตารางที่ 48.6: ผลของการผลัก 0.6 m/s (Lab 1)\n\n\n\n\n\nโลก\nล้มหลังถูกผลัก (จาก 32)\n\n\n\n\nปกติ\n12\n\n\n5 V\n26\n\n\nช้า 40 ms\n25\n\n\nfriction 0.4\n16\n\n\nเฟืองหลวม\n10\n\n\n\n\n\n\n\nLab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy ของ EP10 กับ policy ตัวใหม่ที่ train เหมือนกัน แต่ปิด domain randomization (ตาราง) ในโลกตอน train ตัวที่ซ้อมโลกเดียวเดินเร็วกว่าและไม่ล้ม แต่ที่ 4.5 V มันล้ม 15 จาก 16 ตัว ขณะที่ตัวที่ซ้อมหลายโลกล้ม 0 ข้อยกเว้นคือความช้า ทั้งคู่เริ่มล้มที่ 60 ms\n\n\n\n\nตารางที่ 48.7: policy สองตัวกับข้อสอบชุดเดียวกัน (Lab 2)\n\n\n\n\n\n\nหลายโลก (EP10)\nโลกใบเดียว\n\n\n\n\nความเร็วในโลกตอน train (สั่ง 0.3 m/s)\n0.17 m/s\n0.26 m/s\n\n\nแบตเตอรี่: เริ่มล้มที่\n4.0 V\n5.5 V\n\n\nความช้า: เริ่มล้มที่\n60 ms\n60 ms (และล้ม 3 จาก 16 ที่ 0 ms)\n\n\nfriction: เริ่มล้มที่\n0.1\n0.2\n\n\nผลัก 0.6 m/s\n9 จาก 32\n17 จาก 32\n\n\nผลัก 0.6 m/s เฟืองหลวม\n10 จาก 32\n16 จาก 32\n\n\n\n\n\n\ndomain randomization จึงเป็นการยอมช้าลงเพื่อให้ทนขึ้น ถ้าวัดแค่ในโลกตอน train จะเห็นแต่ราคา ไม่เห็นสิ่งที่ได้\n\n\n\n\n\n\nหมายเหตุข้อจำกัดของผลเหล่านี้\n\n\n\nทุกตัวเลขวัดใน simulator ไม่ใช่คำรับประกันสำหรับหุ่นจริง แต่ละ policy train มาแค่ 1 seed และแต่ละเงื่อนไขมี 16 หรือ 32 ตัว จำนวนที่ล้มจึงเปลี่ยนได้บ้างถ้ารันใหม่ ตัวเลขข้างบนมาจากการรันในวิดีโอ (CPU ของ Mac) ตอนรันบน T4 ของ Colab ขอบบางค่าขยับไปหนึ่งขั้น เช่น แบตเตอรี่ของ policy ที่ซ้อมหลายโลกขยับจาก 4.0 V ไป 3.5 V และในการทดสอบผลักของ Lab 2 สอง policy ล้มใกล้กันจนตารางสรุปขึ้นว่า same เราจึงวัดซ้ำด้วยหุ่น 512 ตัวต่อ policy ได้ 31% เทียบกับ 46% ข้อสรุปในวิดีโอจึงยังใช้ได้",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#lab",
+    "href": "ep12-sim-to-real/index.html#lab",
+    "title": "EP12 Sim-to-real",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 48.8: Notebook ของ EP12 (แต่ละ lab มีส่วนติดตั้งและเวอร์ชันของตัวเอง)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม\nเฉลย + output\nColab\nColab\n\n\nLab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nบน T4 ของ Colab แต่ละ lab ใช้เวลาราว 8 นาที ใช้ CPU ก็ได้ แต่ช้ากว่าหลายเท่า policy ทั้งสองตัวมาจากการ train บน T4 ของ Colab (หุ่น 4,096 ตัว 4,000 รอบ) ผลทั้งหมดข้างบนมาจากการรันจริง\nCheckpoint ของ Class 12: บอกแหล่งของช่องว่างระหว่าง sim กับโลกจริงสามแหล่ง (ทฤษฎี) system identification กับ domain randomization แก้ปัญหาคนละด้านอย่างไร (ทฤษฎี) ทำไมมอเตอร์อุดมคติจึงไม่พอสำหรับหุ่นตัวเล็ก (ทฤษฎี) policy เริ่มล้มที่ไหน (Lab 1) และ domain randomization แลกอะไรกับอะไร (Lab 2)\nคำถามค้าง: policy ทนขึ้นแล้ว แต่ยังเป็นแค่ไฟล์ในเครื่องเรา จะเอาไปรันบนหุ่นจริงได้อย่างไร และต้องตรวจอะไรก่อน? EP13 deployment",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#คำถามทบทวน",
+    "href": "ep12-sim-to-real/index.html#คำถามทบทวน",
+    "title": "EP12 Sim-to-real",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nยกตัวอย่างแหล่งของ sim-to-real gap สามแหล่ง และบอกว่าแต่ละแหล่งทำให้หุ่นเดินเปลี่ยนไปอย่างไร\nทำไมคำสั่งที่ถูกต้องแต่มาช้าจึงทำให้หุ่นล้มได้?\nถ้าเปลี่ยน servo ตัวใหม่ ค่าที่ได้จาก system identification ยังใช้ได้ไหม และ domain randomization ช่วยอย่างไร?\nทำไมไม่สุ่มทุกอย่างให้กว้างที่สุดไปเลย?\nในงานของ Peng และคณะ อะไรบอกเราว่าจังหวะเวลาสำคัญ?\nBAM คำนวณแรงต่างจาก PD controller แบบอุดมคติอย่างไร?\nที่ 5 V ไม่มีหุ่นล้มเลยใน Lab 1 ทำไมจึงยังสรุปไม่ได้ว่าปลอดภัย?\nถ้าดูแค่ผลในโลกตอน train จะเลือก policy ตัวไหน และจะพลาดอะไร?\nตัวที่ซ้อมโลกเดียวล้มง่ายเพราะมันเดินเร็วกว่าหรือเปล่า จะออกแบบการทดลองอย่างไรให้ตอบได้?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#อานเพมเตม",
+    "href": "ep12-sim-to-real/index.html#อานเพมเตม",
+    "title": "EP12 Sim-to-real",
+    "section": "อ่านเพิ่มเติม",
+    "text": "อ่านเพิ่มเติม\n\nPeng และคณะ: Sim-to-Real Transfer of Robotic Control with Dynamics Randomization (Peng และคณะ 2018) (arXiv)\nGrandia และคณะ: Design and Control of a Bipedal Robotic Character (Grandia และคณะ 2024) (arXiv)\nDuclusaud และคณะ: Extended Friction Models for the Physics Simulation of Servo Actuators (Duclusaud และคณะ 2024) (arXiv) และ code ของ BAM\nPollen Robotics: microduck_rl",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/index.html#เอกสารอางอง",
+    "href": "ep12-sim-to-real/index.html#เอกสารอางอง",
+    "title": "EP12 Sim-to-real",
+    "section": "เอกสารอ้างอิง",
+    "text": "เอกสารอ้างอิง\n\n\nDuclusaud, Marc, Grégoire Passault, Vincent Padois, และ Olivier Ly. 2024. Extended Friction Models for the Physics Simulation of Servo Actuators. https://arxiv.org/abs/2410.08650.\n\n\nGrandia, Ruben, Espen Knoop, Michael A. Hopkins, และคณะ. 2024. “Design and Control of a Bipedal Robotic Character”. Robotics: Science and Systems (RSS). https://arxiv.org/abs/2501.05204.\n\n\nPeng, Xue Bin, Marcin Andrychowicz, Wojciech Zaremba, และ Pieter Abbeel. 2018. “Sim-to-Real Transfer of Robotic Control with Dynamics Randomization”. 2018 IEEE International Conference on Robotics and Automation (ICRA). https://arxiv.org/abs/1710.06537.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>EP12 Sim-to-real</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "",
+    "text": "เตรียมตัว\nEP12 · Sim-to-real · คลิปก่อนหน้า: ทฤษฎี\nเอา policy ของ EP10 มาเดินในโลกที่ต่างจากตอน train · เปลี่ยนทีละอย่าง: แบตเตอรี่ ความช้า พื้น มอเตอร์ เฟือง · ไม่ต้องมีหุ่นจริง\nCheckpoint: บอกได้ว่า policy นี้เริ่มล้มที่เงื่อนไขใด และขอบนั้นอยู่ห่างจากช่วงที่มันเคยซ้อมแค่ไหน\nติดตั้งเหมือน EP10 Lab 3 แล้วดาวน์โหลด policy ep10-walk.onnx\n⏱ บน Colab ให้เลือก T4 GPU (Runtime → Change runtime type) เพราะเราจำลองหุ่นเกือบร้อยตัวพร้อมกัน · CPU ก็รันได้ แต่ช้ากว่ามาก",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#เตรยมตว",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#เตรยมตว",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-walk.onnx\n\nimport os, sys, copy, contextlib, io, warnings\nimport numpy as np, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.actuator import XmlActuatorCfg\nfrom mjlab.envs import ManagerBasedRlEnv\nfrom mjlab.tasks.registry import load_env_cfg\ndevice = \"cuda:0\" if torch.cuda.is_available() else \"cpu\"\npolicy = ort.InferenceSession(\"ep10-walk.onnx\")\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-1-วางแผนทดสอบ-แลวทายกอน",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-1-วางแผนทดสอบ-แลวทายกอน",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "ส่วนที่ 1: วางแผนทดสอบ แล้วทายก่อน",
+    "text": "ส่วนที่ 1: วางแผนทดสอบ แล้วทายก่อน\n\n\n\nเปลี่ยน\nช่วงที่เคยซ้อม (EP10)\nเราจะลอง\n\n\n\n\nแรงดันแบตเตอรี่\n6.5–8.2 V\n7.4 ลงไปถึง 3.5 V\n\n\nความช้าของคำสั่ง\n15–30 ms\n0 ถึง 70 ms\n\n\nfriction ของเท้า\n0.7–1.3\n1.0 ลงไปถึง 0.05\n\n\nมอเตอร์\nBAM\nมอเตอร์อุดมคติ\n\n\nเฟือง\nแน่น\nหลวม ±1°\n\n\n\nเกณฑ์: หุ่น 16 ตัวต่อหนึ่งเงื่อนไข สั่งเดินหน้า 0.3 m/s นาน 8 วินาที · ขอบ = เงื่อนไขแรกที่ล้มอย่างน้อย 2 ใน 16 ตัว\n# ✏️ TODO 1 (▶ วิดีโอ 1:31): เขียนคำทำนายของคุณเอง ก่อนดูผล\nPREDICTION = {\n    \"battery: starts to fall at (V)\": ___,       # practiced in 6.5-8.2\n    \"delay: starts to fall at (ms)\": ___,        # practiced in 15-30\n    \"friction: starts to fall at\": ___,          # practiced in 0.7-1.3\n    \"ideal motors: does it fall?\": ___,          # \"yes\" or \"no\"\n    \"loose gears: does it fall?\": ___,           # \"yes\" or \"no\"\n}\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nPREDICTION = {\n    \"battery: starts to fall at (V)\": 6.0,\n    \"delay: starts to fall at (ms)\": 40,\n    \"friction: starts to fall at\": 0.4,\n    \"ideal motors: does it fall?\": \"yes\",\n    \"loose gears: does it fall?\": \"yes\",\n}",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-2-โลกทปรบได-และหนหลายกลม",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-2-โลกทปรบได-และหนหลายกลม",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "ส่วนที่ 2: โลกที่ปรับได้ และหุ่นหลายกลุ่ม",
+    "text": "ส่วนที่ 2: โลกที่ปรับได้ และหุ่นหลายกลุ่ม\nใส่หุ่นหลายกลุ่มในโลกเดียว กลุ่มละ 16 ตัว แต่ละกลุ่มได้ค่าไม่เหมือนกัน · รันครั้งเดียว ได้ทั้งตาราง\nWALK = \"Mjlab-Velocity-Flat-MicroDuck\"\n\ndef make_world(robots, task=WALK, delay=(3, 6), ideal_motors=False):\n    cfg = load_env_cfg(task)\n    cfg.scene.num_envs, cfg.seed = robots, 0\n    cfg.events.pop(\"push_robot\")\n    body = copy.deepcopy(cfg.scene.entities[\"robot\"])\n    cfg.scene.entities = {\"robot\": body}\n    motors = body.articulation.actuators[0]\n    motors.delay_min_lag, motors.delay_max_lag = delay\n    if ideal_motors:\n        body.articulation.actuators = (XmlActuatorCfg(target_names_expr=motors.target_names_expr, delay_min_lag=3, delay_max_lag=6),)\n        cfg.events.pop(\"expand_bam_friction_fields\")\n        cfg.events.pop(\"randomize_joint_friction\")\n    with contextlib.redirect_stdout(io.StringIO()):\n        return ManagerBasedRlEnv(cfg, device=device)\n\ndef each(values, env):\n    return torch.tensor(values, dtype=torch.float32, device=device).repeat_interleave(env.num_envs // len(values))\ndef test(env, labels, delay_steps=None, push=0.0, seconds=8):\n    robot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\n    with contextlib.redirect_stdout(io.StringIO()):\n        obs, info = env.reset(seed=0)\n    if delay_steps is not None:\n        buffer = robot.actuators[0]._delay_buffer\n        buffer.hold_prob = 1.0\n        buffer.set_lags(each(delay_steps, env).long())\n    fell, speed = torch.zeros(env.num_envs, dtype=torch.bool, device=device), []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor([0.3, 0.0, 0.0], device=device)\n        if push and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, 1] += push\n            robot.write_root_link_velocity_to_sim(velocity)\n        actor = obs[\"actor\"].cpu().numpy()\n        action = np.concatenate([policy.run(None, {\"obs\": row[None]})[0] for row in actor])\n        obs, reward, done, timeout, info = env.step(torch.tensor(action, device=device))\n        # ✏️ TODO 2 (▶ วิดีโอ 3:40): จำตัวที่ล้มไว้ถาวร: ล้มมาก่อนแล้ว หรือเพิ่งล้มใน step นี้\n        fell = ___\n        if step &gt;= 100:\n            speed.append(robot.data.root_link_lin_vel_b[:, 0].clone())\n    speed = torch.where(fell, torch.nan, torch.stack(speed).mean(0)).reshape(len(labels), -1)\n    falls = fell.reshape(len(labels), -1).sum(1).tolist()\n    for label, n, v in zip(labels, falls, speed.nanmean(1).tolist()):\n        walked = f\"speed {v:.2f} m/s\" if n &lt; speed.shape[1] else \"nobody left walking\"\n        print(f\"{label:&gt;16}   fell {n:2d} of {speed.shape[1]}   {walked}\")\n    return falls\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef test(env, labels, delay_steps=None, push=0.0, seconds=8):\n    robot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\n    with contextlib.redirect_stdout(io.StringIO()):\n        obs, info = env.reset(seed=0)\n    if delay_steps is not None:\n        buffer = robot.actuators[0]._delay_buffer\n        buffer.hold_prob = 1.0\n        buffer.set_lags(each(delay_steps, env).long())\n    fell, speed = torch.zeros(env.num_envs, dtype=torch.bool, device=device), []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor([0.3, 0.0, 0.0], device=device)\n        if push and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, 1] += push\n            robot.write_root_link_velocity_to_sim(velocity)\n        actor = obs[\"actor\"].cpu().numpy()\n        action = np.concatenate([policy.run(None, {\"obs\": row[None]})[0] for row in actor])\n        obs, reward, done, timeout, info = env.step(torch.tensor(action, device=device))\n        fell |= done\n        if step &gt;= 100:\n            speed.append(robot.data.root_link_lin_vel_b[:, 0].clone())\n    speed = torch.where(fell, torch.nan, torch.stack(speed).mean(0)).reshape(len(labels), -1)\n    falls = fell.reshape(len(labels), -1).sum(1).tolist()\n    for label, n, v in zip(labels, falls, speed.nanmean(1).tolist()):\n        walked = f\"speed {v:.2f} m/s\" if n &lt; speed.shape[1] else \"nobody left walking\"\n        print(f\"{label:&gt;16}   fell {n:2d} of {speed.shape[1]}   {walked}\")\n    return falls\n\n\n\nfalls = test(make_world(32), [\"as in training\"])\n  as in training   fell  0 of 32   speed 0.17 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-3-แบตเตอร",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-3-แบตเตอร",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "ส่วนที่ 3: แบตเตอรี่",
+    "text": "ส่วนที่ 3: แบตเตอรี่\nเคยซ้อม 6.5–8.2 V · model มีพื้นกันไว้ที่ 6.0 V (vin_min) เราเอาออกเพื่อหาขอบ\n# ✏️ TODO 3 (▶ วิดีโอ 4:35): แจกแรงดัน 6 ค่าให้หุ่น 6 กลุ่ม\nvolts = [7.4, 6.5, 5.5, 4.5, 4.0, 3.5]\nenv = make_world(96)\nmotors = env.scene[\"robot\"].actuators[0]\nmotors.cfg.vin_min = 0.0\nmotors.vin_tensor[:, 0] = ___\nbattery = test(env, [f\"{v} V\" for v in volts])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nvolts = [7.4, 6.5, 5.5, 4.5, 4.0, 3.5]\nenv = make_world(96)\nmotors = env.scene[\"robot\"].actuators[0]\nmotors.cfg.vin_min = 0.0\nmotors.vin_tensor[:, 0] = each(volts, env)\nbattery = test(env, [f\"{v} V\" for v in volts])\n\n\n\n           7.4 V   fell  0 of 16   speed 0.19 m/s\n           6.5 V   fell  0 of 16   speed 0.18 m/s\n           5.5 V   fell  0 of 16   speed 0.16 m/s\n           4.5 V   fell  0 of 16   speed 0.14 m/s\n           4.0 V   fell  3 of 16   speed 0.13 m/s\n           3.5 V   fell 13 of 16   speed 0.09 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-4-ความชา",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-4-ความชา",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "ส่วนที่ 4: ความช้า",
+    "text": "ส่วนที่ 4: ความช้า\nเคยซ้อม 15–30 ms · 1 step ของ physics = 5 ms\n# ✏️ TODO 4 (▶ วิดีโอ 5:19): แปลงความช้าจาก ms เป็นจำนวน step ของ physics (step ละ 5 ms)\nms = [0, 20, 40, 50, 60, 70]\nsteps = [___ for t in ms]\ndelay = test(make_world(96, delay=(0, max(steps))), [f\"{t} ms\" for t in ms], delay_steps=steps)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nms = [0, 20, 40, 50, 60, 70]\nsteps = [t // 5 for t in ms]\ndelay = test(make_world(96, delay=(0, max(steps))), [f\"{t} ms\" for t in ms], delay_steps=steps)\n\n\n\n            0 ms   fell  0 of 16   speed 0.17 m/s\n           20 ms   fell  0 of 16   speed 0.18 m/s\n           40 ms   fell  0 of 16   speed 0.19 m/s\n           50 ms   fell  0 of 16   speed 0.18 m/s\n           60 ms   fell  7 of 16   speed 0.15 m/s\n           70 ms   fell 16 of 16   nobody left walking",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-5-พน",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-5-พน",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "ส่วนที่ 5: พื้น",
+    "text": "ส่วนที่ 5: พื้น\nเคยซ้อม friction ของเท้า 0.7–1.3\ngrips = [1.0, 0.4, 0.2, 0.15, 0.1, 0.05]\nenv = make_world(96)\nrobot = env.scene[\"robot\"]\nfeet, names = robot.find_geoms(\".*foot_collision\")\nfeet = robot.indexing.geom_ids[feet]\nenv.sim.model.geom_friction[:, feet, 0] = each(grips, env)[:, None]\nfloor = test(env, [f\"friction {g}\" for g in grips])\n    friction 1.0   fell  0 of 16   speed 0.19 m/s\n    friction 0.4   fell  0 of 16   speed 0.18 m/s\n    friction 0.2   fell  0 of 16   speed 0.12 m/s\n   friction 0.15   fell  1 of 16   speed 0.11 m/s\n    friction 0.1   fell  8 of 16   speed 0.08 m/s\n   friction 0.05   fell 12 of 16   speed 0.06 m/s\nfig, axes = plt.subplots(1, 3, figsize=(13, 3), sharey=True)\nfor ax, x, falls, practiced, name in [(axes[0], volts, battery, (6.5, 8.2), \"battery (V)\"),\n                                      (axes[1], ms, delay, (15, 30), \"delay (ms)\"),\n                                      (axes[2], grips, floor, (0.7, 1.3), \"foot friction\")]:\n    ax.axvspan(*practiced, color=\"green\", alpha=0.2, label=\"practiced\")\n    ax.plot(x, falls, \"o-\"); ax.axhline(2, color=\"red\", linestyle=\"--\", label=\"the edge: 2 of 16\")\n    ax.set_xlabel(name); ax.legend(fontsize=8)\naxes[0].set_ylabel(\"robots that fell (of 16)\"); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-6-มอเตอรอดมคต-และเฟองหลวม",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-6-มอเตอรอดมคต-และเฟองหลวม",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "ส่วนที่ 6: มอเตอร์อุดมคติ และเฟืองหลวม",
+    "text": "ส่วนที่ 6: มอเตอร์อุดมคติ และเฟืองหลวม\n\nมอเตอร์อุดมคติ — ถอด BAM ออก ใช้ PD จากไฟล์ XML\nเฟืองหลวม — task รุ่น Backlash: ข้อต่ออิสระ ±1° ต่อจาก servo ทั้ง 14 ตัว\n\nBACKLASH = \"Mjlab-Velocity-Flat-Backlash-MicroDuck\"\nideal = test(make_world(32, ideal_motors=True), [\"ideal motors\"])\nloose = test(make_world(32, task=BACKLASH), [\"loose gears\"])\n    ideal motors   fell  0 of 32   speed 0.19 m/s\n     loose gears   fell  0 of 32   speed 0.19 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-7-ไมลม-ไมไดแปลวาเหมอนเดม",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-7-ไมลม-ไมไดแปลวาเหมอนเดม",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "ส่วนที่ 7: ไม่ล้ม ไม่ได้แปลว่าเหมือนเดิม",
+    "text": "ส่วนที่ 7: ไม่ล้ม ไม่ได้แปลว่าเหมือนเดิม\nเอาเงื่อนไขที่ ไม่ล้มเลย มาผลักด้านข้าง 0.6 m/s ตอนวินาทีที่ 3 (แรงเป็น 2 เท่าของตอน train) · กลุ่มละ 32 ตัว\nenv = make_world(128, delay=(0, 8))\nrobot = env.scene[\"robot\"]\nrobot.actuators[0].cfg.vin_min = 0.0\nrobot.actuators[0].vin_tensor[:, 0] = each([7.4, 5.0, 7.4, 7.4], env)\nenv.sim.model.geom_friction[:, feet, 0] = each([1.0, 1.0, 1.0, 0.4], env)[:, None]\n# ✏️ TODO 5 (▶ วิดีโอ 8:10): ความช้าของแต่ละกลุ่มเป็น step: ปกติ 20 ms ยกเว้นกลุ่มที่ 3 ช้า 40 ms\npushed = test(env, [\"normal\", \"5 V\", \"40 ms\", \"friction 0.4\"], delay_steps=___, push=0.6, seconds=6)\nloose_pushed = test(make_world(32, task=BACKLASH), [\"loose gears\"], push=0.6, seconds=6)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nenv = make_world(128, delay=(0, 8))\nrobot = env.scene[\"robot\"]\nrobot.actuators[0].cfg.vin_min = 0.0\nrobot.actuators[0].vin_tensor[:, 0] = each([7.4, 5.0, 7.4, 7.4], env)\nenv.sim.model.geom_friction[:, feet, 0] = each([1.0, 1.0, 1.0, 0.4], env)[:, None]\npushed = test(env, [\"normal\", \"5 V\", \"40 ms\", \"friction 0.4\"], delay_steps=[4, 4, 8, 4], push=0.6, seconds=6)\nloose_pushed = test(make_world(32, task=BACKLASH), [\"loose gears\"], push=0.6, seconds=6)\n\n\n\n          normal   fell 12 of 32   speed 0.17 m/s\n             5 V   fell 26 of 32   speed 0.13 m/s\n           40 ms   fell 25 of 32   speed 0.17 m/s\n    friction 0.4   fell 16 of 32   speed 0.17 m/s\n     loose gears   fell 10 of 32   speed 0.16 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-8-ตรวจคำทำนาย",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สวนท-8-ตรวจคำทำนาย",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "ส่วนที่ 8: ตรวจคำทำนาย",
+    "text": "ส่วนที่ 8: ตรวจคำทำนาย\n# ✏️ TODO 6 (▶ วิดีโอ 9:03): ค่าแรกที่ถึงเกณฑ์ของเรา: ล้มอย่างน้อย 2 ตัว\ndef edge(values, falls):\n    return next((v for v, n in zip(values, falls) if ___), \"no edge\")\n\nmeasured = [edge(volts, battery), edge(ms, delay), edge(grips, floor),\n            \"yes\" if ideal[0] &gt;= 2 else \"no\", \"yes\" if loose[0] &gt;= 2 else \"no\"]\nfor (question, guess), real in zip(PREDICTION.items(), measured):\n    print(f\"{question:34s} predicted {guess!s:5s} measured {real}\")\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef edge(values, falls):\n    return next((v for v, n in zip(values, falls) if n &gt;= 2), \"no edge\")\n\nmeasured = [edge(volts, battery), edge(ms, delay), edge(grips, floor),\n            \"yes\" if ideal[0] &gt;= 2 else \"no\", \"yes\" if loose[0] &gt;= 2 else \"no\"]\nfor (question, guess), real in zip(PREDICTION.items(), measured):\n    print(f\"{question:34s} predicted {guess!s:5s} measured {real}\")\n\n\n\nbattery: starts to fall at (V)     predicted 6.0   measured 4.0\ndelay: starts to fall at (ms)      predicted 40    measured 60\nfriction: starts to fall at        predicted 0.4   measured 0.1\nideal motors: does it fall?        predicted yes   measured no\nloose gears: does it fall?         predicted yes   measured no",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สรป",
+    "href": "ep12-sim-to-real/ep12-lab1-find-the-edge.html#สรป",
+    "title": "Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม",
+    "section": "สรุป",
+    "text": "สรุป\n\n\n\nเปลี่ยน\nเคยซ้อม\nเริ่มล้มที่\n\n\n\n\nแบตเตอรี่\n6.5–8.2 V\n4.0 V\n\n\nความช้า\n15–30 ms\n60 ms\n\n\nfriction ของเท้า\n0.7–1.3\n0.1\n\n\nมอเตอร์อุดมคติ / เฟืองหลวม ±1°\n—\nไม่ล้ม\n\n\n\n\nขอบที่เจอเป็นขอบใน simulator · ไม่ใช่คำรับประกันสำหรับหุ่นจริง\nดูแค่ “ล้มหรือไม่ล้ม” ไม่พอ · ดูความเร็ว และลองผลักด้วย\n\nแบบฝึกหัด: ของจริงมักผิดหลายอย่างพร้อมกัน · ลองกลุ่มที่แบต 5 V และ ช้า 40 ms แล้วผลัก 0.6 m/s เทียบกับที่เปลี่ยนทีละอย่าง",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lab 1 — หาขอบ: เปลี่ยนโลกทีละอย่าง จนหุ่นล้ม</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html",
+    "title": "Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว",
+    "section": "",
+    "text": "เตรียมตัว\nEP12 · Sim-to-real · คลิปก่อนหน้า: Lab 1 หาขอบ\npolicy ของ EP10 ซ้อมในหลายโลก · policy ตัวใหม่ซ้อมในโลกใบเดียว · อย่างอื่นตั้งเหมือนกัน · ทดสอบทั้งคู่ด้วยชุดทดสอบของ Lab 1\nCheckpoint: บอกได้ว่า domain randomization ให้อะไรเรา และเราจ่ายอะไรแลกไป โดยมีตัวเลขที่วัดเองยืนยัน\nติดตั้งเหมือน Lab 1 แล้วดาวน์โหลด policy สองตัว: ep10-walk.onnx และ ep12-no-dr.onnx\n⏱ บน Colab ให้เลือก T4 GPU เหมือน Lab 1 · ทุกการทดสอบรันสองรอบ รอบละ policy",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#เตรยมตว",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#เตรยมตว",
+    "title": "Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว",
+    "section": "",
+    "text": "!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\nREPO = \"https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main\"\n!wget -q -nc {REPO}/ep10-train-microduck-walk/ep10-walk.onnx\n!wget -q -nc {REPO}/ep12-sim-to-real/ep12-no-dr.onnx\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\nimport os, sys, copy, contextlib, io, warnings\nimport numpy as np, torch, matplotlib.pyplot as plt\nimport onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab.envs import ManagerBasedRlEnv\nfrom mjlab.tasks.registry import load_env_cfg\ndevice = \"cuda:0\" if torch.cuda.is_available() else \"cpu\"\nWALK, BACKLASH = \"Mjlab-Velocity-Flat-MicroDuck\", \"Mjlab-Velocity-Flat-Backlash-MicroDuck\"\n\ndef make_world(robots, task=WALK, delay=(3, 6)):\n    cfg = load_env_cfg(task)\n    cfg.scene.num_envs, cfg.seed = robots, 0\n    cfg.events.pop(\"push_robot\")\n    body = copy.deepcopy(cfg.scene.entities[\"robot\"])\n    cfg.scene.entities = {\"robot\": body}\n    motors = body.articulation.actuators[0]\n    motors.delay_min_lag, motors.delay_max_lag = delay\n    with contextlib.redirect_stdout(io.StringIO()):\n        return ManagerBasedRlEnv(cfg, device=device)\n\ndef each(values, env):\n    return torch.tensor(values, dtype=torch.float32, device=device).repeat_interleave(env.num_envs // len(values))\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-1-policy-สองตว-ตางกนอยางเดยว",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-1-policy-สองตว-ตางกนอยางเดยว",
+    "title": "Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว",
+    "section": "ส่วนที่ 1: policy สองตัว ต่างกันอย่างเดียว",
+    "text": "ส่วนที่ 1: policy สองตัว ต่างกันอย่างเดียว\n\n\n\n\nEP10 (หลายโลก)\nตัวใหม่ (โลกใบเดียว)\n\n\n\n\nแบตเตอรี่\n6.5–8.2 V\n7.4 V\n\n\nความช้าของคำสั่ง\n15–30 ms\n20 ms\n\n\nfriction ของเท้า\n0.7–1.3\n1.0\n\n\nมวล จุดศูนย์กลางมวล แรงเสียดทานในข้อ มุมติดตั้ง sensor\nสุ่ม\nค่ากลาง\n\n\n\nเหมือนกัน: หุ่น 4,096 ตัว 4,000 รอบ seed 0 · reward · แรงผลักแบบสุ่ม · noise ของ sensor · คำสั่งความเร็วแบบสุ่ม\n# ✏️ TODO 1 (▶ วิดีโอ 1:40): เขียนสมมติฐานของคุณเอง ก่อนดูผล\nPOLICIES = {\"many worlds\": ort.InferenceSession(\"ep10-walk.onnx\"),\n            \"one world\": ort.InferenceSession(\"ep12-no-dr.onnx\")}\n\nHYPOTHESIS = {\n    \"battery: one world falls at (V)\": ___,      # it practiced at 7.4 only\n    \"delay: one world falls at (ms)\": ___,       # it practiced at 20 only\n    \"friction: one world falls at\": ___,         # it practiced at 1.0 only\n    \"faster in the training world\": ___,         # \"many worlds\", \"one world\" or \"same\"\n    \"falls more when pushed\": ___,               # \"many worlds\", \"one world\" or \"same\"\n}\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nPOLICIES = {\"many worlds\": ort.InferenceSession(\"ep10-walk.onnx\"),\n            \"one world\": ort.InferenceSession(\"ep12-no-dr.onnx\")}\n\nHYPOTHESIS = {\n    \"battery: one world falls at (V)\": 6.0,\n    \"delay: one world falls at (ms)\": 40,\n    \"friction: one world falls at\": 0.4,\n    \"faster in the training world\": \"same\",\n    \"falls more when pushed\": \"one world\",\n}",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-2-ขอสอบชดเดยวกน",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-2-ขอสอบชดเดยวกน",
+    "title": "Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว",
+    "section": "ส่วนที่ 2: ข้อสอบชุดเดียวกัน",
+    "text": "ส่วนที่ 2: ข้อสอบชุดเดียวกัน\nrun = loop ของ Lab 1 แต่รับ policy เข้ามา · compare = ให้ทั้งสองตัวสอบในโลกเดียวกัน เริ่มจาก seed เดียวกัน\ndef run(env, policy, delay_steps=None, push=0.0, seconds=8):\n    robot, twist = env.scene[\"robot\"], env.command_manager.get_term(\"twist\")\n    with contextlib.redirect_stdout(io.StringIO()):\n        obs, info = env.reset(seed=0)\n    if delay_steps is not None:\n        buffer = robot.actuators[0]._delay_buffer\n        buffer.hold_prob = 1.0\n        buffer.set_lags(each(delay_steps, env).long())\n    fell, speed = torch.zeros(env.num_envs, dtype=torch.bool, device=device), []\n    for step in range(int(seconds / env.step_dt)):\n        twist.vel_command_b[:] = torch.tensor([0.3, 0.0, 0.0], device=device)\n        if push and step == int(3 / env.step_dt):\n            velocity = robot.data.root_link_vel_w.clone()\n            velocity[:, 1] += push\n            robot.write_root_link_velocity_to_sim(velocity)\n        actor = obs[\"actor\"].cpu().numpy()\n        action = np.concatenate([policy.run(None, {\"obs\": row[None]})[0] for row in actor])\n        obs, reward, done, timeout, info = env.step(torch.tensor(action, device=device))\n        fell |= done\n        if step &gt;= 100:\n            speed.append(robot.data.root_link_lin_vel_b[:, 0].clone())\n    return fell, torch.where(fell, torch.nan, torch.stack(speed).mean(0))\n# ✏️ TODO 2 (▶ วิดีโอ 2:28): ให้ policy แต่ละตัวสอบใน env เดียวกัน ด้วยเงื่อนไขเดียวกัน\ndef compare(env, labels, **how):\n    falls, speeds = {}, {}\n    for name, policy in POLICIES.items():\n        fell, speed = ___\n        falls[name] = fell.reshape(len(labels), -1).sum(1).tolist()\n        speeds[name] = speed.reshape(len(labels), -1).nanmean(1).tolist()\n    print(f\"{'':&gt;13}\" + \"\".join(f\" | {name:^20}\" for name in POLICIES))\n    size = env.num_envs // len(labels)\n    for i, label in enumerate(labels):\n        row = f\"{label:&gt;13}\"\n        for name in POLICIES:\n            walked = \"  --    \" if falls[name][i] == size else f\"{speeds[name][i]:.2f} m/s\"\n            row += f\" | fell {falls[name][i]:2d}/{size}  {walked}\"\n        print(row)\n    return falls, speeds\n\nhome_falls, home_speeds = compare(make_world(32), [\"as in EP10\"])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef compare(env, labels, **how):\n    falls, speeds = {}, {}\n    for name, policy in POLICIES.items():\n        fell, speed = run(env, policy, **how)\n        falls[name] = fell.reshape(len(labels), -1).sum(1).tolist()\n        speeds[name] = speed.reshape(len(labels), -1).nanmean(1).tolist()\n    print(f\"{'':&gt;13}\" + \"\".join(f\" | {name:^20}\" for name in POLICIES))\n    size = env.num_envs // len(labels)\n    for i, label in enumerate(labels):\n        row = f\"{label:&gt;13}\"\n        for name in POLICIES:\n            walked = \"  --    \" if falls[name][i] == size else f\"{speeds[name][i]:.2f} m/s\"\n            row += f\" | fell {falls[name][i]:2d}/{size}  {walked}\"\n        print(row)\n    return falls, speeds\n\nhome_falls, home_speeds = compare(make_world(32), [\"as in EP10\"])\n\n\n\n              |     many worlds      |      one world      \n   as in EP10 | fell  0/32  0.17 m/s | fell  0/32  0.26 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-3-ขยบออกจากโลกทคนเคย",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-3-ขยบออกจากโลกทคนเคย",
+    "title": "Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว",
+    "section": "ส่วนที่ 3: ขยับออกจากโลกที่คุ้นเคย",
+    "text": "ส่วนที่ 3: ขยับออกจากโลกที่คุ้นเคย\nสามการทดสอบเดิมจาก Lab 1 · 16 ตัวต่อเงื่อนไข · ขอบ = ล้มอย่างน้อย 2 ใน 16 ตัว\nvolts = [7.4, 6.5, 5.5, 4.5, 4.0, 3.5]\nenv = make_world(96)\nmotors = env.scene[\"robot\"].actuators[0]\nmotors.cfg.vin_min = 0.0\nmotors.vin_tensor[:, 0] = each(volts, env)\nbattery, _ = compare(env, [f\"{v} V\" for v in volts])\n              |     many worlds      |      one world      \n        7.4 V | fell  0/16  0.19 m/s | fell  0/16  0.31 m/s\n        6.5 V | fell  0/16  0.18 m/s | fell  0/16  0.29 m/s\n        5.5 V | fell  0/16  0.16 m/s | fell  3/16  0.25 m/s\n        4.5 V | fell  0/16  0.14 m/s | fell 15/16  0.13 m/s\n        4.0 V | fell  3/16  0.13 m/s | fell 16/16    --    \n        3.5 V | fell 13/16  0.09 m/s | fell 16/16    --\n# ✏️ TODO 3 (▶ วิดีโอ 3:49): ส่งความช้าของแต่ละกลุ่ม (เป็น step) เข้าไปใน compare\nms = [0, 20, 40, 50, 60, 70]\nsteps = [t // 5 for t in ms]\nenv = make_world(96, delay=(0, max(steps)))\ndelay, _ = compare(env, [f\"{t} ms\" for t in ms], ___)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nms = [0, 20, 40, 50, 60, 70]\nsteps = [t // 5 for t in ms]\nenv = make_world(96, delay=(0, max(steps)))\ndelay, _ = compare(env, [f\"{t} ms\" for t in ms], delay_steps=steps)\n\n\n\n              |     many worlds      |      one world      \n         0 ms | fell  0/16  0.17 m/s | fell  3/16  0.28 m/s\n        20 ms | fell  0/16  0.18 m/s | fell  0/16  0.29 m/s\n        40 ms | fell  0/16  0.19 m/s | fell  0/16  0.23 m/s\n        50 ms | fell  0/16  0.18 m/s | fell  1/16  0.20 m/s\n        60 ms | fell  7/16  0.15 m/s | fell 12/16  0.19 m/s\n        70 ms | fell 16/16    --     | fell 16/16    --\ngrips = [1.0, 0.4, 0.2, 0.15, 0.1, 0.05]\nenv = make_world(96)\nrobot = env.scene[\"robot\"]\nfeet = robot.indexing.geom_ids[robot.find_geoms(\".*foot_collision\")[0]]\nenv.sim.model.geom_friction[:, feet, 0] = each(grips, env)[:, None]\nfloor, _ = compare(env, [f\"friction {g}\" for g in grips])\n              |     many worlds      |      one world      \n friction 1.0 | fell  0/16  0.19 m/s | fell  0/16  0.31 m/s\n friction 0.4 | fell  0/16  0.18 m/s | fell  0/16  0.29 m/s\n friction 0.2 | fell  0/16  0.12 m/s | fell  7/16  0.17 m/s\nfriction 0.15 | fell  1/16  0.11 m/s | fell  8/16  0.16 m/s\n friction 0.1 | fell  8/16  0.08 m/s | fell 15/16  0.14 m/s\nfriction 0.05 | fell 12/16  0.06 m/s | fell 16/16    --\nfig, axes = plt.subplots(1, 3, figsize=(13, 3), sharey=True)\nfor ax, x, falls, many, one, name in [(axes[0], volts, battery, (6.5, 8.2), 7.4, \"battery (V)\"),\n                                      (axes[1], ms, delay, (15, 30), 20, \"delay (ms)\"),\n                                      (axes[2], grips, floor, (0.7, 1.3), 1.0, \"foot friction\")]:\n    ax.axvspan(*many, color=\"tab:blue\", alpha=0.15); ax.axvline(one, color=\"tab:orange\", alpha=0.4, linewidth=4)\n    ax.plot(x, falls[\"many worlds\"], \"o-\", color=\"tab:blue\", label=\"many worlds\")\n    ax.plot(x, falls[\"one world\"], \"s-\", color=\"tab:orange\", label=\"one world\")\n    ax.axhline(2, color=\"red\", linestyle=\"--\"); ax.set_xlabel(name)\naxes[0].set_ylabel(\"robots that fell (of 16)\"); axes[0].legend(); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-4-ผลก-และเฟองหลวม",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-4-ผลก-และเฟองหลวม",
+    "title": "Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว",
+    "section": "ส่วนที่ 4: ผลัก และเฟืองหลวม",
+    "text": "ส่วนที่ 4: ผลัก และเฟืองหลวม\nผลักด้านข้าง 0.6 m/s ตอนวินาทีที่ 3 · 32 ตัวต่อกลุ่ม · ทั้งสองตัวเคยซ้อมโดนผลัก ±0.3 m/s · ไม่มีตัวไหนเคยเจอเฟืองหลวม\n# ✏️ TODO 4 (▶ วิดีโอ 5:43): สร้างโลกเฟืองหลวม แล้วผลักแบบเดียวกัน\nhow = dict(push=0.6, seconds=6)\ntight, _ = compare(make_world(32), [\"tight gears\"], **how)\nloose, _ = compare(___, [\"loose gears\"], **how)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nhow = dict(push=0.6, seconds=6)\ntight, _ = compare(make_world(32), [\"tight gears\"], **how)\nloose, _ = compare(make_world(32, task=BACKLASH), [\"loose gears\"], **how)\n\n\n\n              |     many worlds      |      one world      \n  tight gears | fell  9/32  0.17 m/s | fell 17/32  0.21 m/s\n              |     many worlds      |      one world      \n  loose gears | fell 10/32  0.16 m/s | fell 16/32  0.21 m/s",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-5-ตดสนสมมตฐาน",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สวนท-5-ตดสนสมมตฐาน",
+    "title": "Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว",
+    "section": "ส่วนที่ 5: ตัดสินสมมติฐาน",
+    "text": "ส่วนที่ 5: ตัดสินสมมติฐาน\n# ✏️ TODO 5 (▶ วิดีโอ 6:09): นับจากค่าที่คุ้นเคย หาค่าแรกที่ล้มอย่างน้อย 2 ตัว\ndef edge(values, falls, start):\n    i = values.index(start)\n    return next((v for v, n in ___ if n &gt;= 2), \"no edge\")\n\ndef more(a, b, margin):\n    return \"same\" if abs(a - b) &lt;= margin else (\"many worlds\" if a &gt; b else \"one world\")\n\ntests = [(volts, battery, 7.4), (ms, delay, 20), (grips, floor, 1.0)]\nmeasured = [edge(x, falls[\"one world\"], start) for x, falls, start in tests]\nmeasured += [more(*[home_speeds[n][0] for n in POLICIES], margin=0.03),\n             more(*[tight[n][0] + loose[n][0] for n in POLICIES], margin=6)]\nfor (question, guess), real in zip(HYPOTHESIS.items(), measured):\n    print(f\"{question:33s} hypothesis {guess!s:10s} measured {real}\")\nprint(\"\\nedges, many worlds:\", [edge(x, falls[\"many worlds\"], start) for x, falls, start in tests])\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef edge(values, falls, start):\n    i = values.index(start)\n    return next((v for v, n in zip(values[i:], falls[i:]) if n &gt;= 2), \"no edge\")\n\ndef more(a, b, margin):\n    return \"same\" if abs(a - b) &lt;= margin else (\"many worlds\" if a &gt; b else \"one world\")\n\ntests = [(volts, battery, 7.4), (ms, delay, 20), (grips, floor, 1.0)]\nmeasured = [edge(x, falls[\"one world\"], start) for x, falls, start in tests]\nmeasured += [more(*[home_speeds[n][0] for n in POLICIES], margin=0.03),\n             more(*[tight[n][0] + loose[n][0] for n in POLICIES], margin=6)]\nfor (question, guess), real in zip(HYPOTHESIS.items(), measured):\n    print(f\"{question:33s} hypothesis {guess!s:10s} measured {real}\")\nprint(\"\\nedges, many worlds:\", [edge(x, falls[\"many worlds\"], start) for x, falls, start in tests])\n\n\n\nbattery: one world falls at (V)   hypothesis 6.0        measured 5.5\ndelay: one world falls at (ms)    hypothesis 40         measured 60\nfriction: one world falls at      hypothesis 0.4        measured 0.2\nfaster in the training world      hypothesis same       measured one world\nfalls more when pushed            hypothesis one world  measured one world\n\nedges, many worlds: [4.0, 60, 0.1]",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว</span>"
+    ]
+  },
+  {
+    "objectID": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สรป",
+    "href": "ep12-sim-to-real/ep12-lab2-randomized-or-not.html#สรป",
+    "title": "Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว",
+    "section": "สรุป",
+    "text": "สรุป\n\n\n\n\nหลายโลก (EP10)\nโลกใบเดียว\n\n\n\n\nความเร็วในโลกตอน train (สั่ง 0.3 m/s)\n0.17 m/s\n0.26 m/s\n\n\nแบตเตอรี่: เริ่มล้มที่\n4.0 V\n5.5 V\n\n\nความช้า: เริ่มล้มที่\n60 ms\n60 ms (และล้มบ้างที่ 0 ms)\n\n\nfriction: เริ่มล้มที่\n0.1\n0.2\n\n\nผลัก 0.6 m/s\nล้มราว 1 ใน 3\nล้มราวครึ่งหนึ่ง\n\n\n\n\ndomain randomization = ยอมช้าลง เพื่อให้ทนขึ้น · วัดแค่ในโลกตอน train จะเห็นแต่ราคา ไม่เห็นสิ่งที่ได้\ntrain มาแบบละ 1 seed และทั้งหมดนี้วัดใน simulator\n\nแบบฝึกหัด: ตัวโลกเดียวล้มง่ายเพราะมันเดินเร็วกว่าหรือเปล่า · แก้ run ให้รับความเร็วที่สั่ง แล้วสั่งตัวโลกเดียวแค่ 0.15 m/s · ทดสอบแบตเตอรี่อีกครั้ง ขอบขยับไหม",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — ซ้อมหลายโลก หรือโลกใบเดียว: เทียบ policy สองตัว</span>"
     ]
   }
 ]
