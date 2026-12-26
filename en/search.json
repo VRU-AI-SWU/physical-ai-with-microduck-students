@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP12: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP13: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk ready ▶ parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nDesigning the reward ready ▶ shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real ready ▶ domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment coming soon ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk ready ▶ parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nDesigning the reward ready ▶ shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real ready ▶ domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment ready ▶ ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -5535,6 +5535,424 @@
     "crumbs": [
       "Season 3 · Microduck (EP10–EP14)",
       "<span class='chapter-number'>50</span>  <span class='chapter-title'>Lab 2 — Many worlds or one? Compare two policies</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html",
+    "href": "ep13-deployment/index.html",
+    "title": "EP13 Deployment",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP, you will be able to",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#learning-objectives",
+    "href": "ep13-deployment/index.html#learning-objectives",
+    "title": "EP13 Deployment",
+    "section": "",
+    "text": "explain why we don’t put a training checkpoint straight on a robot\nturn a checkpoint into an ONNX file with the normalizer inside, and prove with numbers that it gives the same answers\nsay what the observation contract covers, and what happens when it’s broken\nwrite a 50 Hz control loop that walks a policy in a different simulator from the one it trained in\nset a passing rule before the test, and say which questions the result answers and which it doesn’t\nput the checks before running a policy on a real robot in order, with stop rules",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#just-a-file-for-now",
+    "href": "ep13-deployment/index.html#just-a-file-for-now",
+    "title": "EP13 Deployment",
+    "section": "Just a file, for now",
+    "text": "Just a file, for now\nIn EP12, our policy coped with strange worlds better than we expected. But it’s still just a file on the computer that trained it. Getting it into a robot is called deployment, and there are three things to get right.\n\n\n\n\n\n\nflowchart TB\n  P[\"pack it: actor + normalizer in one ONNX file\"] --&gt; C[\"connect it: right order, units and timing\"]\n  C --&gt; K[\"check it: another simulator, then four steps\"]\n\n\n Three things to get right before a real robot takes its first step \n\n\n\nWe don’t use a real robot in this EP, but these are the steps to get through first.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#whats-inside-a-checkpoint",
+    "href": "ep13-deployment/index.html#whats-inside-a-checkpoint",
+    "title": "EP13 Deployment",
+    "section": "What’s inside a checkpoint?",
+    "text": "What’s inside a checkpoint?\n\n\n\nTable 51.1: Inside EP10’s model_3999.pt (4.8 MB); the actor is about one sixth of it\n\n\n\n\n\n\n\n\n\n\n\nPart\nIts job\nNumbers\nNeeded to walk?\n\n\n\n\nactor\nchooses actions\n197,972\nyes\n\n\ncritic\nscores situations, like a coach during practice\n204,006\nno\n\n\noptimizer\nnotes for more training\n803,147\nno\n\n\n\n\n\n\nThink of a video editor. The project file has every clip and every layer, so you can keep editing, but what you send to the audience is one finished video. And to open a checkpoint you need PyTorch, plus the code that builds the same network. The small computer inside a robot shouldn’t have to carry all that.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#onnx-one-file-that-opens-anywhere",
+    "href": "ep13-deployment/index.html#onnx-one-file-that-opens-anywhere",
+    "title": "EP13 Deployment",
+    "section": "ONNX: one file that opens anywhere",
+    "text": "ONNX: one file that opens anywhere\nONNX is a bit like PDF: the person who receives it doesn’t need the program that made it. The file holds the network’s weights and every step of the calculation. Our policy has just nine: subtract, divide, then the network’s layers with activations in between. It takes in 61 numbers, gives back 14, and is 0.8 MB.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#the-normalizer-has-to-come-along",
+    "href": "ep13-deployment/index.html#the-normalizer-has-to-come-along",
+    "title": "EP13 Deployment",
+    "section": "The normalizer has to come along",
+    "text": "The normalizer has to come along\nThe first two steps, subtract and divide, aren’t network layers. They’re the normalizer, which puts every input on a similar scale. In our policy, the input for leaning forward or back swings by about 0.05, and the knee’s speed by about 2.8, fifty times more. Subtract the average and divide by the usual swing, and both end up at around one.\nThe network was trained on those adjusted numbers. Feeding it raw ones is like getting a cake recipe in grams and measuring it in cups: everything goes in, but it’s not the same cake.\nThe dangerous part: when we play a policy in the training system, that system adds the normalizer for us, so we’d never notice it was missing from the file. That’s why the Pollen team has a rule: always export with the project’s script, never convert by hand.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#the-observation-contract",
+    "href": "ep13-deployment/index.html#the-observation-contract",
+    "title": "EP13 Deployment",
+    "section": "The observation contract",
+    "text": "The observation contract\nThe policy takes 61 numbers in a row, with no names attached. It’s like a form with only blank boxes: the person filling it in and the person reading it have to agree beforehand. This agreement is the observation contract.\n\n\n\nTable 51.2: The 61 slots of this policy\n\n\n\n\n\nSlots\nHow many\nWhat has to match\n\n\n\n\ngyro\n3\nin rad/s, not degrees\n\n\ndirection of gravity\n3\nseen from the body; upright = (0, 0, −1)\n\n\njoint angles\n14\nmeasured from the standing pose\n\n\njoint speeds\n14\nrad/s, joints in the same order as the angles\n\n\nlast action\n14\nreally the one from the round before\n\n\ncommand\n13\nwalking 3 · head 4 · body 6\n\n\n\n\n\n\nSwap the order, and the program doesn’t warn you. There are still 61 numbers, and 14 actions come out as usual. The robot’s own documents warn about one example: the command for the body’s pose goes height, side tilt, then forward tilt. Swap the last two and ask it to lean forward, and it tilts sideways instead. When a program crashes, you know right away. Here, you only find out once the robot is moving.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#fifty-rounds-a-second",
+    "href": "ep13-deployment/index.html#fifty-rounds-a-second",
+    "title": "EP13 Deployment",
+    "section": "Fifty rounds a second",
+    "text": "Fifty rounds a second\nWhen it’s running, the robot repeats five things 50 times a second, 20 ms per round: read the sensors → line up 61 numbers → ask the policy → turn the action into target angles → send them to the servos.\n\ntarget angle = standing pose + action\n\nIf a round runs late, the robot skips it and starts again at the next scheduled time, like waiting for the next bus. Timing is part of the contract too: the policy practiced at 50 rounds a second, so the robot should run at 50 rounds a second.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#who-gets-to-touch-the-motors",
+    "href": "ep13-deployment/index.html#who-gets-to-touch-the-motors",
+    "title": "EP13 Deployment",
+    "section": "Who gets to touch the motors?",
+    "text": "Who gets to touch the motors?\nMicroduck runs several programs at once, but only one can control the motors: robotd. The others can only say what they want, like a passenger telling the driver where to go. Even the policy has to go through a safety layer first.\n\n\n\nTable 51.3: The safety layer’s rules\n\n\n\n\n\n\n\n\n\nIt sees\nIt does\n\n\n\n\na target that isn’t a number\nrefuses it\n\n\na target beyond what the servo can turn\nclamps it to the range\n\n\nno command from the person for 0.5 s\nsets the speed to zero: the robot stops walking and keeps its balance\n\n\n\n\n\n\nBut it can’t tell that the observations are in the wrong order, or that a pose is unwise. That’s our job, before the robot moves.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#a-dress-rehearsal-with-no-robot",
+    "href": "ep13-deployment/index.html#a-dress-rehearsal-with-no-robot",
+    "title": "EP13 Deployment",
+    "section": "A dress rehearsal, with no robot",
+    "text": "A dress rehearsal, with no robot\nA play has a dress rehearsal, and a robot should have one too.\n\nAnother simulator: take the policy out of MuJoCo Warp, where it trained, and run it in CPU MuJoCo with a loop we write ourselves. If we forgot something in the contract, it shows up here (Lab 2).\nduck-sim: the Pollen team’s tool, which runs the same software as the real robot, robotd and safety layer included, connected to a body in MuJoCo (we describe it in this EP, but we haven’t run it).\n\nIf it passes both, will the real robot walk for sure? No. A simulator has no real servo wires, heat or battery. Passing only tells us we didn’t get the checkable things wrong.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#ladder",
+    "href": "ep13-deployment/index.html#ladder",
+    "title": "EP13 Deployment",
+    "section": "Four steps before it walks",
+    "text": "Four steps before it walks\n\n\n\nTable 51.4: This course’s safety ladder\n\n\n\n\n\n\n\n\n\n\nStep\nWhat we do\nWhat we watch\n\n\n\n\n0\nrun it in the simulators\nno falls, and the file loads with no errors\n\n\n1\nlift the robot on a stand, ask for zero speed\nare the legs shaking hard? is a joint hitting its limit?\n\n\n2\non the floor, held by hand or on a tether\ndoes it keep its balance?\n\n\n3\nwalk on a flat floor, inside a fence\ndoes it do what we ask?\n\n\n\n\n\n\nThe same stop rules at every step: it falls twice in a row · a servo is hot or sounds wrong · the battery is low → stop, and go back to fix it in the simulator. Write the stop rules before you start, and agree on who presses stop.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#terms",
+    "href": "ep13-deployment/index.html#terms",
+    "title": "EP13 Deployment",
+    "section": "Terms",
+    "text": "Terms\n\n\n\nTable 51.5: EP13 terms\n\n\n\n\n\n\n\n\n\n\nTerm\nWhat it is\nExample\n\n\n\n\ndeployment\nmoving a trained model to the place where it does its job\nfrom the training computer to the robot\n\n\nONNX\na common file format that stores a network and its calculation steps\nep10-walk.onnx, opened with onnxruntime\n\n\nnormalizer\nputs every input on the same scale: subtract the mean, divide by the usual swing\n0.05 and 2.8 both become about 1\n\n\nobservation contract\nthe agreement on what each input number means: order, units, zero point, timing\nnumbers 1 to 3 are always the gyro, in rad/s\n\n\nsafety layer\nthe last code before the motors; it checks every target\nrefuses a target that isn’t a number\n\n\ncross-simulator test\nrunning the policy in a different simulator from training\nMuJoCo Warp → CPU MuJoCo",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#what-the-labs-showed",
+    "href": "ep13-deployment/index.html#what-the-labs-showed",
+    "title": "EP13 Deployment",
+    "section": "What the labs showed",
+    "text": "What the labs showed\n\nLab 1 — Export to ONNX, then prove it: ask the ONNX file and the original policy the same 1,000 questions. The rule, set first: no gap over 0.001 degrees (table). Both files open, and both have the right sizes, but only one gives the right answers.\n\n\n\n\nTable 51.6: The right size doesn’t mean the right answers (Lab 1)\n\n\n\n\n\n\n\n\n\n\n\nmy-walk.onnx (Microduck’s converter)\nby-hand.onnx (converted by hand, no normalizer)\n\n\n\n\nin / out\n61 / 14\n61 / 14\n\n\nwarnings\nnone\nnone\n\n\naverage gap from the original\n0.00000°\n11.5°\n\n\nbiggest gap from the original\n0.00004°\n82.8°\n\n\npasses\n✅\n❌\n\n\n\n\n\n\n\nLab 2 — Walk in another simulator, then break the contract: 8 starts from slightly different poses, asked for 0.3 m/s for 8 seconds. The rule, set first: no falls, and at least 0.1 m/s (table).\n\n\n\n\nTable 51.7: What each broken line of the contract does; not one of them raised an error (Lab 2)\n\n\n\n\n\n\n\n\n\n\n\n\n\nFalls (of 8)\nFirst fall\nSpeed\nPass\n\n\n\n\ncontract kept\n0\n—\n0.16 m/s\n✅\n\n\ngyro and gravity swapped\n8\n0.3 s\n—\n❌\n\n\nno normalizer\n8\n0.8 s\n—\n❌\n\n\nraw joint angles, standing pose not taken off\n8\n1.2 s\n—\n❌\n\n\ngyro in degrees\n5\n0.6 s\n0.00 m/s\n❌\n\n\nlast action forgotten\n0\n—\n0.00 m/s\n❌\n\n\n\n\n\n\nThe last row matters most. Count only the falls, and it gets a perfect score, but the robot never walked. So the rule has to ask both “does it fall?” and “does it do what we asked?”\n\n\n\n\n\n\nNoteGood enough for what?\n\n\n\nThis policy passes the rule we set. But it walks at about half the speed we ask for, and it slowly turns off course. Every number was measured in a simulator, with only 8 starts per test, so the counts can change somewhat on another computer, and none of this is a promise about a real robot. We’re still on step zero of the ladder, and we haven’t tried duck-sim.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#lab",
+    "href": "ep13-deployment/index.html#lab",
+    "title": "EP13 Deployment",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 51.8: EP13 notebooks (each lab has its own setup and pinned versions)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — Export to ONNX, then prove it gives the same answers\nanswers + outputs\nColab\nColab\n\n\nLab 2 — Walk in another simulator, then swap the observations\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nThe checkpoint comes from EP10’s training on a Colab T4 (4,096 robots, 4,000 rounds); all results above come from the real runs in the videos.\nBoth labs run to the end on Colab’s CPU. Lab 1 takes about 4–5 minutes: the export cell stays quiet for about two of them (it hasn’t frozen), and pip’s red message during setup doesn’t affect the lab. Lab 2 takes about 2–3 minutes. Your numbers may differ a little from the video: when we tried it, the gyro in degrees fell 4 of 8 times instead of 5.\nClass 13 checkpoints: why we don’t put the training checkpoint straight on the robot (theory, Lab 1); what happens when the order of the observations is swapped (Lab 2); and what to check before running a policy on a real robot (theory).\nOpen question: a test only answers the questions we ask. So what about the ones we haven’t asked? If a robot is walking near people, who gets hurt, and who is responsible? EP14, safety and ethics.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#review-questions",
+    "href": "ep13-deployment/index.html#review-questions",
+    "title": "EP13 Deployment",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhat’s inside a checkpoint, and which parts doesn’t the robot need to walk?\nTwo ONNX files both take 61 numbers and give back 14. How do you prove which one is right?\nWhy does a missing normalizer go unnoticed when we play the policy in the training system?\nWhat does the observation contract cover? Give an example mistake for each part.\nWhy does swapping the gyro and gravity make the robot fall so quickly? (Look at slot 6 after the normalizer in Lab 2.)\nWhy isn’t it enough to count the falls?\nWhich mistakes can the safety layer catch, and which can’t it?\nThe policy passes both CPU MuJoCo and duck-sim. What do we still not know?\nWrite your own stop rules for step 2 of the ladder, and say who presses stop.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#further-reading",
+    "href": "ep13-deployment/index.html#further-reading",
+    "title": "EP13 Deployment",
+    "section": "Further reading",
+    "text": "Further reading\n\nPollen Robotics: Microduck’s design documents: robotd and simulation\nPollen Robotics: microduck_rl (the scripts for exporting and for CPU MuJoCo)\nONNX: onnx.ai and ONNX Runtime\nDuclusaud et al.: the motor model used in Lab 2 (Duclusaud et al. 2024) (arXiv)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/index.html#references",
+    "href": "ep13-deployment/index.html#references",
+    "title": "EP13 Deployment",
+    "section": "References",
+    "text": "References\n\n\nDuclusaud, Marc, Grégoire Passault, Vincent Padois, and Olivier Ly. 2024. Extended Friction Models for the Physics Simulation of Servo Actuators. https://arxiv.org/abs/2410.08650.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>EP13 Deployment</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "",
+    "text": "Setup\nEP13 · Deployment · Previous video: the theory\nOpen EP10’s real checkpoint · turn it into ONNX · then prove the new file gives the same answers · no real robot needed\nCheckpoint: the ONNX file loads, its input and output have the right sizes, and you have a number that shows its answers match the checkpoint",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#setup",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#setup",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "",
+    "text": "The same packages as EP10–EP12, with every version pinned, so that we all get the same results\nDownload model_3999.pt (4.8 MB), the last checkpoint from EP10\nA CPU is enough, no GPU needed\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mjlab==1.3.0\" \"mujoco==3.10.0\" \"warp-lang==1.12.0\" \"mjviser==0.0.14\" \"scipy&gt;=1.16\" onnxruntime colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep13-deployment/model_3999.pt\n\nimport os, sys, io, time, contextlib, warnings\nimport numpy as np, torch, matplotlib.pyplot as plt\nimport onnx, onnxruntime as ort\nos.environ[\"MJLAB_WARP_QUIET\"] = \"1\"   # hide Warp's compile messages\nwarnings.filterwarnings(\"ignore\")\nsys.path.insert(0, \"microduck_rl/src\")\nimport mjlab_microduck.tasks\nfrom mjlab_microduck.export import run_export, ExportConfig\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\n[mdp] Patches 1-2 active: NaN-safe reward/advantage\n[mdp] Patch 4 active: ONNX export filters passive_* joints\n[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#part-1-whats-inside-the-checkpoint",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#part-1-whats-inside-the-checkpoint",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "Part 1: what’s inside the checkpoint",
+    "text": "Part 1: what’s inside the checkpoint\nCount the numbers in each part, then find where the normalizer is\ncheckpoint = torch.load(\"model_3999.pt\", map_location=\"cpu\", weights_only=True)\n\ndef count(part):\n    if torch.is_tensor(part):\n        return part.numel()\n    items = part.values() if isinstance(part, dict) else part if isinstance(part, list) else []\n    return sum(count(item) for item in items)\n\nfor name in [\"actor_state_dict\", \"critic_state_dict\", \"optimizer_state_dict\"]:\n    print(f\"{name:22s} {count(checkpoint[name]):&gt;9,} numbers\")\nprint(f\"file size: {os.path.getsize('model_3999.pt') / 1e6:.1f} MB\")\nactor_state_dict         197,972 numbers\ncritic_state_dict        204,006 numbers\noptimizer_state_dict     803,147 numbers\nfile size: 4.8 MB\nactor = checkpoint[\"actor_state_dict\"]\nfor name, tensor in actor.items():\n    print(f\"{name:24s} {tuple(tensor.shape)}\")\nobs_normalizer._mean     (1, 61)\nobs_normalizer._var      (1, 61)\nobs_normalizer._std      (1, 61)\nobs_normalizer.count     ()\ndistribution.std_param   (14,)\nmlp.0.weight             (512, 61)\nmlp.0.bias               (512,)\nmlp.2.weight             (256, 512)\nmlp.2.bias               (256,)\nmlp.4.weight             (128, 256)\nmlp.4.bias               (128,)\nmlp.6.weight             (14, 128)\nmlp.6.bias               (14,)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#part-2-guess-first",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#part-2-guess-first",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "Part 2: guess first",
+    "text": "Part 2: guess first\nWe compare answers in degrees at the joints · two files, each against the original checkpoint\n\nthe file from Microduck’s own exporter\na file we convert by hand, taking only the network (no normalizer)\n\n# ✏️ TODO 1 (▶ video 2:54): Write your own predictions before you see any results\nPREDICTION = {\n    \"official export: biggest gap (deg)\": ___,\n    \"no normalizer: average gap (deg)\": ___,\n    \"no normalizer: biggest gap (deg)\": ___,\n}\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPREDICTION = {\n    \"official export: biggest gap (deg)\": 0.1,\n    \"no normalizer: average gap (deg)\": 3,\n    \"no normalizer: biggest gap (deg)\": 20,\n}",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#part-3-export-with-microducks-own-converter",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#part-3-export-with-microducks-own-converter",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "Part 3: export with Microduck’s own converter",
+    "text": "Part 3: export with Microduck’s own converter\nrun_export is what scripts/export.py calls · the one path its makers recommend, from a checkpoint to a file for the robot\nconfig = ExportConfig(checkpoint_file=\"model_3999.pt\", onnx_file=\"my-walk.onnx\", num_envs=1, device=\"cpu\")\nwith contextlib.redirect_stdout(io.StringIO()):\n    run_export(\"Mjlab-Velocity-Flat-MicroDuck\", config)\nprint(f\"my-walk.onnx: {os.path.getsize('my-walk.onnx') / 1e6:.2f} MB\")\nmy-walk.onnx: 0.79 MB\nofficial = ort.InferenceSession(\"my-walk.onnx\")\nprint(\"in :\", official.get_inputs()[0].name, official.get_inputs()[0].shape)\nprint(\"out:\", official.get_outputs()[0].name, official.get_outputs()[0].shape)\nprint(\"steps:\", [node.op_type for node in onnx.load(\"my-walk.onnx\").graph.node])\n\nnotes = official.get_modelmeta().custom_metadata_map\nfor key in [\"checkpoint\", \"task_id\", \"observation_names\", \"joint_names\", \"default_joint_pos\"]:\n    print(f\"{key:18s} {notes[key]}\")\nin : obs [1, 61]\nout: actions [1, 14]\nsteps: ['Sub', 'Div', 'Gemm', 'Elu', 'Gemm', 'Elu', 'Gemm', 'Elu', 'Gemm']\ncheckpoint         3999\ntask_id            Mjlab-Velocity-Flat-MicroDuck\nobservation_names  base_ang_vel,projected_gravity,joint_pos,joint_vel,actions,command,head_command,body_command\njoint_names        left_hip_yaw,left_hip_roll,left_hip_pitch,left_knee,left_ankle,neck_pitch,head_pitch,head_yaw,head_roll,right_hip_yaw,right_hip_roll,right_hip_pitch,right_knee,right_ankle\ndefault_joint_pos  0.000,-0.087,-0.458,-0.005,0.453,0.349,0.349,0.000,0.000,0.000,0.087,0.458,0.005,-0.453",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#part-4-prove-the-answers-are-the-same",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#part-4-prove-the-answers-are-the-same",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "Part 4: prove the answers are the same",
+    "text": "Part 4: prove the answers are the same\nThe right sizes don’t mean the right answers · rebuild the original policy in PyTorch, and ask both the same 1,000 questions\nfrom torch.nn import Linear, ELU\n\nnetwork = torch.nn.Sequential(Linear(61, 512), ELU(), Linear(512, 256), ELU(), Linear(256, 128), ELU(), Linear(128, 14))\nnetwork.load_state_dict({name[4:]: tensor for name, tensor in actor.items() if name.startswith(\"mlp.\")})\n\n# ✏️ TODO 2 (▶ video 5:03): The normalizer: subtract mean, divide by (std + 0.01), then into the network\n\nmean, std = actor[\"obs_normalizer._mean\"], actor[\"obs_normalizer._std\"]\n\ndef original(obs):\n    with torch.no_grad():\n        return network(___).numpy()\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nfrom torch.nn import Linear, ELU\n\nnetwork = torch.nn.Sequential(Linear(61, 512), ELU(), Linear(512, 256), ELU(), Linear(256, 128), ELU(), Linear(128, 14))\nnetwork.load_state_dict({name[4:]: tensor for name, tensor in actor.items() if name.startswith(\"mlp.\")})\n\nmean, std = actor[\"obs_normalizer._mean\"], actor[\"obs_normalizer._std\"]\n\ndef original(obs):\n    with torch.no_grad():\n        return network((obs - mean) / (std + 0.01)).numpy()\n\n\n\ntorch.manual_seed(0)\nquestions = mean + std * torch.randn(1000, 61)\n\n# ✏️ TODO 3 (▶ video 5:35): The gap between the file's answers and the original's (absolute value, in degrees)\n\ndef compare(path):\n    session = ort.InferenceSession(path)\n    answers = np.concatenate([session.run(None, {\"obs\": q[None].numpy()})[0] for q in questions])\n    gap = np.degrees(___)\n    print(f\"{path:16s} average gap {gap.mean():8.5f} deg   biggest gap {gap.max():8.5f} deg\")\n    return gap\n\nofficial_gap = compare(\"my-walk.onnx\")\nprint(\"same answers?\", official_gap.max() &lt; 0.001)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ntorch.manual_seed(0)\nquestions = mean + std * torch.randn(1000, 61)\n\ndef compare(path):\n    session = ort.InferenceSession(path)\n    answers = np.concatenate([session.run(None, {\"obs\": q[None].numpy()})[0] for q in questions])\n    gap = np.degrees(np.abs(answers - original(questions)))\n    print(f\"{path:16s} average gap {gap.mean():8.5f} deg   biggest gap {gap.max():8.5f} deg\")\n    return gap\n\nofficial_gap = compare(\"my-walk.onnx\")\nprint(\"same answers?\", official_gap.max() &lt; 0.001)\n\n\n\nmy-walk.onnx     average gap  0.00000 deg   biggest gap  0.00004 deg\nsame answers? True",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#part-5-what-if-we-forget-the-normalizer",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#part-5-what-if-we-forget-the-normalizer",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "Part 5: what if we forget the normalizer?",
+    "text": "Part 5: what if we forget the normalizer?\nConvert by hand, in a way that looks right, but take only the network\nwith contextlib.redirect_stdout(io.StringIO()):\n    torch.onnx.export(network, torch.zeros(1, 61), \"by-hand.onnx\", input_names=[\"obs\"],\n                      output_names=[\"actions\"], opset_version=18, external_data=False)\n\nby_hand = ort.InferenceSession(\"by-hand.onnx\")\nprint(\"in :\", by_hand.get_inputs()[0].shape, \"  out:\", by_hand.get_outputs()[0].shape)\nprint(\"steps:\", [node.op_type for node in onnx.load(\"by-hand.onnx\").graph.node])\nin : [1, 61]   out: [1, 14]\nsteps: ['Gemm', 'Elu', 'Gemm', 'Elu', 'Gemm', 'Elu', 'Gemm']\nby_hand_gap = compare(\"by-hand.onnx\")\nprint(\"same answers?\", by_hand_gap.max() &lt; 0.001)\nby-hand.onnx     average gap 11.49526 deg   biggest gap 82.81071 deg\nsame answers? False\nstanding = torch.zeros(1, 61)\nstanding[0, 5] = -1.0   # gravity points straight down\n\n# ✏️ TODO 4 (▶ video 7:32): Target angle = standing pose + action\n\njoints = notes[\"joint_names\"].split(\",\")\nhome = np.array([float(angle) for angle in notes[\"default_joint_pos\"].split(\",\")])\n\ndef target(session):\n    action = session.run(None, {\"obs\": standing.numpy()})[0][0]\n    return np.degrees(___)\n\ny = np.arange(14)\nplt.figure(figsize=(9, 5))\nplt.barh(y - 0.2, target(official), 0.4, label=\"with the normalizer\")\nplt.barh(y + 0.2, target(by_hand), 0.4, label=\"without it\")\nplt.yticks(y, joints); plt.gca().invert_yaxis(); plt.axvline(0, color=\"gray\", lw=0.8)\nplt.xlabel(\"target angle (deg)\"); plt.legend(); plt.title(\"Standing still: what each file tells the joints\")\nplt.show()\noff = np.abs(target(official) - target(by_hand))\nprint(f\"furthest apart: {joints[off.argmax()]}, {off.max():.0f} degrees\")\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nstanding = torch.zeros(1, 61)\nstanding[0, 5] = -1.0   # gravity points straight down\n\njoints = notes[\"joint_names\"].split(\",\")\nhome = np.array([float(angle) for angle in notes[\"default_joint_pos\"].split(\",\")])\n\ndef target(session):\n    action = session.run(None, {\"obs\": standing.numpy()})[0][0]\n    return np.degrees(home + action)\n\ny = np.arange(14)\nplt.figure(figsize=(9, 5))\nplt.barh(y - 0.2, target(official), 0.4, label=\"with the normalizer\")\nplt.barh(y + 0.2, target(by_hand), 0.4, label=\"without it\")\nplt.yticks(y, joints); plt.gca().invert_yaxis(); plt.axvline(0, color=\"gray\", lw=0.8)\nplt.xlabel(\"target angle (deg)\"); plt.legend(); plt.title(\"Standing still: what each file tells the joints\")\nplt.show()\noff = np.abs(target(official) - target(by_hand))\nprint(f\"furthest apart: {joints[off.argmax()]}, {off.max():.0f} degrees\")\n\n\n\nfurthest apart: right_ankle, 19 degrees",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#part-6-does-it-fit-in-20-ms",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#part-6-does-it-fit-in-20-ms",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "Part 6: does it fit in 20 ms?",
+    "text": "Part 6: does it fit in 20 ms?\nThe policy has to answer 50 times a second = 20 ms a round, shared with reading the sensors and sending the commands\nquestion = questions[:1].numpy()\nstart = time.perf_counter()\nfor _ in range(1000):\n    official.run(None, {\"obs\": question})\nper_answer = (time.perf_counter() - start) / 1000 * 1000   # 1000 runs, then seconds to ms\nprint(f\"one answer: {per_answer:.3f} ms of the 20 ms budget\")\none answer: 0.026 ms of the 20 ms budget",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#part-7-back-to-our-predictions",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#part-7-back-to-our-predictions",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "Part 7: back to our predictions",
+    "text": "Part 7: back to our predictions\nmeasured = [official_gap.max(), by_hand_gap.mean(), by_hand_gap.max()]\nfor (question, guess), real in zip(PREDICTION.items(), measured):\n    print(f\"{question:36s} predicted {guess!s:5s} measured {real:.5f}\")\nofficial export: biggest gap (deg)   predicted 0.1   measured 0.00004\nno normalizer: average gap (deg)     predicted 3     measured 11.49526\nno normalizer: biggest gap (deg)     predicted 20    measured 82.81071",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab1-export-onnx.html#summary",
+    "href": "ep13-deployment/ep13-lab1-export-onnx.html#summary",
+    "title": "Lab 1 — Export to ONNX, then prove it gives the same answers",
+    "section": "Summary",
+    "text": "Summary\n\n\n\nCheck\nmy-walk.onnx\nby-hand.onnx (no normalizer)\n\n\n\n\nopens · 61 in, 14 out\n✅\n✅\n\n\nstarts with Sub, Div\n✅\n❌\n\n\nbiggest gap from the original\nunder 0.001°\nover 80°\n\n\n\n\nThe right sizes don’t mean the right answers · compare with the original, on the same questions\nAlways export with the project’s own converter, and set the rule before you see the result\n\nExercise: take + 0.01 out of original, and run compare(\"my-walk.onnx\") again · how much bigger is the gap, and does it still pass?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Lab 1 — Export to ONNX, then prove it gives the same answers</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "",
+    "text": "Setup\nEP13 · Deployment · Previous video: Lab 1\nTake the policy out of the training system · write the 50 Hz loop ourselves · then break the contract, one line at a time, and watch · no real robot needed\nCheckpoint: you can say whether it behaves differently from training, and what happens when the observations break the contract",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#setup",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#setup",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "",
+    "text": "This time, no mjlab and no PyTorch · only MuJoCo, BAM (the motor model) and onnxruntime\nDownload ep10-walk.onnx, EP10’s policy, exported with the same converter as in Lab 1\nA CPU is enough, no GPU needed\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mujoco==3.10.0\" \"onnx==1.23.2\" \"onnxruntime==1.32.0\" \"scipy&gt;=1.16\" colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-walk.onnx\n\nimport os, sys, io, contextlib\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport numpy as np, matplotlib.pyplot as plt\nimport mujoco, onnx, onnxruntime as ort\nsys.path.insert(0, \"microduck_rl/scripts\")\nimport infer_policy\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#part-1-the-file-and-a-new-world",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#part-1-the-file-and-a-new-world",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Part 1: the file, and a new world",
+    "text": "Part 1: the file, and a new world\nRead the contract from the ONNX file, then check that the robot in the new simulator has its joints in the same order\npolicy = ort.InferenceSession(\"ep10-walk.onnx\")\nnotes = policy.get_modelmeta().custom_metadata_map\nHOME = np.array([float(angle) for angle in notes[\"default_joint_pos\"].split(\",\")])\nprint(notes[\"observation_names\"])\n\nmotor = infer_policy.load_bam_model(kp_fw=200, vin=7.4, max_current=None)\nwith contextlib.redirect_stdout(io.StringIO()):\n    model, data, motors, joints = infer_policy.load_mujoco_with_bam(\n        \"microduck_rl/\" + infer_policy.MICRODUCK_XML, motor, timestep=0.005, vin_drop_gain=0.1, vin_min=6.0)\nprint(\"same joint order as the file?\", joints == notes[\"joint_names\"].split(\",\"))\nbase_ang_vel,projected_gravity,joint_pos,joint_vel,actions,command,head_command,body_command\nsame joint order as the file? True",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#part-2-guess-first",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#part-2-guess-first",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Part 2: guess first",
+    "text": "Part 2: guess first\nStart the robot 8 times, from slightly different poses, and ask for 0.3 m/s forward for 8 seconds\n\nswap the gyro and gravity\nuse a file without the normalizer\nforget to send the last action (leave zeros there)\n\n# ✏️ TODO 1 (▶ video 2:08): Write your own predictions before you see any results\nPREDICTION = {\n    \"gyro and gravity swapped: falls of 8\": ___,\n    \"gyro and gravity swapped: first fall (s)\": ___,\n    \"no normalizer: falls of 8\": ___,\n    \"last action forgotten: falls of 8\": ___,\n}\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPREDICTION = {\n    \"gyro and gravity swapped: falls of 8\": 4,\n    \"gyro and gravity swapped: first fall (s)\": 3,\n    \"no normalizer: falls of 8\": 2,\n    \"last action forgotten: falls of 8\": 8,\n}",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#part-3-the-contract-as-code",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#part-3-the-contract-as-code",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Part 3: the contract, as code",
+    "text": "Part 3: the contract, as code\ngyro 3 · gravity 3 · joint angles 14 · joint speeds 14 · last action 14 · command 13 = 61\nangle_at = [model.joint(name).qposadr[0] for name in joints]\nspeed_at = [model.joint(name).dofadr[0] for name in joints]\ntrunk = data.body(\"trunk_base\")\n\ndef read_parts(last_action, command):\n    return {\n        \"gyro\": data.sensor(\"imu_ang_vel\").data.copy(),            # rad/s\n        \"gravity\": trunk.xmat.reshape(3, 3).T @ [0, 0, -1],        # which way is down, seen from the body\n        # ✏️ TODO 2 (▶ video 2:58): The joint angles, measured from the standing pose\n        \"angles\": ___,                      # measured from the standing pose\n        \"speeds\": data.qvel[speed_at],\n        \"last action\": last_action,\n        \"command\": np.array([command] + [0] * 12),                 # walk forward; head and body: zero\n    }\n\nCONTRACT = [\"gyro\", \"gravity\", \"angles\", \"speeds\", \"last action\", \"command\"]\n\ndef line_up(parts, order):\n    return np.concatenate([parts[name] for name in order]).astype(np.float32)\n\nprint(line_up(read_parts(np.zeros(14), 0.3), CONTRACT).shape)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nangle_at = [model.joint(name).qposadr[0] for name in joints]\nspeed_at = [model.joint(name).dofadr[0] for name in joints]\ntrunk = data.body(\"trunk_base\")\n\ndef read_parts(last_action, command):\n    return {\n        \"gyro\": data.sensor(\"imu_ang_vel\").data.copy(),            # rad/s\n        \"gravity\": trunk.xmat.reshape(3, 3).T @ [0, 0, -1],        # which way is down, seen from the body\n        \"angles\": data.qpos[angle_at] - HOME,                      # measured from the standing pose\n        \"speeds\": data.qvel[speed_at],\n        \"last action\": last_action,\n        \"command\": np.array([command] + [0] * 12),                 # walk forward; head and body: zero\n    }\n\nCONTRACT = [\"gyro\", \"gravity\", \"angles\", \"speeds\", \"last action\", \"command\"]\n\ndef line_up(parts, order):\n    return np.concatenate([parts[name] for name in order]).astype(np.float32)\n\nprint(line_up(read_parts(np.zeros(14), 0.3), CONTRACT).shape)\n\n\n\n(61,)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#part-4-the-50-hz-loop",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#part-4-the-50-hz-loop",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Part 4: the 50 Hz loop",
+    "text": "Part 4: the 50 Hz loop\nread → line up → ask the policy → set the servos’ targets → the world moves 20 ms (4 steps × 5 ms)\ndef reset(seed):\n    mujoco.mj_resetData(model, data)\n    data.qpos[2] = 0.125   # body height (m)\n    data.qpos[angle_at] = HOME + np.random.default_rng(seed).uniform(-0.05, 0.05, 14)\n    motors.reset(data.qpos)\n    mujoco.mj_forward(model, data)\n\ndef walk(brain=policy, order=CONTRACT, mistake=None, seed=0, seconds=8, command=0.3):\n    reset(seed)\n    last_action, poses, speeds, fell = np.zeros(14), [], [], None\n    for tick in range(seconds * 50):\n        poses.append(data.qpos.copy())\n        parts = read_parts(last_action, command)\n        if mistake:\n            mistake(parts)\n        # ✏️ TODO 3 (▶ video 3:56): The servos' target angles = standing pose + action\n        name = brain.get_inputs()[0].name\n        action = brain.run(None, {name: line_up(parts, order)[None]})[0][0]\n        motors.q_target[:] = ___\n        for _ in range(4):\n            motors.update()\n            mujoco.mj_step(model, data)\n        last_action = action\n        if fell is None and trunk.xmat[8] &lt; 0.35:   # leaning more than about 70 degrees\n            fell = (tick + 1) / 50\n        if fell and tick / 50 &gt; fell + 0.3:\n            break\n        if tick &gt;= 100:\n            speeds.append((trunk.xmat.reshape(3, 3).T @ data.qvel[:3])[0])\n    return {\"fell\": fell, \"speed\": np.mean(speeds) if fell is None else None, \"poses\": poses}\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef reset(seed):\n    mujoco.mj_resetData(model, data)\n    data.qpos[2] = 0.125   # body height (m)\n    data.qpos[angle_at] = HOME + np.random.default_rng(seed).uniform(-0.05, 0.05, 14)\n    motors.reset(data.qpos)\n    mujoco.mj_forward(model, data)\n\ndef walk(brain=policy, order=CONTRACT, mistake=None, seed=0, seconds=8, command=0.3):\n    reset(seed)\n    last_action, poses, speeds, fell = np.zeros(14), [], [], None\n    for tick in range(seconds * 50):\n        poses.append(data.qpos.copy())\n        parts = read_parts(last_action, command)\n        if mistake:\n            mistake(parts)\n        name = brain.get_inputs()[0].name\n        action = brain.run(None, {name: line_up(parts, order)[None]})[0][0]\n        motors.q_target[:] = HOME + action\n        for _ in range(4):\n            motors.update()\n            mujoco.mj_step(model, data)\n        last_action = action\n        if fell is None and trunk.xmat[8] &lt; 0.35:   # leaning more than about 70 degrees\n            fell = (tick + 1) / 50\n        if fell and tick / 50 &gt; fell + 0.3:\n            break\n        if tick &gt;= 100:\n            speeds.append((trunk.xmat.reshape(3, 3).T @ data.qvel[:3])[0])\n    return {\"fell\": fell, \"speed\": np.mean(speeds) if fell is None else None, \"poses\": poses}\n\n\n\ncamera = mujoco.MjvCamera()\ncamera.distance, camera.azimuth, camera.elevation = 0.55, 90, -10\nrenderer = mujoco.Renderer(model, height=240, width=240)\n\ndef film(poses, seconds):\n    pictures = []\n    for t in seconds:\n        data.qpos[:] = poses[int(t * 50)]\n        mujoco.mj_forward(model, data)\n        camera.lookat[:] = [data.qpos[0], data.qpos[1], 0.1]\n        renderer.update_scene(data, camera)\n        pictures.append(renderer.render())\n    plt.figure(figsize=(14, 2.6)); plt.imshow(np.hstack(pictures)); plt.yticks([])\n    plt.xticks([240 * i + 120 for i in range(len(seconds))], [f\"{t:.1f} s\" for t in seconds]); plt.show()\n\nfilm(walk()[\"poses\"], [0, 1, 2, 3, 4, 5, 6, 7])",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#part-5-is-it-the-same-as-in-training",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#part-5-is-it-the-same-as-in-training",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Part 5: is it the same as in training?",
+    "text": "Part 5: is it the same as in training?\nThe rule for passing (set before the result): 8 starts, no falls, and at least 0.1 m/s · in MuJoCo Warp (EP12), we measured about 0.17 m/s\ndef test(label, **changes):\n    runs = [walk(seed=seed, **changes) for seed in range(8)]\n    falls = [run[\"fell\"] for run in runs if run[\"fell\"]]\n    speeds = [run[\"speed\"] for run in runs if run[\"fell\"] is None]\n    first = f\"first at {min(falls):.1f} s\" if falls else \"-\"\n    speed = round(np.mean(speeds), 2) + 0.0 if speeds else 0\n    walked = f\"speed {speed:.2f} m/s\" if speeds else \"nobody left\"\n    print(f\"{label:26s} fell {len(falls)} of 8   {first:14s} {walked:15s} pass? {not falls and speed &gt;= 0.1}\")\n    return falls\n\nfalls_contract = test(\"following the contract\")\nfollowing the contract     fell 0 of 8   -              speed 0.16 m/s  pass? True",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#part-6-swap-the-gyro-and-gravity",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#part-6-swap-the-gyro-and-gravity",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Part 6: swap the gyro and gravity",
+    "text": "Part 6: swap the gyro and gravity\nEvery number is still there · only the first 6 slots trade places\n# ✏️ TODO 4 (▶ video 5:56): The same list, with gyro and gravity swapped\nSWAPPED = ___\nprint(\"shape:\", line_up(read_parts(np.zeros(14), 0.3), SWAPPED).shape)\nfalls_swapped = test(\"gyro and gravity swapped\", order=SWAPPED)\n\nfilm(walk(order=SWAPPED)[\"poses\"], [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6])\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nSWAPPED = [\"gravity\", \"gyro\", \"angles\", \"speeds\", \"last action\", \"command\"]\nprint(\"shape:\", line_up(read_parts(np.zeros(14), 0.3), SWAPPED).shape)\nfalls_swapped = test(\"gyro and gravity swapped\", order=SWAPPED)\n\nfilm(walk(order=SWAPPED)[\"poses\"], [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6])\n\n\n\nshape: (61,)\ngyro and gravity swapped   fell 8 of 8   first at 0.3 s nobody left     pass? False\nafter_normalizer = onnx.load(\"ep10-walk.onnx\").graph.node[1].output[0]   # the output of Div\nonnx.utils.extract_model(\"ep10-walk.onnx\", \"normalizer.onnx\", [\"obs\"], [after_normalizer])\nnormalizer = ort.InferenceSession(\"normalizer.onnx\")\n\nreset(0)\nparts = read_parts(np.zeros(14), 0.3)\nfor label, order in [(\"contract\", CONTRACT), (\"swapped\", SWAPPED)]:\n    seen = normalizer.run(None, {\"obs\": line_up(parts, order)[None]})[0][0]\n    print(f\"{label:9s} first 6 numbers the network sees:\", seen[:6].round(1) + 0.0)\ncontract  first 6 numbers the network sees: [ 0.   0.   0.  -0.1  0.  -0.1]\nswapped   first 6 numbers the network sees: [ 0.   0.  -1.  -0.1  0.  33.4]",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#part-7-other-ways-to-break-it",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#part-7-other-ways-to-break-it",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Part 7: other ways to break it",
+    "text": "Part 7: other ways to break it\n\n\n\nWhat’s wrong\nThe mistake\n\n\n\n\nthe file\nno normalizer (from Lab 1)\n\n\nthe zero point\nraw joint angles, standing pose not taken off\n\n\nthe units\ngyro in degrees per second\n\n\nthe timing\nlast action forgotten, zeros instead\n\n\n\nonnx.utils.extract_model(\"ep10-walk.onnx\", \"no-normalizer.onnx\", [after_normalizer], [\"actions\"])\nbare = ort.InferenceSession(\"no-normalizer.onnx\")\n\ndef raw_angles(parts):\n    parts[\"angles\"] = parts[\"angles\"] + HOME\ndef gyro_in_degrees(parts):\n    parts[\"gyro\"] = np.degrees(parts[\"gyro\"])\ndef no_last_action(parts):\n    parts[\"last action\"] = np.zeros(14)\n\nfalls_bare = test(\"no normalizer\", brain=bare)\ntest(\"raw joint angles\", mistake=raw_angles)\ntest(\"gyro in degrees\", mistake=gyro_in_degrees)\nfalls_forgot = test(\"last action forgotten\", mistake=no_last_action)\nno normalizer              fell 8 of 8   first at 0.8 s nobody left     pass? False\nraw joint angles           fell 8 of 8   first at 1.2 s nobody left     pass? False\ngyro in degrees            fell 5 of 8   first at 0.6 s speed 0.00 m/s  pass? False\nlast action forgotten      fell 0 of 8   -              speed 0.00 m/s  pass? False",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#part-8-back-to-our-predictions",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#part-8-back-to-our-predictions",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Part 8: back to our predictions",
+    "text": "Part 8: back to our predictions\nmeasured = [len(falls_swapped), min(falls_swapped), len(falls_bare), len(falls_forgot)]\nfor (question, guess), real in zip(PREDICTION.items(), measured):\n    print(f\"{question:42s} predicted {guess!s:4s} measured {real}\")\ngyro and gravity swapped: falls of 8       predicted 4    measured 8\ngyro and gravity swapped: first fall (s)   predicted 3    measured 0.32\nno normalizer: falls of 8                  predicted 2    measured 8\nlast action forgotten: falls of 8          predicted 8    measured 0",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep13-deployment/ep13-lab2-cross-test.html#summary",
+    "href": "ep13-deployment/ep13-lab2-cross-test.html#summary",
+    "title": "Lab 2 — Walk in another simulator, then swap the observations",
+    "section": "Summary",
+    "text": "Summary\n\n\n\n\n\n\n\n\n\n\nFalls\nWalks\nPass\n\n\n\n\nfollowing the contract\nnone\nabout 0.16 m/s\n✅\n\n\ngyro and gravity swapped\nevery time, within about 1 second\n–\n❌\n\n\nno normalizer / raw angles\nevery time\n–\n❌\n\n\nlast action forgotten\nnone\nstands still\n❌\n\n\n\n\nNot one of them gave an error · we only saw it by testing in another simulator, with our own loop\nThe rule has to ask both does it fall? and does it do what we asked?\nPassing here is step zero of the safety ladder, not a guarantee that a real robot will walk\n\nExercise: swap \"angles\" and \"speeds\" · guess how many times it falls, then run it",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
     ]
   }
 ]
