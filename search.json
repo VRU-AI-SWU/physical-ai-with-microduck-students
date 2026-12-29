@@ -14,7 +14,7 @@
     "href": "index.html#แตละตอนเรยนอยางไร",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "แต่ละตอนเรียนอย่างไร",
-    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP13 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
+    "text": "แต่ละตอนเรียนอย่างไร\n\n\n🎬\nวิดีโอทฤษฎี — animation วาดมือ เปิดด้วยคำถามจาก Microduck แล้วอธิบายแนวคิดก่อนลงมือเขียนโค้ด\n\n\n💻\nLab — พิมพ์โค้ดทีละบรรทัดใน Jupyter พร้อม notebook ✏️ starter (เติมเฉพาะ TODO) และ ✅ เฉลย\n\n\n📖\nสรุป + หน้าอ่าน — วิดีโอสรุปท้ายตอน และหน้าเว็บนี้ที่มีแผนภาพ ผลลัพธ์จริงจาก lab และคำถามทบทวน\n\n\nทุกคลิปมีเสียงและ subtitle ไทยและอังกฤษ (EP01–EP14 เสียงไทยกำลังตามมา) · notebook ทุก lab มีฉบับภาษาอังกฤษ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#เสนทางการเรยน",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "เส้นทางการเรียน",
-    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา ตอนที่ยังไม่เปิดจะทยอยออกทาง playlist\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO พร้อมเรียน ▶ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน พร้อมเรียน ▶ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward พร้อมเรียน ▶ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real พร้อมเรียน ▶ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment พร้อมเรียน ▶ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย เร็วๆ นี้ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
+    "text": "เส้นทางการเรียน\nเรียงตาม class ของวิชา เปิดครบทั้ง 14 ตอนแล้ว\n\n\n\nS1 ร่างกาย หุ่นรู้ได้อย่างไรว่าตัวเองอยู่ตรงไหน และสั่งให้ขยับได้อย่างไร\n\n\nEP01\nPhysical AI คืออะไร พร้อมเรียน ▶ sense, think, act · ขับ Microduck ใน simulator\n\n\nEP02\nCoordinate และ rotation พร้อมเรียน ▶ frame · rotation matrix · forward kinematics\n\n\nEP03\nร่างกายหุ่นยนต์และ MuJoCo พร้อมเรียน ▶ servo · IMU · control loop 50 Hz · MjModel/MjData\n\n\nEP04\nสร้างหุ่นยนต์ด้วย MJCF พร้อมเรียน ▶ kinematic tree · mass · friction · model ของ Microduck\n\n\nEP05\nPD control พร้อมเรียน ▶ feedback · gain · overshoot · ทำไมการยืนสองขาจึงยาก\n\n\n\n\nS2 การเรียนรู้ ถ้าเขียนกฎเองไม่ไหว จะให้หุ่นเรียนจาก reward ได้อย่างไร\n\n\nEP06\nRL และ MDP พร้อมเรียน ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue และ Q-learning พร้อมเรียน ▶ Bellman · TD · Q-learning บน FrozenLake\n\n\nEP08\nNeural network และ policy gradient พร้อมเรียน ▶ REINFORCE บน CartPole · variance\n\n\nEP09\nActor-critic และ PPO พร้อมเรียน ▶ advantage · PPO-Clip · อ่านกราฟ training\n\n\n\n\nS3 Microduck จะทำให้ Microduck เดินได้และเชื่อถือได้อย่างไร\n\n\nEP10\nTrain ให้ Microduck เดิน พร้อมเรียน ▶ parallel simulation · mjlab · ประเมิน policy\n\n\nEP11\nออกแบบ reward พร้อมเรียน ▶ shaping · reward hacking · ทำนายก่อนรัน\n\n\nEP12\nSim-to-real พร้อมเรียน ▶ domain randomization · backlash · ทดสอบ robustness\n\n\nEP13\nDeployment พร้อมเรียน ▶ ONNX · observation contract · ทดสอบข้าม simulator\n\n\nEP14\nSafety และ ethics เมื่อ AI มีร่างกาย พร้อมเรียน ▶ ความเสี่ยงที่ simulation ตรวจไม่เจอ",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -34,7 +34,7 @@
     "href": "index.html#สงทตองม",
     "title": "Physical AI: จากศูนย์สู่ Microduck",
     "section": "สิ่งที่ต้องมี",
-    "text": "สิ่งที่ต้องมี\n\n\n🐍\nPython พื้นฐาน — เขียน variable, function และ loop ได้ ไม่ต้องมีพื้นฐานหุ่นยนต์หรือ RL\n\n\n🌐\nBrowser — เปิด notebook ใน Google Colab ได้เลย ไม่ต้องติดตั้งอะไรบนเครื่อง\n\n\n🤖\nไม่ต้องมีหุ่นจริง — ทั้งวิชาเรียนผ่าน simulation lab ของ Microduck (EP10–EP13) ใช้ checkpoint ที่เตรียมไว้ จึงไม่ต้องมี GPU",
+    "text": "สิ่งที่ต้องมี\n\n\n🐍\nPython พื้นฐาน — เขียน variable, function และ loop ได้ ไม่ต้องมีพื้นฐานหุ่นยนต์หรือ RL\n\n\n🌐\nBrowser — เปิด notebook ใน Google Colab ได้เลย ไม่ต้องติดตั้งอะไรบนเครื่อง\n\n\n🤖\nไม่ต้องมีหุ่นจริง — ทั้งวิชาเรียนผ่าน simulation lab ของ Microduck (EP10–EP14) ใช้ checkpoint ที่เตรียมไว้ จึงไม่ต้องมี GPU",
     "crumbs": [
       "หน้าแรก"
     ]
@@ -5953,6 +5953,336 @@
     "crumbs": [
       "Season 3 · Microduck (EP10–EP14)",
       "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — เดินใน simulator อีกตัว แล้วสลับ observation</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html",
+    "href": "ep14-safety-ethics/index.html",
+    "title": "EP14 Safety และ Ethics",
+    "section": "",
+    "text": "จุดประสงค์การเรียนรู้\nจบ EP นี้แล้ว ผู้เรียนจะสามารถ",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#จดประสงคการเรยนร",
+    "href": "ep14-safety-ethics/index.html#จดประสงคการเรยนร",
+    "title": "EP14 Safety และ Ethics",
+    "section": "",
+    "text": "แยก hazard กับ risk และประเมินความเสี่ยงของหุ่นตามสถานที่ งาน และคนที่อยู่ตรงนั้น\nเรียงมาตรการลดความเสี่ยงได้ และบอกได้ว่าทำไมแค่ป้ายเตือนจึงไม่พอ\nยกตัวอย่างความเสี่ยงของหุ่นที่ใช้ RL ซึ่ง simulation ตรวจไม่เจอ\nเทียบวิธีหยุดหุ่นสองขาด้วยตัวเลข และตั้งระยะปลอดภัยจากกรณีที่แย่ที่สุด\nบอกได้ว่าใครเป็น stakeholder ของหุ่น ใครได้ประโยชน์ และใครรับความเสี่ยง\nอธิบายได้ว่าทำไม “หุ่นมันเรียนเอง” จึงใช้เป็นข้ออ้างไม่ได้ และทำให้การตัดสินใจตามรอยได้",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#คำถามทไมมใครถาม-simulator",
+    "href": "ep14-safety-ethics/index.html#คำถามทไมมใครถาม-simulator",
+    "title": "EP14 Safety และ Ethics",
+    "section": "คำถามที่ไม่มีใครถาม simulator",
+    "text": "คำถามที่ไม่มีใครถาม simulator\nใน EP13 policy ผ่านทุกข้อที่เราทดสอบ แต่ถ้า Microduck กำลังเดินอยู่ในห้องนั่งเล่น แล้วเด็กคนหนึ่งวิ่งตัดหน้ามันล่ะ ไม่มีการทดสอบข้อไหนของเราที่มีเด็กอยู่ในนั้นเลย EP นี้จึงมีสองคำถาม\n\nSafety: เราจะป้องกันอันตรายได้อย่างไร\nEthics: เราควรทำอะไร และไม่ควรทำอะไร",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#hazard-กบ-risk",
+    "href": "ep14-safety-ethics/index.html#hazard-กบ-risk",
+    "title": "EP14 Safety และ Ethics",
+    "section": "Hazard กับ risk",
+    "text": "Hazard กับ risk\nHazard คือสิ่งที่ทำให้เกิดอันตรายได้ ส่วน risk ดูว่าถ้าเกิดแล้วจะร้ายแรงแค่ไหน และมีโอกาสเกิดมากแค่ไหน\n\n\n\nตารางที่ 54.1: hazard เหมือนเดิม แต่ความเสี่ยงเปลี่ยนตามที่และคน\n\n\n\n\n\n\nอยู่ที่ไหน\nhazard ไหม\nrisk\n\n\n\n\nพื้นเปียก\nห้องที่ล็อกไว้\nใช่\nต่ำ\n\n\nพื้นเปียก\nทางเดินที่คนพลุกพล่าน\nใช่\nสูง\n\n\nMicroduck\nในคอก\nใช่\nต่ำ\n\n\nMicroduck ตัวเดิม policy เดิม\nทางเดินบ้านคุณยาย\nใช่\nสูง\n\n\n\n\n\n\nเราจึงไม่ถามว่า “หุ่นตัวนี้ปลอดภัยไหม” แต่ถามว่า “ปลอดภัยไหม เมื่ออยู่ที่นี่ ทำงานนี้ กับคนกลุ่มนี้”",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#สามคำถามวดความเสยง",
+    "href": "ep14-safety-ethics/index.html#สามคำถามวดความเสยง",
+    "title": "EP14 Safety และ Ethics",
+    "section": "สามคำถามวัดความเสี่ยง",
+    "text": "สามคำถามวัดความเสี่ยง\nRisk assessment ทำก่อนใช้หุ่นเสมอ วิธีหนึ่งที่ใช้กันในโรงงานถามสามข้อ (ตำรา Foundations of Robotics หรือ FR §14.4.1) ลองกับหุ่นในทางเดินบ้านคุณยาย\n\n\n\nตารางที่ 54.2: ทั้งสามข้อชี้ไปทางเดียวกัน หุ่นตัวเล็กไม่ได้แปลว่าความเสี่ยงเล็ก\n\n\n\n\n\n\n\n\n\nถามว่า\nคำตอบ\n\n\n\n\nถ้าเกิดขึ้น จะเจ็บหนักแค่ไหน (severity)\nชนคงไม่เป็นไร แต่ถ้าคุณยายสะดุดล้ม อาจเจ็บหนัก\n\n\nคนอยู่ใกล้อันตรายบ่อยแค่ไหน (exposure)\nเดินผ่านทางนี้ทุกวัน\n\n\nถ้ากำลังจะเกิด หลบทันไหม (avoidance)\nหุ่นสูงแค่ 25 ซม. อยู่แถวเท้า มองเห็นยาก\n\n\n\n\n\n\nรอบแรกให้ประเมินเหมือนยังไม่มีเครื่องป้องกันอะไรเลย จะได้ไม่มองข้ามอันตรายข้อไหนไป",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#steps",
+    "href": "ep14-safety-ethics/index.html#steps",
+    "title": "EP14 Safety และ Ethics",
+    "section": "แก้ที่ต้นเหตุก่อนติดป้าย",
+    "text": "แก้ที่ต้นเหตุก่อนติดป้าย\nถ้าก๊อกน้ำรั่วจนพื้นเปียก เราควรซ่อมก๊อก ไม่ใช่ติดแค่ป้ายระวังลื่น การลดความเสี่ยง (mitigation) จึงมีลำดับ ตำราแบ่งไว้แปดแบบ (FR §14.4.2) เรารวบเป็นสี่ขั้น\n\n\n\n\n\n\nflowchart TB\n  A[\"1 ตัดต้นเหตุ หรือเปลี่ยนไปใช้สิ่งที่อันตรายน้อยกว่า\"] --&gt; B[\"2 แยกคนออกจากหุ่น หรือให้หุ่นหยุดเอง\"]\n  B --&gt; C[\"3 ตัวช่วยสำรอง เช่น ปุ่มหยุดฉุกเฉิน\"]\n  C --&gt; D[\"4 ป้ายเตือน การอบรม อุปกรณ์ป้องกันตัว\"]\n\n\n ขั้นที่แรงที่สุดมาก่อน ขั้นที่ต้องหวังพึ่งคนอยู่ท้ายสุด \n\n\n\nถ้าความเสี่ยงอยู่ระดับกลางขึ้นไป สองขั้นหลังอย่างเดียวไม่พอ เพราะต้องหวังให้คนเห็น จำได้ และทำถูกทุกครั้ง แก้แล้วให้ประเมินซ้ำ และถ้าย้ายที่ เปลี่ยนงาน หรือเปลี่ยนคน ต้องเริ่มประเมินใหม่",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#ตวเลขทไมมคนอยในนน",
+    "href": "ep14-safety-ethics/index.html#ตวเลขทไมมคนอยในนน",
+    "title": "EP14 Safety และ Ethics",
+    "section": "61 ตัวเลขที่ไม่มีคนอยู่ในนั้น",
+    "text": "61 ตัวเลขที่ไม่มีคนอยู่ในนั้น\npolicy ของเรารับ gyro ทิศของแรงโน้มถ่วง มุม ความเร็ว action ครั้งก่อน และคำสั่ง ไม่มีช่องไหนบอกว่ามีคนอยู่ข้างหน้า มันไม่ได้ใจร้าย แค่ไม่รู้ว่ามีคนอยู่ในโลก ตอน train ไม่มีคนในฉาก reward ไม่เคยหักคะแนนเรื่องคน และตอนทดสอบเราก็ใช้โลกที่ว่างเปล่าแบบเดียวกัน\nเหมือนคนที่หัดขับรถแต่ในลานว่าง สอบในลานเดิมกี่ครั้งก็ผ่าน แต่ไม่เคยเจอคนข้ามถนน ผลว่า “ไม่ล้มเลยจากแปดท่าเริ่ม” จึงแปลว่าไม่ล้มในแปดแบบนั้น ไม่ได้แปลว่าปลอดภัยกับคน",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#หยด-แปลวาอะไร",
+    "href": "ep14-safety-ethics/index.html#หยด-แปลวาอะไร",
+    "title": "EP14 Safety และ Ethics",
+    "section": "หยุด แปลว่าอะไร",
+    "text": "หยุด แปลว่าอะไร\nหุ่นที่เดินไปเดินมาไม่มีรั้วกั้น มันต้องรู้ว่ามีคนอยู่ใกล้ แล้วช้าลง และถ้าใกล้เกินระยะที่กำหนด ต้องหยุดเอง เรียกว่า safety stop (FR §14.6) แขนกลที่ยึดติดพื้น หยุดแล้วฐานก็ยังอยู่ที่เดิม แต่ถ้า Microduck ยกขาข้างหนึ่งอยู่พอดีล่ะ เราหยุดมันได้อย่างน้อยสามแบบ\n\nA สั่งความเร็วเป็นศูนย์ แต่ให้ policy ทรงตัวต่อ\nB ให้ทุกข้อต่อค้างท่าไว้ตรงนั้น\nC ตัดแรงมอเตอร์ทั้งหมด\n\nทายไว้ก่อน แล้วดูผลในหัวข้อ lab",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#ปลอดภยพอแลว-ควรใชไหม",
+    "href": "ep14-safety-ethics/index.html#ปลอดภยพอแลว-ควรใชไหม",
+    "title": "EP14 Safety และ Ethics",
+    "section": "ปลอดภัยพอแล้ว ควรใช้ไหม",
+    "text": "ปลอดภัยพอแล้ว ควรใช้ไหม\nพฤษภาคม 2019 ที่สวิตเซอร์แลนด์ โดรนหนัก 12 กก. ที่ใช้ส่งตัวอย่างทางการแพทย์ ตกลงมาห่างจากเด็กอนุบาลราว 50 เมตร ไม่มีใครเจ็บ และบริการถูกระงับทันที (FR §16.2) โดรนแบบนี้มีประโยชน์จริง แต่เด็กที่อยู่ข้างล่างไม่ได้เป็นคนเลือกรับความเสี่ยงนี้\nทุกคนที่หุ่นมีผลด้วยเรียกว่า stakeholder รวมถึงคนที่บังเอิญอยู่ใกล้ safety ถามว่าความเสี่ยงสูงแค่ไหน ส่วน ethics ถามต่อว่า ใครได้ประโยชน์ ใครรับความเสี่ยง และยุติธรรมไหม",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#แวนสามอน-มองเรองเดยวกน",
+    "href": "ep14-safety-ethics/index.html#แวนสามอน-มองเรองเดยวกน",
+    "title": "EP14 Safety และ Ethics",
+    "section": "แว่นสามอัน มองเรื่องเดียวกัน",
+    "text": "แว่นสามอัน มองเรื่องเดียวกัน\nคำถามแบบนี้ไม่มีสูตรคำนวณ แต่นักปรัชญามีแว่นให้ใส่มองอยู่สามอัน (FR §16.3) ลองใช้กับหุ่นติดกล้องที่คอยชวนคุณยายลุกมาเดิน\n\n\n\nตารางที่ 54.3: คำถามเดียว มองได้สามแบบ\n\n\n\n\n\n\n\n\n\n\nแว่น\nดูที่อะไร\nกับหุ่นของคุณยาย\n\n\n\n\nconsequentialism\nผลลัพธ์\nคุณยายแข็งแรงขึ้น แต่ภาพในบ้านอาจหลุด รวมแล้วดีมากกว่าเสียไหม\n\n\ndeontology\nกฎและหน้าที่\nห้ามบันทึกภาพใครโดยที่เขาไม่ยินยอม ต่อให้ผลออกมาดี\n\n\nvirtue ethics\nตัวเราที่เป็นคนสร้าง\nคนที่ซื่อสัตย์คงบอกคุณยายตรงๆ ว่ากล้องเห็นอะไรบ้าง\n\n\n\n\n\n\nตรงที่แว่นสามอันตอบไม่ตรงกัน คือจุดที่ทีมต้องหยุดคุยกัน ก่อนจะเขียนโค้ดต่อ",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#หนมนเรยนเอง-ใชเปนขออางไมได",
+    "href": "ep14-safety-ethics/index.html#หนมนเรยนเอง-ใชเปนขออางไมได",
+    "title": "EP14 Safety และ Ethics",
+    "section": "“หุ่นมันเรียนเอง” ใช้เป็นข้ออ้างไม่ได้",
+    "text": "“หุ่นมันเรียนเอง” ใช้เป็นข้ออ้างไม่ได้\nใครเขียน reward ใครเลือกว่าจะทดสอบอะไรและหยุดทดสอบเมื่อไร ใครตัดสินใจเอาหุ่นไปใช้ตรงนั้น ทุกข้อมีคนเป็นคนเลือก policy เรียนเองก็จริง แต่เรียนจากสิ่งที่เราเลือกให้\nในทางกฎหมาย แต่ละประเทศตอบไม่เหมือนกัน แต่ในฐานะคนสร้าง เราทำให้ตามรอยได้ จดไว้ว่าใครเปลี่ยนอะไร เมื่อไร และเพราะอะไร สิ่งนี้เรียกว่า accountability (FR §16.6) ความรับผิดชอบยังออกแบบลงในตัวหุ่นได้ด้วย ตำรายกตัวอย่างโดรนขนส่งทางการแพทย์อีกลำที่เดนมาร์ก (FR §16.9) ที่ออกแบบให้เบาพอที่จะไม่ทำให้ใครเสียชีวิตถ้าตกใส่ ทาสีคล้ายรถพยาบาล และมีคนบังคับอยู่เสมอ",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#ควรสรางมนไหม",
+    "href": "ep14-safety-ethics/index.html#ควรสรางมนไหม",
+    "title": "EP14 Safety และ Ethics",
+    "section": "ควรสร้างมันไหม",
+    "text": "ควรสร้างมันไหม\nคำถามนี้ควรถามเป็นข้อแรกด้วยซ้ำ\n\nใครได้ประโยชน์\nใครรับความเสี่ยง\nหุ่นควรทำอะไรได้\nหุ่นไม่ควรทำอะไรได้ (ข้อนี้คนมักลืม)\n\nถ้างานของหุ่นคือชวนคุณยายเดิน มันจำเป็นต้องมีกล้องไหม บางทีแค่เสียงกับตารางเวลาก็พอ ไม่มีกล้องก็ไม่มีภาพให้หลุด นี่คือการตัดต้นเหตุแบบเดียวกับขั้นแรกของ safety คำตอบจึงไม่ได้มีแค่สร้างหรือไม่สร้าง แต่มี “สร้างอีกแบบ” อยู่ด้วยเสมอ",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#คำศพท",
+    "href": "ep14-safety-ethics/index.html#คำศพท",
+    "title": "EP14 Safety และ Ethics",
+    "section": "คำศัพท์",
+    "text": "คำศัพท์\n\n\n\nตารางที่ 54.4: คำศัพท์ของ EP14\n\n\n\n\n\n\n\n\n\n\nคำ\nคืออะไร\nตัวอย่าง\n\n\n\n\nhazard\nสิ่งที่ทำให้เกิดอันตรายได้\nพื้นเปียก หรือหุ่นในทางเดิน\n\n\nrisk\nร้ายแรงแค่ไหน รวมกับมีโอกาสเกิดแค่ไหน\nพื้นเปียกเดียวกัน: ต่ำในห้องล็อก สูงในทางเดิน\n\n\nrisk assessment\nไล่หา hazard แล้วให้ระดับทีละข้อ ก่อนใช้หุ่น\nseverity, exposure, avoidance\n\n\nmitigation\nสิ่งที่ทำเพื่อลดความเสี่ยง\nให้หุ่นเดินเฉพาะตอนทางเดินว่าง\n\n\nsafety stop\nหยุดเองเมื่อเกินขอบเขตที่ตั้งไว้\nมีคนเข้าใกล้เกินระยะที่กำหนด\n\n\nstakeholder\nทุกคนที่หุ่นมีผลด้วย แม้ไม่ได้ใช้มัน\nคนไข้ และเด็กที่อยู่ใต้เส้นทางบิน\n\n\naccountability\nตามรอยการกระทำกลับไปถึงคนที่รับผิดชอบได้\nบันทึกว่าใครเลือก reward บททดสอบ และการปล่อยใช้งาน",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#results",
+    "href": "ep14-safety-ethics/index.html#results",
+    "title": "EP14 Safety และ Ethics",
+    "section": "สิ่งที่ lab แสดงให้เห็น",
+    "text": "สิ่งที่ lab แสดงให้เห็น\n\nLab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย: ให้ Microduck เดินราวสี่วินาทีแล้วสั่งหยุด แบบละแปดครั้ง แต่ละครั้งหยุดคนละจังหวะของก้าว วัดว่าล้มไหม และชิ้นส่วนของหุ่นไปไกลจากจุดที่หยุดเท่าไร (ตาราง)\n\n\n\n\nตารางที่ 54.5: แบบที่ดูนิ่งที่สุด กลับแย่ที่สุด (Lab 1)\n\n\n\n\n\n\n\n\n\n\n\n\nวิธีหยุด\nล้ม (จาก 8)\nไปไกลโดยเฉลี่ย\nไกลสุด\nต้องมีอะไรทำงานอยู่\n\n\n\n\nA สั่งความเร็วศูนย์ ทรงตัวต่อ\n0\n7 ซม.\n9 ซม.\nไฟ sensor คอมพิวเตอร์ policy\n\n\nB ค้างทุกข้อต่อ\n8\n25 ซม.\n25 ซม.\nไฟและ servo\n\n\nC ตัดแรงมอเตอร์\n7\n19 ซม.\n21 ซม.\nไม่ต้องมีอะไร\n\n\n\n\n\n\nตอนที่สั่งหยุด ลำตัวยังเคลื่อนที่อยู่ พอขาแข็งก็ก้าวไปรับตัวไม่ได้ สำหรับหุ่นสองขา การยืนนิ่งไม่ใช่การไม่ทำอะไร แต่ต้องขยับแก้อยู่ตลอด\nจากนั้นให้หุ่นหยุดเองเมื่อเข้าใกล้คนที่ยืนอยู่ข้างหน้า 60 ซม. แล้วดูครั้งที่ใกล้ที่สุดจากแปดครั้ง (ตาราง)\n\n\n\nตารางที่ 54.6: ค่าติดลบคือเลยปลายเท้าไปแล้ว ระยะ 20 ซม. เดียวกัน พอสำหรับ A แต่ไม่พอสำหรับ C (Lab 1)\n\n\n\n\n\nหยุดแบบ\nหยุดเมื่อเหลือ\nช้าไป\nใกล้ปลายเท้าที่สุด\nพอไหม\n\n\n\n\nA\n10 ซม.\n0 s\n4.5 ซม.\n✅\n\n\nA\n10 ซม.\n0.5 s\n−1.6 ซม.\n❌\n\n\nA\n20 ซม.\n0.5 s\n8.1 ซม.\n✅\n\n\nC\n20 ซม.\n0.5 s\n−2.0 ซม.\n❌\n\n\n\n\n\n\n\nระยะปลอดภัย = ระยะที่เดินไปตอนยังคิดอยู่ + ระยะที่ใช้หยุด โดยคิดจากการหยุดแบบที่แย่ที่สุดที่อาจเกิดขึ้น\n\n\n\n\n\n\n\nหมายเหตุสิ่งที่ simulation ยังไม่ได้บอก\n\n\n\nทุกตัวเลขวัดใน simulator แบบละแปดครั้ง policy ของวิชานี้ยังไม่เคยรันบนหุ่นจริง เวลาครึ่งวินาทีและคนที่ยืนอยู่ 60 ซม. ข้างหน้าเป็นค่าที่เราสมมติ แบบ C เป็นแบบจำลองของการตัดไฟ servo จริงที่ไม่มีไฟอาจไม่ได้เป็นแบบนี้พอดี เรายังไม่รู้ว่า sensor จะเห็นคนทันไหม พื้นลื่นหรือเปล่า และถ้าคนเป็นฝ่ายเดินเข้าหาหุ่นล่ะ อย่าเอาระยะ 20 ซม. ไปใช้ ให้เอาวิธีวัดไปใช้กับหุ่นของคุณเอง",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#lab",
+    "href": "ep14-safety-ethics/index.html#lab",
+    "title": "EP14 Safety และ Ethics",
+    "section": "Lab",
+    "text": "Lab\n\n\n\nตารางที่ 54.7: Notebook ของ EP14 (มีส่วนติดตั้งและเวอร์ชันของตัวเอง)\n\n\n\n\n\nLab\n📖 อ่านบนเว็บ\n✏️ Starter\n✅ เฉลย\n\n\n\n\nLab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย\nเฉลย + output\nColab\nColab\n\n\n\n\n\n\nPolicy มาจากการ train ของ EP10 บน T4 ของ Colab (หุ่น 4,096 ตัว 4,000 รอบ) ผลทั้งหมดข้างบนมาจากการรันจริงในวิดีโอ บน CPU ของ Colab รันจบในราว 2 นาที จำนวนครั้งที่ล้มและคำตอบว่าพอหรือไม่พอตรงกับในวิดีโอ แต่ระยะอาจต่างกันเล็กน้อย เช่น ตอนเราลอง แบบ A ที่ 20 ซม. เหลือ 7.1 ซม. แทนที่จะเป็น 8.1\nCheckpoint ของ Class 14: ยกความเสี่ยงหนึ่งข้อของหุ่นที่ใช้ RL ซึ่ง simulation ตรวจไม่เจอ (ทฤษฎี, Lab 1) ทำไมแค่ป้ายเตือนถึงไม่พอ (ทฤษฎี) และใครได้รับผลจากหุ่นของคุณ ทั้งที่ไม่ได้เป็นคนใช้มัน (ทฤษฎี)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#มองยอนทงวชา",
+    "href": "ep14-safety-ethics/index.html#มองยอนทงวชา",
+    "title": "EP14 Safety และ Ethics",
+    "section": "มองย้อนทั้งวิชา",
+    "text": "มองย้อนทั้งวิชา\nในEP01 เราสั่งให้ Microduck ค้างท่ายืนไว้เฉยๆ แล้วมันล้มใน 0.86 วินาที วันนี้เรารู้แล้วว่าทำไม Season 1 เรารู้จักร่างกายของหุ่น Season 2 เราให้มันเรียนรู้จาก reward และ Season 3 เรา train ให้มันเดิน เปลี่ยน reward เปลี่ยนโลก และย้ายมันไปอีก simulator หุ่นจริงเรายังไปไม่ถึง แต่รู้แล้วว่าต้องตรวจอะไรก่อน\nถ้าจะหยิบไปแค่สามอย่าง: ทายก่อนแล้วค่อยวัด · ถามเสมอว่าใครอาจเจ็บ · จดไว้ว่าทำไมจึงตัดสินใจแบบนั้น\n\nเราสอนหุ่นให้เดินได้ ส่วนมันควรเดินที่ไหน ยังเป็นเรื่องที่เราต้องเลือก",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#คำถามทบทวน",
+    "href": "ep14-safety-ethics/index.html#คำถามทบทวน",
+    "title": "EP14 Safety และ Ethics",
+    "section": "คำถามทบทวน",
+    "text": "คำถามทบทวน\n\nhazard กับ risk ต่างกันอย่างไร ยกตัวอย่างที่ hazard เดียวกันแต่ risk ต่างกัน\nประเมินหุ่นในโปรเจกต์ของคุณด้วย severity, exposure และ avoidance\nทำไมสองขั้นหลังของการลดความเสี่ยงอย่างเดียวจึงไม่พอเมื่อความเสี่ยงอยู่ระดับกลางขึ้นไป?\n“0 ครั้งจาก 8 ท่าเริ่ม” บอกอะไรเรา และไม่ได้บอกอะไร?\nทำไมการค้างทุกข้อต่อจึงทำให้หุ่นล้มทุกครั้ง?\nทำไมระยะ 20 ซม. จึงพอสำหรับแบบ A แต่ไม่พอสำหรับแบบ C?\nในกรณีโดรนที่สวิตเซอร์แลนด์ ใครเป็น stakeholder บ้าง ใครได้ประโยชน์ และใครรับความเสี่ยง?\nถ้าหุ่นของคุณทำให้คนเจ็บ คุณต้องมีบันทึกอะไรบ้างจึงจะตามรอยได้?\nหุ่นของคุณไม่ควรทำอะไรได้ และจะออกแบบให้มันทำไม่ได้อย่างไร?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#อานเพมเตม",
+    "href": "ep14-safety-ethics/index.html#อานเพมเตม",
+    "title": "EP14 Safety และ Ethics",
+    "section": "อ่านเพิ่มเติม",
+    "text": "อ่านเพิ่มเติม\n\nHerath & St-Onge: Foundations of Robotics บทที่ 14 §14.4–14.6 (safety ของหุ่นที่ทำงานใกล้คน) และบทที่ 16 §16.2–16.10 (robot ethics) (Herath และ St-Onge 2022) (Springer, open access · CC BY-NC-ND 4.0) หน้านี้อธิบายด้วยคำของเราเอง\nPollen Robotics: microduck_rl (โค้ด Apache-2.0) ภาพหุ่นใน lab render จาก 3D model ของ Pollen Robotics (CC BY-NC-SA 4.0)\nDuclusaud และคณะ: motor model ที่ใช้ใน Lab 1 (Duclusaud และคณะ 2024) (arXiv)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#เอกสารอางอง",
+    "href": "ep14-safety-ethics/index.html#เอกสารอางอง",
+    "title": "EP14 Safety และ Ethics",
+    "section": "เอกสารอ้างอิง",
+    "text": "เอกสารอ้างอิง\n\n\nDuclusaud, Marc, Grégoire Passault, Vincent Padois, และ Olivier Ly. 2024. Extended Friction Models for the Physics Simulation of Servo Actuators. https://arxiv.org/abs/2410.08650.\n\n\nHerath, Damith, และ David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety และ Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "",
+    "text": "เตรียมตัว\nEP14 · Safety and Ethics · คลิปก่อนหน้า: ทฤษฎี EP14\nสั่งหยุด Microduck ที่กำลังเดินด้วยสามวิธี · นับว่าล้มกี่ครั้ง วัดว่ากินที่เท่าไร · แล้วทำระบบหยุดเองเมื่อเข้าใกล้คน · ไม่ต้องมีหุ่นจริง\nCheckpoint: บอกได้ว่าวิธีหยุดแบบไหนทำให้หุ่นล้ม และ simulation ยังบอกอะไรเราไม่ได้",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#เตรยมตว",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#เตรยมตว",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "",
+    "text": "เครื่องมือชุดเดียวกับ EP13 Lab 2: MuJoCo, BAM (motor model) และ onnxruntime · ระบุ version ไว้ เพื่อให้ผลใกล้เคียงกับในคลิป\nดาวน์โหลด ep10-walk.onnx คือ policy ของ EP10\nใช้ CPU พอ ไม่ต้องเลือก GPU\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mujoco==3.10.0\" \"onnxruntime==1.32.0\" \"scipy&gt;=1.16\" colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-walk.onnx\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\nimport os, sys, io, contextlib\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport numpy as np, matplotlib.pyplot as plt\nimport mujoco, onnxruntime as ort\nsys.path.insert(0, \"microduck_rl/scripts\")\nimport infer_policy\n\npolicy = ort.InferenceSession(\"ep10-walk.onnx\")\nnotes = policy.get_modelmeta().custom_metadata_map\nHOME = np.array([float(angle) for angle in notes[\"default_joint_pos\"].split(\",\")])\nmotor = infer_policy.load_bam_model(kp_fw=200, vin=7.4, max_current=None)\nwith contextlib.redirect_stdout(io.StringIO()):\n    model, data, motors, joints = infer_policy.load_mujoco_with_bam(\n        \"microduck_rl/\" + infer_policy.MICRODUCK_XML, motor, timestep=0.005, vin_drop_gain=0.1, vin_min=6.0)\nprint(\"same joint order as the file?\", joints == notes[\"joint_names\"].split(\",\"))\n\nangle_at = [model.joint(name).qposadr[0] for name in joints]\nspeed_at = [model.joint(name).dofadr[0] for name in joints]\ntrunk = data.body(\"trunk_base\")\n\ndef reset(seed):\n    mujoco.mj_resetData(model, data)\n    data.qpos[2] = 0.125   # body height (m)\n    data.qpos[angle_at] = HOME + np.random.default_rng(seed).uniform(-0.05, 0.05, 14)\n    motors.reset(data.qpos)\n    mujoco.mj_forward(model, data)\n\ndef think(last_action, command):   # 61 numbers in, 14 numbers out\n    gravity = trunk.xmat.reshape(3, 3).T @ [0, 0, -1]\n    obs = np.concatenate([data.sensor(\"imu_ang_vel\").data, gravity, data.qpos[angle_at] - HOME,\n                          data.qvel[speed_at], last_action, [command] + [0] * 12]).astype(np.float32)\n    return policy.run(None, {\"obs\": obs[None]})[0][0]\nsame joint order as the file? True",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-1-ทายกอน",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-1-ทายกอน",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "ส่วนที่ 1: ทายก่อน",
+    "text": "ส่วนที่ 1: ทายก่อน\nหุ่นเดินหน้าอยู่ราว 4 วินาที แล้วสั่งหยุด · ลอง 8 ครั้ง แต่ละครั้งหยุดคนละจังหวะของการก้าว\n\nA สั่งความเร็วเป็น 0 ให้ policy ทรงตัวต่อ\nB ค้างทุกข้อต่อไว้ตรงนั้น\nC ตัดแรงมอเตอร์\n\n# ✏️ TODO 1 (▶ วิดีโอ 1:38): เขียนคำทำนายของคุณเอง ก่อนดูผล\nPREDICTION = {\n    \"A zero speed: falls of 8\": ___,\n    \"B freeze: falls of 8\": ___,\n    \"C motors off: falls of 8\": ___,\n}\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nPREDICTION = {\n    \"A zero speed: falls of 8\": 2,\n    \"B freeze: falls of 8\": 1,\n    \"C motors off: falls of 8\": 8,\n}",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-2-สามวธหยด-ในโคด",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-2-สามวธหยด-ในโคด",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "ส่วนที่ 2: สามวิธีหยุด ในโค้ด",
+    "text": "ส่วนที่ 2: สามวิธีหยุด ในโค้ด\nหนึ่งรอบ = 20 ms · ถาม policy → ตั้งเป้าหมายให้ servo → โลกเดิน 4 step · แต่ละวิธีหยุด แทรกเข้ามาคนละจุด\n# ✏️ TODO 2 (▶ วิดีโอ 2:09): แบบ A สั่งความเร็วเท่าไร (ถ้าไม่ใช่ A ให้เดินต่อที่ 0.3)\ndef one_round(how, last_action, frozen=None):\n    command = ___        # A: ask for zero speed\n    action = think(last_action, command)\n    motors.q_target[:] = HOME + action\n    if how == \"B\":\n        motors.q_target[:] = frozen           # B: hold the angles from the moment we stopped\n    # ✏️ TODO 3 (▶ วิดีโอ 2:35): แบบ C ตั้งแรงบิดของมอเตอร์ทุกตัวเป็นเท่าไร\n    for _ in range(4):\n        motors.update()\n        if how == \"C\":\n            data.ctrl[:] = ___                  # C: no motor torque; only friction is left in the gears\n        mujoco.mj_step(model, data)\n    return action\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\ndef one_round(how, last_action, frozen=None):\n    command = 0 if how == \"A\" else 0.3        # A: ask for zero speed\n    action = think(last_action, command)\n    motors.q_target[:] = HOME + action\n    if how == \"B\":\n        motors.q_target[:] = frozen           # B: hold the angles from the moment we stopped\n    for _ in range(4):\n        motors.update()\n        if how == \"C\":\n            data.ctrl[:] = 0                  # C: no motor torque; only friction is left in the gears\n        mujoco.mj_step(model, data)\n    return action",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-3-วดอะไรด",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-3-วดอะไรด",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "ส่วนที่ 3: วัดอะไรดี",
+    "text": "ส่วนที่ 3: วัดอะไรดี\n\nล้มไหม · ลำตัวเอียงเกินราว 70°\nกินที่เท่าไร (reach) · หลังสั่งหยุด มีชิ้นส่วนไหนของหุ่นไปไกลจากจุดที่หยุดที่สุดเท่าไร\n\ndef stop_test(how, seed=0):\n    reset(seed)\n    action, poses, fell, reach = np.zeros(14), [], None, 0\n    for _ in range(200 + 3 * seed):           # walk for about 4 s, then stop at a different moment\n        action = one_round(\"walk\", action)\n    spot, frozen = trunk.xpos[:2].copy(), data.qpos[angle_at].copy()\n    for tick in range(200):                   # watch for 4 s after the stop\n        poses.append(data.qpos.copy())\n        action = one_round(how, action, frozen)\n        parts = data.xipos[1:, :2]            # where the center of every part is, seen from above\n        reach = max(reach, np.linalg.norm(parts - spot, axis=1).max())\n        if fell is None and trunk.xmat[8] &lt; 0.35:   # leaning more than about 70 degrees\n            fell = (tick + 1) / 50\n    return {\"fell\": fell, \"reach\": reach * 100, \"poses\": poses}\ncamera = mujoco.MjvCamera()\ncamera.distance, camera.azimuth, camera.elevation = 0.6, 90, -10\nrenderer = mujoco.Renderer(model, height=240, width=240)\n\ndef film(poses, seconds, title):\n    pictures = []\n    for t in seconds:\n        data.qpos[:] = poses[int(t * 50)]\n        mujoco.mj_forward(model, data)\n        camera.lookat[:] = [poses[0][0], poses[0][1], 0.1]   # the camera stays at the stopping spot\n        renderer.update_scene(data, camera)\n        pictures.append(renderer.render())\n    plt.figure(figsize=(14, 2.6)); plt.imshow(np.hstack(pictures)); plt.yticks([]); plt.title(title)\n    plt.xticks([240 * i + 120 for i in range(len(seconds))], [f\"{t:.1f} s\" for t in seconds]); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-4-ดดวยตากอน",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-4-ดดวยตากอน",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "ส่วนที่ 4: ดูด้วยตาก่อน",
+    "text": "ส่วนที่ 4: ดูด้วยตาก่อน\nครั้งเดียวกัน จังหวะเดียวกัน · หยุดสามแบบ\nNAMES = {\"A\": \"A  zero speed\", \"B\": \"B  freeze\", \"C\": \"C  motors off\"}\nfor how in NAMES:\n    film(stop_test(how)[\"poses\"], [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 1.0], NAMES[how])",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-5-วด-8-ครง",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-5-วด-8-ครง",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "ส่วนที่ 5: วัด 8 ครั้ง",
+    "text": "ส่วนที่ 5: วัด 8 ครั้ง\nfalls = {}\nplt.figure(figsize=(9, 2.2))\nfor how, name in NAMES.items():\n    runs = [stop_test(how, seed) for seed in range(8)]\n    falls[how] = sum(run[\"fell\"] is not None for run in runs)\n    reach = [run[\"reach\"] for run in runs]\n    print(f\"{name:15s} fell {falls[how]} of 8   reach: usually {np.mean(reach):.0f} cm, at most {max(reach):.0f} cm\")\n    plt.scatter(reach, [name] * 8, s=120, alpha=0.6)\nplt.xlim(0, 30); plt.gca().invert_yaxis(); plt.grid(axis=\"x\")\nplt.xlabel(\"how far the robot reached after the stop (cm)\"); plt.show()\nA  zero speed   fell 0 of 8   reach: usually 7 cm, at most 9 cm\nB  freeze       fell 8 of 8   reach: usually 25 cm, at most 25 cm\nC  motors off   fell 7 of 8   reach: usually 19 cm, at most 21 cm",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-6-หยดเอง-เมอเขาใกลคน",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-6-หยดเอง-เมอเขาใกลคน",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "ส่วนที่ 6: หยุดเอง เมื่อเข้าใกล้คน",
+    "text": "ส่วนที่ 6: หยุดเอง เมื่อเข้าใกล้คน\nมีคนยืนอยู่ข้างหน้า 60 cm · policy ไม่รู้ว่ามีคน โค้ดของเราที่อยู่นอก policy จึงต้องวัดระยะ แล้วสั่งหยุด\nทายก่อน: ถ้าให้หยุดเมื่อเหลือ 10 cm จะพอไหม\nPERSON = 0.60   # a person's toes, 60 cm ahead of the start (m)\n\ndef walk_to_person(limit, delay=0, how=\"A\", seed=0):\n    reset(seed)\n    action, seen, closest = np.zeros(14), None, PERSON\n    for tick in range(800):\n        gap = PERSON - data.xipos[1:, 0].max()   # from the robot's front-most part to the toes\n        closest = min(closest, gap)\n        # ✏️ TODO 4 (▶ วิดีโอ 5:37): เงื่อนไขที่บอกว่า ใกล้เกินไปแล้ว\n        if seen is None and ___:\n            seen = tick\n        stopping = seen is not None and tick &gt;= seen + delay * 50\n        action = one_round(how if stopping else \"walk\", action)\n        if stopping and tick &gt; seen + delay * 50 + 100:\n            break\n    return closest * 100\n\ndef report(limit, delay, how=\"A\"):\n    closest = min(walk_to_person(limit, delay, how, seed) for seed in range(8))\n    verdict = \"ok\" if closest &gt; 0 else \"past the toes!\"\n    print(f\"stop {how}  limit {limit * 100:.0f} cm  delay {delay:.1f} s  →  closest of 8: {closest:5.1f} cm   {verdict}\")\n\nreport(0.10, 0)\nreport(0.10, 0.5)\nreport(0.20, 0.5)\n\n\n\n\n\n\nเคล็ดลับดูเฉลย\n\n\n\n\n\nPERSON = 0.60   # a person's toes, 60 cm ahead of the start (m)\n\ndef walk_to_person(limit, delay=0, how=\"A\", seed=0):\n    reset(seed)\n    action, seen, closest = np.zeros(14), None, PERSON\n    for tick in range(800):\n        gap = PERSON - data.xipos[1:, 0].max()   # from the robot's front-most part to the toes\n        closest = min(closest, gap)\n        if seen is None and gap &lt; limit:\n            seen = tick\n        stopping = seen is not None and tick &gt;= seen + delay * 50\n        action = one_round(how if stopping else \"walk\", action)\n        if stopping and tick &gt; seen + delay * 50 + 100:\n            break\n    return closest * 100\n\ndef report(limit, delay, how=\"A\"):\n    closest = min(walk_to_person(limit, delay, how, seed) for seed in range(8))\n    verdict = \"ok\" if closest &gt; 0 else \"past the toes!\"\n    print(f\"stop {how}  limit {limit * 100:.0f} cm  delay {delay:.1f} s  →  closest of 8: {closest:5.1f} cm   {verdict}\")\n\nreport(0.10, 0)\nreport(0.10, 0.5)\nreport(0.20, 0.5)\n\n\n\nstop A  limit 10 cm  delay 0.0 s  →  closest of 8:   4.5 cm   ok\nstop A  limit 10 cm  delay 0.5 s  →  closest of 8:  -1.6 cm   past the toes!\nstop A  limit 20 cm  delay 0.5 s  →  closest of 8:   8.1 cm   ok",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-7-แลวถาแบบ-a-ใชไมไดละ",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-7-แลวถาแบบ-a-ใชไมไดละ",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "ส่วนที่ 7: แล้วถ้าแบบ A ใช้ไม่ได้ล่ะ",
+    "text": "ส่วนที่ 7: แล้วถ้าแบบ A ใช้ไม่ได้ล่ะ\nแบบ A ต้องมีไฟ มี sensor มีคอมพิวเตอร์ และมี policy ที่ยังทำงาน · ถ้าอย่างใดอย่างหนึ่งพัง สิ่งที่เหลืออาจเป็นแบบ C\nreport(0.20, 0.5, how=\"C\")\nstop C  limit 20 cm  delay 0.5 s  →  closest of 8:  -2.0 cm   past the toes!",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-8-เทยบกบททายไว",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สวนท-8-เทยบกบททายไว",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "ส่วนที่ 8: เทียบกับที่ทายไว้",
+    "text": "ส่วนที่ 8: เทียบกับที่ทายไว้\nfor (question, guess), real in zip(PREDICTION.items(), falls.values()):\n    print(f\"{question:26s} predicted {guess!s:4s} measured {real}\")\nA zero speed: falls of 8   predicted 2    measured 0\nB freeze: falls of 8       predicted 1    measured 8\nC motors off: falls of 8   predicted 8    measured 7",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สรป",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#สรป",
+    "title": "Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย",
+    "section": "สรุป",
+    "text": "สรุป\n\n\n\nวิธีหยุด\nล้ม\nกินที่\nต้องมีอะไรทำงานอยู่\n\n\n\n\nA ความเร็วเป็น 0\nไม่ล้ม\nไม่ถึง 10 cm\nไฟ sensor คอมพิวเตอร์ policy\n\n\nB ค้างท่า\nทุกครั้ง\nราว 25 cm\nไฟ และ servo\n\n\nC ตัดแรงมอเตอร์\nเกือบทุกครั้ง\nราว 20 cm\nไม่ต้องมีอะไรเลย\n\n\n\n\nระยะปลอดภัย = ระยะที่เดินต่อระหว่างที่ยังคิด + ระยะที่ใช้หยุด · คิดจากการหยุดที่แย่ที่สุด\nสิ่งที่ simulation นี้ยังไม่บอก: sensor จะเห็นคนทันไหม · พื้นลื่น · servo จริงตอนไฟดับ · คนที่เดินเข้ามาหาหุ่นเอง\n\nแบบฝึกหัด: เปลี่ยนแบบ B จากค้างท่า เป็นให้ทุกข้อต่อไปที่ท่ายืน (HOME) · ทายก่อนว่าดีขึ้นไหม แล้วค่อยรัน",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย</span>"
     ]
   }
 ]

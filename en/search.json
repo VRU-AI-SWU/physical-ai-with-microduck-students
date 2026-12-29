@@ -14,7 +14,7 @@
     "href": "index.html#how-each-episode-works",
     "title": "Physical AI: From Zero to Microduck",
     "section": "How each episode works",
-    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP13: Thai audio coming) · every lab has an English notebook",
+    "text": "How each episode works\n\n\n🎬\nTheory video — a hand-drawn animation that opens with a question from Microduck and explains the idea before any code\n\n\n💻\nLabs — code typed line by line in Jupyter, with a ✏️ starter notebook (fill in the TODOs) and a ✅ solution\n\n\n📖\nRecap + reading page — a recap video and this site’s page with diagrams, real lab results, and review questions\n\n\nEvery video has English and Thai audio and subtitles (EP01–EP14: Thai audio coming) · every lab has an English notebook",
     "crumbs": [
       "Home"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#learning-path",
     "title": "Physical AI: From Zero to Microduck",
     "section": "Learning path",
-    "text": "Learning path\nIn the order of the course’s classes. Episodes not yet released will arrive in the playlist.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk ready ▶ parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nDesigning the reward ready ▶ shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real ready ▶ domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment ready ▶ ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body coming soon risks that simulation can’t catch",
+    "text": "Learning path\nIn the order of the course’s classes. All 14 episodes are out.\n\n\n\nS1 The Body How does a robot know where it is, and how do we make it move?\n\n\nEP01\nWhat is Physical AI? ready ▶ sense, think, act · driving Microduck in a simulator\n\n\nEP02\nCoordinates and rotation ready ▶ frames · rotation matrices · forward kinematics\n\n\nEP03\nThe robot body and MuJoCo ready ▶ servos · IMU · the 50 Hz control loop · MjModel/MjData\n\n\nEP04\nBuilding a robot with MJCF ready ▶ kinematic trees · mass · friction · the Microduck model\n\n\nEP05\nPD control ready ▶ feedback · gains · overshoot · why standing on two legs is hard\n\n\n\n\nS2 Learning If we can’t write the rules by hand, how can a robot learn from reward?\n\n\nEP06\nRL and MDPs ready ▶ state · action · reward · return · Gymnasium\n\n\nEP07\nValue and Q-learning ready ▶ Bellman · TD · Q-learning on FrozenLake\n\n\nEP08\nNeural networks and policy gradient ready ▶ REINFORCE on CartPole · variance\n\n\nEP09\nActor-critic and PPO ready ▶ advantage · PPO-Clip · reading training plots\n\n\n\n\nS3 Microduck How do we make Microduck walk, reliably?\n\n\nEP10\nTraining Microduck to walk ready ▶ parallel simulation · mjlab · evaluating a policy\n\n\nEP11\nDesigning the reward ready ▶ shaping · reward hacking · predict before you run\n\n\nEP12\nSim-to-real ready ▶ domain randomization · backlash · robustness tests\n\n\nEP13\nDeployment ready ▶ ONNX · the observation contract · cross-simulator tests\n\n\nEP14\nSafety and ethics when AI has a body ready ▶ risks that simulation can’t catch",
     "crumbs": [
       "Home"
     ]
@@ -34,7 +34,7 @@
     "href": "index.html#what-you-need",
     "title": "Physical AI: From Zero to Microduck",
     "section": "What you need",
-    "text": "What you need\n\n\n🐍\nBasic Python — variables, functions, and loops; no robotics or RL background needed\n\n\n🌐\nA browser — open the notebooks in Google Colab; nothing to install\n\n\n🤖\nNo physical robot — the whole course runs in simulation; the Microduck labs (EP10–EP13) use prepared checkpoints, so no GPU is needed",
+    "text": "What you need\n\n\n🐍\nBasic Python — variables, functions, and loops; no robotics or RL background needed\n\n\n🌐\nA browser — open the notebooks in Google Colab; nothing to install\n\n\n🤖\nNo physical robot — the whole course runs in simulation; the Microduck labs (EP10–EP14) use prepared checkpoints, so no GPU is needed",
     "crumbs": [
       "Home"
     ]
@@ -5953,6 +5953,336 @@
     "crumbs": [
       "Season 3 · Microduck (EP10–EP14)",
       "<span class='chapter-number'>53</span>  <span class='chapter-title'>Lab 2 — Walk in another simulator, then swap the observations</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html",
+    "href": "ep14-safety-ethics/index.html",
+    "title": "EP14 Safety and Ethics",
+    "section": "",
+    "text": "Learning objectives\nBy the end of this EP, you will be able to",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#learning-objectives",
+    "href": "ep14-safety-ethics/index.html#learning-objectives",
+    "title": "EP14 Safety and Ethics",
+    "section": "",
+    "text": "tell a hazard from a risk, and assess a robot’s risk for the place, the job and the people there\nput the ways to lower a risk in order, and say why a warning sign isn’t enough\nname a risk of an RL robot that simulation wouldn’t catch\ncompare ways to stop a two-legged robot with numbers, and set a safe distance from the worst case\nsay who a robot’s stakeholders are, who benefits, and who carries the risk\nexplain why “it learned by itself” is no excuse, and make decisions traceable",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#nobody-asked-about-the-child",
+    "href": "ep14-safety-ethics/index.html#nobody-asked-about-the-child",
+    "title": "EP14 Safety and Ethics",
+    "section": "Nobody asked about the child",
+    "text": "Nobody asked about the child\nIn EP13, the policy passed every test we gave it. But what if Microduck is walking across a living room, and a child runs right in front of it? None of our tests had a child in them. So this EP has two questions.\n\nSafety: how do we prevent harm?\nEthics: what should we do, and what shouldn’t we?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#a-hazard-isnt-a-risk",
+    "href": "ep14-safety-ethics/index.html#a-hazard-isnt-a-risk",
+    "title": "EP14 Safety and Ethics",
+    "section": "A hazard isn’t a risk",
+    "text": "A hazard isn’t a risk\nA hazard is anything that could cause harm. Risk is about how bad that harm could be, and how likely it is to happen.\n\n\n\nTable 54.1: The hazard stays the same; the risk changes with the place and the people\n\n\n\n\n\n\n\n\n\n\n\n\nWhere\nA hazard?\nRisk\n\n\n\n\na wet floor\na locked room\nyes\nlow\n\n\na wet floor\na busy hallway\nyes\nhigh\n\n\nMicroduck\ninside a fence\nyes\nlow\n\n\nthe same Microduck, the same policy\ngrandma’s hallway\nyes\nhigh\n\n\n\n\n\n\nSo we don’t ask “is this robot safe?” We ask “is it safe here, doing this job, around these people?”",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#three-questions-to-rate-a-risk",
+    "href": "ep14-safety-ethics/index.html#three-questions-to-rate-a-risk",
+    "title": "EP14 Safety and Ethics",
+    "section": "Three questions to rate a risk",
+    "text": "Three questions to rate a risk\nA risk assessment comes before the robot is ever used. One method from industry asks three questions (the textbook Foundations of Robotics, or FR, §14.4.1). Let’s try them on the robot in grandma’s hallway.\n\n\n\nTable 54.2: All three answers point the same way: a small robot doesn’t mean a small risk\n\n\n\n\n\n\n\n\n\nQuestion\nAnswer\n\n\n\n\nIf it happens, how badly could someone be hurt? (severity)\na bump is probably fine, but if she trips over it, it could be serious\n\n\nHow often are people near the hazard? (exposure)\nshe walks here every day\n\n\nIf it’s about to happen, can they get out of the way? (avoidance)\nit’s only 25 cm tall, down by her feet, hard to notice\n\n\n\n\n\n\nThe first time through, rate everything as if there were no protection at all, so you don’t overlook a hazard.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#steps",
+    "href": "ep14-safety-ethics/index.html#steps",
+    "title": "EP14 Safety and Ethics",
+    "section": "Fix the cause before you put up a sign",
+    "text": "Fix the cause before you put up a sign\nIf a leaking tap is making the floor wet, fix the tap, don’t just put up a sign that says “slippery”. So the ways to lower a risk (mitigation) come in an order. The textbook lists eight kinds (FR §14.4.2); we group them into four steps.\n\n\n\n\n\n\nflowchart TB\n  A[\"1 remove the cause, or replace it\"] --&gt; B[\"2 keep people and robot apart, or stop by itself\"]\n  B --&gt; C[\"3 backups, like an emergency stop button\"]\n  C --&gt; D[\"4 warning signs, training, protective gear\"]\n\n\n The strongest step comes first; the one that counts on people comes last \n\n\n\nIf the risk is medium or higher, the last two steps aren’t enough by themselves: they count on people to notice, remember, and do the right thing every time. After the fix, assess it again. If the place, the job or the people change, start a new assessment.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#numbers-and-nobody-in-them",
+    "href": "ep14-safety-ethics/index.html#numbers-and-nobody-in-them",
+    "title": "EP14 Safety and Ethics",
+    "section": "61 numbers, and nobody in them",
+    "text": "61 numbers, and nobody in them\nOur policy takes in the gyro, the direction of gravity, the angles, the speeds, the last action and the command. Not one of them says there’s a person in front. It isn’t cruel; it just doesn’t know that people exist. There were no people in training, the reward never mentioned them, and we tested it in the same kind of empty world.\nIt’s like someone who has only practiced driving in an empty lot. They can pass the test in that lot every time, without ever meeting a person crossing the road. So “zero falls from eight starts” means it didn’t fall in those eight cases. It doesn’t mean it’s safe around people.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#what-does-stop-mean",
+    "href": "ep14-safety-ethics/index.html#what-does-stop-mean",
+    "title": "EP14 Safety and Ethics",
+    "section": "What does “stop” mean?",
+    "text": "What does “stop” mean?\nA robot that walks around has no fence. It has to know when someone is near and slow down, and if they get closer than a set distance, stop by itself. That’s a safety stop (FR §14.6). An arm bolted to the floor stops, and its base is still right there. But what if Microduck has one foot in the air? There are at least three ways to stop it.\n\nA command zero speed, but let the policy keep balancing\nB freeze every joint right where it is\nC cut all power to the motors\n\nMake a guess, then see what the lab shows.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#safe-enough.-should-we-use-it",
+    "href": "ep14-safety-ethics/index.html#safe-enough.-should-we-use-it",
+    "title": "EP14 Safety and Ethics",
+    "section": "Safe enough. Should we use it?",
+    "text": "Safe enough. Should we use it?\nIn May 2019, in Switzerland, a 12 kg drone used to deliver medical samples crashed about 50 m from a group of kindergarten children. Nobody was hurt, and the service was suspended right away (FR §16.2). A drone like this is truly useful, but the children below never chose to take that risk.\nEveryone a robot affects is a stakeholder, including people who just happen to be nearby. Safety asks how high the risk is. Ethics goes on to ask who gets the benefit, who carries the risk, and whether that’s fair.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#three-pairs-of-glasses",
+    "href": "ep14-safety-ethics/index.html#three-pairs-of-glasses",
+    "title": "EP14 Safety and Ethics",
+    "section": "Three pairs of glasses",
+    "text": "Three pairs of glasses\nThere’s no formula for questions like this, but philosophers offer three pairs of glasses to look through (FR §16.3). Let’s try them on a robot with a camera that encourages grandma to get up and walk.\n\n\n\nTable 54.3: One question, seen three ways\n\n\n\n\n\n\n\n\n\n\nGlasses\nLook at\nGrandma’s robot\n\n\n\n\nconsequentialism\nthe results\nshe gets stronger, but pictures of her home might leak: more good than harm?\n\n\ndeontology\nrules and duties\nnever record someone without their consent, even if the results would be good\n\n\nvirtue ethics\nus, the builders\nan honest person would tell her plainly what the camera can see\n\n\n\n\n\n\nThe place where the three disagree is exactly where the team should stop and talk, before writing more code.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#it-learned-by-itself-is-no-excuse",
+    "href": "ep14-safety-ethics/index.html#it-learned-by-itself-is-no-excuse",
+    "title": "EP14 Safety and Ethics",
+    "section": "“It learned by itself” is no excuse",
+    "text": "“It learned by itself” is no excuse\nWho wrote the reward? Who chose what to test, and when to stop testing? Who decided to use the robot in that place? Every one of those was somebody’s choice. The policy did learn by itself, but from what we chose to give it.\nThe law answers this differently in different countries. But as builders, we can make things traceable: write down who changed what, when, and why. That’s accountability (FR §16.6). Responsibility can also be designed into the robot itself. The textbook describes another medical drone, in Denmark (FR §16.9): light enough that it wouldn’t kill someone if it fell on them, painted like an ambulance, and always flown by a person.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#should-we-build-it-at-all",
+    "href": "ep14-safety-ethics/index.html#should-we-build-it-at-all",
+    "title": "EP14 Safety and Ethics",
+    "section": "Should we build it at all?",
+    "text": "Should we build it at all?\nThis question should really come first.\n\nWho benefits?\nWho carries the risk?\nWhat should the robot be able to do?\nWhat should it not be able to do? (people often forget this one)\n\nIf the robot’s job is to get grandma walking, does it need a camera? Maybe a voice and a schedule are enough. With no camera, there are no pictures to leak. That’s removing the cause, just like step one in safety. So the answer isn’t only “build it” or “don’t build it”. There’s always “build it differently”.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#terms",
+    "href": "ep14-safety-ethics/index.html#terms",
+    "title": "EP14 Safety and Ethics",
+    "section": "Terms",
+    "text": "Terms\n\n\n\nTable 54.4: EP14’s terms\n\n\n\n\n\n\n\n\n\n\nTerm\nWhat it is\nExample\n\n\n\n\nhazard\nanything that could cause harm\na wet floor, or a robot in a hallway\n\n\nrisk\nhow bad the harm could be, combined with how likely it is\nthe same wet floor: low in a locked room, high in a hallway\n\n\nrisk assessment\nlisting the hazards, then rating each one, before the robot is used\nseverity, exposure, avoidance\n\n\nmitigation\nanything we do to lower a risk\nlet the robot walk only when the hallway is empty\n\n\nsafety stop\nstopping automatically when a limit is crossed\nsomeone comes closer than the set distance\n\n\nstakeholder\nanyone a robot affects, even if they never use it\nthe patient, and the children under the flight path\n\n\naccountability\nbeing able to trace an action back to the people responsible for it\na log of who chose the reward, the tests and the release",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#results",
+    "href": "ep14-safety-ethics/index.html#results",
+    "title": "EP14 Safety and Ethics",
+    "section": "What the lab shows",
+    "text": "What the lab shows\n\nLab 1 — How should a walking robot stop? Microduck walks for about four seconds, then we stop it, eight times for each way, each at a different moment of its step. Does it fall, and how far does any part of it get from the stopping spot? (table)\n\n\n\n\nTable 54.5: The stop that looks the stillest is the worst (Lab 1)\n\n\n\n\n\n\n\n\n\n\n\n\nHow it stops\nFalls (of 8)\nUsual reach\nFarthest\nWhat has to be working\n\n\n\n\nA zero speed, keep balancing\n0\n7 cm\n9 cm\npower, sensors, computer, policy\n\n\nB freeze every joint\n8\n25 cm\n25 cm\npower and servos\n\n\nC motors off\n7\n19 cm\n21 cm\nnothing\n\n\n\n\n\n\nWhen we say stop, the body is still moving, and locked legs can’t step to catch it. For a robot on two legs, standing still isn’t doing nothing: it takes small corrections all the time.\nThen we make the robot stop by itself near a person standing 60 cm ahead, and look at the closest of eight tries (table).\n\n\n\nTable 54.6: A negative number is past the toes. The same 20 cm is enough for A, and not for C (Lab 1)\n\n\n\n\n\n\n\n\n\n\n\n\nStop\nStops when this is left\nDelay\nClosest to the toes\nEnough?\n\n\n\n\nA\n10 cm\n0 s\n4.5 cm\n✅\n\n\nA\n10 cm\n0.5 s\n−1.6 cm\n❌\n\n\nA\n20 cm\n0.5 s\n8.1 cm\n✅\n\n\nC\n20 cm\n0.5 s\n−2.0 cm\n❌\n\n\n\n\n\n\n\nsafe distance = how far it walks while it’s still thinking + how far it takes to stop, planned for the worst stop that could happen\n\n\n\n\n\n\n\nNoteWhat the simulation still can’t tell us\n\n\n\nEvery number comes from a simulator, with eight tries each; this course’s policy has never run on a real robot. The half-second delay and the person 60 cm ahead are our assumptions. C is a model of cutting the power, and a real servo that loses power may not behave exactly like this. We don’t know whether a sensor would see the person in time, whether the floor is slippery, or what happens if the person walks toward the robot. Don’t take the 20 cm; take the method, and measure your own robot.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#lab",
+    "href": "ep14-safety-ethics/index.html#lab",
+    "title": "EP14 Safety and Ethics",
+    "section": "Labs",
+    "text": "Labs\n\n\n\nTable 54.7: EP14’s notebook (with its own setup and versions)\n\n\n\n\n\nLab\n📖 On this site\n✏️ Starter\n✅ Solution\n\n\n\n\nLab 1 — How should a walking robot stop?\nanswers + outputs\nColab\nColab\n\n\n\n\n\n\nThe policy comes from EP10’s training run on a Colab T4 (4,096 robots, 4,000 rounds). All the results above come from the real run in the video. On a Colab CPU, the lab finishes in about 2 minutes. The falls and the verdicts matched the video, but the distances can differ a little: when we tried it, stop A at 20 cm left 7.1 cm instead of 8.1.\nClass 14 checkpoint: name one risk of an RL robot that simulation wouldn’t catch (theory, Lab 1), why a warning sign isn’t enough (theory), and who is affected by your robot even though they don’t use it (theory).",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#the-whole-course-looking-back",
+    "href": "ep14-safety-ethics/index.html#the-whole-course-looking-back",
+    "title": "EP14 Safety and Ethics",
+    "section": "The whole course, looking back",
+    "text": "The whole course, looking back\nIn EP01, we told Microduck to simply hold its standing pose, and it fell in 0.86 seconds. Today, we know why. In Season 1 we got to know the robot’s body. In Season 2 we let it learn from a reward. In Season 3 we trained it to walk, changed the reward, changed its world, and moved it to another simulator. We haven’t reached a real robot, but we know what to check first.\nIf you take only three things: predict first, then measure · always ask who could get hurt · write down why you made each decision.\n\nWe can teach a robot how to walk. Where it should walk is still up to us.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#review-questions",
+    "href": "ep14-safety-ethics/index.html#review-questions",
+    "title": "EP14 Safety and Ethics",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhat’s the difference between a hazard and a risk? Give an example of one hazard with two different risks.\nAssess the robot in your own project for severity, exposure and avoidance.\nWhy aren’t the last two steps enough by themselves when the risk is medium or higher?\nWhat does “0 falls from 8 starts” tell us, and what doesn’t it?\nWhy does freezing every joint make the robot fall every time?\nWhy is 20 cm enough for stop A, but not for stop C?\nIn the Swiss drone case, who are the stakeholders? Who benefits, and who carries the risk?\nIf your robot hurt someone, what records would you need to trace what happened?\nWhat should your robot not be able to do, and how would you design that in?",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#further-reading",
+    "href": "ep14-safety-ethics/index.html#further-reading",
+    "title": "EP14 Safety and Ethics",
+    "section": "Further reading",
+    "text": "Further reading\n\nHerath & St-Onge: Foundations of Robotics, ch. 14 §14.4–14.6 (safety for robots that work near people) and ch. 16 §16.2–16.10 (robot ethics) (Herath and St-Onge 2022) (Springer, open access · CC BY-NC-ND 4.0). This page explains the ideas in our own words.\nPollen Robotics: microduck_rl (code Apache-2.0). The robot pictures in the lab are rendered from Pollen Robotics’ 3D models (CC BY-NC-SA 4.0).\nDuclusaud et al.: the motor model used in Lab 1 (Duclusaud et al. 2024) (arXiv)",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/index.html#references",
+    "href": "ep14-safety-ethics/index.html#references",
+    "title": "EP14 Safety and Ethics",
+    "section": "References",
+    "text": "References\n\n\nDuclusaud, Marc, Grégoire Passault, Vincent Padois, and Olivier Ly. 2024. Extended Friction Models for the Physics Simulation of Servo Actuators. https://arxiv.org/abs/2410.08650.\n\n\nHerath, Damith, and David St-Onge. 2022. Foundations of Robotics: A Multidisciplinary Approach with Python and ROS. Springer. https://doi.org/10.1007/978-981-19-1983-1.",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>EP14 Safety and Ethics</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "",
+    "text": "Setup\nEP14 · Safety and Ethics · Previous video: EP14 theory\nStop a walking Microduck in three ways · count the falls, and measure the space it needs · then make it stop by itself when it gets close to a person · no real robot needed\nCheckpoint: you can say which ways of stopping make the robot fall, and what the simulation still can’t tell us",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#setup",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#setup",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "",
+    "text": "The same tools as EP13 Lab 2: MuJoCo, BAM (the motor model) and onnxruntime · fixed versions, so your results stay close to the video\nDownload ep10-walk.onnx, EP10’s policy\nA CPU is enough, no GPU needed\n\n!git clone -q https://github.com/pollen-robotics/microduck_rl\n!git -C microduck_rl checkout -q bae39f5\n%pip install -q \"mujoco==3.10.0\" \"onnxruntime==1.32.0\" \"scipy&gt;=1.16\" colorama\n%pip install -q --no-deps --ignore-requires-python \"git+https://github.com/Rhoban/bam.git@62bd8ce12154340be97e06f7f41a0ca8f116d967\"\n!wget -q -nc https://github.com/VRU-AI-SWU/physical-ai-with-microduck-students/raw/main/ep10-train-microduck-walk/ep10-walk.onnx\nNote: you may need to restart the kernel to use updated packages.\nNote: you may need to restart the kernel to use updated packages.\nimport os, sys, io, contextlib\nif \"google.colab\" in sys.modules:\n    os.environ[\"MUJOCO_GL\"] = \"egl\"   # Colab has no screen: render off-screen\nimport numpy as np, matplotlib.pyplot as plt\nimport mujoco, onnxruntime as ort\nsys.path.insert(0, \"microduck_rl/scripts\")\nimport infer_policy\n\npolicy = ort.InferenceSession(\"ep10-walk.onnx\")\nnotes = policy.get_modelmeta().custom_metadata_map\nHOME = np.array([float(angle) for angle in notes[\"default_joint_pos\"].split(\",\")])\nmotor = infer_policy.load_bam_model(kp_fw=200, vin=7.4, max_current=None)\nwith contextlib.redirect_stdout(io.StringIO()):\n    model, data, motors, joints = infer_policy.load_mujoco_with_bam(\n        \"microduck_rl/\" + infer_policy.MICRODUCK_XML, motor, timestep=0.005, vin_drop_gain=0.1, vin_min=6.0)\nprint(\"same joint order as the file?\", joints == notes[\"joint_names\"].split(\",\"))\n\nangle_at = [model.joint(name).qposadr[0] for name in joints]\nspeed_at = [model.joint(name).dofadr[0] for name in joints]\ntrunk = data.body(\"trunk_base\")\n\ndef reset(seed):\n    mujoco.mj_resetData(model, data)\n    data.qpos[2] = 0.125   # body height (m)\n    data.qpos[angle_at] = HOME + np.random.default_rng(seed).uniform(-0.05, 0.05, 14)\n    motors.reset(data.qpos)\n    mujoco.mj_forward(model, data)\n\ndef think(last_action, command):   # 61 numbers in, 14 numbers out\n    gravity = trunk.xmat.reshape(3, 3).T @ [0, 0, -1]\n    obs = np.concatenate([data.sensor(\"imu_ang_vel\").data, gravity, data.qpos[angle_at] - HOME,\n                          data.qvel[speed_at], last_action, [command] + [0] * 12]).astype(np.float32)\n    return policy.run(None, {\"obs\": obs[None]})[0][0]\nsame joint order as the file? True",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-1-guess-first",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-1-guess-first",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Part 1: guess first",
+    "text": "Part 1: guess first\nThe robot walks for about 4 seconds, then we stop it · 8 tries, each at a different moment of its step\n\nA command zero speed, the policy keeps balancing\nB freeze every joint right where it is\nC cut the motors’ power\n\n# ✏️ TODO 1 (▶ video 1:38): Write your own predictions before you see any results\nPREDICTION = {\n    \"A zero speed: falls of 8\": ___,\n    \"B freeze: falls of 8\": ___,\n    \"C motors off: falls of 8\": ___,\n}\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPREDICTION = {\n    \"A zero speed: falls of 8\": 2,\n    \"B freeze: falls of 8\": 1,\n    \"C motors off: falls of 8\": 8,\n}",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-2-three-ways-to-stop-as-code",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-2-three-ways-to-stop-as-code",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Part 2: three ways to stop, as code",
+    "text": "Part 2: three ways to stop, as code\nOne round = 20 ms · ask the policy → set the servos’ targets → the world takes 4 steps · each way of stopping cuts in at a different point\n# ✏️ TODO 2 (▶ video 2:09): What speed does A ask for? (if it isn't A, keep walking at 0.3)\ndef one_round(how, last_action, frozen=None):\n    command = ___        # A: ask for zero speed\n    action = think(last_action, command)\n    motors.q_target[:] = HOME + action\n    if how == \"B\":\n        motors.q_target[:] = frozen           # B: hold the angles from the moment we stopped\n    # ✏️ TODO 3 (▶ video 2:35): What does C set every motor's torque to?\n    for _ in range(4):\n        motors.update()\n        if how == \"C\":\n            data.ctrl[:] = ___                  # C: no motor torque; only friction is left in the gears\n        mujoco.mj_step(model, data)\n    return action\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\ndef one_round(how, last_action, frozen=None):\n    command = 0 if how == \"A\" else 0.3        # A: ask for zero speed\n    action = think(last_action, command)\n    motors.q_target[:] = HOME + action\n    if how == \"B\":\n        motors.q_target[:] = frozen           # B: hold the angles from the moment we stopped\n    for _ in range(4):\n        motors.update()\n        if how == \"C\":\n            data.ctrl[:] = 0                  # C: no motor torque; only friction is left in the gears\n        mujoco.mj_step(model, data)\n    return action",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-3-what-should-we-measure",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-3-what-should-we-measure",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Part 3: what should we measure?",
+    "text": "Part 3: what should we measure?\n\nDoes it fall? · the body leans more than about 70°\nHow far does it reach? · after the stop, how far does any part of the robot get from the spot where we stopped it?\n\ndef stop_test(how, seed=0):\n    reset(seed)\n    action, poses, fell, reach = np.zeros(14), [], None, 0\n    for _ in range(200 + 3 * seed):           # walk for about 4 s, then stop at a different moment\n        action = one_round(\"walk\", action)\n    spot, frozen = trunk.xpos[:2].copy(), data.qpos[angle_at].copy()\n    for tick in range(200):                   # watch for 4 s after the stop\n        poses.append(data.qpos.copy())\n        action = one_round(how, action, frozen)\n        parts = data.xipos[1:, :2]            # where the center of every part is, seen from above\n        reach = max(reach, np.linalg.norm(parts - spot, axis=1).max())\n        if fell is None and trunk.xmat[8] &lt; 0.35:   # leaning more than about 70 degrees\n            fell = (tick + 1) / 50\n    return {\"fell\": fell, \"reach\": reach * 100, \"poses\": poses}\ncamera = mujoco.MjvCamera()\ncamera.distance, camera.azimuth, camera.elevation = 0.6, 90, -10\nrenderer = mujoco.Renderer(model, height=240, width=240)\n\ndef film(poses, seconds, title):\n    pictures = []\n    for t in seconds:\n        data.qpos[:] = poses[int(t * 50)]\n        mujoco.mj_forward(model, data)\n        camera.lookat[:] = [poses[0][0], poses[0][1], 0.1]   # the camera stays at the stopping spot\n        renderer.update_scene(data, camera)\n        pictures.append(renderer.render())\n    plt.figure(figsize=(14, 2.6)); plt.imshow(np.hstack(pictures)); plt.yticks([]); plt.title(title)\n    plt.xticks([240 * i + 120 for i in range(len(seconds))], [f\"{t:.1f} s\" for t in seconds]); plt.show()",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-4-look-first",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-4-look-first",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Part 4: look first",
+    "text": "Part 4: look first\nThe same try, the same moment · three ways to stop\nNAMES = {\"A\": \"A  zero speed\", \"B\": \"B  freeze\", \"C\": \"C  motors off\"}\nfor how in NAMES:\n    film(stop_test(how)[\"poses\"], [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 1.0], NAMES[how])",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-5-measure-it-8-times",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-5-measure-it-8-times",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Part 5: measure it 8 times",
+    "text": "Part 5: measure it 8 times\nfalls = {}\nplt.figure(figsize=(9, 2.2))\nfor how, name in NAMES.items():\n    runs = [stop_test(how, seed) for seed in range(8)]\n    falls[how] = sum(run[\"fell\"] is not None for run in runs)\n    reach = [run[\"reach\"] for run in runs]\n    print(f\"{name:15s} fell {falls[how]} of 8   reach: usually {np.mean(reach):.0f} cm, at most {max(reach):.0f} cm\")\n    plt.scatter(reach, [name] * 8, s=120, alpha=0.6)\nplt.xlim(0, 30); plt.gca().invert_yaxis(); plt.grid(axis=\"x\")\nplt.xlabel(\"how far the robot reached after the stop (cm)\"); plt.show()\nA  zero speed   fell 0 of 8   reach: usually 7 cm, at most 9 cm\nB  freeze       fell 8 of 8   reach: usually 25 cm, at most 25 cm\nC  motors off   fell 7 of 8   reach: usually 19 cm, at most 21 cm",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-6-stop-by-itself-near-a-person",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-6-stop-by-itself-near-a-person",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Part 6: stop by itself, near a person",
+    "text": "Part 6: stop by itself, near a person\nA person stands 60 cm ahead · the policy doesn’t know that, so our own code, outside the policy, has to measure the distance and stop the robot\nGuess first: if it stops when 10 cm are left, is that enough?\nPERSON = 0.60   # a person's toes, 60 cm ahead of the start (m)\n\ndef walk_to_person(limit, delay=0, how=\"A\", seed=0):\n    reset(seed)\n    action, seen, closest = np.zeros(14), None, PERSON\n    for tick in range(800):\n        gap = PERSON - data.xipos[1:, 0].max()   # from the robot's front-most part to the toes\n        closest = min(closest, gap)\n        # ✏️ TODO 4 (▶ video 5:37): The condition that says: too close\n        if seen is None and ___:\n            seen = tick\n        stopping = seen is not None and tick &gt;= seen + delay * 50\n        action = one_round(how if stopping else \"walk\", action)\n        if stopping and tick &gt; seen + delay * 50 + 100:\n            break\n    return closest * 100\n\ndef report(limit, delay, how=\"A\"):\n    closest = min(walk_to_person(limit, delay, how, seed) for seed in range(8))\n    verdict = \"ok\" if closest &gt; 0 else \"past the toes!\"\n    print(f\"stop {how}  limit {limit * 100:.0f} cm  delay {delay:.1f} s  →  closest of 8: {closest:5.1f} cm   {verdict}\")\n\nreport(0.10, 0)\nreport(0.10, 0.5)\nreport(0.20, 0.5)\n\n\n\n\n\n\nTipShow answer\n\n\n\n\n\nPERSON = 0.60   # a person's toes, 60 cm ahead of the start (m)\n\ndef walk_to_person(limit, delay=0, how=\"A\", seed=0):\n    reset(seed)\n    action, seen, closest = np.zeros(14), None, PERSON\n    for tick in range(800):\n        gap = PERSON - data.xipos[1:, 0].max()   # from the robot's front-most part to the toes\n        closest = min(closest, gap)\n        if seen is None and gap &lt; limit:\n            seen = tick\n        stopping = seen is not None and tick &gt;= seen + delay * 50\n        action = one_round(how if stopping else \"walk\", action)\n        if stopping and tick &gt; seen + delay * 50 + 100:\n            break\n    return closest * 100\n\ndef report(limit, delay, how=\"A\"):\n    closest = min(walk_to_person(limit, delay, how, seed) for seed in range(8))\n    verdict = \"ok\" if closest &gt; 0 else \"past the toes!\"\n    print(f\"stop {how}  limit {limit * 100:.0f} cm  delay {delay:.1f} s  →  closest of 8: {closest:5.1f} cm   {verdict}\")\n\nreport(0.10, 0)\nreport(0.10, 0.5)\nreport(0.20, 0.5)\n\n\n\nstop A  limit 10 cm  delay 0.0 s  →  closest of 8:   4.5 cm   ok\nstop A  limit 10 cm  delay 0.5 s  →  closest of 8:  -1.6 cm   past the toes!\nstop A  limit 20 cm  delay 0.5 s  →  closest of 8:   8.1 cm   ok",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-7-what-if-a-isnt-available",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-7-what-if-a-isnt-available",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Part 7: what if A isn’t available?",
+    "text": "Part 7: what if A isn’t available?\nA needs power, sensors, a computer, and a policy that still works · if one of them breaks, what’s left may be C\nreport(0.20, 0.5, how=\"C\")\nstop C  limit 20 cm  delay 0.5 s  →  closest of 8:  -2.0 cm   past the toes!",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-8-back-to-our-predictions",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#part-8-back-to-our-predictions",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Part 8: back to our predictions",
+    "text": "Part 8: back to our predictions\nfor (question, guess), real in zip(PREDICTION.items(), falls.values()):\n    print(f\"{question:26s} predicted {guess!s:4s} measured {real}\")\nA zero speed: falls of 8   predicted 2    measured 0\nB freeze: falls of 8       predicted 1    measured 8\nC motors off: falls of 8   predicted 8    measured 7",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
+    ]
+  },
+  {
+    "objectID": "ep14-safety-ethics/ep14-lab1-safe-stop.html#summary",
+    "href": "ep14-safety-ethics/ep14-lab1-safe-stop.html#summary",
+    "title": "Lab 1 — How should a walking robot stop?",
+    "section": "Summary",
+    "text": "Summary\n\n\n\nHow it stops\nFalls\nReach\nWhat has to be working\n\n\n\n\nA zero speed\nnone\nunder 10 cm\npower, sensors, computer, policy\n\n\nB freeze\nevery time\nabout 25 cm\npower and servos\n\n\nC motors off\nalmost every time\nabout 20 cm\nnothing\n\n\n\n\nSafe distance = how far it walks while still thinking + how far it takes to stop · plan for the worst stop\nWhat this simulation still can’t tell us: will a sensor see the person in time? · slippery floors · a real servo losing power · a person who walks toward the robot\n\nExercise: change B from freezing the pose to sending every joint to the standing pose (HOME) · guess whether that’s better, then run it",
+    "crumbs": [
+      "Season 3 · Microduck (EP10–EP14)",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Lab 1 — How should a walking robot stop?</span>"
     ]
   }
 ]
