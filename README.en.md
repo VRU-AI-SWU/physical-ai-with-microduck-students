@@ -18,7 +18,7 @@ Each lab with code has two files (a lab with no code, like EP01 Lab 1 in the bro
 1. Click **Open in Colab** for the lab you want (or download the `.ipynb` and open it in Jupyter)
 2. Run every cell from top to bottom; the first cell installs the packages the lab needs
 
-The Microduck labs (EP10–EP13) train on a GPU; their notebooks use prepared checkpoints instead.
+The Microduck labs (EP10–EP14) train on a GPU; their notebooks use prepared checkpoints instead.
 
 ## EP01 What is Physical AI?
 
@@ -127,6 +127,12 @@ The Microduck labs (EP10–EP13) train on a GPU; their notebooks use prepared ch
 |---|---|---|
 | Lab 1 — Export to ONNX, then prove it gives the same answers | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab1-export-onnx.en.student.ipynb) · [file](ep13-deployment/ep13-lab1-export-onnx.en.student.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab1-export-onnx.en.ipynb) · [file](ep13-deployment/ep13-lab1-export-onnx.en.ipynb) |
 | Lab 2 — Walk in another simulator, then swap the observations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab2-cross-test.en.student.ipynb) · [file](ep13-deployment/ep13-lab2-cross-test.en.student.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab2-cross-test.en.ipynb) · [file](ep13-deployment/ep13-lab2-cross-test.en.ipynb) |
+
+## EP14 Safety and Ethics
+
+| Lab | ✏️ Starter | ✅ Solution |
+|---|---|---|
+| Lab 1 — How should a walking robot stop? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep14-safety-ethics/ep14-lab1-safe-stop.en.student.ipynb) · [file](ep14-safety-ethics/ep14-lab1-safe-stop.en.student.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep14-safety-ethics/ep14-lab1-safe-stop.en.ipynb) · [file](ep14-safety-ethics/ep14-lab1-safe-stop.en.ipynb) |
 
 ## License
 

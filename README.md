@@ -18,7 +18,7 @@ Notebook ประกอบคลิป YouTube ชุด *Physical AI with Micr
 1. กดปุ่ม **Open in Colab** ของ lab ที่ต้องการ (หรือดาวน์โหลด `.ipynb` ไปเปิดใน Jupyter บนเครื่อง)
 2. รันทุก cell จากบนลงล่าง cell แรกติดตั้ง package ที่ lab ต้องใช้ให้เอง
 
-Lab ของ Microduck (EP10–EP13) train ด้วย GPU ใน notebook จะใช้ checkpoint ที่เตรียมไว้แทน
+Lab ของ Microduck (EP10–EP14) train ด้วย GPU ใน notebook จะใช้ checkpoint ที่เตรียมไว้แทน
 
 ## EP01 Physical AI คืออะไร
 
@@ -127,6 +127,12 @@ Lab ของ Microduck (EP10–EP13) train ด้วย GPU ใน notebook จ
 |---|---|---|---|
 | Lab 1 — Export เป็น ONNX แล้วพิสูจน์ว่าตอบเหมือนเดิม | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab1-export-onnx.student.ipynb) · [ไฟล์](ep13-deployment/ep13-lab1-export-onnx.student.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab1-export-onnx.ipynb) · [ไฟล์](ep13-deployment/ep13-lab1-export-onnx.ipynb) | [starter](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab1-export-onnx.en.student.ipynb) · [solution](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab1-export-onnx.en.ipynb) |
 | Lab 2 — เดินใน simulator อีกตัว แล้วสลับ observation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab2-cross-test.student.ipynb) · [ไฟล์](ep13-deployment/ep13-lab2-cross-test.student.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab2-cross-test.ipynb) · [ไฟล์](ep13-deployment/ep13-lab2-cross-test.ipynb) | [starter](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab2-cross-test.en.student.ipynb) · [solution](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep13-deployment/ep13-lab2-cross-test.en.ipynb) |
+
+## EP14 Safety and Ethics
+
+| Lab | ✏️ Starter | ✅ เฉลย | 🇬🇧 English |
+|---|---|---|---|
+| Lab 1 — หยุดหุ่นที่กำลังเดินอย่างไรให้ปลอดภัย | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep14-safety-ethics/ep14-lab1-safe-stop.student.ipynb) · [ไฟล์](ep14-safety-ethics/ep14-lab1-safe-stop.student.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep14-safety-ethics/ep14-lab1-safe-stop.ipynb) · [ไฟล์](ep14-safety-ethics/ep14-lab1-safe-stop.ipynb) | [starter](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep14-safety-ethics/ep14-lab1-safe-stop.en.student.ipynb) · [solution](https://colab.research.google.com/github/VRU-AI-SWU/physical-ai-with-microduck-students/blob/main/ep14-safety-ethics/ep14-lab1-safe-stop.en.ipynb) |
 
 ## License
 
